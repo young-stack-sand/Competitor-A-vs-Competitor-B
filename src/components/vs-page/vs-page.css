@@ -1,0 +1,51 @@
+/* Additions for /[locale]/[a]-vs-[b] pages.
+   Everything else comes from the existing nhv2 + va-* compare-page CSS.
+   Uses the same tokens: --ink, --ink-2, --ink-3, --ink-4, --line, --accent, --accent-ink, --display, --mono, --ease. */
+
+/* Hero "at a glance" table, inside .va-hcard */
+.nhv2 .vsp-glance { max-width: 920px; }
+.nhv2 .vsp-glance-t { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14.5px; line-height: 1.5; }
+.nhv2 .vsp-glance-t th, .nhv2 .vsp-glance-t td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-top: 1px solid var(--line); }
+.nhv2 .vsp-glance-t thead th { border-top: 0; font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); padding-top: 0; }
+.nhv2 .vsp-glance-t tbody th { font-family: var(--display); font-weight: 600; width: 26%; color: var(--ink); }
+.nhv2 .vsp-glance-t td { color: var(--ink-2); }
+
+/* Neutral A-vs-B: both columns equal weight */
+.nhv2 .vsp-fit { grid-template-columns: 1fr 1fr; }
+
+/* Cost estimator */
+.nhv2 .va-est { margin-top: 36px; padding: 28px 30px; }
+.nhv2 .va-est .eb { display: block; margin: 0; }
+.nhv2 .va-est .va-big { margin-top: 6px; }
+.nhv2 .va-est input[type="range"] { width: 100%; height: 28px; margin: 18px 0 4px; accent-color: var(--accent); cursor: pointer; }
+.nhv2 .va-est input[type="range"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+.nhv2 .va-est-ticks { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 11px; color: var(--ink-4); }
+.nhv2 .va-est-out { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px; }
+.nhv2 .va-est-box { background: #fff; border-radius: 16px; padding: 20px 22px; box-shadow: 0 0 0 1px var(--line); }
+.nhv2 .va-est-box h3 { font-family: var(--display); font-size: 16px; font-weight: 600; letter-spacing: -.01em; }
+.nhv2 .va-est-num { font-family: var(--display); font-weight: 600; font-size: 34px; letter-spacing: -.035em; line-height: 1.1; margin-top: 8px; color: var(--ink); }
+.nhv2 .va-est-num.q { color: var(--ink-3); }
+.nhv2 .va-est-box p { font-size: 13.5px; color: var(--ink-3); margin-top: 6px; line-height: 1.5; }
+.nhv2 .va-est-box p b { color: var(--ink); font-weight: 600; }
+.nhv2 .va-est-bar { height: 8px; border-radius: 99px; background: #16171d0d; margin-top: 14px; overflow: hidden; }
+.nhv2 .va-est-bar i { display: block; height: 100%; border-radius: 99px; background: var(--accent); transition: width .5s var(--ease); }
+.nhv2 .va-est-bar i.b { background: #4a5fd63d; }
+
+/* Deep-dive items: .va-links in 3 columns */
+.nhv2 .va-links.vsp-dd { grid-template-columns: repeat(3, 1fr); }
+
+/* Sources list */
+.nhv2 .vsp-sources { list-style: decimal; padding-left: 20px; margin-top: 24px; display: grid; gap: 10px; color: var(--ink-3); }
+.nhv2 .vsp-sources li { padding-left: 4px; }
+.nhv2 .vsp-sources .link { display: inline; font-size: 14.5px; }
+.nhv2 .vsp-sources li > span { display: block; font-family: var(--mono); font-size: 11.5px; color: var(--ink-4); margin-top: 2px; overflow-wrap: anywhere; }
+
+@media (max-width: 900px) {
+  .nhv2 .vsp-fit, .nhv2 .va-est-out, .nhv2 .va-links.vsp-dd { grid-template-columns: 1fr; }
+  .nhv2 .va-est { padding: 22px; }
+  .nhv2 .vsp-glance-t thead { display: none; }
+  .nhv2 .vsp-glance-t tr { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 14px; border-top: 1px solid var(--line); padding: 10px 0; }
+  .nhv2 .vsp-glance-t tbody th { grid-column: 1 / -1; width: auto; }
+  .nhv2 .vsp-glance-t th, .nhv2 .vsp-glance-t td { border: 0; padding: 0; }
+  .nhv2 .vsp-glance-t td::before { content: attr(data-label); display: block; font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-4); }
+}

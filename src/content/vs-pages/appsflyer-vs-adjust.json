@@ -1,0 +1,433 @@
+{
+  "slug": "appsflyer-vs-adjust",
+  "locale": "en",
+  "category": "MMP",
+  "lastVerified": "December 15, 2026",
+  "lastVerifiedIso": "2026-12-15",
+  "a": {
+    "name": "AppsFlyer",
+    "site": "appsflyer.com"
+  },
+  "b": {
+    "name": "Adjust",
+    "site": "adjust.com"
+  },
+  "seo": {
+    "title": "AppsFlyer vs Adjust: Pricing & Features Comparison (2026)",
+    "description": "AppsFlyer vs Adjust compared on published pricing, free tiers, deep linking, SKAN, fraud protection and raw data. Includes a first-year cost estimator. Checked December 2026."
+  },
+  "hero": {
+    "label": "AppsFlyer vs Adjust · MMP comparison",
+    "heading": {
+      "grad": "AppsFlyer vs Adjust:",
+      "rest": "pricing and features, side by side."
+    },
+    "lede": "Both are established mobile measurement partners. They differ most in how they price: AppsFlyer publishes a per-conversion rate, Adjust publishes conversion tiers and quotes the price.",
+    "pills": [
+      "Published pricing",
+      "First-year cost estimator",
+      "Sourced from official docs",
+      "Updated December 2026"
+    ],
+    "glance": [
+      {
+        "label": "Free start",
+        "a": "12,000 conversions in year one",
+        "b": "Up to 1,500 conversions a month in year one"
+      },
+      {
+        "label": "Published price after",
+        "a": "$0.07 per conversion",
+        "b": "On request (Core, Enterprise)"
+      },
+      {
+        "label": "Billing unit",
+        "a": "Conversions",
+        "b": "Conversions, tiered by annual volume"
+      },
+      {
+        "label": "Add-on model",
+        "a": "Premium products, e.g. Protect360, Data Locker",
+        "b": "Growth Solutions, e.g. TrueLink, Fraud Prevention Suite"
+      }
+    ],
+    "note": {
+      "strong": "Both bill on conversions.",
+      "text": "So the number that decides your cost is how many conversions you expect six months from now, not today."
+    }
+  },
+  "fit": {
+    "heading": {
+      "grad": "Same job,",
+      "rest": "different ways to pay for it."
+    },
+    "aPoints": [
+      "Want a published price you can model today: $0.07 per conversion on Growth",
+      "Expect more than 1,500 conversions a month early on, and want 12,000 free conversions to spend however you like in the first year",
+      "Plan to use deep links, deferred deep linking and SKAN Conversion Studio from the self-serve Growth plan",
+      "Want a broad partner marketplace across ad networks, DSPs, CDPs and analytics tools"
+    ],
+    "bPoints": [
+      "Run under 1,500 conversions a month and want to start on a free plan with access to all Core features",
+      "Prefer a negotiated annual contract with volume discounts over a per-conversion list price",
+      "Want to add specific Growth Solutions (TrueLink, Web Attribution, Fraud Prevention Suite, PC & Console) only when you need them",
+      "Work in Datascape for reporting and receive raw data through callbacks and cloud storage"
+    ],
+    "both": [
+      "Paid app attribution",
+      "SKAdNetwork support",
+      "Deferred deep linking",
+      "Cost and ROI reporting",
+      "RevenueCat integration"
+    ],
+    "punch": "The main difference is predictability: AppsFlyer gives you a rate, Adjust gives you a quote."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "A per-conversion rate",
+      "rest": "vs. conversion tiers priced on request."
+    },
+    "lede": "Both bill on conversions, so the deciding number is how many you expect, not how many you have today.",
+    "cards": [
+      {
+        "co": "AppsFlyer Growth",
+        "big": "$0.07",
+        "small": "per conversion",
+        "rows": [
+          [
+            "Free start",
+            "Welcome Package: 12,000 conversions in the first 12 months, core marketing analytics, 30 days of select premium add-ons"
+          ],
+          [
+            "Free plan",
+            "Zero, for owned media only. AppsFlyer says it's not suitable for apps with paid activities"
+          ],
+          [
+            "Billed on",
+            "Conversions: an app install or user action your efforts drove and that AppsFlyer measured"
+          ],
+          [
+            "Higher tier",
+            "Enterprise, custom pricing through sales"
+          ],
+          [
+            "Extras",
+            "Premium products such as Protect360, Data Locker, ROI360 and Audiences are sold separately"
+          ]
+        ]
+      },
+      {
+        "co": "Adjust Base → Core",
+        "big": "Free",
+        "small": "then priced on request",
+        "rows": [
+          [
+            "Free start",
+            "Base: up to 1,500 conversions a month for the first year, with email support"
+          ],
+          [
+            "Included",
+            "Adjust's FAQ says Base includes access to all Core features"
+          ],
+          [
+            "Core",
+            "Up to 250,000 annual conversions, priced on request, with volume discounts and support"
+          ],
+          [
+            "Enterprise",
+            "Over 2,500,000 annual conversions, priced on request"
+          ],
+          [
+            "Extras",
+            "Growth Solutions such as TrueLink, Web Attribution, Fraud Prevention Suite, Data Residency and PC & Console are bought separately by Core and Enterprise clients"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Adjust publishes Base, Core and Enterprise thresholds but no Core or Enterprise price. Third-party estimates vary widely, so we don't quote them here."
+  },
+  "estimator": {
+    "heading": {
+      "grad": "What would year one cost?",
+      "rest": "Model it at your volume."
+    },
+    "lede": "Drag to your expected monthly conversions six months from now. AppsFlyer's cost is calculated from its list price. Adjust's is shown as free or quote, because Core pricing isn't published.",
+    "aFreeAnnual": 12000,
+    "aRate": 0.07,
+    "bFreeMonthly": 1500,
+    "bTiers": [
+      {
+        "name": "Base (free in year one)",
+        "maxAnnual": 18000
+      },
+      {
+        "name": "Core (up to 250,000 a year)",
+        "maxAnnual": 250000
+      },
+      {
+        "name": "Enterprise (over 2,500,000 a year)",
+        "minAnnual": 2500000,
+        "maxAnnual": null
+      }
+    ],
+    "min": 500,
+    "max": 100000,
+    "step": 500,
+    "defaultValue": 5000,
+    "footnote": "List-price math only. Excludes premium add-ons, taxes and negotiated discounts. AppsFlyer's year-two figure assumes no Welcome Package."
+  },
+  "table": {
+    "heading": {
+      "grad": "Feature by feature,",
+      "rest": "from each vendor's own pages."
+    },
+    "rows": [
+      [
+        "Billing unit",
+        "Conversions (installs and measured user actions)",
+        "Conversions, tiered by annual volume"
+      ],
+      [
+        "Free way to start",
+        "Welcome Package: 12,000 conversions in year one",
+        "Base plan: up to 1,500 conversions a month in year one"
+      ],
+      [
+        "Published paid price",
+        "$0.07 per conversion on Growth",
+        "Not published; Core and Enterprise on request"
+      ],
+      [
+        "Paid campaign attribution",
+        "Growth and Enterprise. Zero is for owned media only",
+        "Base, Core and Enterprise"
+      ],
+      [
+        "Deep linking",
+        "Deep Linking Suite: short links, QR codes, deferred deep linking, smart banners, branded links",
+        "TrueLink (sold as a Growth Solution), with Optimized Deferred Deep Linking on eligible TrueLink plans"
+      ],
+      [
+        "iOS / SKAdNetwork",
+        "SKAN Conversion Studio on Growth; null-CV and SKAN LTV modeling also in the plan grid",
+        "SKAN measurement and conversion value management"
+      ],
+      [
+        "Fraud protection",
+        "Basic fraud protection on Growth; Protect360 is a premium product",
+        "Fraud Prevention Suite, a Growth Solution, with rejection reasons in callbacks and cloud exports"
+      ],
+      [
+        "Raw data",
+        "Push API, Pull API, Data Locker (premium)",
+        "Server callbacks and cloud storage delivery"
+      ],
+      [
+        "Reporting",
+        "Cohort, retention, LTV and pivot reports; custom dashboards",
+        "Datascape reporting and cohorts"
+      ],
+      [
+        "Ad spend and ROI",
+        "Basic ad spend reporting; cost ETL and cost APIs also in the plan grid",
+        "Cost and ROI reporting in Datascape"
+      ],
+      [
+        "Subscription revenue",
+        "In-app subscription revenue measurement; ROI360 adds lifecycle measurement",
+        "Revenue events from your app or subscription platform"
+      ],
+      [
+        "Web, PC and CTV",
+        "Cross-device and web attribution; CTV/OTT measurement",
+        "Web Attribution, PC & Console and CTV through Growth Solutions"
+      ],
+      [
+        "Incrementality",
+        "Lift testing and automated incrementality experiments in the plan grid",
+        "Not described on the pricing page; ask Adjust"
+      ],
+      [
+        "Support on entry plans",
+        "Self-service help center and email",
+        "Email support on Base; support included with Core"
+      ]
+    ],
+    "sourcesNote": "Sources: appsflyer.com/pricing (plan comparison, Welcome Package FAQ); adjust.com/pricing (Base, Core, Enterprise); help.adjust.com (TrueLink, Optimized Deferred Deep Linking). Features vary by package. Confirm with each vendor."
+  },
+  "deepDives": [
+    {
+      "label": "Deep linking",
+      "heading": {
+        "grad": "A bundled link suite",
+        "rest": "vs. TrueLink as an add-on."
+      },
+      "lede": "AppsFlyer bundles its Deep Linking Suite into the plan comparison: short links, QR codes, click reporting, deferred deep linking, smart banners and branded links. Adjust's deep linking product is TrueLink, which Adjust sells among its Growth Solutions.",
+      "items": [
+        {
+          "title": "AppsFlyer",
+          "text": "Deferred deep linking is listed for Growth. Bulk links, referrals and the OneLink API appear further down the comparison."
+        },
+        {
+          "title": "Adjust",
+          "text": "Optimized Deferred Deep Linking returns the link from the most recent eligible click within 15 minutes, without waiting for attribution. It's off by default."
+        },
+        {
+          "title": "What to ask",
+          "text": "Is deferred deep linking on the plan I'd actually be on, and are branded domains extra?"
+        }
+      ]
+    },
+    {
+      "label": "iOS and SKAN",
+      "heading": {
+        "grad": "Both support SKAN.",
+        "rest": "Check who configures the conversion values."
+      },
+      "lede": "Every iOS-heavy app needs SKAdNetwork measurement, and both vendors support it. AppsFlyer names SKAN Conversion Studio in Growth and also lists null conversion value modeling and SKAN LTV modeling in its plan grid. Adjust handles SKAN conversion value management inside its platform.",
+      "items": [
+        {
+          "title": "Conversion value schema",
+          "text": "Who owns the mapping: you, the vendor's recommendations, or a managed service?"
+        },
+        {
+          "title": "Modeled vs. reported",
+          "text": "Ask whether dashboards mix modeled SKAN data with postbacks, and how they're labelled."
+        },
+        {
+          "title": "Run a parallel test",
+          "text": "If SKAN 4 reliability is the question, compare postbacks from both for two or three weeks before you switch."
+        }
+      ]
+    },
+    {
+      "label": "Fraud and raw data",
+      "heading": {
+        "grad": "Fraud tools and raw data",
+        "rest": "are where add-on costs show up."
+      },
+      "lede": "Neither vendor includes its full fraud suite at the entry level. AppsFlyer includes basic fraud protection in Growth and sells Protect360 separately. Adjust sells its Fraud Prevention Suite as a Growth Solution. Raw data follows the same pattern: AppsFlyer's Data Locker is premium, and Adjust delivers raw data through callbacks and cloud storage.",
+      "items": [
+        {
+          "title": "Quote line by line",
+          "text": "Ask for fraud, raw data and audiences as separate line items, so you can compare like with like."
+        },
+        {
+          "title": "Rejection reasons",
+          "text": "Adjust returns rejection reasons in callbacks and cloud exports when configured. Ask AppsFlyer what Growth exposes without Protect360."
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "Which fits your team?",
+      "rest": "The questions people actually ask."
+    },
+    "items": [
+      {
+        "title": "A small marketing team on a budget",
+        "text": "Under 1,500 conversions a month, Adjust Base costs nothing in year one. Above that, AppsFlyer's $0.07 rate is the only published number. At 5,000 a month, that's about $3,360 in year one after the Welcome Package."
+      },
+      {
+        "title": "A mobile gaming studio",
+        "text": "Games generate many installs and events, so check what counts as a conversion on each contract. Adjust's PC & Console measurement and AppsFlyer's cross-platform attribution both matter if you ship beyond mobile."
+      },
+      {
+        "title": "A fintech app focused on ROAS and LTV",
+        "text": "Prioritise fraud protection and raw data access, both add-ons on each vendor. Ask for Protect360 or Fraud Prevention Suite pricing up front."
+      },
+      {
+        "title": "AI and automation",
+        "text": "AppsFlyer lists an AI Link Generator in its Deep Linking Suite and AI insights on Enterprise. Adjust offers AI assistance for questions in Datascape. Ask for a demo on your own data rather than comparing feature names."
+      },
+      {
+        "title": "Partner and network breadth",
+        "text": "AppsFlyer's plan grid lists media partners, SRNs, DSPs, CDPs and a partner marketplace. Adjust also integrates with the major networks. If you run long-tail networks, send both vendors your list and ask them to confirm each one."
+      },
+      {
+        "title": "A subscription app on RevenueCat",
+        "text": "RevenueCat lists both AppsFlyer and Adjust as attribution integrations. Check how trials, renewals and refunds arrive, and whether revenue lines up with the campaign that drove it."
+      }
+    ]
+  },
+  "airbridge": {
+    "eb": "A third option · Disclosure: Airbridge publishes this page",
+    "title": "Want a flat monthly price instead?",
+    "body": "Airbridge Core starts at $40 a month after a 14-day free trial, with 500,000 data points included and no annual contract. It connects RevenueCat, Adapty and Superwall, and syncs cost from Meta, Google Ads, TikTok and Apple Ads.",
+    "fine": "14 days free · From $40/mo · Cancel anytime"
+  },
+  "faq": [
+    {
+      "q": "Is AppsFlyer or Adjust cheaper?",
+      "a": "It depends on volume. Adjust Base is free for up to 1,500 conversions a month in the first year. AppsFlyer Growth gives 12,000 free conversions in the first year, then charges $0.07 per conversion. Above Adjust's Base limit, Adjust's Core price is on request, so get a quote for your expected volume six months out."
+    },
+    {
+      "q": "Does Adjust have a free plan?",
+      "a": "Yes. Adjust Base is free for up to 1,500 monthly conversions for the first year, with email support. Adjust's FAQ says Base includes access to all Core features."
+    },
+    {
+      "q": "What counts as a conversion on AppsFlyer?",
+      "a": "AppsFlyer defines a conversion as a successful app install or user action that your efforts drove and that you measured with AppsFlyer."
+    },
+    {
+      "q": "Which is better for deep linking, AppsFlyer or Adjust?",
+      "a": "AppsFlyer lists its Deep Linking Suite, including deferred deep linking, in its plan comparison. Adjust's deep linking product, TrueLink, is a Growth Solution sold separately. If deep linking matters, confirm it's included on the plan you'd buy."
+    },
+    {
+      "q": "Which handles SKAN 4 conversion values better?",
+      "a": "Both support SKAdNetwork. AppsFlyer offers SKAN Conversion Studio on Growth and lists SKAN modeling features in its plan grid. Adjust manages SKAN conversion values in its platform. The most reliable test is running both in parallel on your own campaigns for a few weeks."
+    },
+    {
+      "q": "Is fraud protection included?",
+      "a": "AppsFlyer includes basic fraud protection on Growth; Protect360 is a premium product. Adjust's Fraud Prevention Suite is a Growth Solution bought separately by Core and Enterprise clients."
+    },
+    {
+      "q": "Do AppsFlyer and Adjust work with RevenueCat?",
+      "a": "Yes. RevenueCat lists both among its supported attribution integrations."
+    }
+  ],
+  "related": [
+    {
+      "label": "Branch vs AppsFlyer",
+      "href": "/en/branch-vs-appsflyer",
+      "desc": ""
+    },
+    {
+      "label": "Adjust vs Branch",
+      "href": "/en/adjust-vs-branch",
+      "desc": ""
+    },
+    {
+      "label": "AppsFlyer vs Singular",
+      "href": "/en/appsflyer-vs-singular",
+      "desc": ""
+    },
+    {
+      "label": "AppsFlyer vs Kochava",
+      "href": "/en/appsflyer-vs-kochava",
+      "desc": ""
+    },
+    {
+      "label": "Adjust vs Kochava",
+      "href": "/en/adjust-vs-kochava",
+      "desc": ""
+    },
+    {
+      "label": "AppsFlyer vs Tenjin",
+      "href": "/en/appsflyer-vs-tenjin",
+      "desc": ""
+    },
+    {
+      "label": "Airbridge vs AppsFlyer",
+      "href": "/en/compare/airbridge-vs-appsflyer",
+      "desc": ""
+    },
+    {
+      "label": "Airbridge vs Adjust",
+      "href": "/en/compare/airbridge-vs-adjust",
+      "desc": ""
+    }
+  ],
+  "sources": []
+}

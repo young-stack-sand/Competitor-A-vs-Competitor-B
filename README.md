@@ -1,26 +1,44 @@
-# [Competitor A] vs [Competitor B] pSEO pages
+# [Competitor A] vs [Competitor B] pages: drop-in for airbridge.io
 
-Static comparison pages styled after airbridge.io's `/en/compare/*` design system
-(Geist display, Manrope body, Geist Mono labels, `#fbfaf7` background, `#3e5bf2` accent,
-gradient two-line headings, left-hand section labels).
+Built to match the live `/en/compare/airbridge-vs-*` pages: the same Next.js App Router setup, the same `nhv2` wrapper,
+and the same `va-*` component classes. The live site's existing CSS styles almost all of it.
 
-```
-data/pairs/<slug>.json   one file per pair: every claim, number and source lives here
-templates/vs.html.j2     shared Jinja2 template (design + estimator + JSON-LD)
-build.py                 renders data -> dist/en/<slug>/index.html
-```
+## Files
 
-Build:
+| File | What it is |
+|---|---|
+| `src/content/vs-pages/<slug>.json` | **One file per pair.** Every claim, number and source. Adding a pair means adding a JSON file; no code changes. |
+| `src/content/vs-pages/types.ts` | Typed schema for the JSON. |
+| `src/content/vs-pages/index.ts` | `getVsSlugs()` / `getVsPage(slug)`: reads the JSON at build time. |
+| `src/components/vs-page/VsComparePage.tsx` | Server component. Markup mirrors the compare pages: `header.hero.va-hero`, `section.section > .wrap.grid > .side + .main`, `va-fit`, `va-price`/`va-pcard`, `va-table-wrap`/`va-table`, `va-mid`, `va-links`, `va-stack`, `va-faq`, `section.final`. Also outputs Article, FAQPage and BreadcrumbList JSON-LD. |
+| `src/components/vs-page/VsCostEstimator.tsx` | The only client component (`"use client"`): the first-year cost slider. |
+| `src/components/vs-page/vs-page.css` | **Only the new pieces** (glance table, estimator, 3-column deep-dive list, sources list), using the existing `--ink`, `--line`, `--accent`, `--display`, `--mono` tokens and scoped under `.nhv2`. |
+| `src/app/[locale]/(vs)/[vsSlug]/page.tsx` | Route `/en/<a>-vs-<b>`: `generateStaticParams`, `generateMetadata` (canonical, OG) and `dynamicParams = false`. |
+| `tools/preview/*` | Renders the real component to one static HTML file with the live airbridge.io CSS inlined, for review without running the app. |
+
+## Implementing in the airbridge.io repo
+
+1. Copy `src/content/vs-pages`, `src/components/vs-page` and the route folder into the same paths. Adjust the `@/` alias if it differs.
+2. In `page.tsx`, pass the same `next/font` classes the compare pages use (`--font-nhv2-display` / `-mono` / `-sans`) as `fontClassName`. There's a TODO marking the spot.
+3. Make sure the nhv2 + compare-page stylesheet is loaded on this route, the same way `/en/compare/*` loads it. `.reveal` animations are inert until your existing reveal script adds `is-armed`/`in`; without it, content just shows.
+4. Swap the class names in `VsComparePage.tsx` if your internal compare component exposes them under different names. The markup was copied from the rendered page.
+5. Signup links use `?from=en_vs_<slug>_<position>&selected_plan=ABR_CORE`, following the compare pages' `from=` pattern.
+
+## Preview locally
 
 ```bash
-python3 build.py                      # all pairs
-python3 build.py appsflyer-vs-adjust  # one pair
+npm i -D esbuild react react-dom
 ```
 
-Each page includes: hero with an at-a-glance table, "choose A if / choose B if",
-pricing cards, an interactive first-year cost estimator, a sourced feature table,
-deep-dive sections, use-case answers built from real GSC query intents, an FAQ
-(with FAQPage JSON-LD), related comparisons, and a disclosed Airbridge option.
+```bash
+node tools/preview/build.mjs appsflyer-vs-adjust
+```
 
-Sample: `appsflyer-vs-adjust` (P1, 380 L3M pairwise impressions).
-Facts checked December 15, 2026 against appsflyer.com/pricing, adjust.com/pricing and help.adjust.com.
+This writes `tools/preview/out/appsflyer-vs-adjust.html`.
+
+## Content rules used for every pair
+
+- Every fact comes from the vendor's **own** pricing page, help center or developer docs, listed in `sources`. Third-party estimates are not used.
+- If a fact can't be tied to a plan tier, the page says so ("ask the vendor") rather than guessing.
+- Airbridge appears only in one disclosed "third option" block.
+- Section topics come from the GSC query intents for the pair (e.g. pricing, deep linking, SKAN 4, AI, gaming, fintech, small team).
