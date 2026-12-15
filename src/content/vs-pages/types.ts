@@ -1,45 +1,43 @@
 // Content schema for "[Competitor A] vs [Competitor B]" pages.
-// One JSON file per pair in this folder. Every claim in a page lives in its JSON,
-// and every claim should be traceable to an entry in `sources`.
+// One JSON file per pair in this folder. Every claim lives in the JSON and is traceable to `sources`.
+// Pages are written to be timeless: no years in visible copy. `lastVerifiedIso` only feeds dateModified in JSON-LD.
 
 export type Vendor = { name: string; site: string };
-
-export type Heading = {
-  /** First line, rendered with the `.grad` gradient */
-  grad: string;
-  /** Second line, plain ink */
-  rest: string;
-};
-
+export type Heading = { grad: string; rest: string };
 export type Source = { label: string; url: string };
 
+/** Plan badge shown in the feature table. kind sets the colour. */
+export type Tier = { label: string; kind: "all" | "paid" | "top" | "addon" | "none" };
+export type Cell = { tier?: Tier; text: string };
+
 export type VsPage = {
-  slug: string; // "appsflyer-vs-adjust"
+  slug: string;
   locale: "en";
-  category: string; // "MMP" | "Subscription/paywall" | "Deep linking" | "Analytics" | "Cross-category"
-  lastVerified: string; // "December 15, 2026"
-  lastVerifiedIso: string; // "2026-12-15"
+  category: string;
+  lastVerifiedIso: string;
   a: Vendor;
   b: Vendor;
 
   seo: { title: string; description: string };
 
-  hero: {
-    label: string;
+  hero: { label: string; heading: Heading; lede: string };
+
+  /** "Summary" box under the hero + prompt for the Summarize-with-AI buttons */
+  summary: { bullets: string[]; aiPrompt: string };
+
+  /** Three mini price tiles in the summary box */
+  priceStrip: { a: { big: string; small: string }; b: { big: string; small: string } };
+
+  estimator: {
     heading: Heading;
     lede: string;
-    pills: string[];
-    glance: { label: string; a: string; b: string }[];
-    note: { strong: string; text: string };
-  };
-
-  fit: {
-    heading: Heading;
-    aPoints: string[];
-    bPoints: string[];
-    both: string[];
-    punch: string;
-  };
+    aFreeAnnual: number;
+    aRate: number;
+    bFreeMonthly: number;
+    bTiers: { name: string; maxAnnual: number | null; minAnnual?: number }[];
+    defaults: { paidInstalls: number; mau: number; eventsPerDay: number };
+    footnote: string;
+  } | null;
 
   pricing: {
     heading: Heading;
@@ -48,45 +46,22 @@ export type VsPage = {
     footnote: string;
   };
 
-  estimator: {
-    heading: Heading;
-    lede: string;
-    /** AppsFlyer-style: free conversions in year one, then a per-conversion rate */
-    aFreeAnnual: number;
-    aRate: number;
-    /** Adjust-style: free monthly allowance in year one, then quote-based tiers */
-    bFreeMonthly: number;
-    bTiers: { name: string; maxAnnual: number | null; minAnnual?: number }[];
-    min: number;
-    max: number;
-    step: number;
-    defaultValue: number;
-    footnote: string;
-  } | null; // null for pairs where neither vendor publishes usage pricing
+  fit: { heading: Heading; aPoints: string[]; bPoints: string[]; both: string[]; neither: string };
 
-  table: {
-    heading: Heading;
-    rows: [string, string, string][];
-    sourcesNote: string;
-  };
+  table: { heading: Heading; rows: { label: string; a: Cell; b: Cell }[]; sourcesNote: string };
 
   deepDives: {
     label: string;
     heading: Heading;
     lede: string;
     items: { title: string; text: string }[];
+    /** Optional one-line Airbridge note with a CTA */
+    airbridgeNote?: string;
   }[];
 
-  scenarios: {
-    heading: Heading;
-    items: { title: string; text: string }[];
-  };
-
-  airbridge: { eb: string; title: string; body: string; fine: string };
+  scenarios: { heading: Heading; items: { title: string; text: string }[] };
 
   faq: { q: string; a: string }[];
-
   related: { label: string; href: string; desc: string }[];
-
   sources: Source[];
 };

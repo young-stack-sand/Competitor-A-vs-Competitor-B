@@ -1,34 +1,36 @@
-import type { VsPage } from "@/content/vs-pages/types";
+import type { ReactNode } from "react";
+import type { Cell, Heading, VsPage } from "@/content/vs-pages/types";
+import { AIRBRIDGE } from "@/content/vs-pages/airbridge";
 import VsCostEstimator from "./VsCostEstimator";
+import VsAiSummary from "./VsAiSummary";
 import "./vs-page.css";
 
-// Markup mirrors the live /en/compare/airbridge-vs-* pages:
-//   <div class="nhv2 dlp vap {font variables}"> → header.hero.va-hero → section.section > .wrap.grid > .side + .main
-// It reuses the existing nhv2 / va-* classes, so it inherits the site's CSS.
-// Only the parts the compare pages don't have (glance table, estimator, deep-dive list) are in vs-page.css.
-
-const SIGNUP = "https://app.airbridge.io/signup";
-const signup = (slug: string, pos: string) =>
-  `${SIGNUP}?from=en_vs_${slug.replace(/-/g, "_")}_${pos}&selected_plan=ABR_CORE`;
+// Markup follows the live /en/compare/airbridge-vs-* pages (nhv2 wrapper, section.section > .wrap.grid > .side + .main,
+// va-* components), so the site's CSS applies. `.vsp` adds the readability layer, orange CTAs, summary, tier badges.
 
 function Arrow() {
   return (
     <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-      <path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }
 
 function Check() {
   return (
-    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+    <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
       <circle cx="8" cy="8" r="7.25" stroke="url(#ig)" strokeWidth="1.1" />
-      <path d="m5 8.2 2 2 4-4.4" stroke="#3E5BF2" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="m5 8.2 2 2 4-4.4" stroke="#3E5BF2" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }
 
-function H2({ grad, rest }: { grad: string; rest: string }) {
+/** Renders "<b>bold</b> rest" from content safely (no innerHTML). */
+function Rich({ text }: { text: string }) {
+  return <>{text.split(/(<b>.*?<\/b>)/g).map((s, i) => (s.startsWith("<b>") ? <b key={i}>{s.slice(3, -4)}</b> : s))}</>;
+}
+
+function H2({ grad, rest }: Heading) {
   return (
     <h2 className="reveal d1">
       <span className="grad">{grad}</span> <br />
@@ -37,9 +39,9 @@ function H2({ grad, rest }: { grad: string; rest: string }) {
   );
 }
 
-function Section({ label, light, children }: { label: string; light?: boolean; children: React.ReactNode }) {
+function Section({ id, label, light, children }: { id?: string; label: string; light?: boolean; children: ReactNode }) {
   return (
-    <section className={light ? "section dl-light" : "section"}>
+    <section id={id} className={light ? "section dl-light" : "section"}>
       <div className="wrap grid">
         <div className="side reveal">
           <span className="label">{label}</span>
@@ -50,14 +52,37 @@ function Section({ label, light, children }: { label: string; light?: boolean; c
   );
 }
 
-function CtaButton({ href, children }: { href: string; children: React.ReactNode }) {
+/** The orange "Start free for 14 days" button used everywhere. */
+function TrialButton({ slug, pos, small, label }: { slug: string; pos: string; small?: boolean; label?: string }) {
   return (
-    <a className="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer" href={href}>
-      {children}
+    <a className={small ? "btn vsp-btn-orange sm" : "btn vsp-btn-orange"} target="_blank" rel="noopener noreferrer" href={AIRBRIDGE.signup(slug, pos)}>
+      {label ?? `Start free for ${AIRBRIDGE.trialDays} days`}
       <span className="ic">
         <Arrow />
       </span>
     </a>
+  );
+}
+
+/** Small inline Airbridge nudge with an orange text link. */
+function Nudge({ slug, pos, children }: { slug: string; pos: string; children: ReactNode }) {
+  return (
+    <p className="vsp-nudge reveal d2">
+      <span className="vsp-nudge-mark" aria-hidden="true">A</span>
+      <span>{children}</span>
+      <a href={AIRBRIDGE.signup(slug, pos)} target="_blank" rel="noopener noreferrer">
+        Try it free <Arrow />
+      </a>
+    </p>
+  );
+}
+
+function TableCell({ c }: { c: Cell }) {
+  return (
+    <>
+      {c.tier && <span className={`vsp-tier ${c.tier.kind}`}>{c.tier.label}</span>}
+      <span className="vsp-cell">{c.text}</span>
+    </>
   );
 }
 
@@ -92,7 +117,9 @@ export function vsJsonLd(p: VsPage) {
 }
 
 export default function VsComparePage({ page: p, fontClassName = "" }: { page: VsPage; fontClassName?: string }) {
-  const { a, b } = p;
+  const { a, b, slug } = p;
+  const pageUrl = `https://www.airbridge.io/${p.locale}/${slug}`;
+
   return (
     <>
       {vsJsonLd(p).map((ld, i) => (
@@ -110,10 +137,12 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
         </svg>
 
         {/* HERO */}
-        <header className="hero va-hero">
+        <header className="hero va-hero vsp-hero">
           <div className="deco glow g-hero" aria-hidden="true" />
-          <div className="deco streak" aria-hidden="true" />
           <div className="wrap hero-c">
+            <nav className="vsp-crumbs" aria-label="Breadcrumb">
+              <a href={`/${p.locale}`}>Home</a> / <a href={`/${p.locale}/compare`}>Compare</a> / {a.name} vs {b.name}
+            </nav>
             <h1 className="va-h1">
               <span className="label reveal">{p.hero.label}</span>{" "}
               <span className="va-h1-main reveal d1">
@@ -122,52 +151,122 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
               </span>
             </h1>
             <p className="lede reveal d2">{p.hero.lede}</p>
-            <div className="cta reveal d3">
-              <a className="btn btn-primary btn-lg" href="#cost">
-                Estimate your first-year cost
-                <span className="ic">
-                  <Arrow />
-                </span>
+            <div className="vsp-hero-cta reveal d3">
+              <a className="btn vsp-btn-ghost" href="#cost">
+                Compare costs at your volume
               </a>
-              <span className="fine">Last verified {p.lastVerified} · Sources listed below</span>
-              <ul className="dl-pills va-proof">
-                {p.hero.pills.map((x) => (
-                  <li key={x}>
-                    <span>{x}</span>
+              <TrialButton slug={slug} pos="hero" />
+            </div>
+            <p className="vsp-fine reveal d3">Airbridge Core: from ${AIRBRIDGE.priceFrom}/month · No sales call · Cancel anytime</p>
+          </div>
+        </header>
+
+        {/* SUMMARY + AI SUMMARIZE */}
+        <section className="vsp-summary-sec">
+          <div className="wrap">
+            <div className="vsp-summary reveal">
+              <div className="vsp-summary-head">
+                <h2>Summary</h2>
+                <VsAiSummary prompt={p.summary.aiPrompt} pageUrl={pageUrl} />
+              </div>
+              <ul className="vsp-summary-list">
+                {p.summary.bullets.map((x, i) => (
+                  <li key={i}>
+                    <Rich text={x} />
                   </li>
                 ))}
               </ul>
-            </div>
-
-            <div className="card va-hcard vsp-glance reveal d3">
-              <span className="eb">At a glance</span>
-              <table className="vsp-glance-t">
-                <thead>
-                  <tr>
-                    <th scope="col"><span className="sr-only">Item</span></th>
-                    <th scope="col">{a.name}</th>
-                    <th scope="col">{b.name}</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {p.hero.glance.map((g) => (
-                    <tr key={g.label}>
-                      <th scope="row">{g.label}</th>
-                      <td data-label={a.name}>{g.a}</td>
-                      <td data-label={b.name}>{g.b}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-              <div className="va-note">
-                <span className="ci" aria-hidden="true">i</span>
-                <p>
-                  <strong>{p.hero.note.strong}</strong> {p.hero.note.text}
-                </p>
+              <div className="vsp-strip">
+                <div>
+                  <span className="vsp-strip-co">{a.name}</span>
+                  <b>{p.priceStrip.a.big}</b>
+                  <span>{p.priceStrip.a.small}</span>
+                </div>
+                <div>
+                  <span className="vsp-strip-co">{b.name}</span>
+                  <b>{p.priceStrip.b.big}</b>
+                  <span>{p.priceStrip.b.small}</span>
+                </div>
+                <div className="ab">
+                  <span className="vsp-strip-co">Airbridge Core</span>
+                  <b>${AIRBRIDGE.priceFrom}/mo</b>
+                  <span>flat, 500K data points included</span>
+                  <a href={AIRBRIDGE.signup(slug, "summary")} target="_blank" rel="noopener noreferrer">
+                    Start free for {AIRBRIDGE.trialDays} days <Arrow />
+                  </a>
+                </div>
               </div>
             </div>
           </div>
-        </header>
+        </section>
+
+        {/* COST CALCULATOR (client island) */}
+        {p.estimator && (
+          <Section id="cost" label="Cost at your volume">
+            <H2 {...p.estimator.heading} />
+            <p className="lede reveal d2">{p.estimator.lede}</p>
+            <VsCostEstimator
+              config={p.estimator}
+              aName={a.name}
+              bName={b.name}
+              signupHref={AIRBRIDGE.signup(slug, "calculator")}
+            />
+            <p className="vsp-note">{p.estimator.footnote}</p>
+          </Section>
+        )}
+
+        {/* PRICING CARDS (A, B + Airbridge) */}
+        <Section label="Pricing">
+          <H2 {...p.pricing.heading} />
+          <p className="lede reveal d2">{p.pricing.lede}</p>
+          <div className="vsp-price reveal d2">
+            {p.pricing.cards.map((c) => (
+              <div className="va-pcard" key={c.co}>
+                <span className="co">{c.co}</span>
+                <div className="va-big">
+                  {c.big}
+                  <small>{c.small}</small>
+                </div>
+                <dl>
+                  {c.rows.map(([dt, dd]) => (
+                    <div key={dt}>
+                      <dt>{dt}</dt>
+                      <dd>{dd}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            ))}
+            <div className="va-pcard ab vsp-pcard-ab">
+              <span className="vsp-flag">Flat monthly price</span>
+              <span className="co">Airbridge Core</span>
+              <div className="va-big">
+                ${AIRBRIDGE.priceFrom}
+                <small>/ month</small>
+              </div>
+              <dl>
+                <div>
+                  <dt>Free start</dt>
+                  <dd>{AIRBRIDGE.trialDays}-day trial with no data point limits</dd>
+                </div>
+                <div>
+                  <dt>Included</dt>
+                  <dd>500,000 data points a month, then $0.0001 each</dd>
+                </div>
+                <div>
+                  <dt>Channels</dt>
+                  <dd>{AIRBRIDGE.channels}</dd>
+                </div>
+                <div>
+                  <dt>Also included</dt>
+                  <dd>Deferred deep links, SKAN 4, subscription revenue from {AIRBRIDGE.integrations}</dd>
+                </div>
+              </dl>
+              <TrialButton slug={slug} pos="pricing" small />
+            </div>
+          </div>
+          <p className="vsp-note">{p.pricing.footnote}</p>
+        </Section>
 
         {/* WHICH FITS */}
         <Section label="Which fits you">
@@ -195,56 +294,21 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
               ))}
             </div>
           </div>
-          <p className="va-punch reveal d2">{p.fit.punch}</p>
+          <Nudge slug={slug} pos="fit">
+            {p.fit.neither} <b>Airbridge Core starts at ${AIRBRIDGE.priceFrom} a month.</b>
+          </Nudge>
         </Section>
-
-        {/* PRICING */}
-        <Section label="What you'll pay">
-          <H2 {...p.pricing.heading} />
-          <p className="lede reveal d2">{p.pricing.lede}</p>
-          <div className="va-price reveal d2">
-            {p.pricing.cards.map((c) => (
-              <div className="va-pcard" key={c.co}>
-                <span className="co">{c.co}</span>
-                <div className="va-big">
-                  {c.big}
-                  <small>{c.small}</small>
-                </div>
-                <dl>
-                  {c.rows.map(([dt, dd]) => (
-                    <div key={dt}>
-                      <dt>{dt}</dt>
-                      <dd>{dd}</dd>
-                    </div>
-                  ))}
-                </dl>
-              </div>
-            ))}
-          </div>
-          <p className="va-small va-revnote reveal d2">{p.pricing.footnote}</p>
-        </Section>
-
-        {/* COST ESTIMATOR (client island) */}
-        {p.estimator && (
-          <section className="section" id="cost">
-            <div className="wrap grid">
-              <div className="side reveal">
-                <span className="label">Cost at your volume</span>
-              </div>
-              <div className="main">
-                <H2 {...p.estimator.heading} />
-                <p className="lede reveal d2">{p.estimator.lede}</p>
-                <VsCostEstimator config={p.estimator} aName={a.name} bName={b.name} />
-                <p className="va-small va-revnote">{p.estimator.footnote}</p>
-              </div>
-            </div>
-          </section>
-        )}
 
         {/* FEATURE TABLE */}
         <Section label="Side by side">
           <H2 {...p.table.heading} />
-          <div className="va-table-wrap reveal d2">
+          <div className="vsp-legend reveal d2" aria-label="Badge legend">
+            <span className="vsp-tier all">All plans</span>
+            <span className="vsp-tier paid">Paid plan</span>
+            <span className="vsp-tier top">Enterprise only</span>
+            <span className="vsp-tier addon">Paid add-on</span>
+          </div>
+          <div className="va-table-wrap vsp-table reveal d2">
             <table className="va-table">
               <thead>
                 <tr>
@@ -254,58 +318,68 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
                 </tr>
               </thead>
               <tbody>
-                {p.table.rows.map(([label, av, bv]) => (
-                  <tr key={label}>
-                    <th scope="row">{label}</th>
-                    <td data-label={a.name}>{av}</td>
-                    <td data-label={b.name}>{bv}</td>
+                {p.table.rows.map((r) => (
+                  <tr key={r.label}>
+                    <th scope="row">{r.label}</th>
+                    <td data-label={a.name}>
+                      <TableCell c={r.a} />
+                    </td>
+                    <td data-label={b.name}>
+                      <TableCell c={r.b} />
+                    </td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="va-sources reveal d2">
-            <b>Last verified: {p.lastVerified}</b> · {p.table.sourcesNote}
-          </p>
+          <p className="vsp-note">{p.table.sourcesNote}</p>
         </Section>
 
-        {/* MID CTA: Airbridge as a disclosed third option */}
+        {/* MID CTA */}
         <section className="section dl-light va-mid-sec">
           <div className="wrap">
-            <div className="va-mid reveal">
+            <div className="va-mid vsp-mid reveal">
               <div>
-                <span className="eb">{p.airbridge.eb}</span>
-                <h2>{p.airbridge.title}</h2>
-                <p>{p.airbridge.body}</p>
+                <span className="eb">Paying per conversion?</span>
+                <h2>Measure your main ad channels for ${AIRBRIDGE.priceFrom} a month.</h2>
+                <p>
+                  Airbridge Core measures {AIRBRIDGE.channels} campaigns, with deep links, SKAN 4 and subscription revenue included. No sales call,
+                  no annual contract.
+                </p>
               </div>
               <div className="cta">
-                <CtaButton href={signup(p.slug, "mid")}>Start free for 14 days</CtaButton>
-                <span className="fine">{p.airbridge.fine}</span>
+                <TrialButton slug={slug} pos="mid" />
+                <span className="vsp-fine">No data point limits during the trial</span>
               </div>
             </div>
           </div>
         </section>
 
         {/* DEEP DIVES */}
-        {p.deepDives.map((d) => (
+        {p.deepDives.map((d, i) => (
           <Section label={d.label} key={d.label}>
             <H2 {...d.heading} />
             <p className="lede reveal d2">{d.lede}</p>
             <ul className="va-links vsp-dd reveal d2">
-              {d.items.map((i) => (
-                <li key={i.title}>
-                  <b>{i.title}</b>
-                  <span>{i.text}</span>
+              {d.items.map((it) => (
+                <li key={it.title}>
+                  <b>{it.title}</b>
+                  <span>{it.text}</span>
                 </li>
               ))}
             </ul>
+            {d.airbridgeNote && (
+              <Nudge slug={slug} pos={`dive${i + 1}`}>
+                {d.airbridgeNote}
+              </Nudge>
+            )}
           </Section>
         ))}
 
-        {/* SCENARIOS (reuses .va-stack) */}
+        {/* SCENARIOS */}
         <Section label="By use case">
           <H2 {...p.scenarios.heading} />
-          <div className="va-stack reveal d2">
+          <div className="va-stack vsp-stack reveal d2">
             {p.scenarios.items.map((s) => (
               <div key={s.title}>
                 <h3>{s.title}</h3>
@@ -315,9 +389,25 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
           </div>
         </Section>
 
-        {/* RELATED (reuses .va-links.va-detail) */}
+        {/* FAQ */}
+        <Section label="FAQ" light>
+          <h2 className="reveal d1">Questions, answered.</h2>
+          <div className="va-faq vsp-faq reveal d2">
+            {p.faq.map((f, i) => (
+              <details key={f.q} open={i < 2}>
+                <summary>
+                  <h3>{f.q}</h3>
+                  <span aria-hidden="true">+</span>
+                </summary>
+                <p>{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </Section>
+
+        {/* RELATED */}
         <Section label="More comparisons">
-          <h2 className="reveal d1">Compare in detail.</h2>
+          <h2 className="reveal d1">Compare others.</h2>
           <ul className="va-links va-detail reveal d2">
             {p.related.map((r) => (
               <li key={r.href}>
@@ -330,53 +420,50 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
           </ul>
         </Section>
 
-        {/* FAQ */}
-        <Section label="FAQ" light>
-          <h2 className="reveal d1">Questions, answered.</h2>
-          <div className="va-faq reveal d2">
-            {p.faq.map((f) => (
-              <details key={f.q}>
-                <summary>
-                  <h3>{f.q}</h3>
-                  <span aria-hidden="true">+</span>
-                </summary>
-                <p>{f.a}</p>
-              </details>
-            ))}
-          </div>
-        </Section>
-
         {/* SOURCES */}
         <Section label="Sources">
-          <h2 className="reveal d1">Where every number comes from.</h2>
-          <ol className="vsp-sources reveal d2">
-            {p.sources.map((s) => (
-              <li key={s.url}>
-                <a className="link" href={s.url} target="_blank" rel="noopener noreferrer">
-                  {s.label}
-                </a>
-                <span>{s.url.replace(/^https?:\/\//, "")}</span>
-              </li>
-            ))}
-          </ol>
-          <p className="va-sources">
-            Checked {p.lastVerified}. Plans and prices change; confirm current terms with each vendor. {a.name} and {b.name} are trademarks of
-            their owners. Disclosure: Airbridge publishes this comparison.
+          <details className="vsp-sources-box">
+            <summary>
+              <h2>Sources: {p.sources.length} official pages</h2>
+              <span aria-hidden="true">+</span>
+            </summary>
+            <ol className="vsp-sources">
+              {p.sources.map((s) => (
+                <li key={s.url}>
+                  <a className="link" href={s.url} target="_blank" rel="noopener noreferrer">
+                    {s.label}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </details>
+          <p className="vsp-note">
+            From each vendor's own pricing pages, help center and developer docs. Plans change, so confirm current terms with each vendor.{" "}
+            {a.name} and {b.name} are trademarks of their owners. Airbridge publishes this comparison.
           </p>
         </Section>
 
         {/* FINAL CTA */}
-        <section className="final reveal">
-          <span className="va-final-eb">Still deciding?</span>
+        <section className="final reveal vsp-final">
+          <span className="va-final-eb">Still comparing?</span>
           <h2>
-            <span className="grad">Test it on your own app,</span> before you sign.
+            <span className="grad">Try Airbridge on your own app</span> <br />
+            before you sign anything.
           </h2>
-          <p className="lede">Add one SDK and see campaigns, trials, and subscription revenue in one place.</p>
+          <p className="lede">See campaigns, trials and subscription revenue in one place. From ${AIRBRIDGE.priceFrom} a month after the trial.</p>
           <div className="cta">
-            <CtaButton href={signup(p.slug, "bottom")}>Start free for 14 days</CtaButton>
-            <span className="fine">14 days free · Plans start at $40/mo · Cancel anytime</span>
+            <TrialButton slug={slug} pos="bottom" />
+            <span className="fine">{AIRBRIDGE.trialDays} days free · No sales call · Cancel anytime</span>
           </div>
         </section>
+
+        {/* Mobile sticky CTA */}
+        <div className="vsp-sticky">
+          <span>
+            <b>Airbridge Core</b> from ${AIRBRIDGE.priceFrom}/mo
+          </span>
+          <TrialButton slug={slug} pos="sticky" small label={`${AIRBRIDGE.trialDays} days free`} />
+        </div>
       </div>
     </>
   );

@@ -11,7 +11,9 @@ and the same `va-*` component classes. The live site's existing CSS styles almos
 | `src/content/vs-pages/types.ts` | Typed schema for the JSON. |
 | `src/content/vs-pages/index.ts` | `getVsSlugs()` / `getVsPage(slug)`: reads the JSON at build time. |
 | `src/components/vs-page/VsComparePage.tsx` | Server component. Markup mirrors the compare pages: `header.hero.va-hero`, `section.section > .wrap.grid > .side + .main`, `va-fit`, `va-price`/`va-pcard`, `va-table-wrap`/`va-table`, `va-mid`, `va-links`, `va-stack`, `va-faq`, `section.final`. Also outputs Article, FAQPage and BreadcrumbList JSON-LD. |
-| `src/components/vs-page/VsCostEstimator.tsx` | The only client component (`"use client"`): the first-year cost slider. |
+| `src/components/vs-page/VsCostEstimator.tsx` | Client component: 3-way monthly cost calculator (A, B, Airbridge Core). |
+| `src/components/vs-page/VsAiSummary.tsx` | Client component: "Summarize this page with ChatGPT / Claude / Gemini / Perplexity" (same `?q=` links as the site footer; Gemini copies the prompt, since it has no prefill URL). |
+| `src/content/vs-pages/airbridge.ts` | Airbridge Core price, included data points, overage and the data-point formula from airbridge.io/pricing. Shared by every pair: change the price once here. |
 | `src/components/vs-page/vs-page.css` | **Only the new pieces** (glance table, estimator, 3-column deep-dive list, sources list), using the existing `--ink`, `--line`, `--accent`, `--display`, `--mono` tokens and scoped under `.nhv2`. |
 | `src/app/[locale]/(vs)/[vsSlug]/page.tsx` | Route `/en/<a>-vs-<b>`: `generateStaticParams`, `generateMetadata` (canonical, OG) and `dynamicParams = false`. |
 | `tools/preview/*` | Renders the real component to one static HTML file with the live airbridge.io CSS inlined, for review without running the app. |
@@ -40,5 +42,6 @@ This writes `tools/preview/out/appsflyer-vs-adjust.html`.
 
 - Every fact comes from the vendor's **own** pricing page, help center or developer docs, listed in `sources`. Third-party estimates are not used.
 - If a fact can't be tied to a plan tier, the page says so ("ask the vendor") rather than guessing.
-- Airbridge appears only in one disclosed "third option" block.
+- Airbridge shows up as a highlighted price option, orange 14-day-trial CTAs, and short inline nudges. Every Airbridge claim uses airbridge.io/pricing figures, and savings are only shown when the calculator inputs support them.
+- No years in visible copy (timeless). `lastVerifiedIso` only feeds `dateModified` in JSON-LD.
 - Section topics come from the GSC query intents for the pair (e.g. pricing, deep linking, SKAN 4, AI, gaming, fintech, small team).

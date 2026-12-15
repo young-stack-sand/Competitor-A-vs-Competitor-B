@@ -48,7 +48,7 @@ ${ownCss}</style>
 </head>
 <body>
 <div class="pv-bar"><span><b>Draft preview</b> · not live on airbridge.io · rendered from <code>VsComparePage.tsx</code> + <code>${slug}.json</code></span></div>
-<main>${body}</main>
+<main id="vsp-root">${body}</main>
 <script>${client}</script>
 </body>
 </html>`;
