@@ -669,6 +669,1564 @@
     {
       "label": "Airbridge pricing",
       "url": "https://www.airbridge.io/en/pricing"
+    },
+    {
+      "label": "Adjust Web Attribution",
+      "url": "https://help.adjust.com/en/article/web-attribution"
     }
-  ]
+  ],
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": {
+      "grad": "How cost grows",
+      "rest": " as paid installs grow"
+    },
+    "lede": "AppsFlyer publishes a per-conversion rate, so its cost is a straight line that rises with every paid install. Adjust doesn't publish a rate past its free tier, so it appears as tier bands, not a line. Airbridge Core bills data points, which grow with users and events rather than with paid installs.",
+    "maxPaid": 100000,
+    "mauPerPaid": 2,
+    "eventsPerDay": 6,
+    "volumes": [
+      1000,
+      5000,
+      15000,
+      50000,
+      100000
+    ],
+    "assumption": "Airbridge line assumes monthly active users = 2 × monthly paid installs, at 6 events per user per day. Change both in the calculator above to see your own number.",
+    "footnote": "AppsFlyer line: $0.07 × paid installs per month, after the Welcome Package's 12,000 free conversions are used. Year-one totals deduct those 12,000. Adjust bands: free Base tier up to 1,500 a month in the first year; Core up to 250,000 a year (about 20,800 a month); Enterprise from 2.5 million a year (about 208,000 a month). Adjust publishes no price for any paid tier."
+  },
+  "coverage": {
+    "label": "Feature depth",
+    "heading": {
+      "grad": "What each plan",
+      "rest": " actually unlocks"
+    },
+    "lede": "AppsFlyer publishes a plan-by-plan grid of 112 features. Most of the measurement and data features people compare MMPs on sit in Enterprise, its custom-priced plan. Adjust doesn't publish an equivalent grid; its packages and add-ons are below.",
+    "plans": [
+      "Zero",
+      "Growth",
+      "Enterprise"
+    ],
+    "legend": [
+      "On every plan",
+      "Added in Growth",
+      "Enterprise only"
+    ],
+    "groups": [
+      {
+        "name": "Attribution & SKAN",
+        "rows": [
+          {
+            "f": "Real-time mobile measurement and reporting",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Including clicks, impressions, organic and non-organic installs, re-installs, re-engagements, sessions, uninstalls, and more"
+          },
+          {
+            "f": "Multi-touch attribution",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Configurable, rich in-app events",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Measurement of configurable post-install events and attribution to their respective media sources"
+          },
+          {
+            "f": "Configurable lookback windows",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Including configuration of click and view-through lookback windows"
+          },
+          {
+            "f": "Customizable targeting validation rules",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes customization by campaign name, device type, Geo, OS version, and more"
+          },
+          {
+            "f": "SKAN Conversion Studio",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Smart SKadNetwork conversion value manager"
+          },
+          {
+            "f": "Single Source of Truth 1.0",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SKAN Null CV modeling",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SKAN CV recommendations",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SKAN LTV Modeling",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "includes SKAN d7 revenue"
+          },
+          {
+            "f": "Partner API & data management",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Support for domestic China",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Including exclusive in-country support, data storage on relay servers, and deep integrations with domestic media partners, such as Tencent Social Ads"
+          },
+          {
+            "f": "Real-time cross-device and web attribution",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Conversion path visualization",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "CTV/OTT attribution and measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "SDKs, dashboards & APIs",
+        "rows": [
+          {
+            "f": "Support for all major platforms and plugins",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SDK-less (S2S API integration)",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Cohort and retention reports",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Customizable dashboards",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Activity dashboard",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "LTV analytics",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Pivot reports",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "AppsFlyer mobile app",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Programmatic cohort analytics API",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Aggregated data API",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Aggregated Data report export",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Deep linking",
+        "rows": [
+          {
+            "f": "Shortlinks, deep links and QR code creation",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Create links and customize QR codes that route customers to your app, the app stores, or the web (fallback)"
+          },
+          {
+            "f": "Link Management",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Manage, edit, and delete links from a single place efficiently, with full visibility and control over your active links"
+          },
+          {
+            "f": "AI Link Generator",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Coming soon: Describe your campaign needs in plain language and instantly get correctly structured, validated links, ready for your review and approval"
+          },
+          {
+            "f": "Click reporting",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "View click counts by campaign and media source to optimize your links"
+          },
+          {
+            "f": "Social-to-app landing pages",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Route customers from social media into the right in-app experience using customizable landing pages, solving social media routing limitations"
+          },
+          {
+            "f": "Deferred Deep Linking",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Advanced Analytics",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Optimize links placement and creative by viewing advanced analytics and performance data across channels and campaigns"
+          },
+          {
+            "f": "Smart Banners and Smart Script",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Branded Links",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Use a custom branded domain or a custom short link ID of your choice for links in your campaigns (i.e. click.yourbrand.com), replacing the generic default domain"
+          },
+          {
+            "f": "Referrals & user invites",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Create shareable and uniquely measurable links that let existing users invite others into a relevant in-app experience"
+          },
+          {
+            "f": "Bulk Links",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Create and manage large volumes of links at scale efficiently, without manual setup"
+          },
+          {
+            "f": "Email Service Provider (ESP) Integration",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Integrate deep links with your Email Service Provider to ensure reliable routing and accurate click measurement, providing full-funnel visibility from click to action."
+          },
+          {
+            "f": "OneLink API",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Programmatically create and manage links and QR codes from your existing tech stack"
+          }
+        ]
+      },
+      {
+        "name": "Cost & revenue (ROI)",
+        "rows": [
+          {
+            "f": "Basic ad spend reporting",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Real-time ad spend aggregation and reporting",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "CSV uploads",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Data corrections",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Agency fee cost calculation",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Retargeting cost data",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Cost ETL",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Cost API integrations",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes Facebook, Google, Snap, Tiktok Ads, and more"
+          },
+          {
+            "f": "Store Receipt-Validated In-App Purchases measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Real-time impression level ad-revenue measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "In-App Subscription revenue measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Audiences",
+        "rows": [
+          {
+            "f": "Custom audiences",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes full customization of audiences from other systems, like BI and CRM, your own data, partners and more"
+          },
+          {
+            "f": "Exclusion lists",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "A/B split testing",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Audience campaign analytics",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Audience size and overlap visualization",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Dynamic sync with 90+ API partners",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes Adobe Audience Manager, AppLovin, Facebook, Snapchat, TikTok Ads, and more"
+          },
+          {
+            "f": "Audience ingestion through CSV/API",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Audience enrichment with 1st party data",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Owned media segmentation",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Built in consent management",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Incrementality",
+        "rows": [
+          {
+            "f": "Impact based measurement through RCT",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "RCT = Randomized Control Trials"
+          },
+          {
+            "f": "Incremental KPIs",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "iROAS & incremental revenue"
+          },
+          {
+            "f": "Automated Incrementality experiments",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fraud protection",
+        "rows": [
+          {
+            "f": "Basic fraud protection",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Advanced fraud protection (Protect360)",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Advanced behavioral biometrics",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes device measurements such as battery status, gyroscope (device orientation and rotation), accelerometer (tilt sensing), IP, location, and more"
+          },
+          {
+            "f": "Post-attribution protection",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Advanced anomaly detection",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "In-app event and CPA fraud protection",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes detecting and blocking of fake purchases, levels achieved by fraudulent actions, and more"
+          },
+          {
+            "f": "Fraud validation rules",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes click-to-install-time (CTIT), app version, customer User ID (CUID), and more"
+          },
+          {
+            "f": "Professional fraud analysis",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Raw data access",
+        "rows": [
+          {
+            "f": "Push API",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Pull API",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Data Locker",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Storage of every single data point sent to AppsFlyer including organic data, full attribution and engagement data, session data, click data, and more"
+          },
+          {
+            "f": "Data report exports",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Partner integrations",
+        "rows": [
+          {
+            "f": "Direct publishers & SRNs",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Facebook, Google, Apple Search Ads, Twitter, Snap, TikTok Ads, Verizon Media, Weibo Ads, MyTarget, and more"
+          },
+          {
+            "f": "Ad networks",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes ironSource, Applovin, Unity, Vungle, Digital Turbine, and more"
+          },
+          {
+            "f": "Domestic China ad networks",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Tencent AMS, Ocean Engine, Kwai Ads, Baidu , Ali UC, and more"
+          },
+          {
+            "f": "Marketing partners",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Kenshoo, Bidalgo, Amobee, Smartly, Appier, and more"
+          },
+          {
+            "f": "DSPs (Demand-side platforms)",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes The Trade Desk, MediaMath, Appreciate, Liftoff, and more"
+          },
+          {
+            "f": "Remarketing networks",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Criteo, Remerge, Jampp, Adikteev, and more"
+          },
+          {
+            "f": "ESPs (Email service providers)",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Includes Adobe Campaign , Salesforce Marketing Cloud (Exact Target), Oracle Responsys, Braze, SendGrid, and more"
+          },
+          {
+            "f": "Customer data platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Segment, mParticle, Tealium, SimonData, Adobe Experience Platform Launch, and more"
+          },
+          {
+            "f": "Campaign management platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Partnerize, Impact, MetricWorks, Sprinklr (Nanigans), Appsumer, and more"
+          },
+          {
+            "f": "Customer engagement platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Braze, Leanplum, Airship, Iterable, and more"
+          },
+          {
+            "f": "Marketing cloud platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Adobe Experience Cloud, Oracle Marketing Cloud, Salesforce Marketing Cloud, IBM Marketing Cloud, and more"
+          },
+          {
+            "f": "Product analytics platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Mixpanel, Amplitude, Google Analytics, Localytics, Adobe Analytics, and more"
+          },
+          {
+            "f": "Affiliate marketing and platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Tune, Everflow, Button, Impact, and more"
+          },
+          {
+            "f": "TV & OTT attribution platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes TVSquared, Tatari, Admo.TV, Havas EdgeTV, iSpot, and more"
+          },
+          {
+            "f": "AppsFlyer solutions partners",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes 3,000+ agencies such as GroupM, Omnicom, Publicis, Dentsu, Havas, IPG, M&C Saatchi, MightyHive, and more"
+          },
+          {
+            "f": "Partner marketplace",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Compliance & security",
+        "rows": [
+          {
+            "f": "iOS 14+",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Android 12",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SSAE16 SOC2",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "ePrivacy",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "TRUSTe",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "ISO 27001, 27017, 27018, 27032",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "CSA STAR",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "EU-US, Swiss-US Privacy Shield",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Data protection compliance under GDPR, CCPA, LGPD and more",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Complies with all data protection regulations under “the right to be forgotten”"
+          },
+          {
+            "f": "OpenDSR (Data Subject Request) API",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "2-factor-authentication (2FA)",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Login and password management",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Single sign-on (SSO)",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "User management",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Audit log",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "API usage logs",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Support",
+        "rows": [
+          {
+            "f": "Self-service help center",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Email support",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Dedicated Customer Success Manager",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Migration & onboarding support",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Advanced online & onsite training access",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "Counted from the Compare plans grid on appsflyer.com/pricing. Zero is AppsFlyer's free plan and has no attribution; Growth is the pay-as-you-go plan at $0.07 per conversion; Enterprise is custom-priced."
+  },
+  "packages": {
+    "label": "Adjust packages",
+    "heading": {
+      "grad": "Adjust's packages",
+      "rest": " and add-ons"
+    },
+    "lede": "Adjust sells three packages. TrueLink (deep links) and SpendWorks (ad spend) have their own tiers inside them, and nine extra products are sold as Growth Solutions on top.",
+    "plans": [
+      "Base",
+      "Core",
+      "Enterprise"
+    ],
+    "rows": [
+      {
+        "label": "Price",
+        "cells": [
+          "Free",
+          "Quote",
+          "Quote"
+        ]
+      },
+      {
+        "label": "Published volume",
+        "cells": [
+          "Up to 1,500 conversions a month, first year",
+          "Up to 250,000 conversions a year",
+          "2.5 million+ conversions a year"
+        ]
+      },
+      {
+        "label": "Support",
+        "cells": [
+          "Email, in English",
+          "Not published",
+          "Not published"
+        ]
+      },
+      {
+        "label": "TrueLink deep links",
+        "cells": [
+          "Deep links, deferred deep links, branded short links, custom link data",
+          "Starter: custom suffix, link and QR code APIs, web routing, Optimized Deferred Deep Linking, UTM translation. Standard adds your own branded domain",
+          "Multiple domains, highest API limits, governance"
+        ]
+      },
+      {
+        "label": "SpendWorks ad spend",
+        "cells": [
+          "API integrations, SKAN ad spend, ad spend on engagement",
+          "Same-day ad spend (6 times a day), custom schedules, web-to-mobile spend, connection alerts",
+          "Web-to-web ad spend, ad spend data import"
+        ]
+      }
+    ],
+    "addonsHeading": "Growth Solutions (sold separately)",
+    "addons": [
+      {
+        "name": "Fraud Prevention Suite",
+        "text": "Anonymous-IP filtering for installs and post-install events, click-injection filtering on Android, and more."
+      },
+      {
+        "name": "Subscriptions",
+        "text": "Trial, conversion, renewal and cancellation events and revenue from the App Store and Google Play."
+      },
+      {
+        "name": "Purchase verification",
+        "text": "SDK-side receipt check with the App Store and Google Play. Needs SDK v5 or later."
+      },
+      {
+        "name": "InSight",
+        "text": "Incrementality from synthetic control groups, read over 3, 7 or 14 days."
+      },
+      {
+        "name": "Web Attribution",
+        "text": "Click-based attribution for websites. No impression or probabilistic attribution."
+      },
+      {
+        "name": "PC and Console",
+        "text": "Steam, Epic Games, Microsoft PC, native Windows and Mac, PlayStation, Nintendo and Xbox."
+      },
+      {
+        "name": "CTV AdVision",
+        "text": "CTV-to-mobile and CTV-to-CTV measurement, with a dedicated dashboard."
+      },
+      {
+        "name": "Data Residency",
+        "text": "Data stored in the US, the EEA, Turkey or Saudi Arabia."
+      },
+      {
+        "name": "Growth Copilot",
+        "text": "AI analyst inside the dashboard. Early access; uses OpenAI as the model provider."
+      }
+    ],
+    "note": "Package volumes and Base support come from Adjust's pricing page, which blocks automated reading, so they were checked against its published search listing. Everything else is from Adjust's Help Center."
+  },
+  "ladders": {
+    "label": "Tier ladders",
+    "heading": {
+      "grad": "Deep links and ad spend,",
+      "rest": " tier by tier"
+    },
+    "lede": "Both vendors sell deep linking and ad-spend reporting in their own tiers, so it's worth checking which step you'd actually need.",
+    "pairs": [
+      {
+        "title": "Deep linking",
+        "a": {
+          "product": "AppsFlyer Deep Linking Suite",
+          "steps": [
+            {
+              "name": "Zero",
+              "price": "Free",
+              "items": [
+                "Short links and QR codes",
+                "Route from web and social into the app",
+                "Basic performance signals"
+              ]
+            },
+            {
+              "name": "Standard",
+              "price": "Custom",
+              "items": [
+                "Deferred deep linking",
+                "Referral and invite links",
+                "Owned-channel reporting"
+              ]
+            },
+            {
+              "name": "Advanced",
+              "price": "Custom",
+              "tag": "Most popular",
+              "items": [
+                "Smart banners",
+                "Bulk links",
+                "Branded domains"
+              ]
+            },
+            {
+              "name": "Premium",
+              "price": "Custom",
+              "items": [
+                "Data streaming",
+                "ESP and CRM integration",
+                "OneLink API, up to 7.5M requests"
+              ]
+            }
+          ]
+        },
+        "b": {
+          "product": "Adjust TrueLink",
+          "steps": [
+            {
+              "name": "Base",
+              "price": "In Base",
+              "items": [
+                "Deep links and deferred deep links",
+                "Branded short links",
+                "Custom link data"
+              ]
+            },
+            {
+              "name": "Core Starter",
+              "price": "In Core",
+              "items": [
+                "Link and QR code APIs",
+                "Optimized Deferred Deep Linking",
+                "Web routing, UTM translation"
+              ]
+            },
+            {
+              "name": "Core Standard",
+              "price": "In Core",
+              "items": [
+                "Your own branded domain",
+                "Higher API limits"
+              ]
+            },
+            {
+              "name": "Enterprise",
+              "price": "In Enterprise",
+              "items": [
+                "Multiple domains",
+                "Highest limits, governance"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Ad spend and ROI",
+        "a": {
+          "product": "AppsFlyer cost data (ROI360)",
+          "steps": [
+            {
+              "name": "Growth",
+              "price": "$0.07 / conversion",
+              "items": [
+                "Basic ad spend reporting"
+              ]
+            },
+            {
+              "name": "Enterprise",
+              "price": "Custom",
+              "items": [
+                "Cost API integrations, CSV upload",
+                "Agency fees, retargeting cost",
+                "Cost ETL"
+              ]
+            },
+            {
+              "name": "ROI360 add-on",
+              "price": "Per $1 recorded",
+              "items": [
+                "Billed on each dollar of cost or revenue it records",
+                "Cost ETL up to 4 times a day"
+              ]
+            }
+          ]
+        },
+        "b": {
+          "product": "Adjust SpendWorks",
+          "steps": [
+            {
+              "name": "Base",
+              "price": "In Base",
+              "items": [
+                "API integrations",
+                "SKAN ad spend",
+                "Ad spend on engagement"
+              ]
+            },
+            {
+              "name": "Core",
+              "price": "In Core",
+              "items": [
+                "Same-day spend, 6 times a day",
+                "Custom schedules",
+                "Web-to-mobile spend"
+              ]
+            },
+            {
+              "name": "Enterprise",
+              "price": "In Enterprise",
+              "items": [
+                "Web-to-web spend",
+                "Ad spend data import"
+              ]
+            },
+            {
+              "name": "Custom",
+              "price": "Quote",
+              "items": [
+                "Built to your requirements"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core includes deferred deep links, short links and QR codes, and measures Meta, Google, Apple Ads and TikTok campaigns, for $40 a month."
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": {
+      "grad": "What you're",
+      "rest": " actually charged for"
+    },
+    "lede": "The unit you pay for matters as much as the rate. Here's what each vendor counts.",
+    "rows": [
+      {
+        "label": "Paid installs",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Non-organic installs are a plan unit"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Attribution conversions, click or impression-based"
+        }
+      },
+      {
+        "label": "Organic installs",
+        "a": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "Listed as not billed"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not named in the billing article"
+        }
+      },
+      {
+        "label": "Retargeting",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Re-engagements and re-attributions are plan units"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Reattributions count as conversions"
+        }
+      },
+      {
+        "label": "iOS SKAN installs",
+        "a": {
+          "tier": {
+            "label": "Separate rules",
+            "kind": "none"
+          },
+          "text": "Covered in AppsFlyer's iOS billing article"
+        },
+        "b": {
+          "tier": {
+            "label": "Greater of",
+            "kind": "paid"
+          },
+          "text": "Per channel, app and platform: SKAN conversions or attribution conversions, whichever is higher"
+        }
+      },
+      {
+        "label": "CTV, PC, console",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Non-organic installs, same unit cost; MAU billing not supported"
+        },
+        "b": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "PC and Console and CTV AdVision are Growth Solutions"
+        }
+      },
+      {
+        "label": "Owned media",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Owned-media activity is billable"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not named in the billing article"
+        }
+      },
+      {
+        "label": "Cost and revenue data",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "ROI360 is billed per $1 of cost or revenue recorded"
+        },
+        "b": {
+          "tier": {
+            "label": "By package",
+            "kind": "paid"
+          },
+          "text": "SpendWorks tier follows your package"
+        }
+      }
+    ],
+    "example": {
+      "title": "Adjust's own invoice example",
+      "text": "Adjust compares the two counts for each channel and bills the higher one. In its Help Center example, App A is billed 400:",
+      "rows": [
+        [
+          "Channel 1",
+          "150",
+          "135",
+          "150"
+        ],
+        [
+          "Channel 2",
+          "125",
+          "250",
+          "250"
+        ]
+      ],
+      "cols": [
+        "",
+        "Attribution",
+        "SKAN",
+        "Billed"
+      ],
+      "total": "App A total: 400"
+    },
+    "airbridgeNote": "Airbridge Core bills data points, not conversions. 500,000 are included for $40 a month, then $0.0001 each."
+  },
+  "platforms": {
+    "label": "Platforms",
+    "heading": {
+      "grad": "SDKs and platforms",
+      "rest": " each one covers"
+    },
+    "sdks": {
+      "a": [
+        "Android",
+        "iOS",
+        "React Native",
+        "Unity",
+        "Flutter",
+        "NativeScript",
+        "Cordova",
+        "Xamarin",
+        "Capacitor",
+        "Unreal",
+        "Cocos2d"
+      ],
+      "b": [
+        "Android",
+        "iOS",
+        "Unity",
+        "Flutter",
+        "React Native",
+        "Cordova",
+        "Cocos2d-x",
+        ".NET MAUI",
+        "Corona",
+        "Web",
+        "Windows",
+        "Steamworks",
+        "Adobe"
+      ]
+    },
+    "rows": [
+      {
+        "label": "Web",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Cross-device and web attribution"
+        },
+        "b": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Web Attribution, click-based"
+        }
+      },
+      {
+        "label": "Connected TV",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "CTV/OTT attribution"
+        },
+        "b": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Android TV, Apple TV, Fire TV, Roku, Vizio, Tizen, webOS"
+        }
+      },
+      {
+        "label": "PC and console",
+        "a": {
+          "tier": {
+            "label": "Billed per install",
+            "kind": "paid"
+          },
+          "text": "Extended platforms billed at the same unit cost"
+        },
+        "b": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Steam, Epic, Microsoft PC, PlayStation, Nintendo, Xbox"
+        }
+      },
+      {
+        "label": "Server-to-server",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "SDK-less S2S API"
+        },
+        "b": {
+          "text": "S2S events supported"
+        }
+      }
+    ],
+    "note": "SDK lists are from each vendor's developer docs; beta SDKs left out."
+  }
 }

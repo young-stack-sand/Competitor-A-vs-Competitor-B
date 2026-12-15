@@ -1,8 +1,10 @@
 import type { ReactNode } from "react";
-import type { Cell, Heading, VsPage } from "@/content/vs-pages/types";
+import type { Heading, VsPage } from "@/content/vs-pages/types";
 import { AIRBRIDGE } from "@/content/vs-pages/airbridge";
 import VsCostEstimator from "./VsCostEstimator";
 import VsAiSummary from "./VsAiSummary";
+import VsCostCurve from "./VsCostCurve";
+import { Billing, CoverageChart, FeatureGrid, Ladders, Packages, Platforms, TableCell } from "./VsDeepSections";
 import "./vs-page.css";
 
 // Markup follows the live /en/compare/airbridge-vs-* pages (nhv2 wrapper, section.section > .wrap.grid > .side + .main,
@@ -77,15 +79,6 @@ function Nudge({ slug, pos, children }: { slug: string; pos: string; children: R
   );
 }
 
-function TableCell({ c }: { c: Cell }) {
-  return (
-    <>
-      {c.tier && <span className={`vsp-tier ${c.tier.kind}`}>{c.tier.label}</span>}
-      <span className="vsp-cell">{c.text}</span>
-    </>
-  );
-}
-
 export function vsJsonLd(p: VsPage) {
   const url = `https://www.airbridge.io/${p.locale}/${p.slug}`;
   return [
@@ -119,6 +112,18 @@ export function vsJsonLd(p: VsPage) {
 export default function VsComparePage({ page: p, fontClassName = "" }: { page: VsPage; fontClassName?: string }) {
   const { a, b, slug } = p;
   const pageUrl = `https://www.airbridge.io/${p.locale}/${slug}`;
+  const toc: [string, string][] = [
+    ["cost", "Cost calculator"],
+    ...(p.costCurve ? ([["curve", "Cost curve"]] as [string, string][]) : []),
+    ["pricing", "Pricing"],
+    ...(p.billing ? ([["billing", "What's billed"]] as [string, string][]) : []),
+    ...(p.coverage ? ([["features", "Plan features"]] as [string, string][]) : []),
+    ...(p.packages ? ([["packages", `${b.name} packages`]] as [string, string][]) : []),
+    ["table", "Side by side"],
+    ...(p.ladders ? ([["tiers", "Tier ladders"]] as [string, string][]) : []),
+    ...(p.platforms ? ([["platforms", "Platforms"]] as [string, string][]) : []),
+    ["faq", "FAQ"],
+  ];
 
   return (
     <>
@@ -200,6 +205,16 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
           </div>
         </section>
 
+        {/* ON THIS PAGE */}
+        <nav className="vsp-toc wrap" aria-label="On this page">
+          <span>On this page</span>
+          {toc.map(([id, t]) => (
+            <a key={id} href={`#${id}`}>
+              {t}
+            </a>
+          ))}
+        </nav>
+
         {/* COST CALCULATOR (client island) */}
         {p.estimator && (
           <Section id="cost" label="Cost at your volume">
@@ -215,8 +230,18 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
           </Section>
         )}
 
+        {/* COST CURVE */}
+        {p.costCurve && p.estimator && (
+          <Section id="curve" label={p.costCurve.label}>
+            <H2 {...p.costCurve.heading} />
+            <p className="lede reveal d2">{p.costCurve.lede}</p>
+            <VsCostCurve est={p.estimator} curve={p.costCurve} aName={a.name} bName={b.name} />
+            <p className="vsp-note">{p.costCurve.footnote}</p>
+          </Section>
+        )}
+
         {/* PRICING CARDS (A, B + Airbridge) */}
-        <Section label="Pricing">
+        <Section id="pricing" label="Pricing">
           <H2 {...p.pricing.heading} />
           <p className="lede reveal d2">{p.pricing.lede}</p>
           <div className="vsp-price reveal d2">
@@ -268,8 +293,22 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
           <p className="vsp-note">{p.pricing.footnote}</p>
         </Section>
 
+        {/* WHAT'S BILLED */}
+        {p.billing && (
+          <Section id="billing" label={p.billing.label}>
+            <H2 {...p.billing.heading} />
+            <p className="lede reveal d2">{p.billing.lede}</p>
+            <Billing bl={p.billing} aName={a.name} bName={b.name} />
+            {p.billing.airbridgeNote && (
+              <Nudge slug={slug} pos="billing">
+                {p.billing.airbridgeNote}
+              </Nudge>
+            )}
+          </Section>
+        )}
+
         {/* WHICH FITS */}
-        <Section label="Which fits you">
+        <Section id="fit" label="Which fits you">
           <H2 {...p.fit.heading} />
           <div className="va-fit vsp-fit reveal d2">
             {[{ v: a, pts: p.fit.aPoints }, { v: b, pts: p.fit.bPoints }].map(({ v, pts }) => (
@@ -299,8 +338,29 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
           </Nudge>
         </Section>
 
+        {/* FEATURE DEPTH (A's plan grid) */}
+        {p.coverage && (
+          <Section id="features" label={p.coverage.label}>
+            <H2 {...p.coverage.heading} />
+            <p className="lede reveal d2">{p.coverage.lede}</p>
+            <CoverageChart cov={p.coverage} vendor={a.name} />
+            <FeatureGrid cov={p.coverage} vendor={a.name} />
+            <p className="vsp-note">{p.coverage.note}</p>
+          </Section>
+        )}
+
+        {/* B's packages + add-ons */}
+        {p.packages && (
+          <Section id="packages" label={p.packages.label}>
+            <H2 {...p.packages.heading} />
+            <p className="lede reveal d2">{p.packages.lede}</p>
+            <Packages pk={p.packages} />
+            <p className="vsp-note">{p.packages.note}</p>
+          </Section>
+        )}
+
         {/* FEATURE TABLE */}
-        <Section label="Side by side">
+        <Section id="table" label="Side by side">
           <H2 {...p.table.heading} />
           <div className="vsp-legend reveal d2" aria-label="Badge legend">
             <span className="vsp-tier all">All plans</span>
@@ -355,6 +415,29 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
           </div>
         </section>
 
+        {/* TIER LADDERS */}
+        {p.ladders && (
+          <Section id="tiers" label={p.ladders.label}>
+            <H2 {...p.ladders.heading} />
+            <p className="lede reveal d2">{p.ladders.lede}</p>
+            <Ladders ld={p.ladders} />
+            {p.ladders.airbridgeNote && (
+              <Nudge slug={slug} pos="tiers">
+                {p.ladders.airbridgeNote}
+              </Nudge>
+            )}
+          </Section>
+        )}
+
+        {/* PLATFORMS */}
+        {p.platforms && (
+          <Section id="platforms" label={p.platforms.label}>
+            <H2 {...p.platforms.heading} />
+            <Platforms pf={p.platforms} aName={a.name} bName={b.name} />
+            <p className="vsp-note">{p.platforms.note}</p>
+          </Section>
+        )}
+
         {/* DEEP DIVES */}
         {p.deepDives.map((d, i) => (
           <Section label={d.label} key={d.label}>
@@ -390,7 +473,7 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
         </Section>
 
         {/* FAQ */}
-        <Section label="FAQ" light>
+        <Section id="faq" label="FAQ" light>
           <h2 className="reveal d1">Questions, answered.</h2>
           <div className="va-faq vsp-faq reveal d2">
             {p.faq.map((f, i) => (

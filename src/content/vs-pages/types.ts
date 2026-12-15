@@ -10,6 +10,8 @@ export type Source = { label: string; url: string };
 export type Tier = { label: string; kind: "all" | "paid" | "top" | "addon" | "none" };
 export type Cell = { tier?: Tier; text: string };
 
+export type Ladder = { product: string; steps: { name: string; price: string; tag?: string; items: string[] }[] };
+
 export type VsPage = {
   slug: string;
   locale: "en";
@@ -60,6 +62,71 @@ export type VsPage = {
   }[];
 
   scenarios: { heading: Heading; items: { title: string; text: string }[] };
+
+  /** Cost-vs-volume line chart (client island). Uses estimator rates. */
+  costCurve?: {
+    label: string;
+    heading: Heading;
+    lede: string;
+    maxPaid: number;
+    /** Airbridge line assumption: MAU = paid installs × mauPerPaid, at eventsPerDay */
+    mauPerPaid: number;
+    eventsPerDay: number;
+    /** Volumes for the table view */
+    volumes: number[];
+    assumption: string;
+    footnote: string;
+  };
+
+  /** Plan-by-plan feature grid for a vendor that publishes one. p = [plan1, plan2, plan3] 1/0 */
+  coverage?: {
+    label: string;
+    heading: Heading;
+    lede: string;
+    plans: [string, string, string];
+    legend: [string, string, string];
+    groups: { name: string; rows: { f: string; p: [number, number, number]; note?: string }[] }[];
+    note: string;
+  };
+
+  /** Packages + add-ons for a quote-only vendor */
+  packages?: {
+    label: string;
+    heading: Heading;
+    lede: string;
+    plans: string[];
+    rows: { label: string; cells: string[] }[];
+    addonsHeading: string;
+    addons: { name: string; text: string }[];
+    note: string;
+  };
+
+  /** Side-by-side tier ladders (deep linking, ad spend…) */
+  ladders?: {
+    label: string;
+    heading: Heading;
+    lede: string;
+    pairs: { title: string; a: Ladder; b: Ladder }[];
+    airbridgeNote?: string;
+  };
+
+  /** What each vendor bills for */
+  billing?: {
+    label: string;
+    heading: Heading;
+    lede: string;
+    rows: { label: string; a: Cell; b: Cell }[];
+    example?: { title: string; text: string; cols: string[]; rows: string[][]; total: string };
+    airbridgeNote?: string;
+  };
+
+  platforms?: {
+    label: string;
+    heading: Heading;
+    sdks: { a: string[]; b: string[] };
+    rows: { label: string; a: Cell; b: Cell }[];
+    note: string;
+  };
 
   faq: { q: string; a: string }[];
   related: { label: string; href: string; desc: string }[];

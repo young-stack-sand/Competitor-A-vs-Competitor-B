@@ -3,6 +3,7 @@
 import { useId, useState } from "react";
 import type { VsPage } from "@/content/vs-pages/types";
 import { AIRBRIDGE, airbridgeMonthly } from "@/content/vs-pages/airbridge";
+import { perConversion, quoteTier } from "@/content/vs-pages/pricing-math";
 
 type Config = NonNullable<VsPage["estimator"]>;
 
@@ -29,15 +30,8 @@ export default function VsCostEstimator({
   const [epd, setEpd] = useState(c.defaults.eventsPerDay);
   const ids = { paid: useId(), mau: useId(), epd: useId() };
 
-  const annual = paid * 12;
-  const aMonthly = paid * c.aRate;
-  const aYear1 = Math.max(0, annual - c.aFreeAnnual) * c.aRate;
-
-  const bFree = paid <= c.bFreeMonthly;
-  const bTier = bFree
-    ? c.bTiers[0]?.name ?? "Free"
-    : c.bTiers.find((t) => t !== c.bTiers[0] && (t.minAnnual == null || annual > t.minAnnual) && (t.maxAnnual == null || annual <= t.maxAnnual))?.name ??
-      "Between published tiers. Ask for a quote";
+  const { monthly: aMonthly, yearOne: aYear1 } = perConversion(c, paid);
+  const { free: bFree, tier: bTier } = quoteTier(c, paid);
 
   const ab = airbridgeMonthly(mau, epd);
   const times = ab.cost > 0 ? aMonthly / ab.cost : 0;

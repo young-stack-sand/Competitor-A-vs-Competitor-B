@@ -12,6 +12,9 @@ and the same `va-*` component classes. The live site's existing CSS styles almos
 | `src/content/vs-pages/index.ts` | `getVsSlugs()` / `getVsPage(slug)`: reads the JSON at build time. |
 | `src/components/vs-page/VsComparePage.tsx` | Server component. Markup mirrors the compare pages: `header.hero.va-hero`, `section.section > .wrap.grid > .side + .main`, `va-fit`, `va-price`/`va-pcard`, `va-table-wrap`/`va-table`, `va-mid`, `va-links`, `va-stack`, `va-faq`, `section.final`. Also outputs Article, FAQPage and BreadcrumbList JSON-LD. |
 | `src/components/vs-page/VsCostEstimator.tsx` | Client component: 3-way monthly cost calculator (A, B, Airbridge Core). |
+| `src/components/vs-page/VsCostCurve.tsx` | Client component: cost-vs-volume line chart (A as a line, B as tier bands since it publishes no price, Airbridge under a stated assumption). Hover or arrow keys read values; "Show the numbers as a table" is the accessible view. |
+| `src/components/vs-page/VsDeepSections.tsx` | Server components for the deep blocks: plan-coverage stacked bars + full plan-by-plan feature grid, B's packages and add-ons, tier ladders (deep linking, ad spend), "what's billed" matrix with B's own invoice example, SDK/platform grid. All optional: a pair JSON without `coverage`, `packages`, `ladders`, `billing` or `platforms` just skips that section. |
+| `src/content/vs-pages/pricing-math.ts` | Shared list-price math used by both the calculator and the chart, so they always agree. |
 | `src/components/vs-page/VsAiSummary.tsx` | Client component: "Summarize this page with ChatGPT / Claude / Gemini / Perplexity" (same `?q=` links as the site footer; Gemini copies the prompt, since it has no prefill URL). |
 | `src/content/vs-pages/airbridge.ts` | Airbridge Core price, included data points, overage and the data-point formula from airbridge.io/pricing. Shared by every pair: change the price once here. |
 | `src/components/vs-page/vs-page.css` | **Only the new pieces** (glance table, estimator, 3-column deep-dive list, sources list), using the existing `--ink`, `--line`, `--accent`, `--display`, `--mono` tokens and scoped under `.nhv2`. |
@@ -44,4 +47,6 @@ This writes `tools/preview/out/appsflyer-vs-adjust.html`.
 - If a fact can't be tied to a plan tier, the page says so ("ask the vendor") rather than guessing.
 - Airbridge shows up as a highlighted price option, orange 14-day-trial CTAs, and short inline nudges. Every Airbridge claim uses airbridge.io/pricing figures, and savings are only shown when the calculator inputs support them.
 - No years in visible copy (timeless). `lastVerifiedIso` only feeds `dateModified` in JSON-LD.
+- Charts use one fixed series colour per vendor (A blue, Airbridge orange, B aqua), checked for colour-blind separation, and every chart has direct labels plus a table view.
+- A vendor that publishes no price is never drawn as a price line; it appears as tier bands or "Quote".
 - Section topics come from the GSC query intents for the pair (e.g. pricing, deep linking, SKAN 4, AI, gaming, fintech, small team).
