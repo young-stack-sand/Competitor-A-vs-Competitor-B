@@ -7,11 +7,15 @@ import fs from "node:fs";
 import path from "node:path";
 import { renderToString } from "react-dom/server";
 import VsComparePage from "../../src/components/vs-page/VsComparePage";
-import type { VsPage } from "../../src/content/vs-pages/types";
+import { getVsPage } from "../../src/content/vs-pages";
 
 const slug = process.argv[2] ?? "appsflyer-vs-adjust";
 const root = process.cwd();
-const page = JSON.parse(fs.readFileSync(path.join(root, "src/content/vs-pages", `${slug}.json`), "utf8")) as VsPage;
+const page = getVsPage(slug);
+if (!page) throw new Error(`No page for ${slug}`);
+// Same data the client bundle hydrates with (unpublished pair links already dropped)
+fs.writeFileSync(path.join(root, "tools/preview/.cache/page.json"), JSON.stringify(page));
+if (process.argv[3] === "--data") process.exit(0);
 const siteCss = fs.readFileSync(path.join(root, "tools/preview/.cache/site.css"), "utf8");
 const ownCss = fs.readFileSync(path.join(root, "src/components/vs-page/vs-page.css"), "utf8");
 const client = fs.readFileSync(path.join(root, "tools/preview/.cache/client.js"), "utf8");

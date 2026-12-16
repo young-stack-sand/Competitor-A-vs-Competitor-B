@@ -14,6 +14,7 @@ and the same `va-*` component classes. The live site's existing CSS styles almos
 | `src/components/vs-page/VsCostEstimator.tsx` | Client component: 3-way monthly cost calculator (A, B, Airbridge Core). |
 | `src/components/vs-page/VsCostCurve.tsx` | Client component: cost-vs-volume line chart (A as a line, B as tier bands since it publishes no price, Airbridge under a stated assumption). Hover or arrow keys read values; "Show the numbers as a table" is the accessible view. |
 | `src/components/vs-page/VsDeepSections.tsx` | Server components for the deep blocks: plan-coverage stacked bars + full plan-by-plan feature grid, B's packages and add-ons, tier ladders (deep linking, ad spend), "what's billed" matrix with B's own invoice example, SDK/platform grid. All optional: a pair JSON without `coverage`, `packages`, `ladders`, `billing` or `platforms` just skips that section. |
+| `src/content/vs-pages/links.ts` | Drops "Related" links to pair pages that don't have a JSON file yet, so a page never links to a 404. Used by `getVsPage`. |
 | `src/content/vs-pages/pricing-math.ts` | Shared list-price math used by both the calculator and the chart, so they always agree. |
 | `src/components/vs-page/VsAiSummary.tsx` | Client component: "Summarize this page with ChatGPT / Claude / Gemini / Perplexity" (same `?q=` links as the site footer; Gemini copies the prompt, since it has no prefill URL). |
 | `src/content/vs-pages/airbridge.ts` | Airbridge Core price, included data points, overage and the data-point formula from airbridge.io/pricing. Shared by every pair: change the price once here. |
@@ -50,3 +51,24 @@ This writes `tools/preview/out/appsflyer-vs-adjust.html`.
 - Charts use one fixed series colour per vendor (A blue, Airbridge orange, B aqua), checked for colour-blind separation, and every chart has direct labels plus a table view.
 - A vendor that publishes no price is never drawn as a price line; it appears as tier bands or "Quote".
 - Section topics come from the GSC query intents for the pair (e.g. pricing, deep linking, SKAN 4, AI, gaming, fintech, small team).
+
+## SEO / AEO rules for every pair
+
+- **H1** is the pair name only; the small label above it is a `<p>`, not part of the H1.
+- **H2s use the words people search**: "AppsFlyer vs Adjust pricing", "Adjust pricing plans", "AppsFlyer vs Adjust: FAQ", and scenario titles phrased as questions ("Which is better for a small marketing team?").
+- **A one-sentence verdict** (`summary.verdict`) sits at the top of the summary, so search and AI answers can quote it.
+- **Meta description**: 155 characters or fewer.
+- **Byline + disclosure**: `author` (name, role, profile URL; also `Article.author` in JSON-LD) and a one-line `disclosure` that Airbridge competes with both.
+- **Signup CTAs**: 7 per page (hero, summary, calculator, pricing card, mid, final, mobile sticky). Inline Airbridge notes link to Airbridge product pages, glossary or Help Center docs (`airbridgeLink`), not signup.
+- **Internal links**: glossary terms and product pages inline (`<a href="/en/...">` in JSON text; only airbridge.io paths and help.airbridge.io are rendered as links), plus the existing compare pages and blog posts on the same topic in `related`.
+- **Existing blog post on the same pair**: link to it from `related`, and add a link back from the blog post to the new page so the two don't compete.
+
+## Which pairs to publish
+
+Publish a pair only if all three are true:
+
+1. **Demand**: some search evidence (GSC impressions or autocomplete) for the pair, or it's P1 in the sheet.
+2. **Pricing data**: at least one vendor publishes a price, plan limits or billing rules you can cite.
+3. **Plan detail**: you can fill the feature table with plan-level facts from official docs for both vendors.
+
+Optional blocks (`costCurve`, `coverage`, `packages`, `ladders`, `billing`, `platforms`) are filled only when the vendors publish that data; leave them out rather than pad them. In practice this means the 28 P1 pairs first, then P2 pairs one by one; most P3 pairs don't meet rule 2 or 3.

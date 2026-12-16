@@ -26,10 +26,13 @@ if (!fs.existsSync(siteCssFile)) {
 const alias = { "@": path.join(root, "src") };
 const common = { bundle: true, jsx: "automatic", alias, logLevel: "warning", loader: { ".css": "empty" } };
 
-// 2) Client island bundle (estimator), with the page JSON injected
-const page = fs.readFileSync(path.join(root, "src/content/vs-pages", `${slug}.json`), "utf8");
+// 2) Page data as the route sees it (getVsPage: unpublished pair links dropped) → .cache/page.json
+await build({ ...common, entryPoints: ["tools/preview/render.tsx"], outfile: path.join(cache, "render.cjs"), platform: "node", format: "cjs" });
+execFileSync("node", [path.join(cache, "render.cjs"), slug, "--data"], { stdio: "inherit" });
+
+// 3) Client island bundle (estimator), with the page JSON injected
+const page = fs.readFileSync(path.join(cache, "page.json"), "utf8"); // written by the server render, so both sides match
 await build({ ...common, entryPoints: ["tools/preview/client.tsx"], outfile: path.join(cache, "client.js"), platform: "browser", minify: true, format: "iife", define: { __PAGE__: page, "process.env.NODE_ENV": '"production"' } });
 
-// 3) Server render
-await build({ ...common, entryPoints: ["tools/preview/render.tsx"], outfile: path.join(cache, "render.cjs"), platform: "node", format: "cjs" });
+// 4) Server render with the client bundle inlined
 execFileSync("node", [path.join(cache, "render.cjs"), slug], { stdio: "inherit" });

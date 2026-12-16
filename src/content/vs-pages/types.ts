@@ -5,6 +5,8 @@
 export type Vendor = { name: string; site: string };
 export type Heading = { grad: string; rest: string };
 export type Source = { label: string; url: string };
+/** Link shown on an Airbridge note: an internal page (/en/...) or an Airbridge Help Center doc */
+export type AbLink = { href: string; text: string };
 
 /** Plan badge shown in the feature table. kind sets the colour. */
 export type Tier = { label: string; kind: "all" | "paid" | "top" | "addon" | "none" };
@@ -25,10 +27,13 @@ export type VsPage = {
   /** Byline under the hero lede; also Article.author in JSON-LD */
   author?: { name: string; role?: string; url?: string };
 
+  /** One line under the byline saying who publishes the page */
+  disclosure?: string;
+
   hero: { label: string; heading: Heading; lede: string };
 
   /** "Summary" box under the hero + prompt for the Summarize-with-AI buttons */
-  summary: { bullets: string[]; aiPrompt: string };
+  summary: { verdict?: string; bullets: string[]; aiPrompt: string };
 
   /** Three mini price tiles in the summary box */
   priceStrip: { a: { big: string; small: string }; b: { big: string; small: string } };
@@ -51,7 +56,7 @@ export type VsPage = {
     footnote: string;
   };
 
-  fit: { heading: Heading; aPoints: string[]; bPoints: string[]; both: string[]; neither: string };
+  fit: { heading: Heading; aPoints: string[]; bPoints: string[]; both: string[]; neither: string; airbridgeLink?: AbLink };
 
   table: { heading: Heading; rows: { label: string; a: Cell; b: Cell }[]; sourcesNote: string };
 
@@ -62,6 +67,7 @@ export type VsPage = {
     items: { title: string; text: string }[];
     /** Optional one-line Airbridge note with a CTA */
     airbridgeNote?: string;
+    airbridgeLink?: AbLink;
   }[];
 
   scenarios: { heading: Heading; items: { title: string; text: string }[] };
@@ -111,6 +117,7 @@ export type VsPage = {
     lede: string;
     pairs: { title: string; a: Ladder; b: Ladder }[];
     airbridgeNote?: string;
+    airbridgeLink?: AbLink;
   };
 
   /** What each vendor bills for */
@@ -121,6 +128,7 @@ export type VsPage = {
     rows: { label: string; a: Cell; b: Cell }[];
     example?: { title: string; text: string; cols: string[]; rows: string[][]; total: string };
     airbridgeNote?: string;
+    airbridgeLink?: AbLink;
   };
 
   platforms?: {

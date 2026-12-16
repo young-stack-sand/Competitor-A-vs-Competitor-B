@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import type { Heading, VsPage } from "@/content/vs-pages/types";
+import type { AbLink, Heading, VsPage } from "@/content/vs-pages/types";
 import { AIRBRIDGE } from "@/content/vs-pages/airbridge";
 import VsCostEstimator from "./VsCostEstimator";
 import VsAiSummary from "./VsAiSummary";
@@ -27,10 +27,22 @@ function Check() {
   );
 }
 
-/** Renders "<b>bold</b> rest" from content safely (no innerHTML). */
+/** Renders <b>bold</b> and <a href="...">links</a> from content safely (no innerHTML).
+ *  Links are allowed only to airbridge.io paths (/...) and the Airbridge Help Center. */
+const SAFE_HREF = /^(\/[a-z0-9\-/]*|https:\/\/help\.airbridge\.io\/[a-z0-9\-/]*)$/;
 function Rich({ text }: { text: string }) {
-  return <>{text.split(/(<b>.*?<\/b>)/g).map((s, i) => (s.startsWith("<b>") ? <b key={i}>{s.slice(3, -4)}</b> : s))}</>;
+  return (
+    <>
+      {text.split(/(<b>.*?<\/b>|<a href="[^"]*">.*?<\/a>)/g).map((s, i) => {
+        if (s.startsWith("<b>")) return <b key={i}>{s.slice(3, -4)}</b>;
+        const m = /^<a href="([^"]*)">(.*?)<\/a>$/.exec(s);
+        if (m) return SAFE_HREF.test(m[1]) ? <a key={i} className="vsp-inl" href={m[1]}>{m[2]}</a> : m[2];
+        return s;
+      })}
+    </>
+  );
 }
+const plain = (t: string) => t.replace(/<[^>]+>/g, "");
 
 function H2({ grad, rest }: Heading) {
   return (
@@ -66,14 +78,17 @@ function TrialButton({ slug, pos, small, label }: { slug: string; pos: string; s
   );
 }
 
-/** Small inline Airbridge nudge with an orange text link. */
-function Nudge({ slug, pos, children }: { slug: string; pos: string; children: ReactNode }) {
+/** Small inline Airbridge note. Links to an Airbridge page or help doc (not signup), so the page keeps
+ *  a handful of signup CTAs and gains internal links. */
+function Nudge({ link, children }: { link?: AbLink; children: ReactNode }) {
+  const l = link ?? { href: AIRBRIDGE.pricingUrl, text: "See Airbridge pricing" };
+  const ext = l.href.startsWith("http");
   return (
     <p className="vsp-nudge reveal d2">
       <span className="vsp-nudge-mark" aria-hidden="true">A</span>
       <span>{children}</span>
-      <a href={AIRBRIDGE.signup(slug, pos)} target="_blank" rel="noopener noreferrer">
-        Try it free <Arrow />
+      <a href={l.href} {...(ext ? { target: "_blank", rel: "noopener" } : {})}>
+        {l.text} <Arrow />
       </a>
     </p>
   );
@@ -89,14 +104,24 @@ export function vsJsonLd(p: VsPage) {
       description: p.seo.description,
       dateModified: p.lastVerifiedIso,
       mainEntityOfPage: url,
-      ...(p.author ? { author: { "@type": "Person", name: p.author.name, ...(p.author.url ? { url: p.author.url } : {}) } } : {}),
+      ...(p.author
+        ? {
+            author: {
+              "@type": "Person",
+              name: p.author.name,
+              ...(p.author.role ? { jobTitle: p.author.role } : {}),
+              ...(p.author.url ? { url: p.author.url, sameAs: [p.author.url] } : {}),
+              worksFor: { "@type": "Organization", name: "Airbridge", url: "https://www.airbridge.io" },
+            },
+          }
+        : {}),
       publisher: { "@type": "Organization", name: "Airbridge", url: "https://www.airbridge.io" },
       about: [p.a, p.b].map((v) => ({ "@type": "SoftwareApplication", name: v.name, applicationCategory: "BusinessApplication", url: `https://${v.site}` })),
     },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      mainEntity: p.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      mainEntity: p.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: plain(f.a) } })),
     },
     {
       "@context": "https://schema.org",
@@ -151,8 +176,10 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
             <nav className="vsp-crumbs" aria-label="Breadcrumb">
               <a href={`/${p.locale}`}>Home</a> / <a href={`/${p.locale}/compare`}>Compare</a> / {a.name} vs {b.name}
             </nav>
-            <h1 className="va-h1">
-              <span className="label reveal">{p.hero.label}</span>{" "}
+            <p className="va-h1 vsp-eyebrow">
+              <span className="label reveal">{p.hero.label}</span>
+            </p>
+            <h1 className="vsp-h1">
               <span className="va-h1-main reveal d1">
                 <span className="grad">{p.hero.heading.grad}</span> <br />
                 {p.hero.heading.rest}
@@ -161,10 +188,18 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
             <p className="lede reveal d2">{p.hero.lede}</p>
             {p.author && (
               <p className="vsp-byline reveal d2">
-                Written by <b>{p.author.name}</b>
+                Written by{" "}
+                {p.author.url ? (
+                  <a href={p.author.url} rel="author noopener" target="_blank">
+                    {p.author.name}
+                  </a>
+                ) : (
+                  <b>{p.author.name}</b>
+                )}
                 {p.author.role && <span>, {p.author.role}</span>}
               </p>
             )}
+            {p.disclosure && <p className="vsp-disclosure reveal d2">{p.disclosure}</p>}
             <div className="vsp-hero-cta reveal d3">
               <a className="btn vsp-btn-ghost" href="#table">
                 See the side-by-side
@@ -183,6 +218,11 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
                 <h2>Summary</h2>
                 <VsAiSummary prompt={p.summary.aiPrompt} pageUrl={pageUrl} />
               </div>
+              {p.summary.verdict && (
+                <p className="vsp-verdict">
+                  <Rich text={p.summary.verdict} />
+                </p>
+              )}
               <ul className="vsp-summary-list">
                 {p.summary.bullets.map((x, i) => (
                   <li key={i}>
@@ -250,7 +290,7 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
               ))}
             </div>
           </div>
-          <Nudge slug={slug} pos="fit">
+          <Nudge link={p.fit.airbridgeLink}>
             {p.fit.neither} <b>Airbridge Core starts at ${AIRBRIDGE.priceFrom} a month.</b>
           </Nudge>
         </Section>
@@ -316,10 +356,12 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
         {p.ladders && (
           <Section id="tiers" label={p.ladders.label}>
             <H2 {...p.ladders.heading} />
-            <p className="lede reveal d2">{p.ladders.lede}</p>
+            <p className="lede reveal d2">
+              <Rich text={p.ladders.lede} />
+            </p>
             <Ladders ld={p.ladders} />
             {p.ladders.airbridgeNote && (
-              <Nudge slug={slug} pos="tiers">
+              <Nudge link={p.ladders.airbridgeLink}>
                 {p.ladders.airbridgeNote}
               </Nudge>
             )}
@@ -336,10 +378,12 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
         )}
 
         {/* DEEP DIVES */}
-        {p.deepDives.map((d, i) => (
+        {p.deepDives.map((d) => (
           <Section label={d.label} key={d.label}>
             <H2 {...d.heading} />
-            <p className="lede reveal d2">{d.lede}</p>
+            <p className="lede reveal d2">
+              <Rich text={d.lede} />
+            </p>
             <ul className="va-links vsp-dd reveal d2">
               {d.items.map((it) => (
                 <li key={it.title}>
@@ -349,7 +393,7 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
               ))}
             </ul>
             {d.airbridgeNote && (
-              <Nudge slug={slug} pos={`dive${i + 1}`}>
+              <Nudge link={d.airbridgeLink}>
                 {d.airbridgeNote}
               </Nudge>
             )}
@@ -450,7 +494,13 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
                 </div>
                 <div>
                   <dt>Included</dt>
-                  <dd>500,000 data points a month, then $0.0001 each</dd>
+                  <dd>
+                    Unlimited attribution. 500,000 data points a month, then $0.0001 each (
+                    <a className="vsp-inl" href={AIRBRIDGE.usageDoc} target="_blank" rel="noopener">
+                      how usage is counted
+                    </a>
+                    )
+                  </dd>
                 </div>
                 <div>
                   <dt>Channels</dt>
@@ -474,7 +524,7 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
             <p className="lede reveal d2">{p.billing.lede}</p>
             <Billing bl={p.billing} aName={a.name} bName={b.name} />
             {p.billing.airbridgeNote && (
-              <Nudge slug={slug} pos="billing">
+              <Nudge link={p.billing.airbridgeLink}>
                 {p.billing.airbridgeNote}
               </Nudge>
             )}
@@ -483,7 +533,9 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
 
         {/* FAQ */}
         <Section id="faq" label="FAQ" light>
-          <h2 className="reveal d1">Questions, answered.</h2>
+          <h2 className="reveal d1">
+            {a.name} vs {b.name}: FAQ
+          </h2>
           <div className="va-faq vsp-faq reveal d2">
             {p.faq.map((f, i) => (
               <details key={f.q} open={i < 2}>
@@ -491,15 +543,17 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
                   <h3>{f.q}</h3>
                   <span aria-hidden="true">+</span>
                 </summary>
-                <p>{f.a}</p>
+                <p>
+                  <Rich text={f.a} />
+                </p>
               </details>
             ))}
           </div>
         </Section>
 
         {/* RELATED */}
-        <Section label="More comparisons">
-          <h2 className="reveal d1">Compare others.</h2>
+        <Section label="Related">
+          <h2 className="reveal d1">Related comparisons and guides.</h2>
           <ul className="va-links va-detail reveal d2">
             {p.related.map((r) => (
               <li key={r.href}>

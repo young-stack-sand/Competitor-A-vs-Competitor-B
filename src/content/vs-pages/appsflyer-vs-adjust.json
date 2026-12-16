@@ -13,11 +13,14 @@
   },
   "seo": {
     "title": "AppsFlyer vs Adjust: Pricing & Features Comparison",
-    "description": "AppsFlyer vs Adjust compared from each vendor's own pricing pages and help docs: what's billed, free tiers, and which plan includes deep linking, SKAN, fraud, raw data and subscription revenue. With a monthly cost calculator."
+    "description": "AppsFlyer vs Adjust pricing and plans, from each vendor's own docs: per-conversion rates, free tiers, what's billed, and which plan has each feature."
   },
   "author": {
-    "name": "Hyunjong Choi"
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
   },
+  "disclosure": "Airbridge competes with both AppsFlyer and Adjust. Every fact about them comes from their own pricing pages, help centers and developer docs, listed in the sources at the bottom.",
   "hero": {
     "label": "MMP comparison",
     "heading": {
@@ -31,10 +34,10 @@
       "<b>AppsFlyer</b> charges $0.07 per conversion on Growth, after a free Welcome Package of 12,000 conversions.",
       "<b>Adjust</b> is free up to 1,500 conversions a month for the first year. After that, the price is a quote.",
       "<b>Both charge extra</b> for advanced fraud tools, raw data and subscription revenue. At AppsFlyer they're Enterprise features or premium add-ons; at Adjust they're paid Growth Solutions.",
-      "<b>Choose AppsFlyer</b> for a published rate and SKAN modeling on a self-serve plan. <b>Choose Adjust</b> for a free start and add-ons you buy one at a time.",
       "<b>Spending mostly on Meta, Google, TikTok and Apple Ads?</b> At 15,000 paid installs a month, AppsFlyer's list price is $1,050. Airbridge Core is a flat $40 a month for a typical 30,000-user app."
     ],
-    "aiPrompt": "Summarize https://www.airbridge.io/en/appsflyer-vs-adjust for a mobile growth marketer. Compare AppsFlyer and Adjust on pricing, what each one bills, free tiers, deep linking, SKAN, fraud protection and subscription revenue, and say which kind of team each one fits. Include the cheaper alternative the page mentions."
+    "aiPrompt": "Summarize https://www.airbridge.io/en/appsflyer-vs-adjust for a mobile growth marketer. Compare AppsFlyer and Adjust on pricing, what each one bills, free tiers, deep linking, SKAN, fraud protection and subscription revenue, and say which kind of team each one fits. Include the cheaper alternative the page mentions.",
+    "verdict": "<b>Short answer:</b> choose AppsFlyer if you want a published rate ($0.07 per conversion) and SKAN modeling on a self-serve plan. Choose Adjust if you run under 1,500 conversions a month and want to start free, or want to buy add-ons one at a time. Both put fraud tools, raw data and subscription revenue behind higher plans or add-ons."
   },
   "priceStrip": {
     "a": {
@@ -48,8 +51,8 @@
   },
   "estimator": {
     "heading": {
-      "grad": "What would you pay each month?",
-      "rest": "Move the sliders to your numbers."
+      "grad": "AppsFlyer vs Adjust cost calculator:",
+      "rest": "what would you pay each month?"
     },
     "lede": "AppsFlyer and Adjust bill on paid conversions. Airbridge bills on data points, using the same estimate as the Airbridge pricing page.",
     "aFreeAnnual": 12000,
@@ -79,8 +82,8 @@
   },
   "pricing": {
     "heading": {
-      "grad": "Three ways to pay",
-      "rest": "for the same measurement."
+      "grad": "AppsFlyer vs Adjust pricing:",
+      "rest": "a rate, a quote, or a flat plan."
     },
     "lede": "A per-conversion rate, a quote, or a flat monthly plan.",
     "cards": [
@@ -135,8 +138,8 @@
   },
   "fit": {
     "heading": {
-      "grad": "Which one fits you?",
-      "rest": "It mostly comes down to volume."
+      "grad": "AppsFlyer or Adjust:",
+      "rest": "which one fits your app?"
     },
     "aPoints": [
       "Want a published rate you can budget with: $0.07 per conversion",
@@ -157,12 +160,16 @@
       "RevenueCat integration",
       "Unity, React Native, Flutter"
     ],
-    "neither": "Spending mostly on Meta, Google Ads, TikTok and Apple Ads? You may not need per-conversion pricing at all."
+    "neither": "Spending mostly on Meta, Google Ads, TikTok and Apple Ads? You may not need per-conversion pricing at all.",
+    "airbridgeLink": {
+      "href": "/en/pricing",
+      "text": "See Airbridge pricing"
+    }
   },
   "table": {
     "heading": {
-      "grad": "Feature by feature,",
-      "rest": "and which plan you need for it."
+      "grad": "AppsFlyer vs Adjust features,",
+      "rest": "and the plan you need for each."
     },
     "rows": [
       {
@@ -369,8 +376,8 @@
     {
       "label": "Subscription apps",
       "heading": {
-        "grad": "Subscription revenue",
-        "rest": "costs extra on both."
+        "grad": "Subscription revenue:",
+        "rest": "AppsFlyer vs Adjust for subscription apps."
       },
       "lede": "AppsFlyer lists subscription revenue measurement on Enterprise. Its ROI360 add-on, billed per $1 of recorded cost or revenue, automates the reports. Adjust sells Subscriptions and Purchase verification as Growth Solutions.",
       "items": [
@@ -387,38 +394,19 @@
           "text": "RevenueCat sends trials and renewals to either one, without the app being opened."
         }
       ],
-      "airbridgeNote": "Airbridge Core includes subscription revenue from RevenueCat, Adapty or Superwall, from $40 a month."
-    },
-    {
-      "label": "Deep linking",
-      "heading": {
-        "grad": "Deferred deep linking",
-        "rest": "starts on a different plan."
-      },
-      "lede": "AppsFlyer includes deep links and QR codes on every plan, and adds deferred deep linking on Growth. Adjust's TrueLink has four tiers: Base, Core Starter, Core Standard and Enterprise.",
-      "items": [
-        {
-          "title": "AppsFlyer",
-          "text": "Also sells a standalone Deep Linking Suite, which covers owned media only."
-        },
-        {
-          "title": "Adjust",
-          "text": "Optimized Deferred Deep Linking uses the last click in a 15-minute window. It's off by default."
-        },
-        {
-          "title": "What to ask",
-          "text": "Is deferred deep linking on the plan you'd buy? Are branded domains included?"
-        }
-      ],
-      "airbridgeNote": "Deferred deep links, short links and QR codes are all included in Airbridge Core."
+      "airbridgeNote": "Airbridge Core includes subscription revenue from RevenueCat, Adapty or Superwall, from $40 a month.",
+      "airbridgeLink": {
+        "href": "/en/product/integrations/revenuecat",
+        "text": "Airbridge + RevenueCat"
+      }
     },
     {
       "label": "iOS and SKAN",
       "heading": {
-        "grad": "Both handle SKAN 4.",
-        "rest": "Only one models it on a self-serve plan."
+        "grad": "SKAN 4 on iOS:",
+        "rest": "how AppsFlyer and Adjust compare."
       },
-      "lede": "AppsFlyer's SKAN Conversion Studio is on every plan, and SKAN LTV modeling starts on Growth. Adjust's SKAN Conversion Hub suggests conversion value mappings with machine learning.",
+      "lede": "Both support <a href=\"/en/glossary/skadnetwork-skan\">SKAdNetwork (SKAN)</a> 4. AppsFlyer's SKAN Conversion Studio is on every plan, and SKAN LTV modeling starts on Growth. Adjust's SKAN Conversion Hub suggests conversion value mappings with machine learning.",
       "items": [
         {
           "title": "Who builds the schema",
@@ -433,59 +421,41 @@
           "text": "If SKAN accuracy decides it, compare both on your own campaigns for two to three weeks."
         }
       ],
-      "airbridgeNote": "SKAN 4 reporting and conversion values are included in Airbridge Core."
-    },
-    {
-      "label": "Fraud and raw data",
-      "heading": {
-        "grad": "Fraud tools and raw data",
-        "rest": "are where extra costs appear."
-      },
-      "lede": "AppsFlyer includes basic fraud protection on Growth. Protect360, Push API, Pull API and Data Locker are on Enterprise. Adjust sells its Fraud Prevention Suite as an add-on, and sends raw data to your cloud storage.",
-      "items": [
-        {
-          "title": "Adjust fraud filters",
-          "text": "Anonymous IP filtering, click injection filtering on Android, and distribution modeling."
-        },
-        {
-          "title": "Rejection reasons",
-          "text": "Adjust shows why an install was rejected, if you have the Fraud Prevention Suite."
-        },
-        {
-          "title": "Get it priced",
-          "text": "Ask both vendors to quote fraud, raw data and audiences as separate lines."
-        }
-      ]
+      "airbridgeNote": "SKAN 4 reporting and conversion values are included in Airbridge Core.",
+      "airbridgeLink": {
+        "href": "/en/product/ios-skan",
+        "text": "Airbridge for iOS and SKAN"
+      }
     }
   ],
   "scenarios": {
     "heading": {
-      "grad": "Which fits your team?",
-      "rest": "Answers to common questions."
+      "grad": "AppsFlyer or Adjust",
+      "rest": "for your kind of team?"
     },
     "items": [
       {
-        "title": "A small marketing team",
+        "title": "Which is better for a small marketing team?",
         "text": "Under 1,500 conversions a month, Adjust's first year is free. Above that, AppsFlyer is the only one with a published rate: 5,000 a month comes to about $3,360 in year one."
       },
       {
-        "title": "A gaming studio",
+        "title": "Which is better for a gaming studio?",
         "text": "Adjust measures Steam, Epic, PlayStation, Nintendo and Xbox with an add-on. AppsFlyer has gaming and CTV SDKs in beta and bills those installs too."
       },
       {
-        "title": "A fintech app",
+        "title": "Which is better for a fintech app?",
         "text": "Fraud and data controls matter most. Protect360 is on AppsFlyer Enterprise. Adjust sells its fraud suite as an add-on, and offers data residency in the US, EEA, Turkey and Saudi Arabia."
       },
       {
-        "title": "AI and automation",
+        "title": "Which has better AI and automation?",
         "text": "AppsFlyer has an AI Assistant, an MCP server in beta and an AI Agent Hub. Adjust has Growth Copilot, in early access and powered by OpenAI, and Adjust MCP."
       },
       {
-        "title": "Partner breadth",
+        "title": "Which has more ad network integrations?",
         "text": "AppsFlyer cites 1,000+ integrations; Adjust says thousands. If you use smaller networks, send both your list and ask them to confirm each one."
       },
       {
-        "title": "A subscription app on RevenueCat",
+        "title": "Which is better for a subscription app on RevenueCat?",
         "text": "RevenueCat works with both. Built-in subscription revenue costs extra on both: Enterprise or ROI360 at AppsFlyer, an add-on at Adjust."
       }
     ]
@@ -509,7 +479,7 @@
     },
     {
       "q": "Which is better for deep linking?",
-      "a": "AppsFlyer includes deep links and QR codes on every plan, and deferred deep linking from Growth. Adjust's TrueLink includes deep links, deferred deep links and branded short links from its Base tier."
+      "a": "AppsFlyer includes deep links and QR codes on every plan, and <a href=\"/en/glossary/deferred-deep-linking\">deferred deep linking</a> from Growth. Adjust's TrueLink includes deep links, deferred deep links and branded short links from its Base tier."
     },
     {
       "q": "Do they measure subscription revenue?",
@@ -521,6 +491,31 @@
     }
   ],
   "related": [
+    {
+      "label": "Airbridge vs AppsFlyer",
+      "href": "/en/compare/airbridge-vs-appsflyer",
+      "desc": "How Airbridge compares with AppsFlyer"
+    },
+    {
+      "label": "Airbridge vs Adjust",
+      "href": "/en/compare/airbridge-vs-adjust",
+      "desc": "How Airbridge compares with Adjust"
+    },
+    {
+      "label": "AppsFlyer vs Adjust vs Branch",
+      "href": "/en/blog/appsflyer-vs-adjust-vs-branch-small-subscription-apps",
+      "desc": "Three-way view for small subscription apps"
+    },
+    {
+      "label": "MMP pricing for freemium apps",
+      "href": "/en/blog/mmp-pricing-freemium-apps",
+      "desc": "How per-install and per-user pricing add up"
+    },
+    {
+      "label": "AppsFlyer alternatives for subscription apps",
+      "href": "/en/blog/appsflyer-alternatives-subscription-apps",
+      "desc": "Options if AppsFlyer's pricing doesn't fit"
+    },
     {
       "label": "Branch vs AppsFlyer",
       "href": "/en/branch-vs-appsflyer",
@@ -535,21 +530,6 @@
       "label": "AppsFlyer vs Singular",
       "href": "/en/appsflyer-vs-singular",
       "desc": "Attribution and cost data"
-    },
-    {
-      "label": "AppsFlyer vs Kochava",
-      "href": "/en/appsflyer-vs-kochava",
-      "desc": "Pricing and scope"
-    },
-    {
-      "label": "Adjust vs Kochava",
-      "href": "/en/adjust-vs-kochava",
-      "desc": "Running an MMP without a data team"
-    },
-    {
-      "label": "AppsFlyer vs Tenjin",
-      "href": "/en/appsflyer-vs-tenjin",
-      "desc": "Tracking for games"
     }
   ],
   "sources": [
@@ -676,13 +656,17 @@
     {
       "label": "Adjust Web Attribution",
       "url": "https://help.adjust.com/en/article/web-attribution"
+    },
+    {
+      "label": "Airbridge Help Center: plans, plan limits and payment",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
     }
   ],
   "costCurve": {
     "label": "Cost curve",
     "heading": {
-      "grad": "How cost grows",
-      "rest": " as paid installs grow"
+      "grad": "How AppsFlyer and Adjust costs grow",
+      "rest": "as paid installs grow."
     },
     "lede": "AppsFlyer publishes a per-conversion rate, so its cost is a straight line that rises with every paid install. Adjust doesn't publish a rate past its free tier, so it appears as tier bands, not a line. Airbridge Core bills data points, which grow with users and events rather than with paid installs.",
     "maxPaid": 100000,
@@ -701,8 +685,8 @@
   "coverage": {
     "label": "Feature depth",
     "heading": {
-      "grad": "What each plan",
-      "rest": " actually unlocks"
+      "grad": "AppsFlyer plans compared:",
+      "rest": "Zero vs Growth vs Enterprise."
     },
     "lede": "AppsFlyer publishes a plan-by-plan grid of 112 features. Most of the measurement and data features people compare MMPs on sit in Enterprise, its custom-priced plan. Adjust doesn't publish an equivalent grid; its packages and add-ons are below.",
     "plans": [
@@ -1716,8 +1700,8 @@
   "packages": {
     "label": "Adjust packages",
     "heading": {
-      "grad": "Adjust's packages",
-      "rest": " and add-ons"
+      "grad": "Adjust pricing plans:",
+      "rest": "Base, Core, Enterprise and add-ons."
     },
     "lede": "Adjust sells three packages. TrueLink (deep links) and SpendWorks (ad spend) have their own tiers inside them, and nine extra products are sold as Growth Solutions on top.",
     "plans": [
@@ -1771,7 +1755,7 @@
     "addons": [
       {
         "name": "Fraud Prevention Suite",
-        "text": "Anonymous-IP filtering for installs and post-install events, click-injection filtering on Android, and more."
+        "text": "Anonymous-IP filtering for installs and post-install events, click-injection filtering on Android, and rejection reasons for each blocked install."
       },
       {
         "name": "Subscriptions",
@@ -1806,15 +1790,15 @@
         "text": "AI analyst inside the dashboard. Early access; uses OpenAI as the model provider."
       }
     ],
-    "note": "Package volumes and Base support come from Adjust's pricing page, which blocks automated reading, so they were checked against its published search listing. Everything else is from Adjust's Help Center."
+    "note": "Package volumes and Base support come from Adjust's pricing page, which blocks automated reading, so they were checked against its published search listing. Everything else is from Adjust's Help Center. Tip: ask both vendors to quote fraud, raw data and audiences as separate lines."
   },
   "ladders": {
     "label": "Tier ladders",
     "heading": {
-      "grad": "Deep links and ad spend,",
-      "rest": " tier by tier"
+      "grad": "Deep linking and ad spend:",
+      "rest": "AppsFlyer vs Adjust, tier by tier."
     },
-    "lede": "Both vendors sell deep linking and ad-spend reporting in their own tiers, so it's worth checking which step you'd actually need.",
+    "lede": "Both vendors sell <a href=\"/en/glossary/deferred-deep-linking\">deferred deep linking</a> and ad-spend reporting in their own tiers. Check which step you'd actually need, and whether branded domains are included.",
     "pairs": [
       {
         "title": "Deep linking",
@@ -1877,7 +1861,7 @@
               "price": "In Core",
               "items": [
                 "Link and QR code APIs",
-                "Optimized Deferred Deep Linking",
+                "Optimized Deferred Deep Linking (last click in a 15-minute window, off by default)",
                 "Web routing, UTM translation"
               ]
             },
@@ -1971,13 +1955,17 @@
         }
       }
     ],
-    "airbridgeNote": "Airbridge Core includes deferred deep links, short links and QR codes, and measures Meta, Google, Apple Ads and TikTok campaigns, for $40 a month."
+    "airbridgeNote": "Airbridge Core includes deferred deep links, short links and QR codes, and measures Meta, Google, Apple Ads and TikTok campaigns, for $40 a month.",
+    "airbridgeLink": {
+      "href": "/en/product/deep-linking",
+      "text": "Airbridge deep linking"
+    }
   },
   "billing": {
     "label": "What's billed",
     "heading": {
-      "grad": "What you're",
-      "rest": " actually charged for"
+      "grad": "What AppsFlyer and Adjust",
+      "rest": "actually bill you for."
     },
     "lede": "The unit you pay for matters as much as the rate. Here's what each vendor counts.",
     "rows": [
@@ -2126,13 +2114,17 @@
       ],
       "total": "App A total: 400"
     },
-    "airbridgeNote": "Airbridge Core bills data points, not conversions. 500,000 are included for $40 a month, then $0.0001 each."
+    "airbridgeNote": "Airbridge Core bills data points, not conversions, and attribution is unlimited. 500,000 data points are included for $40 a month, then $0.0001 each.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/plans-and-payments",
+      "text": "How Airbridge counts usage"
+    }
   },
   "platforms": {
     "label": "Platforms",
     "heading": {
-      "grad": "SDKs and platforms",
-      "rest": " each one covers"
+      "grad": "AppsFlyer vs Adjust SDKs",
+      "rest": "and platform support."
     },
     "sdks": {
       "a": [

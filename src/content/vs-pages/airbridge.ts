@@ -12,7 +12,7 @@ export const AIRBRIDGE = {
   integrations: "RevenueCat, Adapty or Superwall",
   signup: (slug: string, pos: string) =>
     `https://app.airbridge.io/signup?from=en_vs_${slug.replace(/-/g, "_")}_${pos}&selected_plan=ABR_CORE`,
-  pricingUrl: "/en/pricing",
+  pricingUrl: "/en/pricing", usageDoc: "https://help.airbridge.io/en/guides/plans-and-payments",
 } as const;
 
 export function airbridgeMonthly(mau: number, eventsPerDay: number) {
