@@ -89,6 +89,7 @@ export function vsJsonLd(p: VsPage) {
       description: p.seo.description,
       dateModified: p.lastVerifiedIso,
       mainEntityOfPage: url,
+      ...(p.author ? { author: { "@type": "Person", name: p.author.name, ...(p.author.url ? { url: p.author.url } : {}) } } : {}),
       publisher: { "@type": "Organization", name: "Airbridge", url: "https://www.airbridge.io" },
       about: [p.a, p.b].map((v) => ({ "@type": "SoftwareApplication", name: v.name, applicationCategory: "BusinessApplication", url: `https://${v.site}` })),
     },
@@ -112,16 +113,18 @@ export function vsJsonLd(p: VsPage) {
 export default function VsComparePage({ page: p, fontClassName = "" }: { page: VsPage; fontClassName?: string }) {
   const { a, b, slug } = p;
   const pageUrl = `https://www.airbridge.io/${p.locale}/${slug}`;
+  const opt = (on: unknown, id: string, t: string): [string, string][] => (on ? [[id, t]] : []);
   const toc: [string, string][] = [
-    ["cost", "Cost calculator"],
-    ...(p.costCurve ? ([["curve", "Cost curve"]] as [string, string][]) : []),
-    ["pricing", "Pricing"],
-    ...(p.billing ? ([["billing", "What's billed"]] as [string, string][]) : []),
-    ...(p.coverage ? ([["features", "Plan features"]] as [string, string][]) : []),
-    ...(p.packages ? ([["packages", `${b.name} packages`]] as [string, string][]) : []),
+    ["fit", "Which fits"],
     ["table", "Side by side"],
-    ...(p.ladders ? ([["tiers", "Tier ladders"]] as [string, string][]) : []),
-    ...(p.platforms ? ([["platforms", "Platforms"]] as [string, string][]) : []),
+    ...opt(p.coverage, "features", "Plan features"),
+    ...opt(p.packages, "packages", `${b.name} packages`),
+    ...opt(p.ladders, "tiers", "Tier ladders"),
+    ...opt(p.platforms, "platforms", "Platforms"),
+    ...opt(p.estimator, "cost", "Cost calculator"),
+    ...opt(p.costCurve, "curve", "Cost curve"),
+    ["pricing", "Pricing"],
+    ...opt(p.billing, "billing", "What's billed"),
     ["faq", "FAQ"],
   ];
 
@@ -156,9 +159,15 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
               </span>
             </h1>
             <p className="lede reveal d2">{p.hero.lede}</p>
+            {p.author && (
+              <p className="vsp-byline reveal d2">
+                Written by <b>{p.author.name}</b>
+                {p.author.role && <span>, {p.author.role}</span>}
+              </p>
+            )}
             <div className="vsp-hero-cta reveal d3">
-              <a className="btn vsp-btn-ghost" href="#cost">
-                Compare costs at your volume
+              <a className="btn vsp-btn-ghost" href="#table">
+                See the side-by-side
               </a>
               <TrialButton slug={slug} pos="hero" />
             </div>
@@ -214,6 +223,171 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
             </a>
           ))}
         </nav>
+
+        {/* WHICH FITS */}
+        <Section id="fit" label="Which fits you">
+          <H2 {...p.fit.heading} />
+          <div className="va-fit vsp-fit reveal d2">
+            {[{ v: a, pts: p.fit.aPoints }, { v: b, pts: p.fit.bPoints }].map(({ v, pts }) => (
+              <div className="va-fit-col" key={v.name}>
+                <h3>Choose {v.name} if you…</h3>
+                <ul>
+                  {pts.map((x) => (
+                    <li key={x}>
+                      <Check />
+                      {x}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <div className="va-both reveal d2">
+            <span className="eb">Both support</span>
+            <div className="dl-pills">
+              {p.fit.both.map((x) => (
+                <span key={x}>{x}</span>
+              ))}
+            </div>
+          </div>
+          <Nudge slug={slug} pos="fit">
+            {p.fit.neither} <b>Airbridge Core starts at ${AIRBRIDGE.priceFrom} a month.</b>
+          </Nudge>
+        </Section>
+
+        {/* FEATURE TABLE */}
+        <Section id="table" label="Side by side">
+          <H2 {...p.table.heading} />
+          <div className="vsp-legend reveal d2" aria-label="Badge legend">
+            <span className="vsp-tier all">All plans</span>
+            <span className="vsp-tier paid">Paid plan</span>
+            <span className="vsp-tier top">Enterprise only</span>
+            <span className="vsp-tier addon">Paid add-on</span>
+          </div>
+          <div className="va-table-wrap vsp-table reveal d2">
+            <table className="va-table">
+              <thead>
+                <tr>
+                  <th scope="col"><span className="sr-only">Feature</span></th>
+                  <th scope="col">{a.name}</th>
+                  <th scope="col">{b.name}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {p.table.rows.map((r) => (
+                  <tr key={r.label}>
+                    <th scope="row">{r.label}</th>
+                    <td data-label={a.name}>
+                      <TableCell c={r.a} />
+                    </td>
+                    <td data-label={b.name}>
+                      <TableCell c={r.b} />
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="vsp-note">{p.table.sourcesNote}</p>
+        </Section>
+
+        {/* FEATURE DEPTH (A's plan grid) */}
+        {p.coverage && (
+          <Section id="features" label={p.coverage.label}>
+            <H2 {...p.coverage.heading} />
+            <p className="lede reveal d2">{p.coverage.lede}</p>
+            <CoverageChart cov={p.coverage} vendor={a.name} />
+            <FeatureGrid cov={p.coverage} vendor={a.name} />
+            <p className="vsp-note">{p.coverage.note}</p>
+          </Section>
+        )}
+
+        {/* B's packages + add-ons */}
+        {p.packages && (
+          <Section id="packages" label={p.packages.label}>
+            <H2 {...p.packages.heading} />
+            <p className="lede reveal d2">{p.packages.lede}</p>
+            <Packages pk={p.packages} />
+            <p className="vsp-note">{p.packages.note}</p>
+          </Section>
+        )}
+
+        {/* TIER LADDERS */}
+        {p.ladders && (
+          <Section id="tiers" label={p.ladders.label}>
+            <H2 {...p.ladders.heading} />
+            <p className="lede reveal d2">{p.ladders.lede}</p>
+            <Ladders ld={p.ladders} />
+            {p.ladders.airbridgeNote && (
+              <Nudge slug={slug} pos="tiers">
+                {p.ladders.airbridgeNote}
+              </Nudge>
+            )}
+          </Section>
+        )}
+
+        {/* PLATFORMS */}
+        {p.platforms && (
+          <Section id="platforms" label={p.platforms.label}>
+            <H2 {...p.platforms.heading} />
+            <Platforms pf={p.platforms} aName={a.name} bName={b.name} />
+            <p className="vsp-note">{p.platforms.note}</p>
+          </Section>
+        )}
+
+        {/* DEEP DIVES */}
+        {p.deepDives.map((d, i) => (
+          <Section label={d.label} key={d.label}>
+            <H2 {...d.heading} />
+            <p className="lede reveal d2">{d.lede}</p>
+            <ul className="va-links vsp-dd reveal d2">
+              {d.items.map((it) => (
+                <li key={it.title}>
+                  <b>{it.title}</b>
+                  <span>{it.text}</span>
+                </li>
+              ))}
+            </ul>
+            {d.airbridgeNote && (
+              <Nudge slug={slug} pos={`dive${i + 1}`}>
+                {d.airbridgeNote}
+              </Nudge>
+            )}
+          </Section>
+        ))}
+
+        {/* SCENARIOS */}
+        <Section label="By use case">
+          <H2 {...p.scenarios.heading} />
+          <div className="va-stack vsp-stack reveal d2">
+            {p.scenarios.items.map((s) => (
+              <div key={s.title}>
+                <h3>{s.title}</h3>
+                <p>{s.text}</p>
+              </div>
+            ))}
+          </div>
+        </Section>
+
+        {/* MID CTA */}
+        <section className="section dl-light va-mid-sec">
+          <div className="wrap">
+            <div className="va-mid vsp-mid reveal">
+              <div>
+                <span className="eb">Paying per conversion?</span>
+                <h2>Measure your main ad channels for ${AIRBRIDGE.priceFrom} a month.</h2>
+                <p>
+                  Airbridge Core measures {AIRBRIDGE.channels} campaigns, with deep links, SKAN 4 and subscription revenue included. No sales call,
+                  no annual contract.
+                </p>
+              </div>
+              <div className="cta">
+                <TrialButton slug={slug} pos="mid" />
+                <span className="vsp-fine">No data point limits during the trial</span>
+              </div>
+            </div>
+          </div>
+        </section>
 
         {/* COST CALCULATOR (client island) */}
         {p.estimator && (
@@ -306,171 +480,6 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
             )}
           </Section>
         )}
-
-        {/* WHICH FITS */}
-        <Section id="fit" label="Which fits you">
-          <H2 {...p.fit.heading} />
-          <div className="va-fit vsp-fit reveal d2">
-            {[{ v: a, pts: p.fit.aPoints }, { v: b, pts: p.fit.bPoints }].map(({ v, pts }) => (
-              <div className="va-fit-col" key={v.name}>
-                <h3>Choose {v.name} if you…</h3>
-                <ul>
-                  {pts.map((x) => (
-                    <li key={x}>
-                      <Check />
-                      {x}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-          <div className="va-both reveal d2">
-            <span className="eb">Both support</span>
-            <div className="dl-pills">
-              {p.fit.both.map((x) => (
-                <span key={x}>{x}</span>
-              ))}
-            </div>
-          </div>
-          <Nudge slug={slug} pos="fit">
-            {p.fit.neither} <b>Airbridge Core starts at ${AIRBRIDGE.priceFrom} a month.</b>
-          </Nudge>
-        </Section>
-
-        {/* FEATURE DEPTH (A's plan grid) */}
-        {p.coverage && (
-          <Section id="features" label={p.coverage.label}>
-            <H2 {...p.coverage.heading} />
-            <p className="lede reveal d2">{p.coverage.lede}</p>
-            <CoverageChart cov={p.coverage} vendor={a.name} />
-            <FeatureGrid cov={p.coverage} vendor={a.name} />
-            <p className="vsp-note">{p.coverage.note}</p>
-          </Section>
-        )}
-
-        {/* B's packages + add-ons */}
-        {p.packages && (
-          <Section id="packages" label={p.packages.label}>
-            <H2 {...p.packages.heading} />
-            <p className="lede reveal d2">{p.packages.lede}</p>
-            <Packages pk={p.packages} />
-            <p className="vsp-note">{p.packages.note}</p>
-          </Section>
-        )}
-
-        {/* FEATURE TABLE */}
-        <Section id="table" label="Side by side">
-          <H2 {...p.table.heading} />
-          <div className="vsp-legend reveal d2" aria-label="Badge legend">
-            <span className="vsp-tier all">All plans</span>
-            <span className="vsp-tier paid">Paid plan</span>
-            <span className="vsp-tier top">Enterprise only</span>
-            <span className="vsp-tier addon">Paid add-on</span>
-          </div>
-          <div className="va-table-wrap vsp-table reveal d2">
-            <table className="va-table">
-              <thead>
-                <tr>
-                  <th scope="col"><span className="sr-only">Feature</span></th>
-                  <th scope="col">{a.name}</th>
-                  <th scope="col">{b.name}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {p.table.rows.map((r) => (
-                  <tr key={r.label}>
-                    <th scope="row">{r.label}</th>
-                    <td data-label={a.name}>
-                      <TableCell c={r.a} />
-                    </td>
-                    <td data-label={b.name}>
-                      <TableCell c={r.b} />
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p className="vsp-note">{p.table.sourcesNote}</p>
-        </Section>
-
-        {/* MID CTA */}
-        <section className="section dl-light va-mid-sec">
-          <div className="wrap">
-            <div className="va-mid vsp-mid reveal">
-              <div>
-                <span className="eb">Paying per conversion?</span>
-                <h2>Measure your main ad channels for ${AIRBRIDGE.priceFrom} a month.</h2>
-                <p>
-                  Airbridge Core measures {AIRBRIDGE.channels} campaigns, with deep links, SKAN 4 and subscription revenue included. No sales call,
-                  no annual contract.
-                </p>
-              </div>
-              <div className="cta">
-                <TrialButton slug={slug} pos="mid" />
-                <span className="vsp-fine">No data point limits during the trial</span>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* TIER LADDERS */}
-        {p.ladders && (
-          <Section id="tiers" label={p.ladders.label}>
-            <H2 {...p.ladders.heading} />
-            <p className="lede reveal d2">{p.ladders.lede}</p>
-            <Ladders ld={p.ladders} />
-            {p.ladders.airbridgeNote && (
-              <Nudge slug={slug} pos="tiers">
-                {p.ladders.airbridgeNote}
-              </Nudge>
-            )}
-          </Section>
-        )}
-
-        {/* PLATFORMS */}
-        {p.platforms && (
-          <Section id="platforms" label={p.platforms.label}>
-            <H2 {...p.platforms.heading} />
-            <Platforms pf={p.platforms} aName={a.name} bName={b.name} />
-            <p className="vsp-note">{p.platforms.note}</p>
-          </Section>
-        )}
-
-        {/* DEEP DIVES */}
-        {p.deepDives.map((d, i) => (
-          <Section label={d.label} key={d.label}>
-            <H2 {...d.heading} />
-            <p className="lede reveal d2">{d.lede}</p>
-            <ul className="va-links vsp-dd reveal d2">
-              {d.items.map((it) => (
-                <li key={it.title}>
-                  <b>{it.title}</b>
-                  <span>{it.text}</span>
-                </li>
-              ))}
-            </ul>
-            {d.airbridgeNote && (
-              <Nudge slug={slug} pos={`dive${i + 1}`}>
-                {d.airbridgeNote}
-              </Nudge>
-            )}
-          </Section>
-        ))}
-
-        {/* SCENARIOS */}
-        <Section label="By use case">
-          <H2 {...p.scenarios.heading} />
-          <div className="va-stack vsp-stack reveal d2">
-            {p.scenarios.items.map((s) => (
-              <div key={s.title}>
-                <h3>{s.title}</h3>
-                <p>{s.text}</p>
-              </div>
-            ))}
-          </div>
-        </Section>
 
         {/* FAQ */}
         <Section id="faq" label="FAQ" light>

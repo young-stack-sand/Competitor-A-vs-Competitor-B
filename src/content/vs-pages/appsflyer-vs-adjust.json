@@ -15,6 +15,9 @@
     "title": "AppsFlyer vs Adjust: Pricing & Features Comparison",
     "description": "AppsFlyer vs Adjust compared from each vendor's own pricing pages and help docs: what's billed, free tiers, and which plan includes deep linking, SKAN, fraud, raw data and subscription revenue. With a monthly cost calculator."
   },
+  "author": {
+    "name": "Hyunjong Choi"
+  },
   "hero": {
     "label": "MMP comparison",
     "heading": {

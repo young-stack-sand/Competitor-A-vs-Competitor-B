@@ -58,6 +58,8 @@
 .nhv2 .vsp-hero { padding-bottom: 28px; }
 .vsp-crumbs { font-size: 14px; color: var(--ink-3); margin-bottom: 22px; }
 .vsp-crumbs a:hover { color: var(--ink); }
+.vsp-byline { margin-top: 18px; font-size: 15px; color: var(--ink-3); }
+.vsp-byline b { color: var(--ink); font-weight: 600; }
 .vsp-hero-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 30px; }
 
 /* 3) Summary + AI */

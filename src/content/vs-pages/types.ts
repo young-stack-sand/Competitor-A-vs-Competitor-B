@@ -22,6 +22,9 @@ export type VsPage = {
 
   seo: { title: string; description: string };
 
+  /** Byline under the hero lede; also Article.author in JSON-LD */
+  author?: { name: string; role?: string; url?: string };
+
   hero: { label: string; heading: Heading; lede: string };
 
   /** "Summary" box under the hero + prompt for the Summarize-with-AI buttons */
