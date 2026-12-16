@@ -55,28 +55,45 @@
       "rest": "what would you pay each month?"
     },
     "lede": "AppsFlyer and Adjust bill on paid conversions. Airbridge bills on data points, using the same estimate as the Airbridge pricing page.",
-    "aFreeAnnual": 12000,
-    "aRate": 0.07,
-    "bFreeMonthly": 1500,
-    "bTiers": [
-      {
-        "name": "Base, free for the first year",
-        "maxAnnual": 18000
-      },
-      {
-        "name": "Core, up to 250,000 a year",
-        "maxAnnual": 250000
-      },
-      {
-        "name": "Enterprise, over 2,500,000 a year",
-        "minAnnual": 2500000,
-        "maxAnnual": null
-      }
-    ],
+    "a": {
+      "kind": "perUnit",
+      "unit": "paidInstalls",
+      "rate": 0.07,
+      "freeAnnualFirstYear": 12000,
+      "plan": "Growth"
+    },
+    "b": {
+      "kind": "tiers",
+      "unit": "paidInstalls",
+      "tiers": [
+        {
+          "upTo": 1500,
+          "monthly": 0,
+          "name": "Base, free in year one"
+        },
+        {
+          "upTo": 20833,
+          "monthly": null,
+          "name": "Core"
+        },
+        {
+          "upTo": 208333,
+          "monthly": null,
+          "name": "No published tier"
+        },
+        {
+          "upTo": null,
+          "monthly": null,
+          "name": "Enterprise"
+        }
+      ]
+    },
+    "airbridge": "compare",
     "defaults": {
       "paidInstalls": 15000,
       "mau": 30000,
-      "eventsPerDay": 6
+      "eventsPerDay": 6,
+      "revenue": 0
     },
     "footnote": "List prices only. AppsFlyer also bills re-engagements and re-attributions, so its real figure can be higher than shown. AppsFlyer's monthly figure is after the Welcome Package. Adjust doesn't publish paid prices. Airbridge's estimate uses the airbridge.io pricing formula (monthly active users × events per day × 2.4), and Core covers Meta, Google Ads, Apple Ads and TikTok."
   },
@@ -669,8 +686,10 @@
       "rest": "as paid installs grow."
     },
     "lede": "AppsFlyer publishes a per-conversion rate, so its cost is a straight line that rises with every paid install. Adjust doesn't publish a rate past its free tier, so it appears as tier bands, not a line. Airbridge Core bills data points, which grow with users and events rather than with paid installs.",
-    "maxPaid": 100000,
+    "xUnit": "paidInstalls",
+    "maxX": 100000,
     "mauPerPaid": 2,
+    "revenuePerMau": 0,
     "eventsPerDay": 6,
     "volumes": [
       1000,

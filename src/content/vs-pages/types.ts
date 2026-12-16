@@ -2,6 +2,8 @@
 // One JSON file per pair in this folder. Every claim lives in the JSON and is traceable to `sources`.
 // Pages are written to be timeless: no years in visible copy. `lastVerifiedIso` only feeds dateModified in JSON-LD.
 
+import type { PriceModel, Unit } from "./pricing-math";
+
 export type Vendor = { name: string; site: string };
 export type Heading = { grad: string; rest: string };
 export type Source = { label: string; url: string };
@@ -38,14 +40,17 @@ export type VsPage = {
   /** Three mini price tiles in the summary box */
   priceStrip: { a: { big: string; small: string }; b: { big: string; small: string } };
 
+  /** Cost calculator. Each vendor's published pricing as a PriceModel (see pricing-math.ts).
+   *  airbridge: "compare" = Airbridge Core shown as an alternative (MMP pairs);
+   *             "addon"   = shown as what attribution would add (paywall / analytics pairs);
+   *             "none"    = not shown. */
   estimator: {
     heading: Heading;
     lede: string;
-    aFreeAnnual: number;
-    aRate: number;
-    bFreeMonthly: number;
-    bTiers: { name: string; maxAnnual: number | null; minAnnual?: number }[];
-    defaults: { paidInstalls: number; mau: number; eventsPerDay: number };
+    a: PriceModel;
+    b: PriceModel;
+    airbridge: "compare" | "addon" | "none";
+    defaults: { paidInstalls: number; mau: number; eventsPerDay: number; revenue: number };
     footnote: string;
   } | null;
 
@@ -77,11 +82,14 @@ export type VsPage = {
     label: string;
     heading: Heading;
     lede: string;
-    maxPaid: number;
-    /** Airbridge line assumption: MAU = paid installs × mauPerPaid, at eventsPerDay */
+    /** What the x axis is, and its max */
+    xUnit: Unit;
+    maxX: number;
+    /** How the other units follow from x: MAU per monthly paid install, and monthly revenue per MAU (ARPU) */
     mauPerPaid: number;
+    revenuePerMau: number;
     eventsPerDay: number;
-    /** Volumes for the table view */
+    /** Volumes (in xUnit) for the table view */
     volumes: number[];
     assumption: string;
     footnote: string;
