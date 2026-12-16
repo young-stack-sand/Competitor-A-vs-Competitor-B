@@ -42,8 +42,11 @@ h1,h2,h3,p{font-size:inherit;font-weight:inherit}svg{display:block;vertical-alig
 /* next/font variables (live site sets these via generated classes) */
 .pv-fonts{--font-nhv2-display:"Geist";--font-nhv2-mono:"Geist Mono";--font-nhv2-sans:"Manrope"}
 /* preview-only chrome */
-.pv-bar{position:sticky;top:0;z-index:60;background:#16171d;color:#fff;font:500 13px/1.4 Manrope,system-ui,sans-serif;padding:10px 20px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;text-align:center}
+.pv-bar{position:relative;z-index:60;background:#16171d;color:#fff;font:500 13px/1.4 Manrope,system-ui,sans-serif;padding:10px 20px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;text-align:center}
 .pv-bar b{color:#9fb0ff;font-weight:600}
+/* preview has no site header, so the sticky nav sits at the top */
+.nhv2.vsp.pv-fonts{--vsp-top:24px}
+@media (max-width:900px){.nhv2.vsp.pv-fonts{--vsp-top:0px}}
 </style>
 <style>/* airbridge.io compare-page CSS (nhv2 + va-*), inlined from the live site */
 ${siteCss}</style>

@@ -4,6 +4,7 @@ import { AIRBRIDGE } from "@/content/vs-pages/airbridge";
 import VsCostEstimator from "./VsCostEstimator";
 import VsAiSummary from "./VsAiSummary";
 import VsCostCurve from "./VsCostCurve";
+import VsToc, { type TocGroup } from "./VsToc";
 import { Billing, CoverageChart, FeatureGrid, Ladders, Packages, Platforms, TableCell } from "./VsDeepSections";
 import "./vs-page.css";
 
@@ -139,18 +140,31 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
   const { a, b, slug } = p;
   const pageUrl = `https://www.airbridge.io/${p.locale}/${slug}`;
   const opt = (on: unknown, id: string, t: string): [string, string][] => (on ? [[id, t]] : []);
-  const toc: [string, string][] = [
-    ["fit", "Which fits"],
-    ["table", "Side by side"],
-    ...opt(p.coverage, "features", "Plan features"),
-    ...opt(p.packages, "packages", `${b.name} packages`),
-    ...opt(p.ladders, "tiers", "Tier ladders"),
-    ...opt(p.platforms, "platforms", "Platforms"),
-    ...opt(p.estimator, "cost", "Cost calculator"),
-    ...opt(p.costCurve, "curve", "Cost curve"),
-    ["pricing", "Pricing"],
-    ...opt(p.billing, "billing", "What's billed"),
-    ["faq", "FAQ"],
+  const ddId = (label: string) => "dd-" + label.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const toc: TocGroup[] = [
+    {
+      title: "Compare",
+      items: [
+        ["fit", "Which fits"],
+        ["table", "Side by side"],
+        ...opt(p.coverage, "features", `${a.name} plans`),
+        ...opt(p.packages, "packages", `${b.name} plans`),
+        ...opt(p.ladders, "tiers", "Deep links & ad spend"),
+        ...opt(p.platforms, "platforms", "SDKs & platforms"),
+        ...p.deepDives.map((d): [string, string] => [ddId(d.label), d.label]),
+        ["usecases", "By use case"],
+      ],
+    },
+    {
+      title: "Cost",
+      items: [
+        ...opt(p.estimator, "cost", "Cost calculator"),
+        ...opt(p.costCurve, "curve", "Cost curve"),
+        ["pricing", "Pricing"],
+        ...opt(p.billing, "billing", "What's billed"),
+      ],
+    },
+    { title: "More", items: [["faq", "FAQ"], ["related", "Related"], ["sources", "Sources"]] },
   ];
 
   return (
@@ -254,16 +268,12 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
           </div>
         </section>
 
-        {/* ON THIS PAGE */}
-        <nav className="vsp-toc wrap" aria-label="On this page">
-          <span>On this page</span>
-          {toc.map(([id, t]) => (
-            <a key={id} href={`#${id}`}>
-              {t}
-            </a>
-          ))}
-        </nav>
-
+        {/* BODY: sticky section nav in the left column, sections in the main column */}
+        <div className="wrap grid vsp-body">
+          <aside className="side vsp-aside">
+            <VsToc groups={toc} />
+          </aside>
+          <div className="main vsp-flow">
         {/* WHICH FITS */}
         <Section id="fit" label="Which fits you">
           <H2 {...p.fit.heading} />
@@ -379,7 +389,7 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
 
         {/* DEEP DIVES */}
         {p.deepDives.map((d) => (
-          <Section label={d.label} key={d.label}>
+          <Section id={ddId(d.label)} label={d.label} key={d.label}>
             <H2 {...d.heading} />
             <p className="lede reveal d2">
               <Rich text={d.lede} />
@@ -401,7 +411,7 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
         ))}
 
         {/* SCENARIOS */}
-        <Section label="By use case">
+        <Section id="usecases" label="By use case">
           <H2 {...p.scenarios.heading} />
           <div className="va-stack vsp-stack reveal d2">
             {p.scenarios.items.map((s) => (
@@ -552,7 +562,7 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
         </Section>
 
         {/* RELATED */}
-        <Section label="Related">
+        <Section id="related" label="Related">
           <h2 className="reveal d1">Related comparisons and guides.</h2>
           <ul className="va-links va-detail reveal d2">
             {p.related.map((r) => (
@@ -567,7 +577,7 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
         </Section>
 
         {/* SOURCES */}
-        <Section label="Sources">
+        <Section id="sources" label="Sources">
           <details className="vsp-sources-box">
             <summary>
               <h2>Sources: {p.sources.length} official pages</h2>
@@ -588,6 +598,9 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
             {a.name} and {b.name} are trademarks of their owners. Airbridge publishes this comparison.
           </p>
         </Section>
+
+          </div>
+        </div>
 
         {/* FINAL CTA */}
         <section className="final reveal vsp-final">
