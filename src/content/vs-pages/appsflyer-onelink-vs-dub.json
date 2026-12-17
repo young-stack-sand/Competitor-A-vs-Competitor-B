@@ -1,0 +1,966 @@
+{
+  "slug": "appsflyer-onelink-vs-dub",
+  "locale": "en",
+  "category": "Deep linking",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "AppsFlyer OneLink",
+    "site": "appsflyer.com"
+  },
+  "b": {
+    "name": "Dub",
+    "site": "dub.co"
+  },
+  "seo": {
+    "title": "AppsFlyer OneLink vs Dub: Pricing & Features Comparison",
+    "description": "AppsFlyer OneLink vs Dub: free Zero vs Dub's $0 to $300 plans, link and API limits, deferred deep links, and Dub's own OneLink integration for partners."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge sells deep links and app attribution, so it competes with OneLink and overlaps with Dub's link features. Every vendor fact on this page is taken from AppsFlyer's and Dub's own pricing pages, help articles and developer docs, linked under Sources.",
+  "hero": {
+    "label": "Deep linking comparison",
+    "heading": {
+      "grad": "AppsFlyer OneLink vs Dub:",
+      "rest": "rivals, or one stack?"
+    },
+    "lede": "OneLink is an app-first link product from an MMP. Dub is a web-first link, conversion and affiliate tool. Dub even documents an integration that wraps OneLink inside Dub partner links, so the real question may be whether you need one, the other, or both."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> pick AppsFlyer OneLink if the app is the destination and you need deferred deep links with SDKs for Android, Flutter or Unity, Universal Links files hosted for you, and up to 7.5M API writes a month. Pick Dub if you want published prices ($30 to $300 a month), long analytics retention and an affiliate program. Run both, through Dub's own OneLink integration on its $300 Advanced plan, when partners drive app installs.",
+    "bullets": [
+      "<b>Free tiers:</b> OneLink Zero gives free short links, deep links and QR codes, without deferred deep linking. Dub Free gives 25 new links and 1K tracked events a month, without deep links.",
+      "<b>Paid tiers:</b> Dub prints its prices: Pro $30, Business $90, Advanced $300 a month. OneLink Standard, Advanced and Premium are quoted.",
+      "<b>Scale:</b> OneLink allows 120,000 links per account and 1,000 API requests a second. Dub Advanced allows 50,000 new links a month and 3,000 API requests a minute.",
+      "<b>Mobile depth:</b> OneLink's SDKs cover 11 platforms with Unified Deep Linking. Dub's mobile SDKs are iOS and React Native; Android uses an API call.",
+      "<b>Together:</b> Dub partner links can point at a *.onelink.me URL, add pid=dubinc_int and receive AppsFlyer lead and sale postbacks, on Dub Advanced or Enterprise."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/appsflyer-onelink-vs-dub for a growth team choosing a link tool for a mobile app. Compare AppsFlyer OneLink and Dub on free tiers, published prices, link and API limits, deferred deep linking, SDKs, analytics retention and affiliate programs, and explain how Dub's AppsFlyer integration lets teams use both. Mention the Airbridge option on the page."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "Free",
+      "small": "Zero; paid suite tiers by quote"
+    },
+    "b": {
+      "big": "$30",
+      "small": "a month for deep links (Pro)"
+    }
+  },
+  "estimator": null,
+  "pricing": {
+    "heading": {
+      "grad": "AppsFlyer OneLink vs Dub pricing:",
+      "rest": "free entry on both, prices on one."
+    },
+    "lede": "Both start free. Past that, Dub publishes a price for every plan except Enterprise, sized by links and tracked events. AppsFlyer publishes a price for none of its paid link tiers.",
+    "cards": [
+      {
+        "co": "AppsFlyer OneLink",
+        "big": "Free",
+        "small": "Zero, then a quote",
+        "rows": [
+          [
+            "Free gets you",
+            "Short links, deep links, QR codes, click reporting"
+          ],
+          [
+            "Deferred deep links",
+            "Standard and up, priced on request"
+          ],
+          [
+            "API",
+            "Advanced: 100K requests a month; Premium: 7.5M"
+          ],
+          [
+            "Via attribution plans",
+            "Growth includes link features at $0.07 per conversion after 12,000 free"
+          ]
+        ]
+      },
+      {
+        "co": "Dub",
+        "big": "$0–$300",
+        "small": "a month, per workspace",
+        "rows": [
+          [
+            "Free gets you",
+            "25 new links, 1K events, 3 domains, 30-day analytics"
+          ],
+          [
+            "Deep links",
+            "From Pro at $30 ($27 a month billed yearly)"
+          ],
+          [
+            "OneLink integration",
+            "Advanced at $300, or Enterprise"
+          ],
+          [
+            "Trial",
+            "14 days on every paid plan"
+          ]
+        ]
+      }
+    ],
+    "footnote": "AppsFlyer's Growth price buys attribution, not only links; it's shown because Growth also unlocks deferred deep linking, Smart Banners and branded links. Dub's higher-volume steps run to $900 a month on Advanced."
+  },
+  "ladders": {
+    "label": "Plan ladders",
+    "heading": {
+      "grad": "OneLink Deep Linking Suite vs Dub plans:",
+      "rest": "step by step, with prices where published."
+    },
+    "lede": "Read across to see where each tool opens the features an app team cares about: deferred deep links, branded domains, an API you can build on, and support terms.",
+    "pairs": [
+      {
+        "title": "From free to top tier",
+        "a": {
+          "product": "AppsFlyer OneLink",
+          "steps": [
+            {
+              "name": "Zero",
+              "price": "Free forever",
+              "items": [
+                "Short links, deep links, QR codes",
+                "Social-to-app landing pages",
+                "No deferred deep links or API"
+              ]
+            },
+            {
+              "name": "Standard",
+              "price": "Quote",
+              "items": [
+                "Deferred deep linking",
+                "Referrals and user invites",
+                "OneLink MCP, Smart Script"
+              ]
+            },
+            {
+              "name": "Advanced",
+              "price": "Quote",
+              "tag": "Most popular",
+              "items": [
+                "Smart Banners, branded links, bulk links",
+                "Raw data export",
+                "API: 100K requests a month"
+              ]
+            },
+            {
+              "name": "Premium",
+              "price": "Quote",
+              "items": [
+                "API: 7.5M requests a month",
+                "Data Locker, 20+ ESP integrations",
+                "Support with SLAs"
+              ]
+            }
+          ]
+        },
+        "b": {
+          "product": "Dub",
+          "steps": [
+            {
+              "name": "Free",
+              "price": "$0",
+              "items": [
+                "25 links, 1K events a month",
+                "QR codes with Dub logo",
+                "30-day retention, 1 user"
+              ]
+            },
+            {
+              "name": "Pro",
+              "price": "$30 a month",
+              "items": [
+                "Deep links, custom QR logo",
+                "1,000 links, 50K events",
+                "1-year retention, 10 domains"
+              ]
+            },
+            {
+              "name": "Business",
+              "price": "$90 a month",
+              "items": [
+                "Conversion tracking, A/B tests",
+                "Dub Partners: $2,500 payouts, 500 partners",
+                "10,000 links, 250K events"
+              ]
+            },
+            {
+              "name": "Advanced",
+              "price": "$300 a month",
+              "items": [
+                "AppsFlyer integration",
+                "Risk monitoring, referral embed",
+                "50,000 links, 1M events, 5-year retention"
+              ]
+            },
+            {
+              "name": "Enterprise",
+              "price": "Quote",
+              "items": [
+                "Unlimited links and events",
+                "SAML/SSO, audit logs",
+                "3% payout fee, Slack with SLA"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core starts at $40 a month with deferred deep links, short links and QR codes included.",
+    "airbridgeLink": {
+      "href": "/en/pricing",
+      "text": "Airbridge pricing"
+    }
+  },
+  "fit": {
+    "heading": {
+      "grad": "OneLink or Dub:",
+      "rest": "which one matches your traffic?"
+    },
+    "aPoints": [
+      "Your links mostly open an app, including after a fresh install",
+      "You ship native Android, Flutter, Unity, Unreal or Cordova apps",
+      "You want Universal Links and App Links files hosted for you on every tier",
+      "You plan to add AppsFlyer attribution later and keep the same links"
+    ],
+    "bPoints": [
+      "Your links mostly lead to a website, and leads and sales are what you count",
+      "You want a price list: $30, $90 or $300 a month",
+      "You pay affiliates or creators and want payouts handled",
+      "You want years of click history: 3 years on Business, 5 on Advanced"
+    ],
+    "both": [
+      "Free entry tier",
+      "Short links and branded domains",
+      "Customizable QR codes",
+      "Hosted AASA and assetlinks files",
+      "Firebase Dynamic Links migration guide",
+      "MCP access for AI assistants"
+    ],
+    "neither": "Want deferred deep links and ad attribution for Meta, Google Ads, Apple Ads and TikTok on one published price? OneLink quotes it, and Dub doesn't attribute ad installs.",
+    "airbridgeLink": {
+      "href": "/en/product/deep-linking",
+      "text": "See Airbridge deep linking"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "AppsFlyer OneLink vs Dub features,",
+      "rest": "with the plan for each."
+    },
+    "rows": [
+      {
+        "label": "Short links and QR codes",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Free on Zero; logo at least 400 × 400 px, SVG or PNG"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Free plan shows the Dub logo; your own logo from Pro"
+        }
+      },
+      {
+        "label": "Deep links into the app",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "In-app routing needs SDK 6.1+ with Unified Deep Linking"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro+",
+            "kind": "paid"
+          },
+          "text": "Not on Free"
+        }
+      },
+      {
+        "label": "Deferred deep links",
+        "a": {
+          "tier": {
+            "label": "Standard+",
+            "kind": "paid"
+          },
+          "text": "UDL with a 15-minute lookback; conversion-data fallback for longer gaps"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro+",
+            "kind": "paid"
+          },
+          "text": "Play Install Referrer on Android; clipboard or IP matching on iOS"
+        }
+      },
+      {
+        "label": "Universal Links and App Links",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "AppsFlyer hosts both files; URI scheme fallback on iOS"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro+",
+            "kind": "paid"
+          },
+          "text": "Dub hosts both files under /.well-known/ on your link domain"
+        }
+      },
+      {
+        "label": "Link volume",
+        "a": {
+          "text": "120,000 links and 600 templates per account"
+        },
+        "b": {
+          "text": "25 to 50,000 new links a month by plan; unlimited on Enterprise"
+        }
+      },
+      {
+        "label": "Branded domains",
+        "a": {
+          "tier": {
+            "label": "Advanced+",
+            "kind": "paid"
+          },
+          "text": "No published cap on the number of domains"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "3 on Free, 10 Pro, 100 Business, 250 Advanced; free .link domain on paid plans"
+        }
+      },
+      {
+        "label": "API throughput",
+        "a": {
+          "tier": {
+            "label": "Advanced+",
+            "kind": "paid"
+          },
+          "text": "1,000 requests a second; 100K or 7.5M writes a month"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "60 to 3,000 requests a minute; 100 links per bulk call"
+        }
+      },
+      {
+        "label": "Link expiry",
+        "a": {
+          "text": "API short links: 31 days by default, extended on each click, up to 730"
+        },
+        "b": {
+          "text": "Not documented"
+        }
+      },
+      {
+        "label": "Analytics history",
+        "a": {
+          "text": "Not published for click data; the OneLink API dashboard keeps four months of API usage"
+        },
+        "b": {
+          "text": "30 days Free, 1 year Pro, 3 years Business, 5 years Advanced"
+        }
+      },
+      {
+        "label": "Web-to-app",
+        "a": {
+          "tier": {
+            "label": "Advanced+",
+            "kind": "paid"
+          },
+          "text": "Smart Banners; Web-Assisted Installs credited up to 30 days"
+        },
+        "b": {
+          "text": "Not documented"
+        }
+      },
+      {
+        "label": "Conversion tracking",
+        "a": {
+          "tier": {
+            "label": "Attribution plan",
+            "kind": "paid"
+          },
+          "text": "Install and in-app event attribution on Growth; Zero doesn't attribute"
+        },
+        "b": {
+          "tier": {
+            "label": "Business+",
+            "kind": "paid"
+          },
+          "text": "Leads and sales; Stripe and Shopify native"
+        }
+      },
+      {
+        "label": "Link A/B tests",
+        "a": {
+          "text": "Not documented for links"
+        },
+        "b": {
+          "tier": {
+            "label": "Business+",
+            "kind": "paid"
+          },
+          "text": "Up to 5 destinations for up to 6 weeks"
+        }
+      },
+      {
+        "label": "Affiliate payouts",
+        "a": {
+          "text": "Not documented"
+        },
+        "b": {
+          "tier": {
+            "label": "Business+",
+            "kind": "paid"
+          },
+          "text": "5% fee; 3% on Enterprise"
+        }
+      },
+      {
+        "label": "Email links",
+        "a": {
+          "tier": {
+            "label": "Premium",
+            "kind": "top"
+          },
+          "text": "20+ email service provider integrations"
+        },
+        "b": {
+          "text": "Email campaigns to partners from Advanced"
+        }
+      },
+      {
+        "label": "AI tools",
+        "a": {
+          "tier": {
+            "label": "Standard+",
+            "kind": "paid"
+          },
+          "text": "OneLink MCP; AI Link Generator, 10 links a day"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "AI assistant; MCP server with 33 tools"
+        }
+      },
+      {
+        "label": "Support",
+        "a": {
+          "tier": {
+            "label": "Premium",
+            "kind": "top"
+          },
+          "text": "Basic support on all tiers; SLAs on Premium"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Email on Pro and Business; Slack with SLA on Enterprise"
+        }
+      }
+    ],
+    "sourcesNote": "OneLink from appsflyer.com/pricing/deep-linking, support.appsflyer.com and dev.appsflyer.com. Dub from dub.co/pricing, dub.co/docs and dub.co/help."
+  },
+  "billing": {
+    "label": "Hard limits",
+    "heading": {
+      "grad": "OneLink vs Dub limits:",
+      "rest": "the numbers you'll hit first."
+    },
+    "lede": "Each vendor documents different ceilings. AppsFlyer caps link size and API calls; Dub caps monthly volume and seats. Here they are next to each other.",
+    "rows": [
+      {
+        "label": "Link URL length",
+        "a": {
+          "text": "2,000 characters; link names 150; short IDs up to 50 (8 by default)"
+        },
+        "b": {
+          "text": "Not documented"
+        }
+      },
+      {
+        "label": "Link data payload",
+        "a": {
+          "text": "3,000 characters through the API"
+        },
+        "b": {
+          "text": "Not documented"
+        }
+      },
+      {
+        "label": "Redirect allowlist",
+        "a": {
+          "text": "Up to 250 domains or subdomains"
+        },
+        "b": {
+          "text": "Not documented"
+        }
+      },
+      {
+        "label": "Tracked events",
+        "a": {
+          "text": "No published event cap for links"
+        },
+        "b": {
+          "text": "1K, 50K, 250K or 1M a month by plan; up to 3.5M on the $900 step"
+        }
+      },
+      {
+        "label": "Seats",
+        "a": {
+          "text": "Not documented"
+        },
+        "b": {
+          "text": "1, 3, 10 or 20 users; unlimited on Enterprise"
+        }
+      },
+      {
+        "label": "Analytics API",
+        "a": {
+          "text": "QR endpoint 25 requests a second"
+        },
+        "b": {
+          "text": "2, 4 or 8 requests a second on Pro, Business, Advanced; none on Free"
+        }
+      },
+      {
+        "label": "When you stop paying",
+        "a": {
+          "text": "Most features stop; branded-domain links stop resolving"
+        },
+        "b": {
+          "text": "Not documented"
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core includes 500,000 data points a month, then $0.0001 per data point, with no separate link quota published.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/plans-and-payments",
+      "text": "Airbridge plan limits"
+    }
+  },
+  "platforms": {
+    "label": "SDKs",
+    "heading": {
+      "grad": "OneLink vs Dub SDKs:",
+      "rest": "which apps can each one open?"
+    },
+    "sdks": {
+      "a": [
+        "Android",
+        "iOS",
+        "React Native",
+        "Unity",
+        "Flutter",
+        "NativeScript",
+        "Cordova",
+        "Xamarin",
+        "Capacitor",
+        "Unreal",
+        "Cocos2d",
+        "Web (Smart Script)"
+      ],
+      "b": [
+        "iOS (Swift)",
+        "React Native",
+        "Web (@dub/analytics)",
+        "TypeScript",
+        "Go",
+        "Python",
+        "Ruby",
+        "PHP"
+      ]
+    },
+    "rows": [
+      {
+        "label": "Native Android",
+        "a": {
+          "text": "SDK, with assetlinks.json hosted"
+        },
+        "b": {
+          "text": "No SDK; the app calls /track/open"
+        }
+      },
+      {
+        "label": "Game engines",
+        "a": {
+          "text": "Unity, Unreal, Cocos2d"
+        },
+        "b": {
+          "text": "Not listed"
+        }
+      },
+      {
+        "label": "Links without an SDK",
+        "a": {
+          "text": "Links, QR codes and landing pages need no SDK"
+        },
+        "b": {
+          "text": "Web links need no SDK; deep links need iOS, React Native or the API"
+        }
+      },
+      {
+        "label": "Server-side",
+        "a": {
+          "text": "OneLink API v2"
+        },
+        "b": {
+          "text": "TypeScript, Go, Python, Ruby and PHP SDKs, plus a CLI"
+        }
+      }
+    ],
+    "note": "From dev.appsflyer.com/hc/docs/getting-started and dub.co/docs/sdks/overview."
+  },
+  "deepDives": [
+    {
+      "label": "Using both",
+      "heading": {
+        "grad": "Dub's AppsFlyer integration:",
+        "rest": "partner links that open OneLink."
+      },
+      "lede": "Dub documents a direct integration for partner programs where the conversion happens in an app. Dub handles the partner, the link and the payout; AppsFlyer handles the install and in-app events.",
+      "items": [
+        {
+          "title": "How it works",
+          "text": "In AppsFlyer's Partner Marketplace you activate Dub and choose Use OneLink. Dub adds pid=dubinc_int and a clickid on each click, and AppsFlyer posts lead and sale events back to Dub, with revenue, so the right partner is credited."
+        },
+        {
+          "title": "Requirements",
+          "text": "A Dub Advanced ($300 a month) or Enterprise workspace, AppsFlyer admin access, a Customer User ID set in the app, and a OneLink template on a *.onelink.me host. Custom OneLink domains are not supported."
+        },
+        {
+          "title": "Check your AppsFlyer plan",
+          "text": "The flow relies on AppsFlyer attribution and in-app event postbacks. AppsFlyer says Zero doesn't measure attribution and the standalone suite has no paid media partner integrations, so confirm which plan covers it before you build."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core includes short links and deferred deep links for creator and partner campaigns, from $40 a month.",
+      "airbridgeLink": {
+        "href": "/en/blog/airbridge-tracking-links-creators",
+        "text": "Airbridge tracking links for creators"
+      }
+    },
+    {
+      "label": "Deferred deep links",
+      "heading": {
+        "grad": "Deferred deep links:",
+        "rest": "OneLink's SDK route vs Dub's landing page."
+      },
+      "lede": "Both carry a new user through the store to the right screen, but by different routes. Neither vendor publishes a match rate. Background: <a href=\"/en/blog/deferred-deeplink-vs-standard-deep-link\">deferred vs standard deep links</a>.",
+      "items": [
+        {
+          "title": "OneLink",
+          "text": "The SDK asks AppsFlyer to match the install to the click as soon as it starts, returning deep_link_value and up to ten sub-parameters. AppsFlyer's documented UDL lookback is 15 minutes."
+        },
+        {
+          "title": "Dub",
+          "text": "Android reads the Play Install Referrer. On iOS a landing page either copies the link to the clipboard, or skips copying and falls back to IP matching, which Dub says can be less reliable on VPNs or shared Wi-Fi."
+        },
+        {
+          "title": "Private Relay",
+          "text": "AppsFlyer documents an App Clip route (SDK 6.4.0 or later) or a clipboard page you build yourself, noting the clipboard route doesn't help attribution."
+        }
+      ],
+      "airbridgeNote": "Deferred deep links are part of Airbridge Core, from $40 a month.",
+      "airbridgeLink": {
+        "href": "/en/glossary/deferred-deep-linking",
+        "text": "What deferred deep linking is"
+      }
+    },
+    {
+      "label": "Firebase migration",
+      "heading": {
+        "grad": "Moving off Firebase Dynamic Links:",
+        "rest": "OneLink vs Dub."
+      },
+      "lede": "Both publish a guide. AppsFlyer's includes a parameter map; Dub's covers domains and code.",
+      "items": [
+        {
+          "title": "OneLink",
+          "text": "Maps link to deep_link_value, utm_source to pid and utm_campaign to c. Bulk CSV migration and API link creation are not on the free plan. Don't run the Firebase and AppsFlyer SDKs together, or installs are attributed twice."
+        },
+        {
+          "title": "Dub",
+          "text": "Remove the Firebase SDK, point the Android manifest and iOS Associated Domains at the Dub domain, and resolve links through /track/open. Bulk import of existing Firebase links isn't described."
+        },
+        {
+          "title": "Airbridge",
+          "text": "Airbridge's <a href=\"https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge\">Firebase migration guide</a> walks through the same move to Airbridge links."
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "AppsFlyer OneLink or Dub",
+      "rest": "for your kind of team?"
+    },
+    "items": [
+      {
+        "title": "Which should a mobile-first app pick?",
+        "text": "OneLink, if you need deferred deep links on native Android or a game engine: Dub has no Android, Flutter or Unity SDK. Expect a quote once you pass Zero."
+      },
+      {
+        "title": "Which fits a SaaS product with a companion app?",
+        "text": "Dub. Web links, lead and Stripe sale tracking start at $90 a month on Business, and Pro at $30 adds deep links for the iOS or React Native app."
+      },
+      {
+        "title": "Which works for an affiliate program that drives app installs?",
+        "text": "Both, together. Dub pays the partners and AppsFlyer attributes the install, through Dub's OneLink integration on Advanced at $300 a month."
+      },
+      {
+        "title": "Which is cheaper for a few hundred links a month?",
+        "text": "OneLink Zero is free, and an account can hold up to 120,000 links, but it has no deferred deep links. Dub Pro is $30 for 1,000 new links a month with deep links."
+      },
+      {
+        "title": "Which handles high-volume programmatic links?",
+        "text": "OneLink Premium: 7.5M API writes a month at up to 1,000 a second. Dub Advanced caps new links at 50,000 a month, or 300,000 on its $900 step."
+      },
+      {
+        "title": "Which keeps click data longer?",
+        "text": "Dub publishes retention by plan, up to 5 years on Advanced and unlimited on Enterprise. AppsFlyer doesn't publish a retention figure for OneLink click data."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is AppsFlyer OneLink or Dub cheaper?",
+      "a": "For basic links, both are free: OneLink Zero and Dub Free. For deep links in an app, Dub Pro is $30 a month; OneLink's deferred deep links start on Standard, which is quoted."
+    },
+    {
+      "q": "Can I use Dub with AppsFlyer OneLink?",
+      "a": "Yes. Dub documents an AppsFlyer integration on its Advanced and Enterprise plans. Dub partner links point to a *.onelink.me URL, and AppsFlyer sends lead and sale postbacks back to Dub."
+    },
+    {
+      "q": "Does Dub replace an MMP like AppsFlyer?",
+      "a": "No. Dub tracks clicks, leads and sales with a 90-day first-party cookie. Its docs do not mention SKAdNetwork, ad network integrations or paid install attribution."
+    },
+    {
+      "q": "Does OneLink's free plan include deferred deep linking?",
+      "a": "No. Zero covers short links, deep links, QR codes and click reporting. Deferred deep linking starts on Standard, or on Growth inside AppsFlyer's attribution plans."
+    },
+    {
+      "q": "Which has more SDKs?",
+      "a": "AppsFlyer lists 11 mobile and engine SDKs plus web scripts. Dub has iOS and React Native for mobile, a web analytics script and five server SDKs."
+    },
+    {
+      "q": "Do custom OneLink domains work with Dub?",
+      "a": "Not with the integration. Dub requires a OneLink template on a *.onelink.me host."
+    },
+    {
+      "q": "Is there an option with a published price for app deep links and attribution?",
+      "a": "Yes. Airbridge Core starts at $40 a month and bundles deferred deep links, short links and QR codes with attribution for Meta, Google Ads, Apple Ads and TikTok. It comes with a 14-day free trial."
+    }
+  ],
+  "related": [
+    {
+      "label": "AppsFlyer OneLink vs Branch",
+      "href": "/en/appsflyer-onelink-vs-branch",
+      "desc": "Deferred links, APIs and plan gates"
+    },
+    {
+      "label": "Branch vs Dub",
+      "href": "/en/branch-vs-dub",
+      "desc": "Link tool vs linking platform"
+    },
+    {
+      "label": "Adjust vs AppsFlyer OneLink",
+      "href": "/en/adjust-vs-appsflyer-onelink",
+      "desc": "TrueLink against OneLink"
+    },
+    {
+      "label": "AppsFlyer vs Adjust",
+      "href": "/en/appsflyer-vs-adjust",
+      "desc": "Attribution pricing compared"
+    },
+    {
+      "label": "Airbridge vs AppsFlyer",
+      "href": "/en/compare/airbridge-vs-appsflyer",
+      "desc": "How Airbridge compares with AppsFlyer"
+    },
+    {
+      "label": "AppsFlyer vs Airbridge deep linking",
+      "href": "/en/blog/appsflyer-vs-airbridge-deep-linking",
+      "desc": "Link features side by side"
+    },
+    {
+      "label": "Creator tracking links",
+      "href": "/en/blog/airbridge-tracking-links-creators",
+      "desc": "Measuring partner and creator traffic"
+    },
+    {
+      "label": "Firebase Dynamic Links alternatives",
+      "href": "/en/blog/firebase-dynamic-links-alternatives-2027",
+      "desc": "Options after the shutdown"
+    }
+  ],
+  "sources": [
+    {
+      "label": "AppsFlyer Deep Linking Suite pricing",
+      "url": "https://www.appsflyer.com/pricing/deep-linking/"
+    },
+    {
+      "label": "AppsFlyer pricing",
+      "url": "https://www.appsflyer.com/pricing/"
+    },
+    {
+      "label": "AppsFlyer: OneLink Standalone Deep Linking Suite",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/44703014449809-OneLink-Standalone-Deep-Linking-Suite"
+    },
+    {
+      "label": "AppsFlyer: plans, payments and billing",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/115000136303-Account-management-plans-payments-and-billing"
+    },
+    {
+      "label": "AppsFlyer: OneLink links and limits",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/208874366"
+    },
+    {
+      "label": "AppsFlyer: create a OneLink template",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/207032246-Create-a-OneLink-template"
+    },
+    {
+      "label": "AppsFlyer: OneLink API overview",
+      "url": "https://dev.appsflyer.com/hc/reference/onelinkapi_v2_overview"
+    },
+    {
+      "label": "AppsFlyer: iOS Unified Deep Linking",
+      "url": "https://dev.appsflyer.com/hc/docs/dl_ios_unified_deep_linking"
+    },
+    {
+      "label": "AppsFlyer: iOS Extended Deferred Deep Linking",
+      "url": "https://dev.appsflyer.com/hc/docs/dl_ios_ocds_ddl"
+    },
+    {
+      "label": "AppsFlyer: deferred deep linking with iOS Private Relay",
+      "url": "https://dev.appsflyer.com/hc/docs/dl_ios_private_relay"
+    },
+    {
+      "label": "AppsFlyer: iOS deep linking setup",
+      "url": "https://dev.appsflyer.com/hc/docs/dl_ios_init_setup"
+    },
+    {
+      "label": "AppsFlyer: Android deep linking setup",
+      "url": "https://dev.appsflyer.com/hc/docs/dl_android_init_setup"
+    },
+    {
+      "label": "AppsFlyer: brand OneLink with your domain",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/360002329137-Brand-OneLink-with-your-domain"
+    },
+    {
+      "label": "AppsFlyer: domain redirect allowlist",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/25068636064529-Set-up-your-domain-redirect-allowlist"
+    },
+    {
+      "label": "AppsFlyer: QR-to-app conversion",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/360015119718-QR-to-app-conversion"
+    },
+    {
+      "label": "AppsFlyer: convert mobile web visitors to app users",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/360001237818-Convert-your-mobile-web-visitors-to-app-users"
+    },
+    {
+      "label": "AppsFlyer: migrate from Firebase Dynamic Links",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/16282289097105-Migrate-from-Firebase-Dynamic-Links-to-AppsFlyer"
+    },
+    {
+      "label": "AppsFlyer developer docs: SDKs",
+      "url": "https://dev.appsflyer.com/hc/docs/getting-started"
+    },
+    {
+      "label": "Dub pricing",
+      "url": "https://dub.co/pricing"
+    },
+    {
+      "label": "Dub: AppsFlyer integration",
+      "url": "https://dub.co/docs/integrations/appsflyer"
+    },
+    {
+      "label": "Dub: deep links quickstart",
+      "url": "https://dub.co/docs/concepts/deep-links/quickstart"
+    },
+    {
+      "label": "Dub: deferred deep linking",
+      "url": "https://dub.co/docs/concepts/deep-links/deferred-deep-linking"
+    },
+    {
+      "label": "Dub: migrating from Firebase Dynamic Links",
+      "url": "https://dub.co/docs/concepts/deep-links/migrating-from-firebase"
+    },
+    {
+      "label": "Dub: how attribution works",
+      "url": "https://dub.co/docs/concepts/attribution"
+    },
+    {
+      "label": "Dub: conversions quickstart",
+      "url": "https://dub.co/docs/conversions/quickstart"
+    },
+    {
+      "label": "Dub: A/B testing",
+      "url": "https://dub.co/help/article/ab-testing"
+    },
+    {
+      "label": "Dub: custom QR codes",
+      "url": "https://dub.co/help/article/custom-qr-codes"
+    },
+    {
+      "label": "Dub: partner payouts",
+      "url": "https://dub.co/help/article/partner-payouts"
+    },
+    {
+      "label": "Dub: API rate limits",
+      "url": "https://dub.co/docs/api-reference/rate-limits"
+    },
+    {
+      "label": "Dub: SDKs overview",
+      "url": "https://dub.co/docs/sdks/overview"
+    },
+    {
+      "label": "Dub: MCP server",
+      "url": "https://dub.co/docs/mcp-server"
+    },
+    {
+      "label": "Dub docs index",
+      "url": "https://dub.co/docs/llms.txt"
+    },
+    {
+      "label": "Airbridge pricing",
+      "url": "https://www.airbridge.io/en/pricing"
+    },
+    {
+      "label": "Airbridge Help Center: plans and payments",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    },
+    {
+      "label": "Airbridge: migrating Firebase Dynamic Links",
+      "url": "https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge"
+    }
+  ]
+}

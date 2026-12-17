@@ -1,0 +1,362 @@
+{
+  "slug": "revenuecat-vs-unity-iap",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "RevenueCat", "site": "revenuecat.com" },
+  "b": { "name": "Unity IAP", "site": "unity.com" },
+  "seo": {
+    "title": "RevenueCat vs Unity IAP: Pricing & Features Comparison",
+    "description": "RevenueCat vs Unity IAP for Unity projects: a free store package vs a 1% subscription backend, server-side validation, paywalls, stores and attribution."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge sells neither of these; it works alongside RevenueCat through a documented integration and has no Unity IAP integration. Facts about RevenueCat and Unity IAP come from their own pricing pages, terms and developer docs, linked at the bottom.",
+  "hero": {
+    "label": "Purchases in Unity",
+    "heading": { "grad": "RevenueCat vs Unity IAP:", "rest": "the free store package, or a subscription backend on top?" },
+    "lede": "Unity IAP is a free Unity package that talks to the App Store, Google Play and the Microsoft Store through one C# API. RevenueCat is a paid backend with its own Unity SDK. Unity's docs list what its package leaves to you, so this page starts there."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> stay on Unity IAP if you sell consumables and one-off items in a Unity game and can run your own receipt server; it costs nothing from Unity. Add or switch to RevenueCat when subscriptions drive revenue: Unity IAP has no server-side receipt validation, no paywalls, no built-in experiments and no MMP integrations, and those are the parts RevenueCat sells, at 1% of tracked revenue from $2,500 a month.",
+    "bullets": [
+      "<b>Unity IAP</b> carries no Unity fee, including for web and D2C purchases. App Store, Google Play and payment provider fees still apply.",
+      "<b>RevenueCat</b> is free in any month under $2,500 of tracked revenue, then 1% of all of it, measured before the store's cut.",
+      "<b>Unity names its own gaps:</b> receipts are validated on the device only, there's no paywall builder, A/B tests go through the separate Game Overrides product, and no MMP integration is documented.",
+      "<b>Stores differ.</b> Unity IAP covers the App Store with StoreKit 2, Google Play, the Microsoft Store for Xbox and PC, and Stripe or Coda web checkout for US players, without subscriptions. RevenueCat adds Amazon Appstore, Roku, Stripe and Paddle, but doesn't list the Microsoft Store.",
+      "<b>Attribution:</b> RevenueCat sends renewals and trial conversions server-side to 13 attribution partners, Airbridge included. Unity IAP leaves that to your app."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/revenuecat-vs-unity-iap for a Unity game or app developer. Compare Unity IAP (free from Unity, client-side receipt validation only, no paywalls, experiments or MMP integrations, App Store/Google Play/Microsoft Store plus US-only Stripe/Coda web checkout without subscriptions) with RevenueCat (1% of tracked revenue above $2,500 a month, server-side validation, paywalls, experiments, 13 attribution integrations). Say when each is enough and when to use both."
+  },
+  "priceStrip": {
+    "a": { "big": "1%", "small": "of tracked revenue, free under $2,500 a month" },
+    "b": { "big": "$0", "small": "from Unity; store and provider fees apply" }
+  },
+  "estimator": {
+    "heading": { "grad": "RevenueCat vs Unity IAP cost calculator:", "rest": "what the software layer costs." },
+    "lede": "Unity IAP has no fee from Unity. RevenueCat's fee follows your monthly tracked revenue. Neither figure includes Apple's or Google's commission, which you pay in both cases. The Airbridge box shows what ad attribution would add.",
+    "a": { "kind": "revShare", "pct": 1, "freeUpToMonthlyRevenue": 2500, "over": "all", "plan": "Pro" },
+    "b": { "kind": "free", "plan": "Unity IAP" },
+    "airbridge": "addon",
+    "defaults": { "paidInstalls": 10000, "mau": 30000, "eventsPerDay": 6, "revenue": 20000 },
+    "footnote": "Store commissions apply to in-app purchases on both and are left out. Unity's D2C checkouts (Stripe or Coda) carry the provider's own transaction fees and currency margins, negotiated directly with them. RevenueCat counts revenue before the store cut, so the 1% doesn't fall when a store lowers its commission. RevenueCat Enterprise is negotiated. Airbridge: monthly users × events per day × 2.4 data points, 500,000 included."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": { "grad": "RevenueCat and Unity IAP fees", "rest": "as in-app revenue grows." },
+    "lede": "Unity IAP stays at zero at every revenue level, because Unity doesn't charge for it. RevenueCat is zero below $2,500 a month, then 1% of the whole amount. What the curve can't show is the cost of building the server-side pieces Unity's docs ask you to add.",
+    "xUnit": "revenue",
+    "maxX": 100000,
+    "mauPerPaid": 3,
+    "revenuePerMau": 0.67,
+    "eventsPerDay": 6,
+    "volumes": [1000, 2500, 10000, 25000, 50000, 100000],
+    "assumption": "Monthly revenue on the x axis is gross in-app revenue before store fees, which is what RevenueCat bills on. The Airbridge line assumes $0.67 of revenue per monthly user and 6 events per user a day.",
+    "footnote": "RevenueCat: 1% of monthly tracked revenue once it reaches $2,500 in a calendar month; nothing below. Unity IAP: no fee under Unity's IAP terms. Store commissions and D2C provider fees are excluded from both lines."
+  },
+  "pricing": {
+    "heading": { "grad": "RevenueCat vs Unity IAP pricing:", "rest": "a free package and a revenue share." },
+    "lede": "Unity gives the IAP package away. RevenueCat charges a share of the revenue it tracks once you pass its free threshold. Both leave the app stores' commission in place.",
+    "cards": [
+      {
+        "co": "RevenueCat Pro",
+        "big": "1%",
+        "small": "of monthly tracked revenue",
+        "rows": [
+          ["Free", "Every calendar month under $2,500"],
+          ["Revenue counted", "Subscriptions, renewals and one-off purchases, counted pre-commission"],
+          ["Pro-only tools", "Experiments, Targeting and Customer Center"],
+          ["Enterprise", "Negotiated: term, revenue, features, implementation help"]
+        ]
+      },
+      {
+        "co": "Unity IAP",
+        "big": "$0",
+        "small": "no Unity fee",
+        "rows": [
+          ["Unity fee", "None for store, D2C or webshop purchases, per Unity's IAP terms"],
+          ["Store fees", "The store's standard commission on in-app billing"],
+          ["D2C fees", "Stripe or Coda set transaction fees and currency margins"],
+          ["Requires", "The Unity engine; D2C needs Unity 6 and IAP 5.4 or later"]
+        ]
+      }
+    ],
+    "footnote": "Unity's terms say it does not currently charge for the IAP Service, so check the terms again before you commit. RevenueCat moved legacy Pro customers to the current plan: $0 under $2,500 (previously 1.2%) and 1% instead of 1.2% above it."
+  },
+  "fit": {
+    "heading": { "grad": "RevenueCat, Unity IAP, or both:", "rest": "what does your game or app need?" },
+    "aPoints": [
+      "Earn most revenue from subscriptions and need renewal, cancellation and billing-issue events",
+      "Want receipts validated on a server without running that server yourself",
+      "Want remote paywalls and price or trial experiments",
+      "Ship outside Unity too, such as native iOS, Android, Flutter, React Native or web"
+    ],
+    "bPoints": [
+      "Sell consumables and non-consumables in a Unity game",
+      "Sell on the Microsoft Store for Xbox and PC",
+      "Want to pay no software fee at any revenue level",
+      "Want a no-code webshop and US D2C checkout for one-off items"
+    ],
+    "both": [
+      "App Store and Google Play purchases",
+      "Subscriptions in the store",
+      "Revenue dashboards",
+      "Unity support",
+      "Web purchases"
+    ],
+    "neither": "Neither one tells you which ad campaign brought the paying player. RevenueCat forwards purchase events to attribution tools; with Unity IAP, your app or server has to send them.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/revenuecat", "text": "Airbridge + RevenueCat guide" }
+  },
+  "table": {
+    "heading": { "grad": "RevenueCat vs Unity IAP features,", "rest": "including the gaps Unity documents." },
+    "rows": [
+      {
+        "label": "What it is",
+        "a": { "text": "Hosted subscription backend with SDKs, entitlements and charts" },
+        "b": { "text": "Unity package (com.unity.purchasing) with one C# API for several stores" }
+      },
+      {
+        "label": "Fee",
+        "a": { "tier": { "label": "Pro", "kind": "paid" }, "text": "1% of all tracked revenue once a month reaches $2,500" },
+        "b": { "tier": { "label": "Free", "kind": "all" }, "text": "No Unity fee; store and provider fees apply" }
+      },
+      {
+        "label": "Receipt validation",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Server-side, as part of the backend" },
+        "b": { "tier": { "label": "Client only", "kind": "none" }, "text": "On-device for Apple and Google; Unity recommends server-side and says to build or buy it" }
+      },
+      {
+        "label": "Subscription status",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Entitlements shared across stores and web" },
+        "b": { "text": "Read per product from subscriptionInfo at call time; SubscriptionManager is obsolete" }
+      },
+      {
+        "label": "Upgrades and downgrades",
+        "a": { "text": "Product changes can be sent to partners as events" },
+        "b": { "tier": { "label": "Per store", "kind": "none" }, "text": "No cross-store API: a Play replacement mode, a new purchase on Apple" }
+      },
+      {
+        "label": "Paywalls",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Remote paywalls from templates or scratch; unlimited Offerings" },
+        "b": { "tier": { "label": "Not offered", "kind": "none" }, "text": "No paywall builder in the docs or product page" }
+      },
+      {
+        "label": "Experiments",
+        "a": { "tier": { "label": "Pro", "kind": "paid" }, "text": "Price, trial, product mix and paywall tests, several per Placement" },
+        "b": { "tier": { "label": "Separate product", "kind": "none" }, "text": "Game Overrides A/B tests on remote config values only" }
+      },
+      {
+        "label": "Audience targeting",
+        "a": { "tier": { "label": "Pro", "kind": "paid" }, "text": "By country, platform, app version, custom attributes, attribution data" },
+        "b": { "text": "Purchase limits per player from IAP 5.5" }
+      },
+      {
+        "label": "Revenue reporting",
+        "a": { "text": "40+ charts: MRR, ARR, refunds, cohorts, paywall LTV, ad revenue" },
+        "b": { "text": "Net revenue, payer conversion, payment success, ARPPU, ARPDAU; needs a Unity Cloud link" }
+      },
+      {
+        "label": "Attribution partners",
+        "a": { "text": "13, including Airbridge, AppsFlyer, Adjust, Branch and Singular" },
+        "b": { "tier": { "label": "Not documented", "kind": "none" }, "text": "No MMP integration; the app sends revenue events" }
+      },
+      {
+        "label": "Other integrations",
+        "a": { "text": "16 more: Braze, Amplitude, Mixpanel, Firebase, Segment and others" },
+        "b": { "text": "Stripe, Coda and custom stores; Stash named as upcoming" }
+      },
+      {
+        "label": "Web sales",
+        "a": { "text": "RevenueCat Billing, Stripe Billing or Paddle; no extra RevenueCat fee" },
+        "b": { "text": "Hosted webshop and Stripe or Coda D2C for US players; no subscriptions" }
+      },
+      {
+        "label": "Customer self-service",
+        "a": { "tier": { "label": "Pro", "kind": "paid" }, "text": "Customer Center: cancel, restore, refund requests on iOS, retention offers" },
+        "b": { "text": "Restore Purchases button required on Apple; automatic on Google Play reinstall" }
+      },
+      {
+        "label": "Data export",
+        "a": { "text": "CSV export from Charts; events to Segment and other tools" },
+        "b": { "tier": { "label": "Roadmap", "kind": "none" }, "text": "Transaction-level warehouse export listed as Early Access" }
+      },
+      {
+        "label": "AI tools",
+        "a": { "text": "Rico advisor, paywall AI Editor, MCP server" },
+        "b": { "text": "IAP AI skill for v4-to-v5 migration, installable into Claude Code" }
+      }
+    ],
+    "sourcesNote": "Unity rows come from docs.unity.com, Unity's IAP terms and a Unity staff roadmap post on Unity Discussions (marked Roadmap). RevenueCat rows come from revenuecat.com and its docs. All sources are listed below."
+  },
+  "billing": {
+    "label": "Fees by route",
+    "heading": { "grad": "Who takes a cut", "rest": "on each way of selling." },
+    "lede": "Unity's D2C docs list the platform commission for each purchase route. Here is that list with RevenueCat's fee added next to it.",
+    "rows": [
+      {
+        "label": "In-app billing (App Store, Google Play)",
+        "a": { "tier": { "label": "1% + store", "kind": "top" }, "text": "RevenueCat's 1% on pre-cut revenue, plus the store's commission" },
+        "b": { "tier": { "label": "Store only", "kind": "paid" }, "text": "The store's standard commission; nothing to Unity" }
+      },
+      {
+        "label": "Checkout opened from inside the app",
+        "a": { "tier": { "label": "1% + provider", "kind": "top" }, "text": "Web purchases count toward the 1%; Stripe or Paddle fees apply" },
+        "b": { "tier": { "label": "Program terms", "kind": "paid" }, "text": "The platform's external purchase program terms, plus Stripe or Coda fees" }
+      },
+      {
+        "label": "Webshop opened outside the app",
+        "a": { "tier": { "label": "1% + provider", "kind": "top" }, "text": "Counted like any other web purchase" },
+        "b": { "tier": { "label": "No commission", "kind": "all" }, "text": "None for a signed-in player who opens the webshop directly" }
+      },
+      {
+        "label": "Subscriptions on the web",
+        "a": { "tier": { "label": "Supported", "kind": "all" }, "text": "Through RevenueCat Billing, Stripe Billing or Paddle" },
+        "b": { "tier": { "label": "Not supported", "kind": "none" }, "text": "D2C and the webshop sell items, not subscriptions" }
+      },
+      {
+        "label": "Software fee at $20,000 a month",
+        "a": { "tier": { "label": "$200", "kind": "paid" }, "text": "1% of $20,000 tracked revenue" },
+        "b": { "tier": { "label": "$0", "kind": "all" }, "text": "No Unity charge" }
+      }
+    ],
+    "airbridgeNote": "RevenueCat can send those purchases to Airbridge, which ties them to Meta, Google Ads, Apple Ads and TikTok campaigns on the Core plan from $40 a month.",
+    "airbridgeLink": { "href": "/en/product/integrations/revenuecat", "text": "Airbridge + RevenueCat" }
+  },
+  "platforms": {
+    "label": "Stores",
+    "heading": { "grad": "RevenueCat vs Unity IAP stores", "rest": "and SDKs." },
+    "sdks": {
+      "a": ["iOS", "Android", "React Native", "Expo", "Flutter", "Kotlin Multiplatform", "Cordova", "Capacitor", "Unity", "Web", "Roku", "Vega"],
+      "b": ["Unity (C#)"]
+    },
+    "rows": [
+      {
+        "label": "Apple App Store",
+        "a": { "tier": { "label": "Supported", "kind": "all" }, "text": "iOS and Apple platforms; paywalls on iOS 15+ and macOS 12+, not tvOS or visionOS" },
+        "b": { "tier": { "label": "Supported", "kind": "all" }, "text": "StoreKit 2 on iOS, iPadOS and tvOS 15, macOS 12, visionOS 1; StoreKit 1 fallback from v5.1" }
+      },
+      {
+        "label": "Google Play",
+        "a": { "tier": { "label": "Supported", "kind": "all" }, "text": "Paywalls from Android 7.0 (API 24)" },
+        "b": { "tier": { "label": "Supported", "kind": "all" }, "text": "Google Play Billing 9" }
+      },
+      {
+        "label": "Microsoft Store (Xbox, PC)",
+        "a": { "tier": { "label": "Not listed", "kind": "none" }, "text": "Not among RevenueCat's stores" },
+        "b": { "tier": { "label": "Supported", "kind": "all" }, "text": "Xbox and PC" }
+      },
+      {
+        "label": "Amazon Appstore",
+        "a": { "tier": { "label": "Supported", "kind": "all" }, "text": "Separate SDK module on Android" },
+        "b": { "tier": { "label": "Not in v5", "kind": "none" }, "text": "Dropped in IAP v5, along with UWP and Unity Distribution Portal" }
+      },
+      {
+        "label": "Roku",
+        "a": { "tier": { "label": "Supported", "kind": "all" }, "text": "Roku SDK" },
+        "b": { "tier": { "label": "Not listed", "kind": "none" }, "text": "Not among Unity IAP's stores" }
+      },
+      {
+        "label": "Web checkout",
+        "a": { "tier": { "label": "Supported", "kind": "all" }, "text": "Web Purchase Links, Web SDK, Web Funnels" },
+        "b": { "tier": { "label": "US only", "kind": "paid" }, "text": "Stripe or Coda as merchant of record on iOS and Android; not WebGL; Unity Authentication required" }
+      }
+    ],
+    "note": "Unity IAP D2C needs Unity 6 and IAP 5.4 or later; IAP 5.4 itself needs the Unity LTS editor its package docs specify. RevenueCat's Amazon Appstore support was seen in a search listing of its store-connection docs."
+  },
+  "deepDives": [
+    {
+      "label": "Receipt validation",
+      "heading": { "grad": "Server-side receipt validation:", "rest": "the piece Unity IAP leaves to you." },
+      "lede": "Unity IAP checks <a href=\"/en/glossary/receipt-validation\">receipts</a> on the device: automatically through StoreKit 2 on Apple, and with a GooglePlayTangle file generated from your license key on Google Play. Unity's docs recommend server-side checks for every transaction and say it provides no remote validation service.",
+      "items": [
+        { "title": "What Unity points you to", "text": "For Apple, send OrderInfo.Apple.jwsRepresentation to your server. The legacy receipt payload is deprecated by Apple but still needed for StoreKit 1." },
+        { "title": "A silent failure to watch", "text": "Unity warns that services expecting the StoreKit 1 app receipt stop receiving iOS purchases under StoreKit 2, and most report no error." },
+        { "title": "What RevenueCat replaces", "text": "RevenueCat validates on its servers and keeps entitlements in one record, so renewals and cancellations arrive without the game being open." }
+      ]
+    },
+    {
+      "label": "Subscriptions",
+      "heading": { "grad": "Selling subscriptions in a Unity game:", "rest": "what each one handles." },
+      "lede": "Unity IAP sells recurring subscriptions in the stores, but subscription logic stays in your code. RevenueCat moves it to a dashboard.",
+      "items": [
+        { "title": "Status and changes", "text": "Unity: IsSubscribed, IsExpired and IsCancelled from subscriptionInfo; plan changes handled per store. RevenueCat: entitlements, plus events for renewals, billing issues and product changes." },
+        { "title": "Offers and trials", "text": "Support for every Google Play base plan and offer, including free trials and intro pricing, is on Unity's roadmap but not committed. RevenueCat Experiments test trial length and intro offers on Pro." },
+        { "title": "Keeping both", "text": "RevenueCat ships its own Unity SDK. Its docs used here don't describe running it next to Unity IAP, so plan for one purchase path." }
+      ]
+    },
+    {
+      "label": "Attribution",
+      "heading": { "grad": "Tying purchases to ads:", "rest": "RevenueCat sends them, Unity IAP doesn't." },
+      "lede": "Unity's IAP docs describe no integration that sends purchase or subscription events to an <a href=\"/en/glossary/mobile-measurement-partner-mmp\">MMP</a>. RevenueCat sends them server-side to 13 attribution providers.",
+      "items": [
+        { "title": "What reaches Airbridge", "text": "Trial conversions, renewals and cancellations, plus optional non-subscription purchases, expirations and billing issues. Refunds and transfers aren't sent." },
+        { "title": "Setup", "text": "Add the Airbridge SDK, call collectDeviceIdentifiers() and setAirbridgeDeviceID(), then enter the Airbridge token and app subdomain in RevenueCat." },
+        { "title": "With Unity IAP only", "text": "Your game or server must fire revenue events to the MMP's SDK itself, and renewals that happen while the game is closed need a server." }
+      ],
+      "airbridgeNote": "Airbridge Core includes the RevenueCat integration and measures Meta, Google Ads, Apple Ads and TikTok, from $40 a month.",
+      "airbridgeLink": { "href": "/en/product/integrations/revenuecat", "text": "Airbridge + RevenueCat" }
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "RevenueCat or Unity IAP", "rest": "for your project?" },
+    "items": [
+      { "title": "How does Unity's cross-engine IAP compare to RevenueCat for subscription management?", "text": "Unity IAP handles the store purchase and reports subscription status per product, but leaves server validation, paywalls and experiments out. RevenueCat covers those for 1% of revenue above $2,500 a month." },
+      { "title": "Which is better for a free-to-play game selling consumables?", "text": "Unity IAP, usually. It's free, covers the Microsoft Store, and its webshop has no platform commission when players open it outside the app. Add a server for validation as Unity recommends." },
+      { "title": "Which is better for a subscription app built in Unity?", "text": "RevenueCat. Renewals, billing issues and cancellations arrive server-side, paywalls change remotely, and Experiments can test trial length." },
+      { "title": "Which works on Xbox and PC?", "text": "Unity IAP, through the Microsoft Store. RevenueCat doesn't list that store. Unity rules out D2C on consoles because of their closed ecosystem." },
+      { "title": "Can I sell subscriptions on the web from a Unity game?", "text": "Not through Unity's D2C or webshop, which don't support subscriptions. RevenueCat sells web subscriptions on RevenueCat Billing, Stripe Billing or Paddle." },
+      { "title": "Which is cheaper at $20,000 a month?", "text": "Unity IAP: $0 from Unity. RevenueCat: $200. Store commission is the same either way, so the real question is what a validation server and paywall tooling would cost you to build." }
+    ]
+  },
+  "faq": [
+    { "q": "Is Unity IAP free?", "a": "Yes. Unity's IAP terms say it does not currently charge for the IAP Service, including D2C and webshop purchases. You still pay store commissions and your payment provider's fees." },
+    { "q": "How much does RevenueCat cost?", "a": "Nothing in any calendar month under $2,500 of tracked revenue. At or above that, 1% of all tracked revenue, measured before the store cut. Enterprise pricing is negotiated." },
+    { "q": "Does Unity IAP validate receipts on a server?", "a": "No. Unity IAP validates on the device for Apple and Google. Unity recommends server-side validation for every transaction and says to build it or use a third party." },
+    { "q": "Does Unity IAP have paywalls or A/B tests?", "a": "No paywall builder is described in its docs. A/B tests run through Unity's separate Game Overrides product and only change values controlled by remote config." },
+    { "q": "Can RevenueCat be used in a Unity project?", "a": "Yes. Unity is one of RevenueCat's SDKs, next to iOS, Android, React Native, Flutter, Kotlin Multiplatform, Capacitor, Web and Roku." },
+    { "q": "Which stores does Unity IAP support?", "a": "The App Store (iOS, macOS, tvOS, visionOS via StoreKit 2), Google Play, the Microsoft Store for Xbox and PC, a hosted webshop, Stripe and Coda web checkout for US players, and custom stores. Amazon isn't supported in v5." },
+    { "q": "Can Unity IAP send revenue to Airbridge or another MMP?", "a": "Unity's docs list no MMP integration, so the app or a server has to send revenue events. RevenueCat documents a server-side integration with Airbridge; see the <a href=\"https://help.airbridge.io/en/guides/revenuecat\">Airbridge guide</a>." }
+  ],
+  "related": [
+    { "label": "Adapty vs RevenueCat", "href": "/en/adapty-vs-revenuecat", "desc": "Two subscription backends" },
+    { "label": "RevenueCat vs Stripe", "href": "/en/revenuecat-vs-stripe", "desc": "Store purchases vs web billing" },
+    { "label": "Superwall vs RevenueCat", "href": "/en/superwall-vs-revenuecat", "desc": "Paywall layer vs backend" },
+    { "label": "AppsFlyer vs RevenueCat", "href": "/en/appsflyer-vs-revenuecat", "desc": "Attribution next to RevenueCat" },
+    { "label": "Do I need an MMP with RevenueCat?", "href": "/en/blog/do-i-need-an-mmp-with-revenuecat", "desc": "When attribution is worth adding" },
+    { "label": "MMP for mobile gaming apps", "href": "/en/blog/mmp-for-mobile-gaming-apps", "desc": "Attribution for game studios" },
+    { "label": "Game monetization", "href": "/en/blog/game-monetization", "desc": "IAP, ads and hybrid models" },
+    { "label": "Airbridge for gaming", "href": "/en/solutions/gaming", "desc": "Measurement for game studios" }
+  ],
+  "sources": [
+    { "label": "RevenueCat pricing", "url": "https://www.revenuecat.com/pricing/" },
+    { "label": "RevenueCat attribution integrations", "url": "https://www.revenuecat.com/docs/integrations/attribution" },
+    { "label": "RevenueCat: Airbridge integration", "url": "https://www.revenuecat.com/docs/integrations/attribution/airbridge" },
+    { "label": "RevenueCat third-party integrations", "url": "https://www.revenuecat.com/docs/integrations/third-party-integrations" },
+    { "label": "RevenueCat paywalls", "url": "https://www.revenuecat.com/docs/tools/paywalls" },
+    { "label": "RevenueCat experiments", "url": "https://www.revenuecat.com/docs/tools/experiments-v1" },
+    { "label": "RevenueCat targeting", "url": "https://www.revenuecat.com/docs/tools/targeting" },
+    { "label": "RevenueCat charts", "url": "https://www.revenuecat.com/docs/dashboard-and-metrics/charts" },
+    { "label": "RevenueCat Customer Center", "url": "https://www.revenuecat.com/docs/tools/customer-center" },
+    { "label": "RevenueCat web overview", "url": "https://www.revenuecat.com/docs/web/overview" },
+    { "label": "RevenueCat SDK installation", "url": "https://www.revenuecat.com/docs/getting-started/installation" },
+    { "label": "RevenueCat: connect a store", "url": "https://www.revenuecat.com/docs/projects/connect-a-store" },
+    { "label": "RevenueCat Rico", "url": "https://www.revenuecat.com/docs/tools/rico" },
+    { "label": "Unity IAP overview", "url": "https://docs.unity.com/en-us/iap" },
+    { "label": "Unity IAP package page", "url": "https://docs.unity.com/en-us/engine/current/manual/packages-list/packages-all/pack-safe/com-unity-purchasing" },
+    { "label": "Unity IAP stores supported", "url": "https://docs.unity.com/en-us/iap/stores-supported" },
+    { "label": "Unity IAP receipt validation", "url": "https://docs.unity.com/en-us/iap/receipt-validation" },
+    { "label": "Unity: upgrade to IAP v5", "url": "https://docs.unity.com/en-us/iap/upgrade-to-iap-v5" },
+    { "label": "Unity IAP what's new", "url": "https://docs.unity.com/en-us/iap/whats-new" },
+    { "label": "Unity IAP D2C business case", "url": "https://docs.unity.com/en-us/iap/payment-providers/business-case" },
+    { "label": "Unity IAP Additional Terms", "url": "https://unity.com/legal/iap-additional-terms" },
+    { "label": "Unity IAP product page", "url": "https://unity.com/products/iap" },
+    { "label": "Unity IAP Revenue Performance reference", "url": "https://docs.unity.com/en-us/iap/reporting/revenue-performance-reference" },
+    { "label": "Unity IAP roadmap update (Unity staff post)", "url": "https://discussions.unity.com/t/unity-in-app-purchasing-iap-roadmap-update/1740614" },
+    { "label": "Unity Game Overrides A/B testing", "url": "https://docs.unity.com/en-us/game-overrides/ab-testing" },
+    { "label": "Airbridge Help Center: RevenueCat", "url": "https://help.airbridge.io/en/guides/revenuecat" },
+    { "label": "Airbridge pricing", "url": "https://www.airbridge.io/en/pricing" }
+  ]
+}

@@ -1,0 +1,1241 @@
+{
+  "slug": "appsflyer-vs-mixpanel",
+  "locale": "en",
+  "category": "Cross-category",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "AppsFlyer",
+    "site": "appsflyer.com"
+  },
+  "b": {
+    "name": "Mixpanel",
+    "site": "mixpanel.com"
+  },
+  "seo": {
+    "title": "AppsFlyer vs Mixpanel: Pricing & Features Comparison",
+    "description": "AppsFlyer vs Mixpanel: install attribution vs product analytics, $0.07 per conversion vs event tiers, the postback between them, and running both."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge competes with AppsFlyer as a mobile attribution tool and does a different job from Mixpanel. Every fact about AppsFlyer and Mixpanel comes from their own pricing pages, help centers and developer docs, listed at the bottom.",
+  "hero": {
+    "label": "Attribution + product analytics",
+    "heading": {
+      "grad": "AppsFlyer vs Mixpanel:",
+      "rest": "what each one does, and the cost of running both."
+    },
+    "lede": "AppsFlyer tells you which ad network brought an install. Mixpanel tells you what that user did next. Mixpanel's own docs send iOS install attribution to partners such as AppsFlyer, so most teams end up paying for both. This page shows what each bills, where they overlap, and how the data moves between them."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> these are two layers of one stack, not rivals. AppsFlyer attributes installs and re-engagements to ad networks; Mixpanel analyzes in-app behavior with funnels, retention, session replay and experiments. Mixpanel's FAQ says iOS channel attribution needs a partner \"such as Adjust, AppsFlyer, or Branch\", and AppsFlyer feeds installs, in-app events and uninstalls into Mixpanel by postback. Budget for both bills: $0.07 per AppsFlyer conversion after 12,000 free, plus Mixpanel's event tiers once you pass 1M events a month.",
+    "bullets": [
+      "<b>AppsFlyer Growth</b> costs $0.07 per conversion (paid installs, re-engagements, re-attributions) after a Welcome Package of 12,000 free conversions. Its free Zero plan has no attribution.",
+      "<b>Mixpanel</b> is free up to 1M events a month. Growth includes 2M events, then publishes totals: $281 at 5M, $720 at 10M, $1,575 at 20M and $4,620 at 70M events a month on monthly billing.",
+      "<b>Mixpanel's attribution is not install attribution.</b> Its 9 models (Growth and up) split credit across touchpoint events already tracked in Mixpanel, with a 30-day lookback by default.",
+      "<b>Data stays 2 years</b> on every Mixpanel plan; only Enterprise sets a custom retention policy. Identity events and profile updates are never billed.",
+      "<b>Want one bill on the attribution side?</b> Buying 15,000 paid installs a month puts AppsFlyer at $1,050 list. Airbridge Core starts at $40 a month with 500,000 data points included."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/appsflyer-vs-mixpanel for a mobile growth lead. Explain that AppsFlyer is an MMP billed per conversion ($0.07 after 12,000 free) and Mixpanel is product analytics billed per event (free to 1M; Growth $720 at 10M events), what Mixpanel's 9 attribution models do and don't cover, how AppsFlyer sends data into Mixpanel, and what running both costs. Mention the Airbridge alternative for the attribution side, which also documents a Mixpanel integration."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "$0.07",
+      "small": "per conversion, after 12,000 free"
+    },
+    "b": {
+      "big": "1M",
+      "small": "events a month free; Growth $720 at 10M"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "AppsFlyer vs Mixpanel cost calculator:",
+      "rest": "the attribution bill and the analytics bill."
+    },
+    "lede": "AppsFlyer bills paid conversions; Mixpanel bills events. The calculator prices AppsFlyer from your paid installs and shows Mixpanel's free plan. Event tiers above 1M are in the Mixpanel pricing table below. The Airbridge box replaces the AppsFlyer side of the stack.",
+    "a": {
+      "kind": "perUnit",
+      "unit": "paidInstalls",
+      "rate": 0.07,
+      "freeAnnualFirstYear": 12000,
+      "plan": "Growth"
+    },
+    "b": {
+      "kind": "free",
+      "plan": "Free, up to 1M events/mo"
+    },
+    "airbridge": "compare",
+    "defaults": {
+      "paidInstalls": 2000,
+      "mau": 5000,
+      "eventsPerDay": 6,
+      "revenue": 0
+    },
+    "footnote": "List prices only. The defaults describe a small app: 5,000 monthly users at 6 events a day send about 900,000 events a month (users × events × 30), which fits Mixpanel Free. Mixpanel's $0 holds only under 1M events: at 30,000 users and 6 events a day you'd send about 5.4M events, past Growth's $281 point at 5M and short of its $720 point at 10M. AppsFlyer also bills re-engagements and re-attributions, so its real figure can be higher. Airbridge's estimate multiplies monthly users by events per day by 2.4 to get data points."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "AppsFlyer vs Mixpanel pricing:",
+      "rest": "per conversion vs per event."
+    },
+    "lede": "The two meters grow for different reasons. AppsFlyer's bill tracks how many installs you buy. Mixpanel's tracks how many users you have and how much you instrument them.",
+    "cards": [
+      {
+        "co": "AppsFlyer Growth",
+        "big": "$0.07",
+        "small": "per paid conversion",
+        "rows": [
+          [
+            "Free start",
+            "12,000 free conversions in the Welcome Package, or 12 months if sooner"
+          ],
+          [
+            "Counts",
+            "Paid installs, re-engagements, re-attributions. Organic installs are free"
+          ],
+          [
+            "Free plan",
+            "Zero, for owned media. No attribution"
+          ],
+          [
+            "Higher tier",
+            "Enterprise, custom-priced: raw data, Protect360, cost APIs"
+          ]
+        ]
+      },
+      {
+        "co": "Mixpanel Growth",
+        "big": "$0",
+        "small": "up to 2M events, then published tiers",
+        "rows": [
+          [
+            "Free plan",
+            "1M events a month, unlimited seats, no card"
+          ],
+          [
+            "Published totals",
+            "$281 at 5M · $720 at 10M · $1,575 at 20M · $4,620 at 70M (monthly billing)"
+          ],
+          [
+            "Annual billing",
+            "$576 a month at 10M, $1,260 at 20M, $3,696 at 70M"
+          ],
+          [
+            "Above 70M",
+            "Enterprise by quote; MTU-based billing is an Enterprise option"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Mixpanel bills events ingested across every project in the organization and sets no billing cap: events above a Growth plan's volume are charged the following month at that plan's cost per event. Startups under 5 years old with up to $8M raised can get the first year free, with 1 billion events."
+  },
+  "fit": {
+    "heading": {
+      "grad": "AppsFlyer, Mixpanel, or both:",
+      "rest": "which does your team need?"
+    },
+    "aPoints": [
+      "Buy installs on several ad networks and need each one credited",
+      "Need SKAN conversion values and SKAN modeling on iOS",
+      "Want fraud screening on paid traffic",
+      "Need deep links, deferred deep links and QR codes for campaigns"
+    ],
+    "bPoints": [
+      "Want funnels, retention and cohorts on in-app behavior",
+      "Want session replay and product experiments with feature flags",
+      "Want to credit in-product touchpoints with 9 attribution models",
+      "Want a free plan with unlimited seats while under 1M events"
+    ],
+    "both": [
+      "Multi-touch attribution (different meanings)",
+      "Unity, Flutter and React Native SDKs",
+      "MCP server for AI assistants",
+      "SSO",
+      "Cohort reports"
+    ],
+    "neither": "If your paid spend is mostly Meta, Google Ads, Apple Ads and TikTok, the attribution half of this stack can be a flat-priced tool rather than a per-conversion one. Airbridge documents its own Mixpanel integration, so attribution data still lands next to your product analytics.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/mixpanel",
+      "text": "Airbridge + Mixpanel setup guide"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "AppsFlyer vs Mixpanel features,",
+      "rest": "and the plan each one sits on."
+    },
+    "rows": [
+      {
+        "label": "Core question it answers",
+        "a": {
+          "text": "Which ad network, campaign or link produced this install or re-engagement"
+        },
+        "b": {
+          "text": "What users do inside the product: funnels, retention, flows, replays"
+        }
+      },
+      {
+        "label": "Free plan",
+        "a": {
+          "tier": {
+            "label": "Zero",
+            "kind": "all"
+          },
+          "text": "Owned media only; no attribution"
+        },
+        "b": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "1M events, 10K replays, 1K experiment users, 10 flags"
+        }
+      },
+      {
+        "label": "Billing unit",
+        "a": {
+          "text": "Paid conversions at $0.07 on Growth"
+        },
+        "b": {
+          "text": "Events ingested across all projects; MTU only on Enterprise"
+        }
+      },
+      {
+        "label": "App install attribution",
+        "a": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Real-time measurement of paid and organic installs"
+        },
+        "b": {
+          "tier": {
+            "label": "Via partner",
+            "kind": "none"
+          },
+          "text": "iOS needs a partner such as AppsFlyer; Android Install Referrer gives a subset and no download totals"
+        }
+      },
+      {
+        "label": "Multi-touch models",
+        "a": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Multi-touch attribution across media sources"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "9 models on tracked touchpoint events; Last Touch, 30 days by default"
+        }
+      },
+      {
+        "label": "SKAdNetwork",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "SKAN Conversion Studio; SKAN LTV modeling on Growth"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "No SKAN product in Mixpanel's docs"
+        }
+      },
+      {
+        "label": "Ad fraud",
+        "a": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Basic protection; Protect360 on Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not part of Mixpanel's plans"
+        }
+      },
+      {
+        "label": "Session replay",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not in the plan grid"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "10K a month free, 25K on Growth (up to 500K); kept 30 days"
+        }
+      },
+      {
+        "label": "Experiments and flags",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "A/B split testing of audiences"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "1K MEU free, 50K on Growth; sequential, frequentist or Bayesian; 10 or 50 flags"
+        }
+      },
+      {
+        "label": "Raw data out",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Push API, Pull API, Data Locker; report exports on Growth"
+        },
+        "b": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Data Pipelines to storage or a warehouse, 30-day free trial"
+        }
+      },
+      {
+        "label": "Warehouse in",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not in the plan grid"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "BigQuery, Snowflake, Databricks, Redshift, Postgres; imports count as events"
+        }
+      },
+      {
+        "label": "Data retention",
+        "a": {
+          "text": "Not stated in the pricing sources used here"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "2 years; custom policy on Enterprise only"
+        }
+      },
+      {
+        "label": "SSO and provisioning",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "SSO and 2FA; user management and audit log on Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "SAML SSO; SCIM on Enterprise; audit logs 90 days, 2 years on Enterprise"
+        }
+      },
+      {
+        "label": "Connection to each other",
+        "a": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Product analytics partners, Mixpanel among them, from Growth"
+        },
+        "b": {
+          "text": "Directory lists AppsFlyer, Adjust, Branch, Kochava and Tenjin for attribution"
+        }
+      },
+      {
+        "label": "AI",
+        "a": {
+          "text": "AI Assistant, MCP (beta), AI Agent Hub"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Mixpanel AI, Agent, MCP with 73 tools at 600 requests an hour per user"
+        }
+      },
+      {
+        "label": "Integrations",
+        "a": {
+          "text": "1,000+ integrations, per AppsFlyer"
+        },
+        "b": {
+          "text": "127 entries in the integration directory"
+        }
+      }
+    ],
+    "sourcesNote": "AppsFlyer rows come from the Compare plans grid on appsflyer.com/pricing and its Help Center. Mixpanel rows come from mixpanel.com/pricing and docs.mixpanel.com. Every source is listed at the end of the page."
+  },
+  "coverage": {
+    "label": "AppsFlyer plan grid",
+    "heading": {
+      "grad": "AppsFlyer plans for an analytics stack:",
+      "rest": "Zero vs Growth vs Enterprise."
+    },
+    "lede": "If Mixpanel is already your analytics tool, these are the AppsFlyer features that decide the plan: attribution itself, the partner connection that sends data to Mixpanel, and raw data export. The product analytics partner connection starts on Growth; raw data needs Enterprise.",
+    "plans": [
+      "Zero",
+      "Growth",
+      "Enterprise"
+    ],
+    "legend": [
+      "On every plan",
+      "Added in Growth",
+      "Enterprise only"
+    ],
+    "groups": [
+      {
+        "name": "Attribution & SKAN",
+        "rows": [
+          {
+            "f": "Real-time mobile measurement and reporting",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Including clicks, impressions, organic and non-organic installs, re-installs, re-engagements, sessions, uninstalls, and more"
+          },
+          {
+            "f": "Multi-touch attribution",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Configurable, rich in-app events",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Configurable lookback windows",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SKAN Conversion Studio",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SKAN LTV Modeling",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "includes SKAN d7 revenue"
+          },
+          {
+            "f": "Real-time cross-device and web attribution",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Conversion path visualization",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Partner integrations",
+        "rows": [
+          {
+            "f": "Product analytics platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Mixpanel, Amplitude, Google Analytics, Localytics, Adobe Analytics, and more"
+          },
+          {
+            "f": "Customer data platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Segment, mParticle, Tealium, SimonData, Adobe Experience Platform Launch, and more"
+          },
+          {
+            "f": "Customer engagement platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Braze, Leanplum, Airship, Iterable, and more"
+          },
+          {
+            "f": "Ad networks",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes ironSource, Applovin, Unity, Vungle, Digital Turbine, and more"
+          },
+          {
+            "f": "Partner marketplace",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Raw data access",
+        "rows": [
+          {
+            "f": "Push API",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Pull API",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Data Locker",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Storage of every single data point sent to AppsFlyer including organic data, full attribution and engagement data, session data, click data, and more"
+          },
+          {
+            "f": "Data report exports",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "Rows taken as published in AppsFlyer's Compare plans grid. Zero is free with no attribution, Growth is $0.07 per conversion, Enterprise is custom-priced."
+  },
+  "packages": {
+    "vendor": "b",
+    "label": "Mixpanel plans",
+    "heading": {
+      "grad": "Mixpanel pricing plans:",
+      "rest": "Free, Growth and Enterprise limits."
+    },
+    "lede": "Mixpanel publishes its event allowances and most feature limits. Attribution, warehouse connectors and SSO start on Growth; custom retention, HIPAA and advanced experiment statistics need Enterprise.",
+    "plans": [
+      "Free",
+      "Growth",
+      "Enterprise"
+    ],
+    "rows": [
+      {
+        "label": "Price",
+        "cells": [
+          "$0",
+          "From $0; $720 at 10M events (monthly billing)",
+          "Custom"
+        ]
+      },
+      {
+        "label": "Events a month",
+        "cells": [
+          "1M; queries pause above it",
+          "2M included, up to 70M",
+          "Custom volumes, or MTU billing"
+        ]
+      },
+      {
+        "label": "Session replays",
+        "cells": [
+          "10K",
+          "25K, buyable to 500K",
+          "Custom; kept 7 to 360 days"
+        ]
+      },
+      {
+        "label": "Experiment users (MEU)",
+        "cells": [
+          "1K; experiments pause at the limit",
+          "50K, buyable to 100K",
+          "Custom, with CUPED"
+        ]
+      },
+      {
+        "label": "Feature flags",
+        "cells": [
+          "10",
+          "50",
+          "Custom"
+        ]
+      },
+      {
+        "label": "Attribution (9 models)",
+        "cells": [
+          "Not included",
+          "Included",
+          "Included"
+        ]
+      },
+      {
+        "label": "Data retention",
+        "cells": [
+          "2 years",
+          "2 years",
+          "2 years, or a custom policy"
+        ]
+      },
+      {
+        "label": "Audit logs",
+        "cells": [
+          "90 days",
+          "90 days",
+          "2 years"
+        ]
+      },
+      {
+        "label": "Seats",
+        "cells": [
+          "Unlimited",
+          "Unlimited",
+          "Unlimited"
+        ]
+      },
+      {
+        "label": "Support",
+        "cells": [
+          "Email",
+          "Email",
+          "Dedicated account manager"
+        ]
+      }
+    ],
+    "addonsHeading": "Sold on top of Growth or Enterprise",
+    "addons": [
+      {
+        "name": "Data Pipelines",
+        "text": "Exports Mixpanel data to cloud storage or a data warehouse. Paid add-on with a 30-day free trial."
+      },
+      {
+        "name": "Group Analytics",
+        "text": "Analysis by account or company rather than by user. Paid add-on on Growth and Enterprise."
+      },
+      {
+        "name": "Slack shared channel",
+        "text": "Support in a shared Slack channel, sold as a paid Enterprise add-on."
+      }
+    ],
+    "note": "From mixpanel.com/pricing and Mixpanel's billing docs. Growth's 5M, 10M, 20M and 70M totals are published price points; Mixpanel doesn't publish a single per-event rate because larger tiers carry volume discounts."
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": {
+      "grad": "What AppsFlyer and Mixpanel",
+      "rest": "count toward your bill."
+    },
+    "lede": "One vendor counts conversions, the other counts events. When AppsFlyer posts installs into Mixpanel, the same install can show up on both meters.",
+    "rows": [
+      {
+        "label": "Unit",
+        "a": {
+          "tier": {
+            "label": "Conversions",
+            "kind": "top"
+          },
+          "text": "Paid installs, re-engagements, re-attributions"
+        },
+        "b": {
+          "tier": {
+            "label": "Events",
+            "kind": "top"
+          },
+          "text": "Events ingested, counted across every project in the org"
+        }
+      },
+      {
+        "label": "Free allowance",
+        "a": {
+          "tier": {
+            "label": "One-off",
+            "kind": "paid"
+          },
+          "text": "12,000 conversions or 12 months, then $0.07 each"
+        },
+        "b": {
+          "tier": {
+            "label": "Monthly",
+            "kind": "all"
+          },
+          "text": "1M events on Free; 2M included on Growth"
+        }
+      },
+      {
+        "label": "Not billed",
+        "a": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "Organic installs"
+        },
+        "b": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "$identify, $create_alias, $merge, $opt_in, $mp_session_record and profile updates"
+        }
+      },
+      {
+        "label": "AppsFlyer postbacks in Mixpanel",
+        "a": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Sent through the product analytics partner integration"
+        },
+        "b": {
+          "tier": {
+            "label": "Events",
+            "kind": "paid"
+          },
+          "text": "Arrive as events; they aren't on Mixpanel's non-billed list"
+        }
+      },
+      {
+        "label": "Warehouse data",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Data Locker export of every data point"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "paid"
+          },
+          "text": "Imported rows count as events; Mirror updates count twice"
+        }
+      },
+      {
+        "label": "Going over",
+        "a": {
+          "tier": {
+            "label": "Pay as you go",
+            "kind": "paid"
+          },
+          "text": "Each extra conversion at $0.07"
+        },
+        "b": {
+          "tier": {
+            "label": "Next month",
+            "kind": "paid"
+          },
+          "text": "Overage billed at the plan's per-event cost; no billing limit offered"
+        }
+      },
+      {
+        "label": "Usage warnings",
+        "a": {
+          "text": "Not documented in the sources used here"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Emails at 85%, 100%, 110%, 120%, 200%, 300% and 400% of plan volume"
+        }
+      }
+    ],
+    "example": {
+      "title": "Mixpanel's published Growth totals",
+      "text": "Mixpanel lists these Growth prices by monthly event volume. Annual billing lowers each one; it doesn't list an annual figure for 2.5M or 5M.",
+      "cols": [
+        "Events a month",
+        "Monthly billing",
+        "Annual billing, per month"
+      ],
+      "rows": [
+        [
+          "2.5M",
+          "$50",
+          "Not listed"
+        ],
+        [
+          "3M",
+          "$94",
+          "$75"
+        ],
+        [
+          "5M",
+          "$281",
+          "Not listed"
+        ],
+        [
+          "10M",
+          "$720",
+          "$576"
+        ],
+        [
+          "20M",
+          "$1,575",
+          "$1,260"
+        ],
+        [
+          "50M",
+          "$3,892",
+          "$3,114"
+        ],
+        [
+          "70M",
+          "$4,620",
+          "$3,696"
+        ]
+      ],
+      "total": "Above 70M events a month: Enterprise, priced by sales"
+    },
+    "airbridgeNote": "Airbridge Core bills data points rather than conversions, with unlimited attribution: 500,000 data points for $40 a month, then $0.0001 each.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/plans-and-payments",
+      "text": "How Airbridge counts usage"
+    }
+  },
+  "platforms": {
+    "label": "SDKs",
+    "heading": {
+      "grad": "AppsFlyer vs Mixpanel SDKs",
+      "rest": "and where each one runs."
+    },
+    "sdks": {
+      "a": [
+        "Android",
+        "iOS",
+        "React Native",
+        "Unity",
+        "Flutter",
+        "NativeScript",
+        "Cordova",
+        "Xamarin",
+        "Capacitor",
+        "Unreal",
+        "Cocos2d"
+      ],
+      "b": [
+        "JavaScript",
+        "React Native",
+        "Android",
+        "iOS (Objective-C)",
+        "iOS (Swift)",
+        "Flutter",
+        "Unity",
+        "Python",
+        "Node.js",
+        "Ruby",
+        "PHP",
+        "Go",
+        "Java"
+      ]
+    },
+    "rows": [
+      {
+        "label": "Web",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Cross-device and web attribution"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "JavaScript SDK; session replay on web"
+        }
+      },
+      {
+        "label": "Server-side",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "SDK-less S2S API"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Six server SDKs: Python, Node.js, Ruby, PHP, Go, Java"
+        }
+      },
+      {
+        "label": "Session replay platforms",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not offered"
+        },
+        "b": {
+          "text": "Web, iOS, Android, React Native, Flutter, plus Segment, mParticle and Electron"
+        }
+      },
+      {
+        "label": "Source code",
+        "a": {
+          "text": "Not stated in the sources used here"
+        },
+        "b": {
+          "text": "All SDKs open source under Apache 2.0 or MIT"
+        }
+      }
+    ],
+    "note": "SDK lists from each vendor's developer docs. Both ship Unity, Flutter and React Native SDKs, so a cross-platform app can install both."
+  },
+  "deepDives": [
+    {
+      "label": "Mixpanel attribution",
+      "heading": {
+        "grad": "Mixpanel's 9 attribution models:",
+        "rest": "what they credit, and what they can't see."
+      },
+      "lede": "Mixpanel's Attribution report (Growth and Enterprise) spreads credit for a conversion across touchpoint events already in your Mixpanel project. It can't see an App Store install it never received, which is why its FAQ routes iOS <a href=\"/en/glossary/attribution-modeling\">attribution</a> to an MMP.",
+      "items": [
+        {
+          "title": "The nine models",
+          "text": "First Touch, Last Touch (the default), Linear, Participation, Time-Decay with a 7-day half-life, U-shaped (40/40), J-shaped (20 first, 60 last), Inverse J-shaped (60/20) and Custom weights."
+        },
+        {
+          "title": "Defaults and inputs",
+          "text": "Last Touch with a 30-day lookback. Conversions with no touchpoint are labelled direct. For UTM attribution, Mixpanel says to store UTM parameters as properties on every touchpoint event."
+        },
+        {
+          "title": "Where installs come from",
+          "text": "Apple strips attribution data before download, per Mixpanel. On Android, the Play Install Referrer covers only a subset and gives no total download count. AppsFlyer fills that gap."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core attributes installs from Meta, Google Ads, Apple Ads and TikTok, with SKAN 4 reporting, from $40 a month.",
+      "airbridgeLink": {
+        "href": "/en/glossary/multi-touch-attribution-mta",
+        "text": "What multi-touch attribution means"
+      }
+    },
+    {
+      "label": "The postback",
+      "heading": {
+        "grad": "AppsFlyer to Mixpanel:",
+        "rest": "what the integration sends."
+      },
+      "lede": "Mixpanel's AppsFlyer listing describes a one-way <a href=\"/en/glossary/postback\">postback</a>: AppsFlyer pushes attribution data into Mixpanel, so campaign fields sit next to product events.",
+      "items": [
+        {
+          "title": "What arrives",
+          "text": "Installs and in-app events with their attribution touchpoints, plus uninstall data, according to Mixpanel's listing."
+        },
+        {
+          "title": "How users match",
+          "text": "Mixpanel's identity docs say attribution providers such as AppsFlyer use the Mixpanel SDK to set $device_id to the ID they attribute on."
+        },
+        {
+          "title": "Plan and meter",
+          "text": "On AppsFlyer, product analytics partner integrations start on Growth. On Mixpanel, the posted events count toward event volume like any other."
+        }
+      ]
+    },
+    {
+      "label": "Cost of both",
+      "heading": {
+        "grad": "Running AppsFlyer and Mixpanel together:",
+        "rest": "three app sizes."
+      },
+      "lede": "Worked from list prices only, after AppsFlyer's 12,000 free conversions, and with events estimated as monthly users × 6 events a day × 30 days. Your event count depends on how much you track.",
+      "items": [
+        {
+          "title": "2,000 paid installs, 5,000 users",
+          "text": "AppsFlyer about $140 a month. Roughly 900,000 events stays inside Mixpanel Free. Stack: about $140."
+        },
+        {
+          "title": "15,000 paid installs, 30,000 users",
+          "text": "AppsFlyer about $1,050 a month. Roughly 5.4M events puts Mixpanel Growth between its $281 point at 5M and $720 at 10M."
+        },
+        {
+          "title": "50,000 paid installs, 150,000 users",
+          "text": "AppsFlyer about $3,500 a month. Roughly 27M events sits between Mixpanel's $1,575 point at 20M and $3,892 at 50M."
+        }
+      ],
+      "airbridgeNote": "At 30,000 monthly users and 6 events a day, Airbridge Core uses 432,000 data points, inside the $40 plan.",
+      "airbridgeLink": {
+        "href": "/en/pricing",
+        "text": "Airbridge pricing"
+      }
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "AppsFlyer or Mixpanel",
+      "rest": "for your situation?"
+    },
+    "items": [
+      {
+        "title": "Do I need AppsFlyer if I already pay for Mixpanel?",
+        "text": "If you buy installs from ad networks, yes, or another attribution tool. Mixpanel's 9 models credit events it already has; it doesn't receive App Store install sources, and its FAQ points to partners such as AppsFlyer."
+      },
+      {
+        "title": "Adjust vs AppsFlyer vs Mixpanel: which one do I pick?",
+        "text": "Pick between Adjust and AppsFlyer; keep Mixpanel either way. Mixpanel's directory lists both as attribution sources, and Adjust sends data into Mixpanel in real time."
+      },
+      {
+        "title": "Which matters more for a small team on a budget?",
+        "text": "Mixpanel Free covers 1M events with unlimited seats. AppsFlyer's Zero plan has no attribution, so attribution costs $0.07 a conversion once the 12,000 free run out."
+      },
+      {
+        "title": "Where should ROAS live?",
+        "text": "With the attribution tool, which has ad spend: basic ad spend reporting on AppsFlyer Growth, cost APIs on Enterprise. Mixpanel has no ad spend product in its plans."
+      },
+      {
+        "title": "Which helps more with retention?",
+        "text": "Mixpanel: retention reports, cohorts, replays and experiments. AppsFlyer reports cohorts and retention by media source, which tells you which channels bring users who stay."
+      },
+      {
+        "title": "Which is better for a mobile game?",
+        "text": "Both have Unity SDKs. AppsFlyer measures ad networks such as Unity, AppLovin and ironSource from Growth; Mixpanel analyzes whatever gameplay and purchase events you send it."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Mixpanel an MMP?",
+      "a": "No. Mixpanel is product analytics. Its own FAQ says iOS channel attribution needs a mobile attribution partner such as Adjust, AppsFlyer or Branch, and it lists those tools in its integration directory."
+    },
+    {
+      "q": "Does Mixpanel do attribution?",
+      "a": "Yes, for touchpoints it already tracks: 9 models on Growth and Enterprise, Last Touch with a 30-day lookback by default. That is marketing-touch attribution inside your data, not install attribution from ad networks."
+    },
+    {
+      "q": "How much does Mixpanel cost?",
+      "a": "Free up to 1M events a month. Growth includes 2M events, then $281 a month at 5M, $720 at 10M, $1,575 at 20M and $4,620 at 70M on monthly billing, less on annual billing. Above 70M is Enterprise."
+    },
+    {
+      "q": "How much does AppsFlyer cost?",
+      "a": "$0.07 per conversion on Growth after 12,000 free conversions. Conversions are paid installs, re-engagements and re-attributions; organic installs are free. Enterprise is custom-priced."
+    },
+    {
+      "q": "How does AppsFlyer send data to Mixpanel?",
+      "a": "By postback: installs, in-app events and uninstall data with attribution touchpoints, per Mixpanel's AppsFlyer listing. AppsFlyer lists product analytics integrations from its Growth plan."
+    },
+    {
+      "q": "Do AppsFlyer events count toward my Mixpanel bill?",
+      "a": "They arrive as Mixpanel events, and Mixpanel bills events ingested. Its non-billed list covers identity events, $opt_in, session record events and profile updates, not partner postbacks."
+    },
+    {
+      "q": "How long does Mixpanel keep data?",
+      "a": "Two years on Free, Growth and Enterprise. Only Enterprise can set a custom retention policy. Session replays are kept 30 days, or 7 to 360 days on Enterprise."
+    },
+    {
+      "q": "Is there a cheaper alternative to AppsFlyer for the attribution side?",
+      "a": "Airbridge Core starts at $40 a month with 500,000 data points and a 14-day free trial, covering Meta, Google Ads, Apple Ads and TikTok. At 15,000 paid installs, AppsFlyer's list price is $1,050 a month."
+    }
+  ],
+  "related": [
+    {
+      "label": "Amplitude vs AppsFlyer",
+      "href": "/en/amplitude-vs-appsflyer",
+      "desc": "Another analytics + MMP pairing"
+    },
+    {
+      "label": "AppsFlyer vs GA4",
+      "href": "/en/appsflyer-vs-ga4",
+      "desc": "MMP vs Google's free analytics"
+    },
+    {
+      "label": "AppsFlyer vs Adjust",
+      "href": "/en/appsflyer-vs-adjust",
+      "desc": "The MMP choice next to Mixpanel"
+    },
+    {
+      "label": "Airbridge vs AppsFlyer",
+      "href": "/en/compare/airbridge-vs-appsflyer",
+      "desc": "How Airbridge compares with AppsFlyer"
+    },
+    {
+      "label": "PostHog vs an MMP",
+      "href": "/en/blog/posthog-vs-mmp-analytics",
+      "desc": "Product analytics and attribution"
+    },
+    {
+      "label": "MMP pricing for freemium apps",
+      "href": "/en/blog/mmp-pricing-freemium-apps",
+      "desc": "How per-install pricing adds up"
+    },
+    {
+      "label": "AppsFlyer vs Airbridge vs Adjust vs Branch",
+      "href": "/en/blog/appsflyer-vs-airbridge-vs-adjust-vs-branch-best-mmp-for-subscription-app-in-2026",
+      "desc": "Four MMPs for subscription apps"
+    }
+  ],
+  "sources": [
+    {
+      "label": "AppsFlyer pricing and Compare plans grid",
+      "url": "https://www.appsflyer.com/pricing/"
+    },
+    {
+      "label": "AppsFlyer Help Center: plans, Welcome Package, billable conversions",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/115000136303"
+    },
+    {
+      "label": "AppsFlyer AI Assistant",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-assistant/"
+    },
+    {
+      "label": "AppsFlyer MCP",
+      "url": "https://www.appsflyer.com/products/agentic-ai/mcp/"
+    },
+    {
+      "label": "AppsFlyer AI Agent Hub",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-agents-hub/"
+    },
+    {
+      "label": "AppsFlyer developer docs: SDKs",
+      "url": "https://dev.appsflyer.com/hc/docs/getting-started"
+    },
+    {
+      "label": "Mixpanel pricing",
+      "url": "https://mixpanel.com/pricing/"
+    },
+    {
+      "label": "Mixpanel billing docs",
+      "url": "https://docs.mixpanel.com/docs/pricing"
+    },
+    {
+      "label": "Mixpanel Attribution",
+      "url": "https://docs.mixpanel.com/docs/features/attribution"
+    },
+    {
+      "label": "Mixpanel FAQ: sending data (mobile attribution)",
+      "url": "https://docs.mixpanel.com/troubleshooting/sending-data"
+    },
+    {
+      "label": "Mixpanel: identifying users",
+      "url": "https://docs.mixpanel.com/docs/tracking-methods/id-management/identifying-users-original"
+    },
+    {
+      "label": "Mixpanel integration directory",
+      "url": "https://mixpanel.com/partners/integrations"
+    },
+    {
+      "label": "Mixpanel: AppsFlyer integration",
+      "url": "https://mixpanel.com/partners/integrations/appsflyer"
+    },
+    {
+      "label": "Mixpanel: Adjust integration",
+      "url": "https://mixpanel.com/partners/integrations/adjust"
+    },
+    {
+      "label": "Mixpanel Session Replay",
+      "url": "https://docs.mixpanel.com/docs/session-replay"
+    },
+    {
+      "label": "Mixpanel Experiments",
+      "url": "https://docs.mixpanel.com/docs/experiments"
+    },
+    {
+      "label": "Mixpanel warehouse connectors",
+      "url": "https://docs.mixpanel.com/docs/tracking-methods/data-warehouse"
+    },
+    {
+      "label": "Mixpanel SDKs",
+      "url": "https://docs.mixpanel.com/docs/tracking-methods/sdks"
+    },
+    {
+      "label": "Mixpanel MCP server",
+      "url": "https://docs.mixpanel.com/docs/mcp"
+    },
+    {
+      "label": "Airbridge pricing",
+      "url": "https://www.airbridge.io/en/pricing"
+    },
+    {
+      "label": "Airbridge Help Center: plans, plan limits and payment",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ]
+}

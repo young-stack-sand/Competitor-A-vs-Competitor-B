@@ -1,0 +1,273 @@
+{
+  "slug": "adapty-vs-apphud",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "Adapty", "site": "adapty.io" },
+  "b": { "name": "Apphud", "site": "apphud.com" },
+  "seo": {
+    "title": "Adapty vs Apphud: Pricing & Features Comparison",
+    "description": "Adapty vs Apphud: 1% from $5K or 0.99% from $10K, refund tools at 0.2% vs 7% of wins, Flow Builder vs Apphud Flows, and attribution compared."
+  },
+  "author": { "name": "Hyunjong Choi", "role": "GTM Lead, Airbridge", "url": "https://www.linkedin.com/in/hyunjong-choi/" },
+  "disclosure": "Airbridge measures ad attribution and works next to subscription backends like Adapty and Apphud rather than replacing them; every vendor fact below is taken from Adapty's and Apphud's own pricing pages and documentation.",
+  "hero": {
+    "label": "Subscription backend comparison",
+    "heading": { "grad": "Adapty vs Apphud:", "rest": "the base fee is close, the extras are not." },
+    "lede": "On the headline rate these two are a rounding error apart: 1% against 0.99% of gross revenue. The money moves elsewhere. Adapty bills from $5K and sells refund help, Apple Ads management and its own attribution as percentage add-ons. Apphud waits until $10K, then sorts features into Pro and Expert and takes a commission only on refunds it actually wins."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> Apphud costs less between $5K and $10K a month if its Free plan covers you, and a fraction less on Pro above that; Adapty is the better fit if you want a native multi-screen flow editor, an Airbridge integration, or refund help and attribution bought from the same vendor. On refunds, Adapty's flat 0.2% wins once you'd recover more than about 2.9% of monthly revenue.",
+    "bullets": [
+      "<b>Adapty Pro</b> is $0 below $5K. When trailing 30-day revenue first passes $5K, Adapty bills 1% of each month's full tracked revenue from then on, even in months that fall back under $5K.",
+      "<b>Apphud Free</b> runs to $10K of monthly tracked revenue (MTR) on one seat. Pro is 0.99% with a $49 floor, Expert 1.19% with a $59 floor, and either paid plan is $0 in a month under $1K.",
+      "<b>Refunds:</b> Adapty Refund Saver costs 0.2% of monthly revenue (free to $5K). Apphud's Win Back Refunds add-on keeps 7% of the value it wins back and needs Pro or above.",
+      "<b>Attribution:</b> Adapty connects to 9 partners, Airbridge among them, and sells its own Attribution add-on. Apphud's 11 integrations pull campaign data in and send events out, but Airbridge isn't one of them."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/adapty-vs-apphud for a subscription app team choosing between Adapty and Apphud. Cover the free thresholds ($5K vs $10K), the 1% vs 0.99%/1.19% rates and Apphud's minimums, Adapty's rule after first crossing $5K, the refund tools (0.2% of revenue vs 7% of refunds won), Adapty's Flow Builder vs Apphud's web-to-app Flows, attribution integrations and which one works with Airbridge."
+  },
+  "priceStrip": {
+    "a": { "big": "1%", "small": "of tracked revenue once past $5K" },
+    "b": { "big": "0.99%", "small": "of MTR on Pro ($49 floor); free to $10K" }
+  },
+  "estimator": {
+    "heading": { "grad": "Adapty vs Apphud cost calculator:", "rest": "base fee at your revenue." },
+    "lede": "Both percentages apply to revenue before Apple or Google take their cut, so a single revenue figure prices both. Apphud is modelled on its Free plan up to $10K and on Pro beyond it. The Airbridge box adds what ad attribution would cost on top.",
+    "a": { "kind": "revShare", "pct": 1, "freeUpToMonthlyRevenue": 5000, "over": "all", "plan": "Pro" },
+    "b": { "kind": "revShare", "pct": 0.99, "freeUpToMonthlyRevenue": 10000, "over": "all", "plan": "Pro (min $49/mo)" },
+    "airbridge": "addon",
+    "defaults": { "paidInstalls": 5000, "mau": 25000, "eventsPerDay": 6, "revenue": 20000 },
+    "footnote": "Base fees only. Apphud at $0 below $10K means staying on Free, which leaves out A/B tests, Rules, integrations and cohorts; Pro would cost at least $49 in any month above $1K, and Expert is 1.19% with a $59 floor. The Adapty figure is for an account that has never crossed $5K. Add-ons from either vendor (Refund Saver, Ads Manager, Attribution, Win Back Refunds, Flows) are extra. Airbridge data points = active users × daily events per user × 2.4."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": { "grad": "Adapty and Apphud fees", "rest": "from $0 to $60K a month." },
+    "lede": "Adapty's line leaves zero at $5K, with $50 due. Apphud's Free plan stays flat until $10K and then steps to about $99 on Pro. From there the gap is a single basis point: $6 at $60K.",
+    "xUnit": "revenue",
+    "maxX": 60000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0.8,
+    "eventsPerDay": 6,
+    "volumes": [4000, 8000, 12000, 25000, 60000],
+    "assumption": "The x axis is gross monthly revenue before store fees. Apphud is on Free below $10K and Pro above it. An average of $0.80 of revenue per monthly active user sets the user count behind the Airbridge figure; it has no effect on either vendor's fee.",
+    "footnote": "Adapty: 1% of all tracked revenue once trailing 30-day revenue passes $5K, and 1% in every later month regardless of level, which one line can't show. Apphud: Free to $10K, then 0.99% of all MTR on Pro. Apphud Expert would sit 20% above the Pro line (1.19%), with a $59 floor."
+  },
+  "pricing": {
+    "heading": { "grad": "Adapty vs Apphud pricing:", "rest": "one plan plus add-ons, or three tiers." },
+    "lede": "Adapty keeps the base product in a single Pro plan and prices extras one by one. Apphud keeps extras inside its tiers, so the plan you pick decides your percentage.",
+    "cards": [
+      {
+        "co": "Adapty Pro",
+        "big": "1%",
+        "small": "of monthly tracked revenue",
+        "rows": [
+          ["Free", "Below $5K a month, including most add-ons"],
+          ["After crossing", "1% every month, even below $5K"],
+          ["Builder only", "1% of flow revenue, keeping your own purchase code"],
+          ["Enterprise", "Custom: dedicated Slack, US or EU data residency"]
+        ]
+      },
+      {
+        "co": "Apphud Pro / Expert",
+        "big": "0.99%",
+        "small": "Pro, 1.19% Expert",
+        "rows": [
+          ["Free", "Up to $10K MTR on one seat"],
+          ["Floors", "$49 Pro, $59 Expert; $0 in months under $1K"],
+          ["Over the limit on Free", "14 days' grace, then the dashboard locks"],
+          ["Enterprise", "Custom, for apps over $100K a month"]
+        ]
+      }
+    ],
+    "footnote": "Neither vendor processes payments: the stores, Stripe or Paddle still take their own fees. Apphud offers no free trial on Pro or Expert; Enterprise trials can be arranged."
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": { "grad": "Adapty vs Apphud:", "rest": "every fee and what it is charged on." },
+    "lede": "The base percentage is only one line of the invoice. These are the other things each vendor charges for, and the base each charge is calculated on.",
+    "rows": [
+      {
+        "label": "Base fee",
+        "a": { "tier": { "label": "1%", "kind": "paid" }, "text": "Subscriptions, renewals and one-time purchases before platform cuts" },
+        "b": { "tier": { "label": "0.99% / 1.19%", "kind": "paid" }, "text": "Gross MTR across all your apps, before store fees or VAT; sandbox excluded" }
+      },
+      {
+        "label": "Keeping your own purchase code",
+        "a": { "tier": { "label": "Builder only", "kind": "paid" }, "text": "1% of flow revenue: purchases starting on Adapty paywalls, plus renewals" },
+        "b": { "tier": { "label": "Not listed", "kind": "none" }, "text": "Observer mode exists; no separate price for it is published" }
+      },
+      {
+        "label": "Refund contesting",
+        "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "0.2% of monthly revenue, free up to $5K" },
+        "b": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "7% of the value won back; Pro or above" }
+      },
+      {
+        "label": "Own ad attribution",
+        "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Custom price, free up to $5K" },
+        "b": { "tier": { "label": "Not listed", "kind": "none" }, "text": "No attribution product of its own; partners from Pro" }
+      },
+      {
+        "label": "Apple Ads management",
+        "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Ads Manager add-on, priced at 3.5% of what you spend (first $5K free)" },
+        "b": { "tier": { "label": "Not listed", "kind": "none" }, "text": "Apple Search Ads attribution on Pro, not campaign management" }
+      },
+      {
+        "label": "Web-to-app funnels",
+        "a": { "tier": { "label": "Included", "kind": "all" }, "text": "Web paywalls count toward tracked revenue" },
+        "b": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Flows, on request for premium plans; price not published" }
+      },
+      {
+        "label": "A month under $1K",
+        "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "1% if the account has crossed $5K before" },
+        "b": { "tier": { "label": "Free", "kind": "all" }, "text": "Pro and Expert charge nothing" }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core takes no share of revenue: $40 a month covers 500,000 data points, and each one after that is $0.0001.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/plans-and-payments", "text": "Airbridge plans and payments" }
+  },
+  "fit": {
+    "heading": { "grad": "Adapty or Apphud:", "rest": "which fits your team?" },
+    "aPoints": [
+      "Want multi-screen paywalls and onboarding quizzes rendered natively, edited from Figma frames or with AI",
+      "Send subscription events to Airbridge, or want your own attribution and refund tools from one vendor",
+      "Ship on Kotlin Multiplatform, Capacitor or FlutterFlow",
+      "Need PayPal, Solidgate or FastSpring next to Stripe and Paddle on the web"
+    ],
+    "bPoints": [
+      "Sit between $5K and $10K a month and can work on one seat without A/B tests",
+      "Want MMP campaign data back inside your revenue charts",
+      "Would rather pay for refund help only when a refund is actually won",
+      "Sell through Mi Store, or have months that drop under $1K"
+    ],
+    "both": ["App Store and Google Play", "Stripe and Paddle", "No-code paywalls", "A/B tests", "LTV forecasts", "MCP server", "Observer mode", "Gross-revenue billing"],
+    "neither": "Neither replaces a full MMP for every ad network: Adapty's own attribution covers Meta, TikTok and Google natively, and Apphud has none of its own.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/adapty", "text": "Connect Adapty to Airbridge" }
+  },
+  "table": {
+    "heading": { "grad": "Adapty vs Apphud features", "rest": "and the plan behind each." },
+    "rows": [
+      { "label": "Free allowance", "a": { "tier": { "label": "Free", "kind": "all" }, "text": "Under $5K of trailing 30-day revenue" }, "b": { "tier": { "label": "Free", "kind": "all" }, "text": "Up to $10K MTR, one seat, no card" } },
+      { "label": "Rate after it", "a": { "tier": { "label": "Pro", "kind": "paid" }, "text": "1% of all tracked revenue, no floor" }, "b": { "tier": { "label": "Pro / Expert", "kind": "paid" }, "text": "0.99% ($49 floor) or 1.19% ($59 floor)" } },
+      { "label": "If billing fails or you outgrow Free", "a": { "text": "Dashboard restricted until paid; SDK and purchases keep working" }, "b": { "text": "14-day grace, then dashboard locked; receipts still validated" } },
+      { "label": "In-app paywall editor", "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Flow Builder: multi-screen flows, quizzes, variables; SDK v4.0+" }, "b": { "tier": { "label": "Free+", "kind": "all" }, "text": "Figma templates published as HTML, drawn natively; not on Unity" } },
+      { "label": "Design and AI tools", "a": { "text": "Figma frame import, AI Editor from text or a screenshot, version history" }, "b": { "text": "Design happens in Figma; Mission Control targets by behavior, device, geo or source" } },
+      { "label": "A/B tests", "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Bayesian; 14-day ARPU used to project a year; crossplacement tests" }, "b": { "tier": { "label": "Pro+", "kind": "paid" }, "text": "Six arms at most (control + 5); a winner needs p ≤ 0.05" } },
+      { "label": "LTV forecasts", "a": { "text": "Predicted LTV, 3 to 24 months, cohorts with 30+ payers" }, "b": { "tier": { "label": "Expert+", "kind": "top" }, "text": "sBG model; 1M, 3M, 6M and 1Y columns in tests" } },
+      { "label": "Refund contesting", "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Refund Saver: 0.2% of monthly revenue" }, "b": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Win Back Refunds: 7% of value won; Play chargebacks only on Android" } },
+      { "label": "Own attribution", "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Meta, TikTok, Google native; spend refreshed every 4 hours" }, "b": { "tier": { "label": "Pro+", "kind": "paid" }, "text": "Apple Search Ads attribution only" } },
+      { "label": "MMP integrations", "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "9 partners; one active source; changeable for 15 minutes" }, "b": { "tier": { "label": "Pro+", "kind": "paid" }, "text": "11 providers; campaign data in, subscription events out" } },
+      { "label": "Airbridge integration", "a": { "tier": { "label": "Documented", "kind": "all" }, "text": "Two-way: attribution in, trials and renewals out" }, "b": { "tier": { "label": "Not listed", "kind": "none" }, "text": "Absent from Apphud's attribution list" } },
+      { "label": "Web checkout", "a": { "text": "Stripe, Paddle, PayPal, Solidgate, FastSpring web paywalls" }, "b": { "tier": { "label": "Free+", "kind": "all" }, "text": "Stripe and Paddle; Flows funnels on request" } },
+      { "label": "Data out", "a": { "text": "28 entries on the integrations hub" }, "b": { "tier": { "label": "Expert+", "kind": "top" }, "text": "S3 and GCS exports each day, plus webhooks and an Analytics API" } },
+      { "label": "AI and agents", "a": { "text": "MCP server, CLI and skills; AI Growth Autopilot" }, "b": { "tier": { "label": "Expert+", "kind": "top" }, "text": "Public MCP with about 200 tools" } },
+      { "label": "Seats and uptime", "a": { "text": "Seat limits not listed; 99.99% uptime SLA on every plan" }, "b": { "tier": { "label": "By plan", "kind": "paid" }, "text": "1, 5, 10 seats; 99.99% API SLA from Expert" } }
+    ],
+    "sourcesNote": "Compiled from Adapty's pricing page and docs and Apphud's pricing page, homepage and docs. A cell without a plan badge means the vendor doesn't tie that feature to a tier; \"Not listed\" means the pages we read are silent, which isn't the same as absent."
+  },
+  "deepDives": [
+    {
+      "label": "Refund tools",
+      "heading": { "grad": "Refund Saver vs Win Back Refunds:", "rest": "a flat 0.2% or 7% of what's recovered." },
+      "lede": "Both add-ons exist to contest refund requests so that less revenue walks back out. They charge on different bases, which gives a clean break-even.",
+      "items": [
+        { "title": "The break-even", "text": "0.2% of revenue equals 7% of wins when wins reach 0.2 ÷ 7 ≈ 2.9% of monthly revenue. At $20K a month that's $571 recovered: below it Apphud's commission is smaller, above it Adapty's $40 flat fee is." },
+        { "title": "Worked figures", "text": "At $50K, Refund Saver is $100 whatever happens. Apphud charges $35 on $500 won back and $210 on $3,000. If nothing is won in a month, Apphud's add-on costs $0." },
+        { "title": "Fine print", "text": "Refund Saver is free while revenue is under $5K. Apphud's add-on needs Pro or above, so a $49 floor applies, and on Android it handles Google Play chargebacks rather than self-service Play refunds." }
+      ]
+    },
+    {
+      "label": "Two kinds of Flows",
+      "heading": { "grad": "Adapty's Flow Builder and Apphud Flows:", "rest": "same word, different jobs." },
+      "lede": "Comparison searches mix these up. Adapty's flows run inside your app. Apphud's Flows run on the web, before the app is even installed.",
+      "items": [
+        { "title": "Adapty Flow Builder", "text": "A no-code editor for one-screen or multi-screen paywalls and onboarding, with conditional navigation, quizzes, dark mode and localization. The SDK renders screens natively without web views; the legacy Paywall Builder takes no new paywalls." },
+        { "title": "Apphud Flows", "text": "A no-code web-to-app funnel add-on with Stripe and Paddle checkout, available to premium plans on request. Install attribution works with any provider, and Apphud names AppsFlyer, Branch and Adjust as examples." },
+        { "title": "The in-app and web equivalents", "text": "Apphud's in-app counterpart is its Figma-based paywall screens, on iOS, Android, Flutter and React Native. Adapty's web counterpart is web paywalls across five checkouts, with routing rules for US, EU, Japan and Brazil storefronts." }
+      ]
+    },
+    {
+      "label": "Attribution",
+      "heading": { "grad": "How Adapty and Apphud handle attribution:", "rest": "a paid add-on or two-way partners." },
+      "lede": "Adapty sells attribution as a product and also connects to MMPs. Apphud doesn't attribute installs itself; it trades data with the MMP you already have.",
+      "items": [
+        { "title": "Adapty Attribution", "text": "Matches every iOS install probabilistically without IDFA or an ATT prompt. Installs show in about 10 minutes and purchases in about 30, split by campaign, ad set and creative. Other networks use manual links without spend data." },
+        { "title": "Adapty with an MMP", "text": "Turn on one attribution source at a time; a profile's attribution can only change in the first 15 minutes. Adjust, AppsFlyer, Branch, Facebook Ads and Singular can also receive synthetic events confirming a trial survived its first days." },
+        { "title": "Apphud with an MMP", "text": "Takes network, campaign, ad set, ad and click ID in, then sends trials, renewals, refunds and purchases back for every user carrying that provider's device signals. Cohort, LTV and ARPU charts filter by the incoming data." }
+      ],
+      "airbridgeNote": "Airbridge Core includes up to two third-party integrations chosen from RevenueCat, Adapty and Superwall. Stripe and Paddle purchases don't reach Airbridge through it.",
+      "airbridgeLink": { "href": "/en/blog/airbridge-adapty-integration", "text": "Airbridge and Adapty integration" }
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "Adapty or Apphud", "rest": "in your situation?" },
+    "items": [
+      { "title": "Which is cheaper at $8K a month?", "text": "Adapty bills $80. Apphud Free costs $0, but if you need its A/B tests or integrations, Pro costs $79.20 and Expert $95.20, so the saving only holds on Free." },
+      { "title": "Which is cheaper at $60K a month?", "text": "Adapty $600, Apphud Pro $594, Apphud Expert $714. Below Apphud's $100K Enterprise line the gap between Adapty and Pro stays at 0.01 points of revenue." },
+      { "title": "Our revenue swings from month to month.", "text": "Take $12K, then $4K, then $800. Adapty bills $120, $40 and $8, because the rule sticks after the first crossing. Apphud Pro bills $118.80, then the $49 floor, then nothing." },
+      { "title": "Which is better if refunds hurt us?", "text": "Work out what share of revenue a refund tool could realistically recover. Under roughly 2.9%, Apphud's 7% commission is cheaper; above it, Adapty's 0.2% is. Adapty's is free under $5K." },
+      { "title": "We want to sell on the web before install.", "text": "Apphud's Flows build that funnel on Stripe or Paddle, by request. Adapty sells through web paywalls linked from the app, with five checkout providers and per-storefront routing." },
+      { "title": "We buy Apple Ads and want help running them.", "text": "Adapty's Ads Manager add-on manages Apple Ads for 3.5% of monthly spend, free up to $5K. Apphud's Pro plan attributes Apple Search Ads installs but doesn't manage campaigns." }
+    ]
+  },
+  "faq": [
+    { "q": "Is Adapty or Apphud cheaper?", "a": "From $5K to $10K a month, Apphud Free is $0 while Adapty charges 1%. Above $10K, Apphud Pro at 0.99% is $1 cheaper per $10K of revenue, and Apphud Expert at 1.19% is dearer than Adapty." },
+    { "q": "What does Apphud's Free plan leave out?", "a": "A/B tests, Rules, integrations, advanced analytics and cohorts, Apple Search Ads attribution and the Customers API all start on Pro. Free gives one seat with the paywall builder, targeting, Stripe and Paddle." },
+    { "q": "Does Adapty keep charging if revenue drops below $5K?", "a": "Yes. Once trailing 30-day revenue has passed $5K, Adapty bills 1% of each month's full tracked revenue, including later months under $5K." },
+    { "q": "Is Adapty's Flow Builder the same as Apphud Flows?", "a": "No. Adapty's Flow Builder designs in-app paywalls and onboarding. Apphud Flows is a web-to-app funnel add-on with Stripe and Paddle checkout." },
+    { "q": "How much do the refund tools cost?", "a": "Adapty Refund Saver is 0.2% of monthly revenue, free up to $5K. Apphud's Win Back Refunds add-on is 7% of the value it wins back and needs Pro or above." },
+    { "q": "Which works with Airbridge?", "a": "Adapty documents a two-way Airbridge integration that sends trial, subscription and cancellation events and shows Airbridge attribution on profiles. Apphud lists no Airbridge integration." },
+    { "q": "Which SDKs do they offer?", "a": "Both cover iOS, Android, React Native, Flutter and Unity. Adapty adds Kotlin Multiplatform, Capacitor and FlutterFlow; Apphud's SDKs are open source, and its paywall screens don't run on Unity." }
+  ],
+  "platforms": {
+    "label": "Platforms",
+    "heading": { "grad": "Adapty vs Apphud SDKs,", "rest": "stores and checkouts." },
+    "sdks": {
+      "a": ["iOS", "Android", "React Native", "Flutter", "Unity", "Kotlin Multiplatform", "Capacitor", "FlutterFlow"],
+      "b": ["iOS / macOS", "Android", "React Native", "Flutter", "Unity"]
+    },
+    "rows": [
+      { "label": "Stores", "a": { "text": "App Store, Google Play, custom other stores" }, "b": { "text": "App Store, Google Play, Mi Store" } },
+      { "label": "No-code paywalls on Unity", "a": { "tier": { "label": "Not stated", "kind": "none" }, "text": "Flow docs don't list per-SDK limits" }, "b": { "tier": { "label": "No", "kind": "none" }, "text": "Paywall screens: iOS, Android, Flutter, React Native" } },
+      { "label": "Web checkouts", "a": { "text": "Stripe, Paddle, PayPal, Solidgate, FastSpring" }, "b": { "text": "Stripe and Paddle" } }
+    ],
+    "note": "Lists come from each vendor's SDK documentation. Adapty's PayPal, FastSpring and one-off Solidgate purchases can't be matched to products and grant a generic premium access level."
+  },
+  "related": [
+    { "label": "Adapty vs RevenueCat", "href": "/en/adapty-vs-revenuecat", "desc": "$5K vs $2.5K thresholds" },
+    { "label": "RevenueCat vs Apphud", "href": "/en/revenuecat-vs-apphud", "desc": "Apphud's plans against one paid tier" },
+    { "label": "Adapty vs Superwall", "href": "/en/adapty-vs-superwall", "desc": "Native flows or a web runtime" },
+    { "label": "Purchasely vs Apphud", "href": "/en/purchasely-vs-apphud", "desc": "Refund tools and web2app" },
+    { "label": "Apphud vs Qonversion", "href": "/en/apphud-vs-qonversion", "desc": "The two lowest published rates" },
+    { "label": "Best attribution for Adapty", "href": "/en/blog/best-attribution-adapty-mmp", "desc": "Choosing an MMP for Adapty apps" },
+    { "label": "Campaign-level revenue with Adapty", "href": "/en/blog/adapty-campaign-level-revenue", "desc": "Subscription revenue by campaign" }
+  ],
+  "sources": [
+    { "label": "Adapty pricing", "url": "https://adapty.io/pricing/" },
+    { "label": "Adapty homepage", "url": "https://adapty.io/" },
+    { "label": "Adapty docs home", "url": "https://adapty.io/docs/" },
+    { "label": "Adapty attribution integrations", "url": "https://adapty.io/docs/attribution-integration" },
+    { "label": "Adapty Airbridge integration", "url": "https://adapty.io/docs/airbridge" },
+    { "label": "Adapty Attribution", "url": "https://adapty.io/docs/user-acquisition" },
+    { "label": "Adapty integrations hub", "url": "https://adapty.io/integrations/" },
+    { "label": "Adapty Flow & Paywall Builder", "url": "https://adapty.io/docs/adapty-flow-builder" },
+    { "label": "Adapty legacy Paywall Builder", "url": "https://adapty.io/docs/adapty-paywall-builder" },
+    { "label": "Adapty A/B tests", "url": "https://adapty.io/docs/ab-tests" },
+    { "label": "Adapty A/B test maths", "url": "https://adapty.io/docs/maths-behind-it" },
+    { "label": "Adapty predicted LTV", "url": "https://adapty.io/docs/predicted-ltv-and-revenue" },
+    { "label": "Adapty web paywall", "url": "https://adapty.io/docs/web-paywall" },
+    { "label": "Apphud pricing", "url": "https://apphud.com/pricing" },
+    { "label": "Apphud homepage", "url": "https://apphud.com/" },
+    { "label": "Apphud docs: attribution", "url": "https://docs.apphud.com/docs/attribution.md" },
+    { "label": "Apphud docs: paywall screens", "url": "https://docs.apphud.com/docs/paywall-screens.md" },
+    { "label": "Apphud docs: Mission Control", "url": "https://docs.apphud.com/docs/mission-control.md" },
+    { "label": "Apphud docs: A/B tests", "url": "https://docs.apphud.com/docs/experiments.md" },
+    { "label": "Apphud docs: predictions", "url": "https://docs.apphud.com/docs/predictions.md" },
+    { "label": "Apphud docs: Win Back Refunds add-on", "url": "https://docs.apphud.com/docs/win-back-refunds-add-on.md" },
+    { "label": "Apphud docs: Flows", "url": "https://docs.apphud.com/docs/flow-introduction.md" },
+    { "label": "Apphud docs: MCP", "url": "https://docs.apphud.com/docs/mcp.md" },
+    { "label": "Apphud docs: SDK integration", "url": "https://docs.apphud.com/docs/sdk-integration.md" },
+    { "label": "Apphud docs: Mi Store credentials", "url": "https://docs.apphud.com/docs/mi-store-credentials.md" },
+    { "label": "Airbridge Help Center: Adapty", "url": "https://help.airbridge.io/en/guides/adapty" },
+    { "label": "Airbridge Help Center: plans and payments", "url": "https://help.airbridge.io/en/guides/plans-and-payments" }
+  ]
+}

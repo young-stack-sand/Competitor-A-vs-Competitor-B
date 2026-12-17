@@ -1,0 +1,1056 @@
+{
+  "slug": "branch-vs-dub",
+  "locale": "en",
+  "category": "Deep linking",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "Branch",
+    "site": "branch.io"
+  },
+  "b": {
+    "name": "Dub",
+    "site": "dub.co"
+  },
+  "seo": {
+    "title": "Branch vs Dub: Pricing & Features Comparison",
+    "description": "Branch vs Dub: Dub's $0 to $300 plans vs Branch quotes, deferred deep links on iOS and Android, SDKs, open source, affiliate payouts, Firebase moves."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge sells deep links and app attribution, so it competes with Branch and overlaps with Dub's link features. Facts about both come from their own pricing pages and docs, listed under Sources.",
+  "hero": {
+    "label": "Deep linking comparison",
+    "heading": {
+      "grad": "Branch vs Dub:",
+      "rest": "a link tool or a linking platform?"
+    },
+    "lede": "Dub is an open-source short-link, conversion and affiliate tool that prints its prices. Branch is a deep linking and mobile measurement platform that quotes them. They meet at short links, QR codes and Firebase Dynamic Links replacement, and part ways at install attribution."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> choose Dub if your links mostly lead to a website or a simple app, you want a published price ($30 to $300 a month) and you run an affiliate program. Choose Branch if you need native SDKs on every platform, deferred deep links with a pasteboard option on iOS, and paid install attribution with SKAN and fraud protection, which Dub does not offer.",
+    "bullets": [
+      "<b>Price:</b> Dub publishes Free $0, Pro $30, Business $90 and Advanced $300 a month, with Enterprise on request. Branch lists Basics, Essentials and Enterprise but prints no price for any of them.",
+      "<b>What you're capped on:</b> Dub limits new links and tracked events a month (Pro: 1,000 links, 50K events). Branch meters volume credits or MAU, and Basics allows 3 ad partners, 3 webhooks and 3 postbacks.",
+      "<b>Deferred deep links:</b> Dub reads the Play Install Referrer on Android and uses clipboard or IP matching on iOS, which Dub says \"can be less reliable\". Branch keeps a 2-hour match window and offers NativeLink on iOS.",
+      "<b>Mobile SDKs:</b> Dub has iOS and React Native only; Android calls an API endpoint. Branch has 7 native SDKs and 5 cross-platform plugins.",
+      "<b>Different jobs:</b> Dub adds open source (AGPLv3) and partner payouts. Branch adds SKAN, ad network attribution, CTV and fraud protection."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/branch-vs-dub for a mobile app team replacing Firebase Dynamic Links. Compare Branch and Dub on published pricing, plan limits, deferred deep linking on iOS and Android, mobile SDKs, open source and self-hosting, affiliate programs and install attribution, and say which team each fits. Include the Airbridge option the page mentions."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "Quote",
+      "small": "Basics, Essentials, Enterprise"
+    },
+    "b": {
+      "big": "$0–$300",
+      "small": "a month; Enterprise on request"
+    }
+  },
+  "estimator": null,
+  "pricing": {
+    "heading": {
+      "grad": "Branch vs Dub pricing:",
+      "rest": "a printed price list against a quote."
+    },
+    "lede": "Dub sizes plans by links and events, so its full price table is below. Branch sizes plans by partners and measurement depth and sends a quote.",
+    "cards": [
+      {
+        "co": "Branch",
+        "big": "Quote",
+        "small": "all three plans",
+        "rows": [
+          [
+            "Start",
+            "30-day Basics trial with a credit card at sign-up"
+          ],
+          [
+            "Metered on",
+            "Volume credits for tracked end-user actions, or MAU on some contracts"
+          ],
+          [
+            "Entry caps",
+            "Basics: 3 ad partners, 3 data webhooks, 3 ad postbacks"
+          ],
+          [
+            "Top tier",
+            "Enterprise adds CTV/OTT, predictive LTV and advanced SKAN modeling"
+          ]
+        ]
+      },
+      {
+        "co": "Dub Pro → Advanced",
+        "big": "$30",
+        "small": "a month to start",
+        "rows": [
+          [
+            "Free plan",
+            "25 new links and 1K tracked events a month; no deep links"
+          ],
+          [
+            "Deep links",
+            "From Pro, $30 a month ($27 billed yearly)"
+          ],
+          [
+            "Conversions",
+            "From Business, $90 a month: leads, sales, webhooks"
+          ],
+          [
+            "Affiliate payouts",
+            "5% fee on Business and Advanced; 3% on Enterprise"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Dub prices are per workspace and cover both Dub Links and Dub Partners. Every Dub paid plan has a 14-day trial. Branch publishes no price for any plan."
+  },
+  "packages": {
+    "label": "Dub price table",
+    "heading": {
+      "grad": "Dub pricing plans:",
+      "rest": "Free, Pro, Business, Advanced, Enterprise."
+    },
+    "lede": "Each Dub plan has an entry price and higher-volume steps. The limits below are for the entry step; the higher steps are listed in the price row. Branch has no public equivalent.",
+    "plans": [
+      "Free",
+      "Pro",
+      "Business",
+      "Advanced",
+      "Enterprise"
+    ],
+    "rows": [
+      {
+        "label": "Monthly price",
+        "cells": [
+          "$0",
+          "$30",
+          "$90",
+          "$300",
+          "Contact sales"
+        ]
+      },
+      {
+        "label": "Billed yearly",
+        "cells": [
+          "$0",
+          "$27 a month",
+          "$81 a month",
+          "$270 a month",
+          "Custom"
+        ]
+      },
+      {
+        "label": "Higher steps",
+        "cells": [
+          "None",
+          "$60: 5,000 links, 150K events",
+          "$180: 25,000 links, 600K events",
+          "$600: 150,000 links, 2M events; $900: 300,000 links, 3.5M events",
+          "Custom"
+        ]
+      },
+      {
+        "label": "New links a month",
+        "cells": [
+          "25",
+          "1,000",
+          "10,000",
+          "50,000",
+          "Unlimited"
+        ]
+      },
+      {
+        "label": "Tracked events a month",
+        "cells": [
+          "1K",
+          "50K",
+          "250K",
+          "1M",
+          "Unlimited"
+        ]
+      },
+      {
+        "label": "Analytics retention",
+        "cells": [
+          "30 days",
+          "1 year",
+          "3 years",
+          "5 years",
+          "Unlimited"
+        ]
+      },
+      {
+        "label": "Custom domains",
+        "cells": [
+          "3",
+          "10",
+          "100",
+          "250",
+          "Unlimited"
+        ]
+      },
+      {
+        "label": "Users",
+        "cells": [
+          "1",
+          "3",
+          "10",
+          "20",
+          "Unlimited"
+        ]
+      },
+      {
+        "label": "API rate limit",
+        "cells": [
+          "60 a minute",
+          "600 a minute",
+          "1,200 a minute",
+          "3,000 a minute",
+          "Custom"
+        ]
+      },
+      {
+        "label": "Analytics API",
+        "cells": [
+          "Not available",
+          "2 a second",
+          "4 a second",
+          "8 a second",
+          "Custom"
+        ]
+      },
+      {
+        "label": "Deep links",
+        "cells": [
+          "No",
+          "Yes",
+          "Yes",
+          "Yes",
+          "Yes"
+        ]
+      },
+      {
+        "label": "Conversion tracking",
+        "cells": [
+          "No",
+          "No",
+          "Yes",
+          "Yes",
+          "Yes"
+        ]
+      },
+      {
+        "label": "Partner payouts a month",
+        "cells": [
+          "—",
+          "—",
+          "$2,500, 500 partners",
+          "$15,000, unlimited partners",
+          "Custom"
+        ]
+      },
+      {
+        "label": "Support",
+        "cells": [
+          "Basic",
+          "Email",
+          "Email",
+          "Priority email",
+          "Slack with SLA"
+        ]
+      }
+    ],
+    "addonsHeading": "Discounts and limit rules",
+    "addonsBadge": "",
+    "addons": [
+      {
+        "name": "Startups",
+        "text": "50% off Advanced for the first year, if eligible"
+      },
+      {
+        "name": "Open source and non-profits",
+        "text": "25% off"
+      },
+      {
+        "name": "Over the link limit",
+        "text": "New links are blocked until the next billing period"
+      },
+      {
+        "name": "Over the event limit",
+        "text": "Links keep working, but analytics need an upgrade"
+      }
+    ],
+    "note": "From dub.co/pricing and Dub's rate-limit docs. Partner payout fees: ACH 5% (3% on Enterprise), card 8% (6% on Enterprise)."
+  },
+  "fit": {
+    "heading": {
+      "grad": "Branch or Dub:",
+      "rest": "which one does your app need?"
+    },
+    "aPoints": [
+      "Buy ads on networks and need install attribution, SKAN 4 and fraud protection",
+      "Need native SDKs for Android, Flutter, Unity or TV platforms",
+      "Want a pasteboard option for iOS deferred deep links (NativeLink)",
+      "Need response targets in hours: 2 hours for a Sev 1 on Premium support"
+    ],
+    "bPoints": [
+      "Want a price you can see today: $30 a month for deep links",
+      "Run an affiliate or referral program and want payouts in the same tool",
+      "Want open source code you can read or self-host (AGPLv3)",
+      "Mostly send links to the web and track leads and Stripe or Shopify sales"
+    ],
+    "both": [
+      "Branded short-link domains",
+      "Dynamic QR codes with custom logos",
+      "Deferred deep links",
+      "Firebase Dynamic Links migration guides",
+      "MCP servers for AI assistants"
+    ],
+    "neither": "Need deferred deep links and Meta, Google Ads, Apple Ads and TikTok install attribution on one published monthly price? Dub doesn't attribute ad installs and Branch doesn't publish a price.",
+    "airbridgeLink": {
+      "href": "/en/product/deep-linking",
+      "text": "See Airbridge deep linking"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "Branch vs Dub features,",
+      "rest": "and the plan each one sits on."
+    },
+    "rows": [
+      {
+        "label": "Published price",
+        "a": {
+          "tier": {
+            "label": "Quote",
+            "kind": "none"
+          },
+          "text": "No price on any plan"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "$0, $30, $90, $300 a month; Enterprise on request"
+        }
+      },
+      {
+        "label": "Usage limit",
+        "a": {
+          "text": "Volume credits or MAU; overage billed on self-serve"
+        },
+        "b": {
+          "text": "New links and tracked events a month, per plan"
+        }
+      },
+      {
+        "label": "Deep links",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Routes by device, OS, install status, campaign and channel"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro+",
+            "kind": "paid"
+          },
+          "text": "Not on Free; Dub hosts the AASA and assetlinks.json files"
+        }
+      },
+      {
+        "label": "Deferred deep links on Android",
+        "a": {
+          "text": "SDK-based; deep linking match duration defaults to 2 hours"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro+",
+            "kind": "paid"
+          },
+          "text": "Google Play Install Referrer on first launch, sent to /track/open"
+        }
+      },
+      {
+        "label": "Deferred deep links on iOS",
+        "a": {
+          "tier": {
+            "label": "Premium plan",
+            "kind": "paid"
+          },
+          "text": "NativeLink pasteboard option in iOS SDK v1.39.4+"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro+",
+            "kind": "paid"
+          },
+          "text": "Landing page copies link to clipboard, or IP matching Dub calls less reliable"
+        }
+      },
+      {
+        "label": "Mobile SDKs",
+        "a": {
+          "text": "Native iOS, Android, Web, macOS, Windows, tvOS, Roku plus 5 plugins"
+        },
+        "b": {
+          "text": "iOS (Swift) and React Native; Android uses the API"
+        }
+      },
+      {
+        "label": "Link API limits",
+        "a": {
+          "text": "Per app: 200 POSTs a second, 300,000 an hour"
+        },
+        "b": {
+          "text": "60 to 3,000 requests a minute by plan; 100 links per bulk call"
+        }
+      },
+      {
+        "label": "QR codes",
+        "a": {
+          "tier": {
+            "label": "Enterprise API",
+            "kind": "top"
+          },
+          "text": "Dynamic, branded codes; QR Code API on select Enterprise plans"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro+ for logo",
+            "kind": "paid"
+          },
+          "text": "On every plan; Free always shows the Dub logo"
+        }
+      },
+      {
+        "label": "Link A/B tests",
+        "a": {
+          "tier": {
+            "label": "Premium",
+            "kind": "paid"
+          },
+          "text": "A/B tests on Journeys banners are a premium feature"
+        },
+        "b": {
+          "tier": {
+            "label": "Business+",
+            "kind": "paid"
+          },
+          "text": "Up to 5 URLs, 10% minimum each, up to 6 weeks"
+        }
+      },
+      {
+        "label": "Conversion attribution",
+        "a": {
+          "text": "Click and impression windows from 0.001 to 90 days"
+        },
+        "b": {
+          "tier": {
+            "label": "Business+",
+            "kind": "paid"
+          },
+          "text": "Last or first click; dub_id cookie, 90 days by default"
+        }
+      },
+      {
+        "label": "Ad network and SKAN attribution",
+        "a": {
+          "tier": {
+            "label": "Basics: 3 partners",
+            "kind": "paid"
+          },
+          "text": "SKAN 4 postbacks; unlimited partners on Essentials"
+        },
+        "b": {
+          "text": "Not in Dub's docs: no SKAN, ad network or paid install attribution"
+        }
+      },
+      {
+        "label": "Fraud protection",
+        "a": {
+          "tier": {
+            "label": "Essentials+",
+            "kind": "paid"
+          },
+          "text": "Pre-attribution blocking; Branch says it blocks about 25% of events it sees"
+        },
+        "b": {
+          "tier": {
+            "label": "Advanced+",
+            "kind": "top"
+          },
+          "text": "Risk Monitoring for affiliate fraud, not ad installs"
+        }
+      },
+      {
+        "label": "Affiliate payouts",
+        "a": {
+          "text": "No payouts product documented"
+        },
+        "b": {
+          "tier": {
+            "label": "Business+",
+            "kind": "paid"
+          },
+          "text": "Dub Partners: 5% fee, 3% on Enterprise"
+        }
+      },
+      {
+        "label": "Data retention",
+        "a": {
+          "text": "Event data kept 365 days; aggregates up to 24 months"
+        },
+        "b": {
+          "text": "30 days on Free up to 5 years on Advanced"
+        }
+      },
+      {
+        "label": "Source code",
+        "a": {
+          "text": "SDKs open source; platform is not"
+        },
+        "b": {
+          "text": "AGPLv3, self-hostable"
+        }
+      },
+      {
+        "label": "Security attestations",
+        "a": {
+          "text": "SOC 2 Type II, ISO 27001, 27701, 27017, 27018"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise for SSO",
+            "kind": "top"
+          },
+          "text": "SOC 2 Type II badge; SAML/SSO and audit logs on Enterprise"
+        }
+      }
+    ],
+    "sourcesNote": "Branch from branch.io and help.branch.io; Dub from dub.co/pricing and dub.co/docs. \"Not in Dub's docs\" means we found no mention, not a confirmed absence."
+  },
+  "platforms": {
+    "label": "SDKs",
+    "heading": {
+      "grad": "Branch vs Dub SDKs:",
+      "rest": "how many platforms can open a link?"
+    },
+    "sdks": {
+      "a": [
+        "iOS",
+        "Android",
+        "Web",
+        "macOS",
+        "Windows",
+        "tvOS",
+        "Roku",
+        "React Native",
+        "Flutter",
+        "Unity",
+        "Cordova / Ionic",
+        "Xamarin / MAUI"
+      ],
+      "b": [
+        "iOS (Swift)",
+        "React Native",
+        "Web (@dub/analytics)",
+        "TypeScript",
+        "Go",
+        "Python",
+        "Ruby",
+        "PHP"
+      ]
+    },
+    "rows": [
+      {
+        "label": "Android app",
+        "a": {
+          "text": "Native SDK, including Instant Apps"
+        },
+        "b": {
+          "text": "No SDK: call POST /track/open yourself"
+        }
+      },
+      {
+        "label": "Flutter or Unity",
+        "a": {
+          "text": "Plugins for both"
+        },
+        "b": {
+          "text": "Not listed"
+        }
+      },
+      {
+        "label": "Server-side",
+        "a": {
+          "text": "Deep Linking API and Custom Exports API"
+        },
+        "b": {
+          "text": "Five server SDKs and a CLI"
+        }
+      },
+      {
+        "label": "TV and desktop",
+        "a": {
+          "text": "tvOS, Roku, macOS and Windows"
+        },
+        "b": {
+          "text": "Not listed"
+        }
+      }
+    ],
+    "note": "Dub's own SDK list counts the web analytics script and server SDKs; its mobile SDKs are iOS and React Native only."
+  },
+  "billing": {
+    "label": "Dub Partners",
+    "heading": {
+      "grad": "Affiliate programs:",
+      "rest": "what Dub Partners costs, and Branch's side."
+    },
+    "lede": "Dub sells an affiliate and referral program on the same plan as its links. Branch lists affiliate networks among its technology partners but documents no payouts product of its own.",
+    "rows": [
+      {
+        "label": "Program available",
+        "a": {
+          "text": "Not documented"
+        },
+        "b": {
+          "tier": {
+            "label": "Business+",
+            "kind": "paid"
+          },
+          "text": "Click, lead and sale rewards, one-off or lifetime revenue share"
+        }
+      },
+      {
+        "label": "Payout cap",
+        "a": {
+          "text": "Not documented"
+        },
+        "b": {
+          "text": "$2,500 a month on Business, $15,000 on Advanced, custom on Enterprise"
+        }
+      },
+      {
+        "label": "Partner count",
+        "a": {
+          "text": "Not documented"
+        },
+        "b": {
+          "text": "500 on Business; unlimited from Advanced"
+        }
+      },
+      {
+        "label": "Payout fee",
+        "a": {
+          "text": "Not documented"
+        },
+        "b": {
+          "text": "ACH 5%, card 8%; Enterprise 3% and 6%"
+        }
+      },
+      {
+        "label": "Payout timing",
+        "a": {
+          "text": "Not documented"
+        },
+        "b": {
+          "text": "ACH up to 4 business days; card instant; 30-day default hold, 0 to 90 days"
+        }
+      },
+      {
+        "label": "Fraud checks",
+        "a": {
+          "text": "Install fraud rules from Essentials"
+        },
+        "b": {
+          "tier": {
+            "label": "Advanced+",
+            "kind": "top"
+          },
+          "text": "Self-referrals, duplicate accounts, disposable emails, paid ad traffic"
+        }
+      }
+    ],
+    "example": {
+      "title": "Dub's fee on a month of partner payouts",
+      "text": "Dub publishes its payout fee rates, so the fee on a given payout is simple arithmetic. Business caps payouts at $2,500 a month and Advanced at $15,000.",
+      "cols": [
+        "Plan",
+        "Payouts",
+        "Fee (ACH)",
+        "Fee (card)"
+      ],
+      "rows": [
+        [
+          "Business",
+          "$2,500",
+          "$125 (5%)",
+          "$200 (8%)"
+        ],
+        [
+          "Advanced",
+          "$15,000",
+          "$750 (5%)",
+          "$1,200 (8%)"
+        ]
+      ],
+      "total": "Plan price comes on top: $90 for Business or $300 for Advanced a month."
+    }
+  },
+  "deepDives": [
+    {
+      "label": "Deferred deep links",
+      "heading": {
+        "grad": "Deferred deep linking:",
+        "rest": "how Dub and Branch match a new user."
+      },
+      "lede": "A <a href=\"/en/glossary/deferred-deep-linking\">deferred deep link</a> has to survive the app store. Dub documents its method per platform in plain terms; Branch documents a window and an iOS add-on. Neither publishes a match rate.",
+      "items": [
+        {
+          "title": "Dub on Android",
+          "text": "On first launch, the app reads the Google Play Install Referrer, which Dub calls deterministic, and posts the deep link to /track/open."
+        },
+        {
+          "title": "Dub on iOS",
+          "text": "A landing page's Get the App button copies the link to the clipboard (deterministic). A Get the App without Copying button falls back to IP matching, which Dub says can be less reliable on corporate networks, VPNs or shared Wi-Fi."
+        },
+        {
+          "title": "Branch",
+          "text": "Keeps the tap's context through install, matching within a 2-hour default window. NativeLink adds a user-chosen pasteboard copy on iOS, on a premium plan, with a system paste prompt from iOS 16."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core includes deferred deep links on iOS and Android, from $40 a month.",
+      "airbridgeLink": {
+        "href": "/en/glossary/deferred-deep-linking",
+        "text": "Deferred deep linking explained"
+      }
+    },
+    {
+      "label": "Firebase replacement",
+      "heading": {
+        "grad": "Branch vs Dub vs Airbridge",
+        "rest": "as a Firebase Dynamic Links replacement."
+      },
+      "lede": "This is the question that brings most people to this pair. All three publish a migration guide; what you get after the move differs.",
+      "items": [
+        {
+          "title": "Dub",
+          "text": "Remove the Firebase SDK, point the Android manifest and iOS Associated Domains at your Dub domain, and resolve links through /track/open. The guide covers setup and code; it does not describe importing existing Firebase links."
+        },
+        {
+          "title": "Branch",
+          "text": "Maps Firebase parameters to Branch ones (afl to $android_url, ifl to $ios_url, utm_source to ~channel) and creates new links by CSV or API. page.link links can't be carried over; a custom domain can."
+        },
+        {
+          "title": "Airbridge",
+          "text": "The <a href=\"https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge\">Airbridge migration guide</a> moves Firebase links to Airbridge, where Core adds deferred deep links, short links, QR codes and ad attribution in one plan."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core covers what Firebase Dynamic Links did, plus attribution for Meta, Google Ads, Apple Ads and TikTok.",
+      "airbridgeLink": {
+        "href": "https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge",
+        "text": "Firebase to Airbridge guide"
+      }
+    },
+    {
+      "label": "Open source",
+      "heading": {
+        "grad": "Self-hosting Dub:",
+        "rest": "what open source buys you, and what it needs."
+      },
+      "lede": "Dub's code is public under AGPLv3, which is rare in this category. Branch publishes its SDKs as open source but runs the platform itself.",
+      "items": [
+        {
+          "title": "Dependencies",
+          "text": "Self-hosted Dub currently needs Tinybird, Upstash, PlanetScale or another MySQL, and Vercel. Docker is not supported."
+        },
+        {
+          "title": "Who runs it hosted",
+          "text": "Dub claims 100,000+ customers and names Framer, Perplexity, Vercel, Supabase and Twilio on its home page. It shows a SOC 2 Type II badge."
+        },
+        {
+          "title": "Hosted limits still apply",
+          "text": "On dub.co, plan caps such as 1,000 new links a month on Pro and 30-day retention on Free apply as listed above."
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "Branch or Dub",
+      "rest": "for your kind of team?"
+    },
+    "items": [
+      {
+        "title": "Which is the better Firebase Dynamic Links replacement?",
+        "text": "For a web-heavy product with an iOS or React Native app, Dub's $30 Pro plan covers deep links. For native Android, Flutter or Unity apps, Branch has the SDKs Dub lacks."
+      },
+      {
+        "title": "Which fits an app that buys installs on ad networks?",
+        "text": "Branch. Dub's docs do not mention SKAN, ad network postbacks or install attribution. Remember Branch Basics stops at 3 ad partners."
+      },
+      {
+        "title": "Which is better for a creator or affiliate program?",
+        "text": "Dub Partners pays partners directly, from $90 a month plus a 5% payout fee, with fraud checks from Advanced. Branch documents no payouts product."
+      },
+      {
+        "title": "Which is cheaper for a small team?",
+        "text": "Dub, on published numbers: $0 for 25 links a month, $30 for 1,000 links and deep links. Branch quotes, after a 30-day trial."
+      },
+      {
+        "title": "Which suits a team that wants to own its link infrastructure?",
+        "text": "Dub, which can be self-hosted under AGPLv3 on Tinybird, Upstash, MySQL and Vercel. Branch is hosted only."
+      },
+      {
+        "title": "Which handles enterprise support better?",
+        "text": "Branch publishes response targets: 2 hours for a Sev 1 on Premium, 1 hour for an outage on Enhanced or Premium. Dub offers Slack support with an SLA on Enterprise."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Dub cheaper than Branch?",
+      "a": "Dub publishes $0, $30, $90 and $300 monthly plans; Branch publishes no prices, so a direct comparison needs a Branch quote. Dub's limits are new links and tracked events a month, so price your expected volume against its higher steps too."
+    },
+    {
+      "q": "Does Dub support deferred deep linking?",
+      "a": "Yes, from Pro. On Android it uses the Google Play Install Referrer. On iOS it uses a clipboard copy from a landing page, or IP-based matching that Dub says can be less reliable."
+    },
+    {
+      "q": "Does Dub have an Android SDK?",
+      "a": "No. Dub's mobile SDKs are iOS (Swift) and React Native. Native Android apps call the /track/open endpoint directly."
+    },
+    {
+      "q": "Can Dub replace Branch for app attribution?",
+      "a": "Not for paid installs. Dub attributes clicks to leads and sales with a first-party cookie. Its docs do not mention SKAdNetwork, ad network integrations or install attribution."
+    },
+    {
+      "q": "Is Dub open source?",
+      "a": "Yes, under AGPLv3, and it can be self-hosted. Branch's SDKs are open source, but the Branch platform is not."
+    },
+    {
+      "q": "What does Dub Partners cost?",
+      "a": "It runs on the same plan as Dub Links: Business ($90, up to $2,500 in payouts a month and 500 partners) or Advanced ($300, $15,000 and unlimited partners). Payout fees are 5% by ACH or 8% by card, lower on Enterprise."
+    },
+    {
+      "q": "Which has more integrations?",
+      "a": "Branch says it connects to 80+ tools, including ad networks, DSPs and affiliate networks. Dub's integrations page lists about 25, including Stripe, Shopify, Segment, Zapier and HubSpot."
+    },
+    {
+      "q": "Is there an option with a published price and app attribution?",
+      "a": "Airbridge Core costs from $40 a month with deferred deep links, short links, QR codes and attribution for Meta, Google Ads, Apple Ads and TikTok, after a 14-day free trial."
+    }
+  ],
+  "related": [
+    {
+      "label": "AppsFlyer OneLink vs Branch",
+      "href": "/en/appsflyer-onelink-vs-branch",
+      "desc": "Deep linking mechanics compared"
+    },
+    {
+      "label": "AppsFlyer OneLink vs Dub",
+      "href": "/en/appsflyer-onelink-vs-dub",
+      "desc": "And how they work together"
+    },
+    {
+      "label": "Branch vs AppsFlyer",
+      "href": "/en/branch-vs-appsflyer",
+      "desc": "Links and attribution"
+    },
+    {
+      "label": "Adjust vs Branch",
+      "href": "/en/adjust-vs-branch",
+      "desc": "Fraud, CTV and links"
+    },
+    {
+      "label": "Airbridge vs Branch",
+      "href": "/en/compare/airbridge-vs-branch",
+      "desc": "How Airbridge compares with Branch"
+    },
+    {
+      "label": "Firebase Dynamic Links alternatives",
+      "href": "/en/blog/firebase-dynamic-links-alternatives-2027",
+      "desc": "Replacement options compared"
+    },
+    {
+      "label": "Branch alternatives for deep linking",
+      "href": "/en/blog/branch-alternatives-deep-linking-attribution",
+      "desc": "Deep linking and attribution tools"
+    },
+    {
+      "label": "Promo codes vs tracking links",
+      "href": "/en/blog/influencer-attribution-promo-code-vs-tracking-link",
+      "desc": "Attributing creator traffic"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Branch pricing",
+      "url": "https://www.branch.io/pricing/"
+    },
+    {
+      "label": "Branch: how billing works",
+      "url": "https://help.branch.io/using-branch/docs/how-billing-works"
+    },
+    {
+      "label": "Branch: billing usage",
+      "url": "https://help.branch.io/account-hub/billing-usage-new"
+    },
+    {
+      "label": "Branch deep linking",
+      "url": "https://www.branch.io/deep-linking/"
+    },
+    {
+      "label": "Branch: attribution windows",
+      "url": "https://help.branch.io/docs/attribution-windows"
+    },
+    {
+      "label": "Branch: NativeLink deferred deep linking",
+      "url": "https://help.branch.io/docs/nativelink-deferred-deep-linking"
+    },
+    {
+      "label": "Branch: Deep Linking API",
+      "url": "https://help.branch.io/apidocs/deep-linking-api"
+    },
+    {
+      "label": "Branch: migrating Firebase Dynamic Links",
+      "url": "https://help.branch.io/developer-hub/docs/migrating-firebase-dynamic-links-to-branch-links"
+    },
+    {
+      "label": "Branch QR codes",
+      "url": "https://www.branch.io/qr-codes/"
+    },
+    {
+      "label": "Branch: connected advanced features (QR Code API)",
+      "url": "https://help.branch.io/developer-hub/connected-advanced-features"
+    },
+    {
+      "label": "Branch blog: free smart app banner",
+      "url": "https://www.branch.io/resources/blog/a-free-smart-app-banner-for-android-or-ios-with-install-attribution/"
+    },
+    {
+      "label": "Branch: SKAdNetwork",
+      "url": "https://help.branch.io/marketer-hub/skadnetwork"
+    },
+    {
+      "label": "Branch fraud protection",
+      "url": "https://www.branch.io/products/fraud-protection/"
+    },
+    {
+      "label": "Branch: native SDKs",
+      "url": "https://help.branch.io/developer-hub/native-sdks-overview"
+    },
+    {
+      "label": "Branch: plugins and SDK wrappers",
+      "url": "https://help.branch.io/developer-hub/category/plugins-and-sdk-wrappers"
+    },
+    {
+      "label": "Branch: Custom Exports API",
+      "url": "https://help.branch.io/apidocs/custom-exports-api"
+    },
+    {
+      "label": "Branch: data retention policy",
+      "url": "https://help.branch.io/docs/data-retention-policy"
+    },
+    {
+      "label": "Branch: support guide",
+      "url": "https://help.branch.io/docs/support-guide"
+    },
+    {
+      "label": "Branch trust center",
+      "url": "https://trust.branch.io/"
+    },
+    {
+      "label": "Branch partners",
+      "url": "https://www.branch.io/partners/"
+    },
+    {
+      "label": "Dub pricing",
+      "url": "https://dub.co/pricing"
+    },
+    {
+      "label": "Dub: deep links quickstart",
+      "url": "https://dub.co/docs/concepts/deep-links/quickstart"
+    },
+    {
+      "label": "Dub: deferred deep linking",
+      "url": "https://dub.co/docs/concepts/deep-links/deferred-deep-linking"
+    },
+    {
+      "label": "Dub: migrating from Firebase Dynamic Links",
+      "url": "https://dub.co/docs/concepts/deep-links/migrating-from-firebase"
+    },
+    {
+      "label": "Dub: how attribution works",
+      "url": "https://dub.co/docs/concepts/attribution"
+    },
+    {
+      "label": "Dub: conversions quickstart",
+      "url": "https://dub.co/docs/conversions/quickstart"
+    },
+    {
+      "label": "Dub: A/B testing",
+      "url": "https://dub.co/help/article/ab-testing"
+    },
+    {
+      "label": "Dub: custom QR codes",
+      "url": "https://dub.co/help/article/custom-qr-codes"
+    },
+    {
+      "label": "Dub Partners",
+      "url": "https://dub.co/partners"
+    },
+    {
+      "label": "Dub: partner payouts",
+      "url": "https://dub.co/help/article/partner-payouts"
+    },
+    {
+      "label": "Dub: risk monitoring",
+      "url": "https://dub.co/help/article/risk-monitoring"
+    },
+    {
+      "label": "Dub: API rate limits",
+      "url": "https://dub.co/docs/api-reference/rate-limits"
+    },
+    {
+      "label": "Dub: SDKs overview",
+      "url": "https://dub.co/docs/sdks/overview"
+    },
+    {
+      "label": "Dub: self-hosting guide",
+      "url": "https://dub.co/docs/self-hosting/guide"
+    },
+    {
+      "label": "Dub integrations",
+      "url": "https://dub.co/integrations"
+    },
+    {
+      "label": "Dub docs index",
+      "url": "https://dub.co/docs/llms.txt"
+    },
+    {
+      "label": "Dub home page",
+      "url": "https://dub.co/"
+    },
+    {
+      "label": "Airbridge pricing",
+      "url": "https://www.airbridge.io/en/pricing"
+    },
+    {
+      "label": "Airbridge Help Center: plans and payments",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    },
+    {
+      "label": "Airbridge: migrating Firebase Dynamic Links",
+      "url": "https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge"
+    }
+  ]
+}

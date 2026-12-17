@@ -1,0 +1,1266 @@
+{
+  "slug": "adjust-vs-appsflyer-onelink",
+  "locale": "en",
+  "category": "Deep linking",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "Adjust",
+    "site": "adjust.com"
+  },
+  "b": {
+    "name": "AppsFlyer OneLink",
+    "site": "appsflyer.com"
+  },
+  "seo": {
+    "title": "Adjust vs AppsFlyer OneLink: Deep Linking Compared",
+    "description": "Adjust TrueLink vs AppsFlyer OneLink: API rate limits and quotas, link caps, 15-minute deferred windows, plan gates, pricing and Firebase migration."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge competes with Adjust and AppsFlyer on deep linking and attribution. Every fact about TrueLink and OneLink comes from their own pricing pages, help centers and developer docs, listed in the sources.",
+  "hero": {
+    "label": "Deep linking comparison",
+    "heading": {
+      "grad": "Adjust vs AppsFlyer OneLink:",
+      "rest": "deep linking compared."
+    },
+    "lede": "Adjust's link product is TrueLink, sold inside its attribution packages. AppsFlyer's is OneLink, sold inside its attribution plans or on its own as the Deep Linking Suite. The deciding details are numbers: API throughput, monthly quotas, link lifetimes and the plan where deferred deep links begin."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> choose Adjust TrueLink if you want deferred deep links from the free Base package and a link API with no published monthly request cap (50 short links a second per app, 200 per account). Choose AppsFlyer OneLink if you want links without buying an MMP, a free Zero tier for short links and QR codes, and a faster API (1,000 requests a second) within a 100K or 7.5M monthly quota.",
+    "bullets": [
+      "<b>Free entry:</b> Adjust Base includes deep links, deferred deep links and branded short links for up to 1,500 conversions a month in year one. OneLink Zero is free with no end date but has no deferred deep linking and no API.",
+      "<b>API:</b> TrueLink allows 50 short-link requests a second per app and 200 per account, with short-link counts set by contract. The OneLink API allows 1,000 a second, capped at 100K writes a month on Advanced or 7.5M on Premium.",
+      "<b>Deferred deep links:</b> both match a recent click within 15 minutes. Adjust's Optimized Deferred Deep Linking needs Core Starter and is off by default; OneLink's Unified Deep Linking needs SDK 6.1+ and a paid tier.",
+      "<b>Price:</b> neither publishes a paid link price. Adjust quotes Core and Enterprise; AppsFlyer quotes Standard, Advanced and Premium.",
+      "<b>Need deferred deep links and four ad channels on a budget?</b> Airbridge Core, from $40 a month, bundles deferred deep links, short links and QR codes with attribution."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/adjust-vs-appsflyer-onelink for a mobile developer choosing a deep linking provider. Compare Adjust TrueLink and AppsFlyer OneLink on API rate limits and quotas, link caps, deferred deep linking, plan gates, pricing and Firebase Dynamic Links migration. Mention the alternative the page suggests."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "Free",
+      "small": "Base to 1,500 a month in year one, then quote"
+    },
+    "b": {
+      "big": "Free / Quote",
+      "small": "Zero is free; paid suite tiers quoted"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "Adjust vs AppsFlyer OneLink cost:",
+      "rest": "what can be priced?"
+    },
+    "lede": "TrueLink comes with Adjust's attribution packages, which bill conversions. OneLink's standalone suite publishes no price and no billing unit, so it shows as a quote. Airbridge is estimated from users and events, with links included.",
+    "a": {
+      "kind": "tiers",
+      "unit": "paidInstalls",
+      "tiers": [
+        {
+          "upTo": 1500,
+          "monthly": 0,
+          "name": "Base, free in year one"
+        },
+        {
+          "upTo": 20833,
+          "monthly": null,
+          "name": "Core"
+        },
+        {
+          "upTo": 208333,
+          "monthly": null,
+          "name": "No published tier"
+        },
+        {
+          "upTo": null,
+          "monthly": null,
+          "name": "Enterprise"
+        }
+      ]
+    },
+    "b": {
+      "kind": "quote",
+      "plan": "Deep Linking Suite"
+    },
+    "airbridge": "compare",
+    "defaults": {
+      "paidInstalls": 15000,
+      "mau": 30000,
+      "eventsPerDay": 6,
+      "revenue": 0
+    },
+    "footnote": "AppsFlyer's Zero tier is free but has no deferred deep links; Standard, Advanced and Premium are custom-priced. If you buy OneLink through AppsFlyer's attribution plans instead, Growth is $0.07 per conversion after 12,000 free and includes deferred deep links. Adjust prices Core and Enterprise on request. Airbridge: monthly active users × daily events × 2.4 data points."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "TrueLink vs OneLink pricing:",
+      "rest": "bundled or standalone."
+    },
+    "lede": "Adjust doesn't sell TrueLink without measurement. AppsFlyer sells OneLink both ways and says the link features are the same either way.",
+    "cards": [
+      {
+        "co": "Adjust TrueLink (in Base, Core, Enterprise)",
+        "big": "Free",
+        "small": "Base, then a quote",
+        "rows": [
+          [
+            "Free start",
+            "Base: up to 1,500 conversions a month in the first year"
+          ],
+          [
+            "Deferred deep links",
+            "Included from Base"
+          ],
+          [
+            "Link API",
+            "Core or Enterprise package"
+          ],
+          [
+            "Billing unit",
+            "Attributions and reattributions; link clicks aren't named as billable"
+          ]
+        ]
+      },
+      {
+        "co": "AppsFlyer Deep Linking Suite",
+        "big": "Free",
+        "small": "Zero, then a quote",
+        "rows": [
+          [
+            "Free start",
+            "Zero: short links, deep links, QR codes, click reporting; no payment details"
+          ],
+          [
+            "Deferred deep links",
+            "From Standard (suite) or Growth (attribution)"
+          ],
+          [
+            "Link API",
+            "Advanced: 100K requests a month; Premium: 7.5M"
+          ],
+          [
+            "Billing unit",
+            "Not published for the suite; Growth bills $0.07 per conversion"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Adjust's package limits are from its pricing page as indexed by search, because the page blocks automated reading. AppsFlyer's suite tiers are from appsflyer.com/pricing/deep-linking. Cancel an AppsFlyer subscription and most OneLink features stop, including branded-domain links."
+  },
+  "fit": {
+    "heading": {
+      "grad": "TrueLink or OneLink:",
+      "rest": "which fits your app?"
+    },
+    "aPoints": [
+      "Want deferred deep links without paying, on the free Base package",
+      "Generate links in bursts, where Adjust publishes no monthly request cap",
+      "Also want ad attribution, SKAN and ad spend from the same vendor",
+      "Run QR codes on connected TV through CTV AdVision"
+    ],
+    "bPoints": [
+      "Want deep links without an attribution contract",
+      "Need free short links and QR codes with no time limit",
+      "Send links through an email provider (20+ ESP integrations on Premium)",
+      "Need deep linking in domestic China"
+    ],
+    "both": [
+      "Deferred deep linking with a 15-minute click match",
+      "Branded link domains",
+      "Link-creation API",
+      "QR codes",
+      "Firebase Dynamic Links replacement"
+    ],
+    "neither": "If you need deferred deep links plus attribution for Meta, Google Ads, Apple Ads and TikTok, a flat plan may cost less than either path.",
+    "airbridgeLink": {
+      "href": "/en/product/deep-linking",
+      "text": "Airbridge deep linking"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "Adjust vs AppsFlyer for deep linking:",
+      "rest": "features and plan gates."
+    },
+    "rows": [
+      {
+        "label": "How it's sold",
+        "a": {
+          "tier": {
+            "label": "Bundled",
+            "kind": "paid"
+          },
+          "text": "Inside Adjust's MMP packages only"
+        },
+        "b": {
+          "tier": {
+            "label": "Either",
+            "kind": "all"
+          },
+          "text": "Standalone suite or AppsFlyer attribution plans"
+        }
+      },
+      {
+        "label": "Deferred deep links",
+        "a": {
+          "tier": {
+            "label": "Base",
+            "kind": "all"
+          },
+          "text": "Included on the free package"
+        },
+        "b": {
+          "tier": {
+            "label": "Standard / Growth",
+            "kind": "paid"
+          },
+          "text": "Not on Zero"
+        }
+      },
+      {
+        "label": "15-minute fast path",
+        "a": {
+          "tier": {
+            "label": "Core Starter",
+            "kind": "paid"
+          },
+          "text": "Optimized Deferred Deep Linking, off by default"
+        },
+        "b": {
+          "tier": {
+            "label": "Standard / Growth",
+            "kind": "paid"
+          },
+          "text": "UDL lookback; longer gaps use conversion data"
+        }
+      },
+      {
+        "label": "SDK needed for routing",
+        "a": {
+          "text": "iOS 5.4.4+; Android, Unity, RN, Flutter, Cordova 5.4.3+ for ODDL"
+        },
+        "b": {
+          "text": "SDK 6.1+ with Unified Deep Linking"
+        }
+      },
+      {
+        "label": "Branded domain",
+        "a": {
+          "tier": {
+            "label": "Base",
+            "kind": "all"
+          },
+          "text": "yourbrand.go.link; your own domain from Core Standard"
+        },
+        "b": {
+          "tier": {
+            "label": "Advanced / Growth",
+            "kind": "paid"
+          },
+          "text": "CNAME to OneLink within 7 days; no domain cap published"
+        }
+      },
+      {
+        "label": "Link API access",
+        "a": {
+          "tier": {
+            "label": "Core",
+            "kind": "paid"
+          },
+          "text": "Deep link generator API on Core or Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "Advanced",
+            "kind": "paid"
+          },
+          "text": "OneLink API; Enterprise on attribution plans"
+        }
+      },
+      {
+        "label": "API rate limit",
+        "a": {
+          "text": "50 short links a second per app; 200 a second per account"
+        },
+        "b": {
+          "text": "1,000 a second per account; QR endpoint 25 a second"
+        }
+      },
+      {
+        "label": "Monthly API quota",
+        "a": {
+          "text": "No request cap published; short-link count set by contract"
+        },
+        "b": {
+          "text": "100K (Advanced) or 7.5M (Premium) writes; GET and QR free"
+        }
+      },
+      {
+        "label": "Bulk creation",
+        "a": {
+          "tier": {
+            "label": "Core",
+            "kind": "paid"
+          },
+          "text": "100 links per request, 100 requests per 2 seconds"
+        },
+        "b": {
+          "tier": {
+            "label": "Advanced",
+            "kind": "paid"
+          },
+          "text": "Bulk links; CSV bulk links live 365 days"
+        }
+      },
+      {
+        "label": "Short link lifetime",
+        "a": {
+          "text": "API short links: 120 days"
+        },
+        "b": {
+          "text": "API short links: 31 days, extended on each click, TTL up to 730"
+        }
+      },
+      {
+        "label": "Link caps",
+        "a": {
+          "text": "10,000 per level by default (campaign, ad group, creative), up to 250,000"
+        },
+        "b": {
+          "text": "120,000 links and 600 templates per account"
+        }
+      },
+      {
+        "label": "Over a limit",
+        "a": {
+          "text": "HTTP 429 over the rate; long links once the short-link quota is used"
+        },
+        "b": {
+          "text": "HTTP 429 over the rate; behavior past the monthly quota not documented"
+        }
+      },
+      {
+        "label": "Social app routing",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Routing listed for Facebook, Instagram, Snapchat, WeChat, KakaoTalk and more"
+        },
+        "b": {
+          "tier": {
+            "label": "Zero",
+            "kind": "all"
+          },
+          "text": "Social-to-app landing pages for 7 social apps"
+        }
+      },
+      {
+        "label": "Web-to-app",
+        "a": {
+          "text": "Web routing from Core Starter; Smart Banner SDK"
+        },
+        "b": {
+          "tier": {
+            "label": "Advanced / Growth",
+            "kind": "paid"
+          },
+          "text": "Smart Banners; Smart Script from Standard"
+        }
+      },
+      {
+        "label": "Email links",
+        "a": {
+          "text": "Not documented"
+        },
+        "b": {
+          "tier": {
+            "label": "Premium",
+            "kind": "top"
+          },
+          "text": "20+ email service providers"
+        }
+      },
+      {
+        "label": "AI",
+        "a": {
+          "tier": {
+            "label": "Enabled by Adjust",
+            "kind": "addon"
+          },
+          "text": "Adjust MCP (aggregated reporting data)"
+        },
+        "b": {
+          "tier": {
+            "label": "Standard",
+            "kind": "paid"
+          },
+          "text": "OneLink MCP from Standard; AI Link Generator capped at 10 links daily"
+        }
+      }
+    ],
+    "sourcesNote": "Adjust from help.adjust.com and dev.adjust.com, with TrueLink tier contents from its pricing page as indexed by search. AppsFlyer from appsflyer.com/pricing/deep-linking, support.appsflyer.com and dev.appsflyer.com. Sources are listed below."
+  },
+  "coverage": {
+    "vendor": "b",
+    "label": "OneLink by plan",
+    "heading": {
+      "grad": "OneLink on AppsFlyer's attribution plans:",
+      "rest": "Zero vs Growth vs Enterprise."
+    },
+    "lede": "Buying OneLink through an AppsFlyer attribution plan instead of the standalone suite? This is AppsFlyer's own grid for the link and raw-data rows. Note the OneLink API and bulk links sit on Enterprise here, but on Advanced in the standalone suite.",
+    "plans": [
+      "Zero",
+      "Growth",
+      "Enterprise"
+    ],
+    "legend": [
+      "On every plan",
+      "Added in Growth",
+      "Enterprise only"
+    ],
+    "groups": [
+      {
+        "name": "Deep linking",
+        "rows": [
+          {
+            "f": "Shortlinks, deep links and QR code creation",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Create links and customize QR codes that route customers to your app, the app stores, or the web (fallback)"
+          },
+          {
+            "f": "Link Management",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Manage, edit, and delete links from a single place efficiently, with full visibility and control over your active links"
+          },
+          {
+            "f": "AI Link Generator",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Coming soon: Describe your campaign needs in plain language and instantly get correctly structured, validated links, ready for your review and approval"
+          },
+          {
+            "f": "Click reporting",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "View click counts by campaign and media source to optimize your links"
+          },
+          {
+            "f": "Social-to-app landing pages",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Route customers from social media into the right in-app experience using customizable landing pages, solving social media routing limitations"
+          },
+          {
+            "f": "Deferred Deep Linking",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Advanced Analytics",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Optimize links placement and creative by viewing advanced analytics and performance data across channels and campaigns"
+          },
+          {
+            "f": "Smart Banners and Smart Script",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Branded Links",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Use a custom branded domain or a custom short link ID of your choice for links in your campaigns (i.e. click.yourbrand.com), replacing the generic default domain"
+          },
+          {
+            "f": "Referrals & user invites",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Create shareable and uniquely measurable links that let existing users invite others into a relevant in-app experience"
+          },
+          {
+            "f": "Bulk Links",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Create and manage large volumes of links at scale efficiently, without manual setup"
+          },
+          {
+            "f": "Email Service Provider (ESP) Integration",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Integrate deep links with your Email Service Provider to ensure reliable routing and accurate click measurement, providing full-funnel visibility from click to action."
+          },
+          {
+            "f": "OneLink API",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Programmatically create and manage links and QR codes from your existing tech stack"
+          }
+        ]
+      },
+      {
+        "name": "Raw data access",
+        "rows": [
+          {
+            "f": "Push API",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Pull API",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Data Locker",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Storage of every single data point sent to AppsFlyer including organic data, full attribution and engagement data, session data, click data, and more"
+          },
+          {
+            "f": "Data report exports",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "From the Compare plans grid on appsflyer.com/pricing. Growth is $0.07 per conversion after a Welcome Package of 12,000; Enterprise is custom-priced. Adjust publishes no comparable grid; its TrueLink tiers are in the ladders above."
+  },
+  "ladders": {
+    "label": "Link tier ladders",
+    "heading": {
+      "grad": "TrueLink tiers vs Deep Linking Suite tiers,",
+      "rest": "with the limits at each step."
+    },
+    "lede": "Both vendors ship four link tiers. Read across for where <a href=\"/en/glossary/deferred-deep-linking\">deferred deep linking</a>, the API and branded domains start.",
+    "pairs": [
+      {
+        "title": "Link product tiers",
+        "a": {
+          "product": "Adjust TrueLink",
+          "steps": [
+            {
+              "name": "Base",
+              "price": "In free Base",
+              "items": [
+                "Deferred deep links included",
+                "Campaign Lab link builder",
+                "Short links on yourbrand.go.link"
+              ]
+            },
+            {
+              "name": "Core Starter",
+              "price": "Core quote",
+              "items": [
+                "Link and QR code APIs",
+                "ODDL: last click within 15 minutes",
+                "Web routing, UTM translation"
+              ]
+            },
+            {
+              "name": "Core Standard",
+              "price": "Core quote",
+              "items": [
+                "Your own branded domain",
+                "Higher API limits"
+              ]
+            },
+            {
+              "name": "Enterprise",
+              "price": "Enterprise quote",
+              "items": [
+                "Several link domains",
+                "Highest API limits",
+                "Governance"
+              ]
+            }
+          ]
+        },
+        "b": {
+          "product": "AppsFlyer Deep Linking Suite",
+          "steps": [
+            {
+              "name": "Zero",
+              "price": "Free",
+              "items": [
+                "Short links, QR codes, click reporting",
+                "Social-to-app landing pages",
+                "No deferred links, no API"
+              ]
+            },
+            {
+              "name": "Standard",
+              "price": "Quote",
+              "items": [
+                "Deferred deep linking",
+                "Smart Script, referrals",
+                "OneLink MCP"
+              ]
+            },
+            {
+              "name": "Advanced",
+              "price": "Quote",
+              "tag": "Most popular",
+              "items": [
+                "API: 100K writes a month",
+                "Smart Banners, branded links, bulk links",
+                "Raw data export from the UI"
+              ]
+            },
+            {
+              "name": "Premium",
+              "price": "Quote",
+              "items": [
+                "API: 7.5M writes a month",
+                "Data Locker, 20+ ESPs",
+                "Support with SLAs"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Links inside the attribution plan",
+        "a": {
+          "product": "Adjust packages",
+          "steps": [
+            {
+              "name": "Base",
+              "price": "Free, year one",
+              "items": [
+                "1,500 conversions a month",
+                "TrueLink Base"
+              ]
+            },
+            {
+              "name": "Core",
+              "price": "Quote",
+              "items": [
+                "Up to 250,000 conversions a year",
+                "TrueLink Core Starter or Standard"
+              ]
+            },
+            {
+              "name": "Enterprise",
+              "price": "Quote",
+              "items": [
+                "2.5 million+ conversions a year",
+                "TrueLink Enterprise"
+              ]
+            }
+          ]
+        },
+        "b": {
+          "product": "AppsFlyer attribution plans",
+          "steps": [
+            {
+              "name": "Zero",
+              "price": "Free",
+              "items": [
+                "Clicks and impressions only",
+                "No attribution, no deferred links"
+              ]
+            },
+            {
+              "name": "Growth",
+              "price": "$0.07 / conversion",
+              "items": [
+                "After 12,000 free conversions",
+                "Deferred links, Smart Banners, branded links"
+              ]
+            },
+            {
+              "name": "Enterprise",
+              "price": "Quote",
+              "items": [
+                "Bulk links, ESP integration",
+                "OneLink API"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core puts deferred deep links, short links and QR codes in its $40 plan, next to attribution for four ad channels.",
+    "airbridgeLink": {
+      "href": "/en/product/deep-linking",
+      "text": "Airbridge deep linking"
+    }
+  },
+  "billing": {
+    "label": "Limits and billing",
+    "heading": {
+      "grad": "What TrueLink and OneLink",
+      "rest": "meter, cap and charge."
+    },
+    "lede": "For link products the meter is rarely a click. It's conversions on the attribution side, API writes and link counts on the link side, and what happens when a contract ends.",
+    "rows": [
+      {
+        "label": "Link clicks",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not named as billable"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not named as billable"
+        }
+      },
+      {
+        "label": "Installs from links",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Attributions and reattributions are conversions"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth",
+            "kind": "paid"
+          },
+          "text": "Owned media activity is billable on attribution plans"
+        }
+      },
+      {
+        "label": "API writes",
+        "a": {
+          "tier": {
+            "label": "Rate only",
+            "kind": "all"
+          },
+          "text": "Per-second limits; contract changes sync within 20 minutes"
+        },
+        "b": {
+          "tier": {
+            "label": "Monthly cap",
+            "kind": "paid"
+          },
+          "text": "POST, PUT and DELETE count; GET and QR requests don't"
+        }
+      },
+      {
+        "label": "Short links",
+        "a": {
+          "tier": {
+            "label": "By contract",
+            "kind": "paid"
+          },
+          "text": "Quota per contract; repeated parameters count once; long links unlimited"
+        },
+        "b": {
+          "tier": {
+            "label": "Account cap",
+            "kind": "paid"
+          },
+          "text": "Up to 120,000 links per account"
+        }
+      },
+      {
+        "label": "Contract ends",
+        "a": {
+          "text": "The API falls back to long links"
+        },
+        "b": {
+          "text": "Most OneLink features stop; branded-domain links stop resolving"
+        }
+      },
+      {
+        "label": "Usage history",
+        "a": {
+          "text": "Not documented"
+        },
+        "b": {
+          "text": "OneLink API dashboard shows four months"
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core counts data points, not links or clicks: 500,000 a month are included, then $0.0001 each.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/plans-and-payments",
+      "text": "Airbridge plan limits"
+    }
+  },
+  "deepDives": [
+    {
+      "label": "API throughput",
+      "heading": {
+        "grad": "Link API limits in practice:",
+        "rest": "per second vs per month."
+      },
+      "lede": "TrueLink limits speed; OneLink limits speed and monthly volume. Which one binds depends on whether you create links in bursts or steadily.",
+      "items": [
+        {
+          "title": "OneLink at full speed",
+          "text": "At 1,000 writes a second, Advanced's 100K monthly quota lasts 100 seconds and Premium's 7.5M about two hours. Spread evenly, that's roughly 3,300 or 250,000 writes a day."
+        },
+        {
+          "title": "TrueLink at full speed",
+          "text": "Adjust's developer docs allow 50 short links a second per app, or 180,000 an hour. Bulk calls take up to 100 links at 100 calls per 2 seconds, so up to 5,000 links a second in theory, inside a 200-a-second account cap. Its pricing page lists higher limits on Core Standard and Enterprise without numbers."
+        },
+        {
+          "title": "What ends first",
+          "text": "On Adjust, the contract's short-link quota; after it, the API hands back long links, which are unlimited. On AppsFlyer, the monthly write quota; reads and QR calls don't count against it."
+        }
+      ]
+    },
+    {
+      "label": "Deferred deep links",
+      "heading": {
+        "grad": "Deferred deep linking:",
+        "rest": "ODDL vs Unified Deep Linking."
+      },
+      "lede": "Both products match the most recent click within 15 minutes of first open, then fall back to slower attribution data. The gates and the payload differ.",
+      "items": [
+        {
+          "title": "Adjust ODDL",
+          "text": "Sends the destination from the latest eligible click without waiting for attribution. Off by default, Core Starter or higher. IP-only matching needs probabilistic modeling switched on."
+        },
+        {
+          "title": "AppsFlyer UDL",
+          "text": "One callback handles direct and deferred links, routing on deep_link_value plus up to ten sub-parameters. For new users it returns no media source or campaign."
+        },
+        {
+          "title": "On iOS",
+          "text": "Adjust's optional LinkMe reads the pasteboard on iOS 15+, with a paste prompt. AppsFlyer hosts the apple-app-site-association and assetlinks.json files for you."
+        }
+      ],
+      "airbridgeNote": "Deferred deep links come with Airbridge Core.",
+      "airbridgeLink": {
+        "href": "/en/blog/deferred-deeplink-vs-standard-deep-link",
+        "text": "Deferred vs standard deep links"
+      }
+    },
+    {
+      "label": "Firebase migration",
+      "heading": {
+        "grad": "Leaving Firebase Dynamic Links:",
+        "rest": "Adjust vs AppsFlyer."
+      },
+      "lede": "Both publish a path off Firebase Dynamic Links. AppsFlyer documents the parameter map; Adjust offers a spreadsheet tool.",
+      "items": [
+        {
+          "title": "AppsFlyer",
+          "text": "Its parameter map turns link into deep_link_value, utm_source into pid and utm_campaign into c. Bulk CSV migration and API creation aren't on the free plan, and running both SDKs double-counts attribution."
+        },
+        {
+          "title": "Adjust",
+          "text": "Its guide, as shown in search results, uses a Google Sheets and Apps Script tool that exports FDL links, maps parameters and recreates them through the bulk link API, after SDK and TrueLink setup."
+        },
+        {
+          "title": "Before you cut over",
+          "text": "List every live page.link URL, including ones printed on QR codes, and test password-reset and referral flows first."
+        }
+      ],
+      "airbridgeNote": "Airbridge publishes its own Firebase Dynamic Links migration guide.",
+      "airbridgeLink": {
+        "href": "https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge",
+        "text": "Migrate Firebase Dynamic Links to Airbridge"
+      }
+    }
+  ],
+  "platforms": {
+    "label": "SDKs and surfaces",
+    "heading": {
+      "grad": "Adjust vs AppsFlyer SDKs",
+      "rest": "and where links can route."
+    },
+    "sdks": {
+      "a": [
+        "Android",
+        "iOS",
+        "Unity",
+        "Flutter",
+        "React Native",
+        "Cordova",
+        "Cocos2d-x",
+        ".NET MAUI",
+        "Corona",
+        "Web",
+        "Smart Banner",
+        "Windows",
+        "Steamworks",
+        "Adobe Experience extension"
+      ],
+      "b": [
+        "Android",
+        "iOS",
+        "React Native",
+        "Unity",
+        "Flutter",
+        "NativeScript",
+        "Cordova",
+        "Xamarin",
+        "Capacitor",
+        "Unreal",
+        "Cocos2d",
+        "Web (Smart Script / Smart Banner)"
+      ]
+    },
+    "rows": [
+      {
+        "label": "No-SDK links",
+        "a": {
+          "text": "Not documented"
+        },
+        "b": {
+          "tier": {
+            "label": "Zero",
+            "kind": "all"
+          },
+          "text": "Creating links, QR codes and landing pages works without the SDK"
+        }
+      },
+      {
+        "label": "Desktop visitors",
+        "a": {
+          "text": "Web SDK"
+        },
+        "b": {
+          "text": "Smart Script routes desktop visitors, for example through a QR code"
+        }
+      },
+      {
+        "label": "Connected TV",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "QR codes in CTV links via CTV AdVision"
+        },
+        "b": {
+          "text": "Not documented for OneLink"
+        }
+      },
+      {
+        "label": "Domestic China",
+        "a": {
+          "text": "Not documented"
+        },
+        "b": {
+          "text": "Deep linking supported, per the suite's pricing page"
+        }
+      },
+      {
+        "label": "Ad network limits",
+        "a": {
+          "text": "Apple Ads: no deep links; Meta and Snapchat: both; Twitter: direct only"
+        },
+        "b": {
+          "text": "Suite covers owned media only; no paid partner integrations"
+        }
+      }
+    ],
+    "note": "SDK lists from dev.adjust.com/en/sdk and dev.appsflyer.com. Agencies can't create OneLink templates or links; OneLink serves custom and owned media sources."
+  },
+  "scenarios": {
+    "heading": {
+      "grad": "AppsFlyer or Adjust",
+      "rest": "for deep linking?"
+    },
+    "items": [
+      {
+        "title": "Is it AppsFlyer or Adjust for deep linking?",
+        "text": "If you already pay one of them for attribution, use its link product: both include links in their attribution plans. If you only need links, AppsFlyer is the one that also sells them on their own."
+      },
+      {
+        "title": "What deep linking features differ between AppsFlyer and Adjust?",
+        "text": "Mostly the gates and limits: deferred links free on Adjust Base but paid at AppsFlyer, a monthly API quota only at AppsFlyer, and email-provider integration only listed by AppsFlyer."
+      },
+      {
+        "title": "OneLink vs Branch vs Adjust: where does Branch fit?",
+        "text": "Branch is the third link specialist. Our AppsFlyer OneLink vs Branch and Adjust vs Branch pages cover its limits and plans."
+      },
+      {
+        "title": "We need millions of links a month. Which API holds up?",
+        "text": "OneLink Premium allows 7.5M writes a month at 1,000 a second. TrueLink publishes no monthly cap but limits each app to 50 short links a second; ask Adjust what short-link count your contract includes."
+      },
+      {
+        "title": "We only want free QR codes and short links.",
+        "text": "OneLink Zero does that with no time limit and no SDK. Adjust's free Base package also includes them, for the first year."
+      },
+      {
+        "title": "We're replacing Firebase Dynamic Links for referrals.",
+        "text": "Referral links must survive an install, so you need deferred deep links: Adjust Base, or OneLink Standard or Growth. AppsFlyer's referral and user-invite links start on Standard."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is AppsFlyer OneLink free?",
+      "a": "The Zero tier is free with no payment details: short links, deep links, QR codes, link management, click reporting and social-to-app landing pages. It doesn't include deferred deep linking or the OneLink API."
+    },
+    {
+      "q": "Does Adjust include deferred deep linking for free?",
+      "a": "Yes, TrueLink Base includes <a href=\"/en/glossary/deferred-deep-linking\">deferred deep linking</a>, and Base is free up to 1,500 conversions a month in the first year. The faster 15-minute Optimized Deferred Deep Linking needs Core Starter."
+    },
+    {
+      "q": "What are the TrueLink API rate limits?",
+      "a": "50 short-link requests a second per app, 100 bulk requests per 2 seconds with up to 100 links each, and 200 requests a second per account. Going over returns HTTP 429."
+    },
+    {
+      "q": "What are the OneLink API limits?",
+      "a": "1,000 requests a second per account and 25 a second for QR codes. Monthly quotas are 100K writes on Advanced and 7.5M on Premium."
+    },
+    {
+      "q": "How many OneLink links can an account create?",
+      "a": "Up to 120,000 links and 600 templates. AppsFlyer says one template per app is usually enough, and template edits take up to an hour to apply."
+    },
+    {
+      "q": "Can I buy Adjust TrueLink without attribution?",
+      "a": "Adjust's documentation sells TrueLink inside its Base, Core and Enterprise packages; we found no standalone offer. AppsFlyer sells OneLink standalone as the Deep Linking Suite."
+    },
+    {
+      "q": "Is there a cheaper option for deferred deep links and attribution?",
+      "a": "Airbridge Core is from $40 a month, with deferred deep links, short links, QR codes and SKAN 4 reporting, attribution for Meta, Google Ads, Apple Ads and TikTok, and a 14-day free trial."
+    }
+  ],
+  "related": [
+    {
+      "label": "AppsFlyer OneLink vs Branch",
+      "href": "/en/appsflyer-onelink-vs-branch",
+      "desc": "Two link specialists compared"
+    },
+    {
+      "label": "Adjust vs Branch",
+      "href": "/en/adjust-vs-branch",
+      "desc": "TrueLink against Branch links"
+    },
+    {
+      "label": "Adjust vs Firebase",
+      "href": "/en/adjust-vs-firebase",
+      "desc": "Replacing Dynamic Links"
+    },
+    {
+      "label": "AppsFlyer vs Adjust",
+      "href": "/en/appsflyer-vs-adjust",
+      "desc": "The full MMP comparison"
+    },
+    {
+      "label": "AppsFlyer OneLink vs Dub",
+      "href": "/en/appsflyer-onelink-vs-dub",
+      "desc": "App links vs a link platform"
+    },
+    {
+      "label": "Airbridge vs AppsFlyer deep linking",
+      "href": "/en/blog/appsflyer-vs-airbridge-deep-linking",
+      "desc": "OneLink against Airbridge links"
+    },
+    {
+      "label": "Firebase Dynamic Links alternatives",
+      "href": "/en/blog/firebase-dynamic-links-alternatives-2027",
+      "desc": "Where to move your links"
+    },
+    {
+      "label": "Deferred deep linking guide",
+      "href": "/en/blog/deferred-deeplink-implementation-guide-for-ios-android",
+      "desc": "Setup on iOS and Android"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Adjust pricing (Base, Core, Enterprise; TrueLink tiers)",
+      "url": "https://www.adjust.com/pricing/"
+    },
+    {
+      "label": "Adjust Help Center: manage invoices",
+      "url": "https://help.adjust.com/en/article/manage-invoices"
+    },
+    {
+      "label": "Adjust Help Center: TrueLink",
+      "url": "https://help.adjust.com/en/article/truelink-adjusts-deep-linking-solution"
+    },
+    {
+      "label": "Adjust developer docs: Deep link generator API",
+      "url": "https://dev.adjust.com/en/api/deep-link-generator-api/"
+    },
+    {
+      "label": "Adjust Help Center: Optimized Deferred Deep Linking",
+      "url": "https://help.adjust.com/en/article/optimized-deferred-deep-linking-oddl"
+    },
+    {
+      "label": "Adjust developer docs: LinkMe and additional deep link features",
+      "url": "https://dev.adjust.com/en/sdk/flutter/features/deep-links/additional/"
+    },
+    {
+      "label": "Adjust Help Center: link limits",
+      "url": "https://help.adjust.com/en/article/link-limit"
+    },
+    {
+      "label": "Adjust Help Center: deep link support by network",
+      "url": "https://help.adjust.com/en/article/deep-link-support"
+    },
+    {
+      "label": "Adjust Help Center: CTV AdVision",
+      "url": "https://help.adjust.com/en/article/ctv-advision"
+    },
+    {
+      "label": "Adjust Help Center: Adjust MCP",
+      "url": "https://help.adjust.com/en/article/adjust-mcp"
+    },
+    {
+      "label": "Adjust developer docs: SDKs",
+      "url": "https://dev.adjust.com/en/sdk/"
+    },
+    {
+      "label": "Adjust blog: switching from Firebase",
+      "url": "https://www.adjust.com/blog/switching-from-firebase/"
+    },
+    {
+      "label": "AppsFlyer Deep Linking pricing",
+      "url": "https://www.appsflyer.com/pricing/deep-linking/"
+    },
+    {
+      "label": "AppsFlyer pricing and Compare plans grid",
+      "url": "https://www.appsflyer.com/pricing/"
+    },
+    {
+      "label": "AppsFlyer Help Center: OneLink Standalone Deep Linking Suite",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/44703014449809-OneLink-Standalone-Deep-Linking-Suite"
+    },
+    {
+      "label": "AppsFlyer Help Center: plans, payments and billing",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/115000136303-Account-management-plans-payments-and-billing"
+    },
+    {
+      "label": "AppsFlyer Help Center: create a OneLink template",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/207032246-Create-a-OneLink-template"
+    },
+    {
+      "label": "AppsFlyer Help Center: OneLink links and limits",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/208874366"
+    },
+    {
+      "label": "AppsFlyer Help Center: short vs long OneLink URLs",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/360017132597-Understand-OneLink-short-vs-long-URLs"
+    },
+    {
+      "label": "AppsFlyer developer docs: OneLink API overview",
+      "url": "https://dev.appsflyer.com/hc/reference/onelinkapi_v2_overview"
+    },
+    {
+      "label": "AppsFlyer Help Center: OneLink API for large campaigns",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/360001250345-Use-OneLink-API-to-create-links-in-large-scale-campaigns"
+    },
+    {
+      "label": "AppsFlyer developer docs: iOS Unified Deep Linking",
+      "url": "https://dev.appsflyer.com/hc/docs/dl_ios_unified_deep_linking"
+    },
+    {
+      "label": "AppsFlyer developer docs: iOS Extended Deferred Deep Linking",
+      "url": "https://dev.appsflyer.com/hc/docs/dl_ios_ocds_ddl"
+    },
+    {
+      "label": "AppsFlyer developer docs: iOS deep linking setup",
+      "url": "https://dev.appsflyer.com/hc/docs/dl_ios_init_setup"
+    },
+    {
+      "label": "AppsFlyer developer docs: Android deep linking setup",
+      "url": "https://dev.appsflyer.com/hc/docs/dl_android_init_setup"
+    },
+    {
+      "label": "AppsFlyer Help Center: brand OneLink with your domain",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/360002329137-Brand-OneLink-with-your-domain"
+    },
+    {
+      "label": "AppsFlyer Help Center: QR-to-app",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/360015119718-QR-to-app-conversion"
+    },
+    {
+      "label": "AppsFlyer Help Center: web-to-app (Smart Banners, Smart Script)",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/360001237818-Convert-your-mobile-web-visitors-to-app-users"
+    },
+    {
+      "label": "AppsFlyer social-to-app",
+      "url": "https://www.appsflyer.com/products/deep-linking/social-to-app/"
+    },
+    {
+      "label": "AppsFlyer Help Center: migrate from Firebase Dynamic Links",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/16282289097105-Migrate-from-Firebase-Dynamic-Links-to-AppsFlyer"
+    },
+    {
+      "label": "AppsFlyer developer docs: SDKs",
+      "url": "https://dev.appsflyer.com/hc/docs/getting-started"
+    },
+    {
+      "label": "Airbridge pricing",
+      "url": "https://www.airbridge.io/en/pricing"
+    },
+    {
+      "label": "Airbridge Help Center: plans, plan limits and payment",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    },
+    {
+      "label": "Airbridge: migrating Firebase Dynamic Links",
+      "url": "https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge"
+    }
+  ]
+}

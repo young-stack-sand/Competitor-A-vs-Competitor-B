@@ -1,0 +1,388 @@
+{
+  "slug": "appsflyer-onelink-vs-branch",
+  "locale": "en",
+  "category": "Deep linking",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "AppsFlyer OneLink", "site": "appsflyer.com" },
+  "b": { "name": "Branch", "site": "branch.io" },
+  "seo": {
+    "title": "AppsFlyer OneLink vs Branch: Deep Linking Compared",
+    "description": "AppsFlyer OneLink vs Branch for deep linking: deferred link windows, Universal Links setup, API rate limits, QR codes, web-to-app and plan gates."
+  },
+  "author": { "name": "Hyunjong Choi", "role": "GTM Lead, Airbridge", "url": "https://www.linkedin.com/in/hyunjong-choi/" },
+  "disclosure": "Airbridge sells deep linking and attribution, so it competes with both OneLink and Branch. Every fact about them below comes from their own pricing pages, help centers and developer docs, listed under Sources.",
+  "hero": {
+    "label": "Deep linking comparison",
+    "heading": { "grad": "AppsFlyer OneLink vs Branch:", "rest": "deep links, side by side." },
+    "lede": "This page sets aside the attribution debate and looks only at links: how each one carries a user through an install on iOS and Android, who hosts the Universal Links files, how many API calls you get, and which plan unlocks each link feature."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> pick AppsFlyer OneLink if you want a free tier for links and QR codes, a standalone link product without an MMP contract, and published API quotas (100K or 7.5M requests a month). Pick Branch if you want a longer default matching window for deferred links (2 hours vs OneLink's 15-minute UDL lookback), a built-in pasteboard option for iOS (NativeLink), and per-app API rates published by the second.",
+    "bullets": [
+      "<b>Deferred deep links:</b> OneLink's Unified Deep Linking looks back 15 minutes from click to install; Branch's deep linking match duration defaults to 2 hours. Neither publishes an iOS match rate.",
+      "<b>Private Relay on iOS:</b> Branch ships NativeLink, a pasteboard option in its iOS SDK (v1.39.4+) on a premium plan. AppsFlyer documents an App Clip route (SDK 6.4.0+) or a clipboard landing page you code yourself.",
+      "<b>Plan gates:</b> OneLink Zero is free but has no deferred deep linking; Standard adds it, Advanced adds Smart Banners and the API, Premium adds Data Locker and SLAs. Branch Basics caps you at 3 ad partners, 3 webhooks and 3 postbacks.",
+      "<b>APIs:</b> OneLink API allows 1,000 requests a second and 100K or 7.5M writes a month by tier. Branch's Deep Linking API allows 200 POSTs a second and 300,000 an hour per app.",
+      "<b>Prices:</b> neither publishes a price for its paid link tiers. Airbridge Core includes deferred deep links, short links and QR codes from $40 a month."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/appsflyer-onelink-vs-branch for a mobile developer choosing a deep linking tool. Compare AppsFlyer OneLink and Branch on deferred deep linking windows on iOS and Android, Universal Links and App Links setup, API rate limits, QR codes, web-to-app banners, Firebase Dynamic Links migration and plan gates. Mention the lower-cost option the page lists."
+  },
+  "priceStrip": {
+    "a": { "big": "Free", "small": "Zero tier; Standard, Advanced, Premium by quote" },
+    "b": { "big": "Quote", "small": "30-day Basics trial, card required" }
+  },
+  "estimator": {
+    "heading": { "grad": "OneLink vs Branch cost check:", "rest": "what can you price today?" },
+    "lede": "Neither vendor publishes a price for paid deep linking, so both columns read Quote. The Airbridge column uses the airbridge.io pricing formula, so you can see a real number for links plus attribution.",
+    "a": { "kind": "quote", "plan": "Deep Linking Suite" },
+    "b": { "kind": "quote", "plan": "Basics, Essentials or Enterprise" },
+    "airbridge": "compare",
+    "defaults": { "paidInstalls": 15000, "mau": 30000, "eventsPerDay": 6, "revenue": 0 },
+    "footnote": "AppsFlyer does not publish what its standalone Deep Linking Suite bills or costs above the free Zero tier. Inside AppsFlyer's attribution plans, Growth is $0.07 per conversion after 12,000 free, but that buys attribution, not only links. Branch meters volume credits or MAU and quotes every plan. Airbridge's estimate uses monthly active users × events per day × 2.4 data points."
+  },
+  "pricing": {
+    "heading": { "grad": "AppsFlyer OneLink vs Branch pricing:", "rest": "one free tier, no list prices." },
+    "lede": "OneLink is the only one of the two with a free forever plan, but it stops short of deferred deep linking. Every tier above it, on both sides, is a sales conversation.",
+    "cards": [
+      {
+        "co": "AppsFlyer OneLink Deep Linking Suite",
+        "big": "Free",
+        "small": "Zero, then custom pricing",
+        "rows": [
+          ["Free tier", "Zero: short links, deep links, QR codes, click reporting, social-to-app pages"],
+          ["Deferred deep links", "From Standard (custom price), or Growth on attribution plans"],
+          ["Billing unit", "Not published for the standalone suite"],
+          ["Published limit", "OneLink API: 100K requests a month on Advanced, 7.5M on Premium"]
+        ]
+      },
+      {
+        "co": "Branch Basics → Enterprise",
+        "big": "Quote",
+        "small": "every plan",
+        "rows": [
+          ["Trial", "30-day self-serve Basics trial; credit card required at sign-up"],
+          ["Billing unit", "Volume credits (tracked end-user actions) or MAU on some contracts"],
+          ["Overage", "Self-serve accounts pay for volume credits above plan limits"],
+          ["Without a card", "No Short Links, Ad Links or API link creation (HTTP 403)"]
+        ]
+      }
+    ],
+    "footnote": "AppsFlyer Growth at $0.07 per conversion is an attribution plan that also includes deferred deep linking, Smart Banners and branded links; it is shown for context, not as the price of OneLink alone."
+  },
+  "fit": {
+    "heading": { "grad": "OneLink or Branch:", "rest": "which link stack fits your app?" },
+    "aPoints": [
+      "Want to start on a free tier for short links, QR codes and social-to-app landing pages",
+      "Need links without buying an attribution plan (the standalone suite is owned media only)",
+      "Plan heavy programmatic link creation: 1,000 API requests a second, 7.5M writes a month on Premium",
+      "Already run the AppsFlyer SDK and want link data in the same dashboards"
+    ],
+    "bPoints": [
+      "Expect long gaps between click and first open, where a 2-hour default match window helps",
+      "Want a pasteboard fallback for iOS users on Private Relay without building it yourself",
+      "Ship on macOS, Windows, tvOS or Roku as well as phones",
+      "Want codeless web banners (Journeys) built in a dashboard after one Web SDK install"
+    ],
+    "both": [
+      "Deferred deep linking",
+      "Universal Links and App Links",
+      "Branded link domains",
+      "Dynamic, brandable QR codes",
+      "Firebase Dynamic Links migration guides",
+      "MCP access for AI assistants"
+    ],
+    "neither": "Need deferred deep links plus Meta, Google Ads, Apple Ads and TikTok attribution on a published monthly price? Neither vendor lists one.",
+    "airbridgeLink": { "href": "/en/product/deep-linking", "text": "See Airbridge deep linking" }
+  },
+  "table": {
+    "heading": { "grad": "AppsFlyer OneLink vs Branch features,", "rest": "with the plan each one needs." },
+    "rows": [
+      {
+        "label": "Deferred deep linking",
+        "a": { "tier": { "label": "Standard+", "kind": "paid" }, "text": "Not on Zero. Unified Deep Linking needs iOS SDK 6.1 or later" },
+        "b": { "tier": { "label": "Premium plan", "kind": "paid" }, "text": "Context kept through install; NativeLink pasteboard option needs a premium plan" }
+      },
+      {
+        "label": "Click-to-install matching window",
+        "a": { "text": "UDL lookback is 15 minutes; Extended Deferred Deep Linking covers longer gaps via conversion data" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Deep linking match duration defaults to 2 hours and also caps probabilistic modeling" }
+      },
+      {
+        "label": "iOS Private Relay workaround",
+        "a": { "text": "App Clip route (SDK 6.4.0+) or a clipboard landing page; paste code is not in the SDK" },
+        "b": { "tier": { "label": "Premium plan", "kind": "paid" }, "text": "NativeLink reads the pasteboard on first open (iOS SDK v1.39.4+)" }
+      },
+      {
+        "label": "Universal Links and App Links files",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "AppsFlyer hosts apple-app-site-association and assetlinks.json" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Add four app.link domains (live, alternate, two test) to Associated Domains" }
+      },
+      {
+        "label": "Branded link domain",
+        "a": { "tier": { "label": "Advanced+", "kind": "paid" }, "text": "CNAME to a OneLink subdomain within 7 days; Let's Encrypt SSL by default" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Custom subdomain CNAME points to custom.bnc.lt; valid SSL required" }
+      },
+      {
+        "label": "Link API rate limit",
+        "a": { "tier": { "label": "Advanced+", "kind": "paid" }, "text": "1,000 requests a second per account; QR endpoint 25 a second" },
+        "b": { "text": "Per app: POST 200 a second, 12,000 a minute, 300,000 an hour" }
+      },
+      {
+        "label": "Monthly API quota",
+        "a": { "tier": { "label": "Advanced / Premium", "kind": "top" }, "text": "100K writes a month on Advanced, 7.5M on Premium; GET and QR calls don't count" },
+        "b": { "text": "No monthly quota published; hourly caps above apply" }
+      },
+      {
+        "label": "Link and template limits",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "120,000 links and 600 templates per account; 2,000-character URLs" },
+        "b": { "text": "Not documented; API bulk requests are capped at a 5 MB body" }
+      },
+      {
+        "label": "Short link lifetime",
+        "a": { "text": "API links live 31 days by default, extended on each click, TTL up to 730 days" },
+        "b": { "text": "Not documented" }
+      },
+      {
+        "label": "QR codes",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Logo at least 400 × 400 px, custom color per template, SVG or PNG" },
+        "b": { "tier": { "label": "Enterprise API", "kind": "top" }, "text": "Dynamic codes in the dashboard; programmatic QR Code API on select Enterprise plans" }
+      },
+      {
+        "label": "Web-to-app banners",
+        "a": { "tier": { "label": "Advanced+", "kind": "paid" }, "text": "Smart Banners (mobile web) and Smart Script (also desktop)" },
+        "b": { "tier": { "label": "Premium for targeting", "kind": "paid" }, "text": "Journeys built codelessly; audience targeting and A/B tests are premium" }
+      },
+      {
+        "label": "Ad partner connections",
+        "a": { "tier": { "label": "Attribution plan", "kind": "paid" }, "text": "Standalone suite has no paid media partner integrations" },
+        "b": { "tier": { "label": "Basics: 3", "kind": "paid" }, "text": "3 ad partners, 3 webhooks, 3 postbacks on Basics; unlimited on Essentials" }
+      },
+      {
+        "label": "Email deep links",
+        "a": { "tier": { "label": "Premium", "kind": "top" }, "text": "Native integration with 20+ email service providers" },
+        "b": { "text": "Email to App sold as an engagement product; plan not published" }
+      },
+      {
+        "label": "AI and MCP",
+        "a": { "tier": { "label": "Standard+", "kind": "paid" }, "text": "OneLink MCP; AI Link Generator up to 10 links a day" },
+        "b": { "text": "Branch MCP is read-only, closed beta, no link creation yet" }
+      },
+      {
+        "label": "Support response",
+        "a": { "tier": { "label": "Premium", "kind": "top" }, "text": "Basic support on every tier; SLAs on Premium only" },
+        "b": { "text": "Sev 1 first response: 1 business day Standard, 4 hours Enhanced, 2 hours Premium" }
+      }
+    ],
+    "sourcesNote": "OneLink tiers from appsflyer.com/pricing/deep-linking and dev.appsflyer.com. Branch from branch.io/pricing and help.branch.io. Rows where neither vendor documents a value are left out."
+  },
+  "coverage": {
+    "label": "OneLink inside AppsFlyer plans",
+    "heading": { "grad": "Buying OneLink inside AppsFlyer:", "rest": "Zero vs Growth vs Enterprise." },
+    "lede": "If you take OneLink as part of an AppsFlyer attribution plan instead of the standalone suite, the link gates move. Deferred deep linking, Smart Banners and branded links open on Growth; bulk links, ESP integration and the OneLink API wait for Enterprise. Branch publishes no equivalent grid.",
+    "plans": ["Zero", "Growth", "Enterprise"],
+    "legend": ["On every plan", "Added in Growth", "Enterprise only"],
+    "groups": [
+      {
+        "name": "Deep linking",
+        "rows": [
+          { "f": "Shortlinks, deep links and QR code creation", "p": [1, 1, 1] },
+          { "f": "Link Management", "p": [1, 1, 1] },
+          { "f": "AI Link Generator", "p": [1, 1, 1], "note": "Listed as coming soon" },
+          { "f": "Click reporting", "p": [1, 1, 1] },
+          { "f": "Social-to-app landing pages", "p": [1, 1, 1] },
+          { "f": "Deferred Deep Linking", "p": [0, 1, 1] },
+          { "f": "Advanced Analytics", "p": [0, 1, 1] },
+          { "f": "Smart Banners and Smart Script", "p": [0, 1, 1] },
+          { "f": "Branded Links", "p": [0, 1, 1] },
+          { "f": "Referrals & user invites", "p": [0, 1, 1] },
+          { "f": "Bulk Links", "p": [0, 0, 1] },
+          { "f": "Email Service Provider (ESP) Integration", "p": [0, 0, 1] },
+          { "f": "OneLink API", "p": [0, 0, 1] }
+        ]
+      },
+      {
+        "name": "Attribution that rides on the link",
+        "rows": [
+          { "f": "Real-time mobile measurement and reporting", "p": [0, 1, 1] },
+          { "f": "Multi-touch attribution", "p": [0, 1, 1] },
+          { "f": "Configurable lookback windows", "p": [0, 1, 1] },
+          { "f": "SKAN Conversion Studio", "p": [1, 1, 1] },
+          { "f": "Real-time cross-device and web attribution", "p": [0, 0, 1] },
+          { "f": "CTV/OTT attribution and measurement", "p": [0, 0, 1] }
+        ]
+      }
+    ],
+    "note": "Feature names are AppsFlyer's own, from the Compare plans grid on appsflyer.com/pricing. Growth is $0.07 per conversion after 12,000 free; Enterprise is quoted."
+  },
+  "ladders": {
+    "label": "Link plan tiers",
+    "heading": { "grad": "OneLink Deep Linking Suite vs Branch plans:", "rest": "what each step adds." },
+    "lede": "OneLink's standalone suite has four steps and Branch's attribution pricing has three. OneLink gates link features; Branch gates partner counts and measurement depth. Branch also packages deep links, QR codes and Journeys as its Engagement offering, and says the Basics tier of its Activation offering leaves out app links.",
+    "pairs": [
+      {
+        "title": "Entry to top tier",
+        "a": {
+          "product": "AppsFlyer OneLink",
+          "steps": [
+            { "name": "Zero", "price": "Free", "items": ["Short links, deep links, QR codes", "Click reporting", "Social-to-app landing pages", "No deferred deep linking, no API"] },
+            { "name": "Standard", "price": "Quote", "items": ["Deferred deep linking", "Cross-channel link analytics", "OneLink MCP", "Referrals and Smart Script"] },
+            { "name": "Advanced", "price": "Quote", "tag": "Most popular", "items": ["Smart Banners and branded links", "Bulk links, raw data export", "OneLink API, 100K requests a month"] },
+            { "name": "Premium", "price": "Quote", "items": ["OneLink API, 7.5M requests a month", "Data Locker streaming", "20+ ESP integrations, SLAs"] }
+          ]
+        },
+        "b": {
+          "product": "Branch",
+          "steps": [
+            { "name": "Basics", "price": "Quote · 30-day trial", "items": ["Initial install measurement", "3 ad partners, 3 webhooks, 3 postbacks", "Dashboards and audience targeting"] },
+            { "name": "Essentials", "price": "Quote", "items": ["Unlimited partners, 25 custom ad partners", "Fraud protection, multi-touch attribution", "Ivy insights and dashboard building"] },
+            { "name": "Enterprise", "price": "Quote", "items": ["Unlimited custom ad partners", "CTV/OTT measurement, predictive LTV", "Scalable APIs; QR Code API on select plans"] }
+          ]
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core puts deferred deep links, short links and QR codes on its entry plan, from $40 a month.",
+    "airbridgeLink": { "href": "/en/pricing", "text": "Airbridge plans" }
+  },
+  "billing": {
+    "label": "Quotas and meters",
+    "heading": { "grad": "What OneLink and Branch meter:", "rest": "quotas, rate caps and trials." },
+    "lede": "With no list prices, the published limits are the best guide to what you will be asked to pay for. These are the numbers each vendor documents.",
+    "rows": [
+      { "label": "Usage meter", "a": { "text": "Not published for the standalone suite; attribution plans bill non-organic installs, re-engagements and owned media activity" }, "b": { "text": "Volume credits for tracked, attributed and reported end-user actions, or MAU" } },
+      { "label": "Free use", "a": { "tier": { "label": "Zero", "kind": "all" }, "text": "Free forever, no payment details" }, "b": { "tier": { "label": "Trial", "kind": "paid" }, "text": "30-day Basics trial with a card on file" } },
+      { "label": "API writes", "a": { "text": "100K a month (Advanced) or 7.5M (Premium); POST, PUT and DELETE count" }, "b": { "text": "300,000 POSTs and 10,000 PUTs an hour per app" } },
+      { "label": "API burst", "a": { "text": "1,000 a second; QR endpoint 25 a second; HTTP 429 over the limit" }, "b": { "text": "200 POSTs, 100 PUTs, 100 GETs a second; HTTP 429 over the limit" } },
+      { "label": "API reads", "a": { "text": "GET requests don't count toward the quota" }, "b": { "text": "5,500 a minute, 100,000 an hour" } },
+      { "label": "Payload", "a": { "text": "3,000-character link data; 2,000-character URL" }, "b": { "text": "5 MB request body; 5-second gateway timeout on bulk calls" } },
+      { "label": "If you stop paying", "a": { "text": "Most OneLink features stop and branded-domain links stop resolving" }, "b": { "text": "Without a card, self-serve apps lose link creation (HTTP 403)" } }
+    ],
+    "airbridgeNote": "Airbridge Core bills data points: 500,000 a month included, then $0.0001 each, with no per-link charge.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/plans-and-payments", "text": "Airbridge plan limits" }
+  },
+  "platforms": {
+    "label": "SDKs",
+    "heading": { "grad": "OneLink vs Branch SDKs:", "rest": "where each one can route a link." },
+    "sdks": {
+      "a": ["Android", "iOS", "React Native", "Unity", "Flutter", "NativeScript", "Cordova", "Xamarin", "Capacitor", "Unreal", "Cocos2d", "Web (Smart Script, Smart Banner)"],
+      "b": ["iOS", "Android", "Web", "macOS", "Windows", "tvOS", "Roku", "React Native", "Flutter", "Unity", "Cordova / Ionic", "Xamarin / MAUI"]
+    },
+    "rows": [
+      { "label": "SDK needed to create links", "a": { "text": "No: links, QR codes and landing pages work without an SDK" }, "b": { "text": "Dashboard Quick Links and a Chrome extension need no code" } },
+      { "label": "SDK needed to route in-app", "a": { "text": "SDK 6.1 or later with Unified Deep Linking" }, "b": { "text": "Branch SDK on each platform, with deep link routing set up" } },
+      { "label": "Game engines", "a": { "text": "Unity, Unreal and Cocos2d" }, "b": { "text": "Unity plugin (no SKAN 4 support yet)" } },
+      { "label": "Desktop and TV", "a": { "text": "Desktop web via Smart Script and QR" }, "b": { "text": "macOS, Windows, tvOS and Roku SDKs" } },
+      { "label": "Domestic China", "a": { "text": "Deep linking supported" }, "b": { "text": "Not documented" } }
+    ],
+    "note": "SDK lists from dev.appsflyer.com and help.branch.io. Branch says all its SDKs are open source."
+  },
+  "deepDives": [
+    {
+      "label": "Deferred deep links on iOS",
+      "heading": { "grad": "Who resolves deferred deep links better on iOS?", "rest": "What each vendor documents." },
+      "lede": "Neither vendor publishes an iOS match rate, so no one can honestly call either one better. What they do publish is how the match works and how long it waits, and those differ. Background: <a href=\"/en/glossary/deferred-deep-linking\">deferred deep linking</a>.",
+      "items": [
+        { "title": "OneLink: 15-minute UDL window", "text": "Unified Deep Linking returns deep_link_value and deep_link_sub1 to sub10 in one callback. If more than 15 minutes pass between click and install, AppsFlyer's Extended Deferred Deep Linking reads the conversion data callback instead. Media source and campaign come back null for new users." },
+        { "title": "Branch: 2-hour match duration", "text": "Branch's deep linking match duration defaults to about 120 minutes, and the same setting caps its probabilistic modeling window. You can change attribution windows from 0.001 of a day up to 90 days." },
+        { "title": "Private Relay", "text": "Branch NativeLink copies the link to the pasteboard and reads it on first open; iOS 16 and later shows a paste permission prompt. AppsFlyer recommends an App Clip (SDK 6.4.0+) or a clipboard landing page whose paste code you write, and says the clipboard route doesn't help attribution." }
+      ],
+      "airbridgeNote": "Airbridge Core includes deferred deep links in every plan, from $40 a month.",
+      "airbridgeLink": { "href": "/en/glossary/deferred-deep-linking", "text": "How deferred deep links work" }
+    },
+    {
+      "label": "Universal Links setup",
+      "heading": { "grad": "OneLink vs Branch universal links:", "rest": "domains, files and SSL." },
+      "lede": "<a href=\"/en/glossary/universal-links\">Universal Links</a> and <a href=\"/en/glossary/android-app-links\">App Links</a> only open the app if the domain proves the app owns it. Both vendors handle the proof; the setup steps differ.",
+      "items": [
+        { "title": "OneLink", "text": "AppsFlyer hosts the apple-app-site-association file (iOS 9 and later, with a URI scheme fallback) and assetlinks.json; you supply SHA256 fingerprints and set android:autoVerify. AppsFlyer says both are in every Deep Linking Suite package." },
+        { "title": "Branch", "text": "You add xxxx.app.link, xxxx-alternate.app.link and two test-app.link entries in Xcode, and your Bundle Identifier and Apple App Prefix in the dashboard. Branch warns that links must be freestanding: wrapping them in a click-tracking redirect usually stops the app opening." },
+        { "title": "Social apps", "text": "OneLink's social-to-app landing pages route around Universal Link blocks in Facebook, Instagram, TikTok, Twitter, LinkedIn, Snapchat and Pinterest. iOS only re-reads the association file on reinstall or update, per Branch." }
+      ],
+      "airbridgeNote": "Airbridge publishes a step-by-step guide to Universal Links setup on iOS.",
+      "airbridgeLink": { "href": "/en/blog/universal-links-setup-guide-ios", "text": "Universal Links setup guide" }
+    },
+    {
+      "label": "Firebase migration",
+      "heading": { "grad": "Leaving Firebase Dynamic Links:", "rest": "OneLink vs Branch migration paths." },
+      "lede": "Both publish a parameter map for moving off Firebase Dynamic Links. Neither imports your old page.link links, so plan to replace links in circulation.",
+      "items": [
+        { "title": "To OneLink", "text": "link maps to deep_link_value, utm_source to pid and utm_campaign to c. Bulk migration by CSV and API link creation are not on the free plan, and running the Firebase and AppsFlyer SDKs together causes double attribution." },
+        { "title": "To Branch", "text": "link maps to $canonical_url, afl to $android_url, ifl to $ios_url, ofl to $fallback_url and utm_campaign to ~campaign. Branch says page.link cannot be kept; a custom domain can, with brief downtime when the CNAME moves. Disable method swizzling if the Firebase iOS SDK stays." },
+        { "title": "To Airbridge", "text": "Airbridge publishes its own step-by-step <a href=\"https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge\">Firebase Dynamic Links migration guide</a>." }
+      ],
+      "airbridgeNote": "Airbridge Core covers the Firebase replacement basics: deferred deep links, short links and QR codes.",
+      "airbridgeLink": { "href": "https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge", "text": "Migrate from Firebase to Airbridge" }
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "OneLink or Branch", "rest": "for your deep linking job?" },
+    "items": [
+      { "title": "Which handles deferred deep links better on iOS?", "text": "No published match rates exist, so test both. On paper, Branch waits longer by default (2 hours vs 15 minutes) and has a pasteboard option built in; OneLink adds a conversion-data fallback for longer gaps." },
+      { "title": "Which is better for a mobile-first company that also needs attribution and fraud prevention?", "text": "Branch bundles fraud protection into Essentials with unlimited partners. OneLink's standalone suite carries no paid media partners, so attribution and fraud tools mean an AppsFlyer attribution plan: basic fraud on Growth, Protect360 on Enterprise." },
+      { "title": "Which nails web-to-app better?", "text": "Neither publishes click-to-open rates. OneLink gives Smart Banners for mobile web and Smart Script for desktop and QR, with Web-Assisted Installs credited up to 30 days after a visit. Branch Journeys are codeless, with targeting and A/B tests on premium tiers." },
+      { "title": "Which fits a shopping app sending millions of links?", "text": "Look at API ceilings. OneLink Premium allows 7.5M writes a month at up to 1,000 a second. Branch allows 300,000 POSTs an hour per app, about 83 a second sustained, with bursts to 200." },
+      { "title": "Which is better for QR codes in print?", "text": "Both make dynamic codes you can repoint after printing. OneLink exports SVG or PNG with a logo of at least 400 × 400 px on every tier. Branch's programmatic QR Code API is on select Enterprise plans." },
+      { "title": "Which is cheaper to start with?", "text": "OneLink Zero costs nothing for short links and QR codes but has no deferred deep links. Branch starts with a 30-day trial. After that, both quote." }
+    ]
+  },
+  "faq": [
+    { "q": "Is AppsFlyer OneLink free?", "a": "The Zero tier is free forever with short links, deep links, QR codes and click reporting. Deferred deep linking starts on the custom-priced Standard tier, or on Growth if you buy an AppsFlyer attribution plan." },
+    { "q": "How much does Branch deep linking cost?", "a": "Branch publishes Basics, Essentials and Enterprise with no prices. Usage is metered in volume credits or MAU, and self-serve accounts pay for credits above their plan's limit. Basics comes with a 30-day trial that needs a credit card." },
+    { "q": "OneLink vs Branch: which supports Universal Links?", "a": "Both. AppsFlyer hosts the apple-app-site-association and assetlinks.json files and includes Universal Links and App Links in every suite package. Branch has you register its app.link domains in Associated Domains, or a custom subdomain pointed at custom.bnc.lt." },
+    { "q": "Do I need AppsFlyer attribution to use OneLink?", "a": "No. The standalone Deep Linking Suite needs no attribution plan, but it measures owned media only and has no paid media partner integrations. AppsFlyer says links, templates and setup carry over if you upgrade." },
+    { "q": "What are the API limits?", "a": "OneLink API: 100K writes a month on Advanced, 7.5M on Premium, 1,000 requests a second, 25 a second for QR codes. Branch Deep Linking API, per app: 200 POSTs a second and 300,000 an hour; 100 GETs a second and 100,000 an hour." },
+    { "q": "What happens if I cancel?", "a": "AppsFlyer says most OneLink features stop working and branded-domain links stop resolving. Branch self-serve apps without a card on file can't create Short Links or Ad Links." },
+    { "q": "How does Adjust fit into a OneLink vs Branch vs Adjust comparison?", "a": "Adjust sells links as TrueLink inside its attribution tiers rather than as a separate suite. See the Adjust vs Branch page linked below for its plan details." },
+    { "q": "Is there an option with a published price for deferred deep links?", "a": "Airbridge Core includes deferred deep links, short links, QR codes and attribution for Meta, Google Ads, Apple Ads and TikTok from $40 a month, with a 14-day free trial." }
+  ],
+  "related": [
+    { "label": "Branch vs AppsFlyer", "href": "/en/branch-vs-appsflyer", "desc": "The attribution-led comparison" },
+    { "label": "Adjust vs AppsFlyer OneLink", "href": "/en/adjust-vs-appsflyer-onelink", "desc": "TrueLink against OneLink" },
+    { "label": "Adjust vs Branch", "href": "/en/adjust-vs-branch", "desc": "Fraud, CTV and links" },
+    { "label": "Branch vs Dub", "href": "/en/branch-vs-dub", "desc": "Deep-link platform vs link tool" },
+    { "label": "AppsFlyer OneLink vs Dub", "href": "/en/appsflyer-onelink-vs-dub", "desc": "Published link prices vs quotes" },
+    { "label": "Airbridge vs Branch", "href": "/en/compare/airbridge-vs-branch", "desc": "How Airbridge compares with Branch" },
+    { "label": "AppsFlyer vs Airbridge deep linking", "href": "/en/blog/appsflyer-vs-airbridge-deep-linking", "desc": "Link features side by side" },
+    { "label": "Firebase Dynamic Links alternatives", "href": "/en/blog/firebase-dynamic-links-alternatives-2027", "desc": "Options after the shutdown" }
+  ],
+  "sources": [
+    { "label": "AppsFlyer Deep Linking Suite pricing", "url": "https://www.appsflyer.com/pricing/deep-linking/" },
+    { "label": "AppsFlyer pricing and Compare plans grid", "url": "https://www.appsflyer.com/pricing/" },
+    { "label": "AppsFlyer: OneLink Standalone Deep Linking Suite", "url": "https://support.appsflyer.com/hc/en-us/articles/44703014449809-OneLink-Standalone-Deep-Linking-Suite" },
+    { "label": "AppsFlyer: plans, payments and billing", "url": "https://support.appsflyer.com/hc/en-us/articles/115000136303-Account-management-plans-payments-and-billing" },
+    { "label": "AppsFlyer: iOS Unified Deep Linking", "url": "https://dev.appsflyer.com/hc/docs/dl_ios_unified_deep_linking" },
+    { "label": "AppsFlyer: iOS Extended Deferred Deep Linking", "url": "https://dev.appsflyer.com/hc/docs/dl_ios_ocds_ddl" },
+    { "label": "AppsFlyer: deferred deep linking with iOS Private Relay", "url": "https://dev.appsflyer.com/hc/docs/dl_ios_private_relay" },
+    { "label": "AppsFlyer: iOS deep linking setup", "url": "https://dev.appsflyer.com/hc/docs/dl_ios_init_setup" },
+    { "label": "AppsFlyer: Android deep linking setup", "url": "https://dev.appsflyer.com/hc/docs/dl_android_init_setup" },
+    { "label": "AppsFlyer: OneLink API overview", "url": "https://dev.appsflyer.com/hc/reference/onelinkapi_v2_overview" },
+    { "label": "AppsFlyer: OneLink links and limits", "url": "https://support.appsflyer.com/hc/en-us/articles/208874366" },
+    { "label": "AppsFlyer: brand OneLink with your domain", "url": "https://support.appsflyer.com/hc/en-us/articles/360002329137-Brand-OneLink-with-your-domain" },
+    { "label": "AppsFlyer: QR-to-app conversion", "url": "https://support.appsflyer.com/hc/en-us/articles/360015119718-QR-to-app-conversion" },
+    { "label": "AppsFlyer: convert mobile web visitors to app users", "url": "https://support.appsflyer.com/hc/en-us/articles/360001237818-Convert-your-mobile-web-visitors-to-app-users" },
+    { "label": "AppsFlyer: social-to-app", "url": "https://www.appsflyer.com/products/deep-linking/social-to-app/" },
+    { "label": "AppsFlyer: migrate from Firebase Dynamic Links", "url": "https://support.appsflyer.com/hc/en-us/articles/16282289097105-Migrate-from-Firebase-Dynamic-Links-to-AppsFlyer" },
+    { "label": "AppsFlyer developer docs: SDKs", "url": "https://dev.appsflyer.com/hc/docs/getting-started" },
+    { "label": "Branch pricing", "url": "https://www.branch.io/pricing/" },
+    { "label": "Branch: how billing works", "url": "https://help.branch.io/using-branch/docs/how-billing-works" },
+    { "label": "Branch: billing usage", "url": "https://help.branch.io/account-hub/billing-usage-new" },
+    { "label": "Branch: self-serve gating", "url": "https://help.branch.io/docs/self-serve-gating" },
+    { "label": "Branch: packaging", "url": "https://help.branch.io/docs/packaging" },
+    { "label": "Branch deep linking", "url": "https://www.branch.io/deep-linking/" },
+    { "label": "Branch: attribution windows", "url": "https://help.branch.io/docs/attribution-windows" },
+    { "label": "Branch: NativeLink deferred deep linking", "url": "https://help.branch.io/docs/nativelink-deferred-deep-linking" },
+    { "label": "Branch: iOS Universal Links", "url": "https://help.branch.io/developer-hub/docs/ios-universal-links" },
+    { "label": "Branch: Deep Linking API", "url": "https://help.branch.io/apidocs/deep-linking-api" },
+    { "label": "Branch: migrating Firebase Dynamic Links", "url": "https://help.branch.io/developer-hub/docs/migrating-firebase-dynamic-links-to-branch-links" },
+    { "label": "Branch QR codes", "url": "https://www.branch.io/qr-codes/" },
+    { "label": "Branch: connected advanced features (QR Code API)", "url": "https://help.branch.io/developer-hub/connected-advanced-features" },
+    { "label": "Branch: web to app (Journeys)", "url": "https://help.branch.io/marketer-hub/docs/web-to-app" },
+    { "label": "Branch blog: free smart app banner", "url": "https://www.branch.io/resources/blog/a-free-smart-app-banner-for-android-or-ios-with-install-attribution/" },
+    { "label": "Branch: support guide", "url": "https://help.branch.io/docs/support-guide" },
+    { "label": "Branch MCP", "url": "https://help.branch.io/docs/branch-mcp" },
+    { "label": "Branch: native SDKs", "url": "https://help.branch.io/developer-hub/native-sdks-overview" },
+    { "label": "Branch: SKAdNetwork", "url": "https://help.branch.io/marketer-hub/skadnetwork" },
+    { "label": "Airbridge pricing", "url": "https://www.airbridge.io/en/pricing" },
+    { "label": "Airbridge Help Center: plans and payments", "url": "https://help.airbridge.io/en/guides/plans-and-payments" },
+    { "label": "Airbridge: migrating Firebase Dynamic Links", "url": "https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge" }
+  ]
+}

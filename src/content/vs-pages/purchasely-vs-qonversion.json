@@ -3,17 +3,30 @@
   "locale": "en",
   "category": "Subscription/paywall",
   "lastVerifiedIso": "2026-12-16",
-  "a": { "name": "Purchasely", "site": "purchasely.com" },
-  "b": { "name": "Qonversion", "site": "qonversion.io" },
+  "a": {
+    "name": "Purchasely",
+    "site": "purchasely.com"
+  },
+  "b": {
+    "name": "Qonversion",
+    "site": "qonversion.io"
+  },
   "seo": {
     "title": "Purchasely vs Qonversion: Pricing & Features Comparison",
     "description": "Purchasely vs Qonversion: a modular, quote-only paywall platform against one all-inclusive plan at 0.8% of revenue above $7K a month."
   },
-  "author": { "name": "Hyunjong Choi", "role": "GTM Lead, Airbridge", "url": "https://www.linkedin.com/in/hyunjong-choi/" },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
   "disclosure": "Airbridge doesn't offer paywalls or subscription management, so it complements rather than competes with Purchasely and Qonversion (it has no documented integration with either); vendor details on this page are drawn from their own websites and documentation.",
   "hero": {
     "label": "Subscription platform comparison",
-    "heading": { "grad": "Purchasely vs Qonversion:", "rest": "one plan with everything, or modules on a quote." },
+    "heading": {
+      "grad": "Purchasely vs Qonversion:",
+      "rest": "one plan with everything, or modules on a quote."
+    },
     "lede": "Qonversion sells a single self-serve plan and says every feature is in it. Purchasely presents its product as modules, adds a paid targeting add-on and an account-enabled web funnel, and prices the bundle privately. The trade-off is simplicity against tailoring."
   },
   "summary": {
@@ -27,33 +40,70 @@
     "aiPrompt": "Summarize https://www.airbridge.io/en/purchasely-vs-qonversion for a subscription app founder. Compare Purchasely's modular, quote-based offer with Qonversion's single Pro plan (free to $7K MTR, then 0.8%), covering paywall builders, experiments, refunds, web funnels, integrations and SDK coverage."
   },
   "priceStrip": {
-    "a": { "big": "Quote", "small": "modular, no public figure" },
-    "b": { "big": "0.8%", "small": "of all MTR in months over $7K" }
+    "a": {
+      "big": "Quote",
+      "small": "modular, no public figure"
+    },
+    "b": {
+      "big": "0.8%",
+      "small": "of all MTR in months over $7K"
+    }
   },
   "estimator": {
-    "heading": { "grad": "Purchasely vs Qonversion cost calculator:", "rest": "Qonversion's bill at your revenue." },
+    "heading": {
+      "grad": "Purchasely vs Qonversion cost calculator:",
+      "rest": "Qonversion's bill at your revenue."
+    },
     "lede": "Qonversion charges a share of the revenue its SDK processes, so its figure moves with the revenue slider. Purchasely returns Quote at every setting. Airbridge appears as the price of layering ad attribution on top.",
-    "a": { "kind": "quote", "plan": "Tailored" },
-    "b": { "kind": "revShare", "pct": 0.8, "freeUpToMonthlyRevenue": 7000, "over": "all", "plan": "Pro" },
+    "a": {
+      "kind": "quote",
+      "plan": "Tailored"
+    },
+    "b": {
+      "kind": "revShare",
+      "pct": 0.8,
+      "freeUpToMonthlyRevenue": 7000,
+      "over": "all",
+      "plan": "Pro",
+      "freeInclusive": true
+    },
     "airbridge": "addon",
-    "defaults": { "paidInstalls": 7000, "mau": 28000, "eventsPerDay": 6, "revenue": 18000 },
+    "defaults": {
+      "paidInstalls": 7000,
+      "mau": 28000,
+      "eventsPerDay": 6,
+      "revenue": 18000
+    },
     "footnote": "Qonversion figure: Pro, which bills each calendar month on its own, so a month back at or under $7K is free again. Enterprise is custom and adds services, not features. Purchasely has no published price. Airbridge's number multiplies monthly active users by daily events per user and 2.4, the method on airbridge.io/pricing."
   },
   "costCurve": {
     "label": "Cost curve",
-    "heading": { "grad": "Qonversion's price curve", "rest": "beside Purchasely's quote." },
+    "heading": {
+      "grad": "Qonversion's price curve",
+      "rest": "beside Purchasely's quote."
+    },
     "lede": "Qonversion's line is zero through $7K, jumps to $56 just past it, then climbs $8 for every extra $1,000. That's the full cost of its product, since nothing is sold separately. Purchasely is a quote band: compare its proposal to this line at your own revenue.",
     "xUnit": "revenue",
     "maxX": 100000,
     "mauPerPaid": 2,
     "revenuePerMau": 0.64,
     "eventsPerDay": 6,
-    "volumes": [5000, 7000, 8000, 20000, 50000, 100000],
+    "volumes": [
+      5000,
+      7000,
+      8000,
+      20000,
+      50000,
+      100000
+    ],
     "assumption": "The x axis is MTR as Qonversion defines it: everything its SDK processes in a calendar month, covering new subscriptions, renewals and one-time purchases.",
     "footnote": "Qonversion line: Pro, 0.8% of total tracked revenue once a month exceeds $7K. Purchasely band: tailored contract, amount not published."
   },
   "pricing": {
-    "heading": { "grad": "Purchasely vs Qonversion pricing:", "rest": "bundle on request, or a single rate." },
+    "heading": {
+      "grad": "Purchasely vs Qonversion pricing:",
+      "rest": "bundle on request, or a single rate."
+    },
     "lede": "Qonversion removes the usual pricing levers. Purchasely keeps all of them in the negotiation.",
     "cards": [
       {
@@ -61,10 +111,22 @@
         "big": "Quote",
         "small": "package built with sales",
         "rows": [
-          ["How you buy", "Request a tailored demo"],
-          ["What's listed", "Modules, not tiers or prices"],
-          ["Add-on", "Extended Targeting for server-side attributes and custom-event KPIs"],
-          ["Account-enabled", "Web2App Funnels; MCP server in beta"]
+          [
+            "How you buy",
+            "Request a tailored demo"
+          ],
+          [
+            "What's listed",
+            "Modules, not tiers or prices"
+          ],
+          [
+            "Add-on",
+            "Extended Targeting for server-side attributes and custom-event KPIs"
+          ],
+          [
+            "Account-enabled",
+            "Web2App Funnels; MCP server in beta"
+          ]
         ]
       },
       {
@@ -72,17 +134,32 @@
         "big": "0.8%",
         "small": "of MTR above $7K",
         "rows": [
-          ["Free", "Any month with MTR at or under $7K, no card, no trial clock"],
-          ["Seats and apps", "Unlimited, no per-seat or per-app fees"],
-          ["Feature tiers", "None: all features in Pro"],
-          ["Enterprise", "Custom; adds uptime SLA, CSM and an onboarding engineer"]
+          [
+            "Free",
+            "Any month with MTR at or under $7K, no card, no trial clock"
+          ],
+          [
+            "Seats and apps",
+            "Unlimited, no per-seat or per-app fees"
+          ],
+          [
+            "Feature tiers",
+            "None: all features in Pro"
+          ],
+          [
+            "Enterprise",
+            "Custom; adds uptime SLA, CSM and an onboarding engineer"
+          ]
         ]
       }
     ],
     "footnote": "Qonversion emails customers as they near $7K and shows a bill forecast in the dashboard. Purchasely publishes no billing rules, thresholds or seat limits."
   },
   "fit": {
-    "heading": { "grad": "Purchasely or Qonversion:", "rest": "which buying model suits you?" },
+    "heading": {
+      "grad": "Purchasely or Qonversion:",
+      "rest": "which buying model suits you?"
+    },
     "aPoints": [
       "Want a package shaped to your app by an account team",
       "Want onboarding journeys with quizzes feeding later screens",
@@ -103,127 +180,336 @@
       "Adjust, AppsFlyer and Branch"
     ],
     "neither": "Neither is built to attribute installs to ad campaigns. Both forward revenue events to an attribution partner that does.",
-    "airbridgeLink": { "href": "/en/blog/does-web-to-app-improve-profitability", "text": "Does web-to-app pay off?" }
+    "airbridgeLink": {
+      "href": "/en/blog/does-web-to-app-improve-profitability",
+      "text": "Does web-to-app pay off?"
+    }
   },
   "table": {
-    "heading": { "grad": "Purchasely vs Qonversion features,", "rest": "module by module." },
+    "heading": {
+      "grad": "Purchasely vs Qonversion features,",
+      "rest": "module by module."
+    },
     "rows": [
       {
         "label": "Paywall builder",
-        "a": { "tier": { "label": "Paywalls module", "kind": "all" }, "text": "20+ templates, personalized paywalls, Figma to paywall" },
-        "b": { "tier": { "label": "Pro", "kind": "all" }, "text": "No-Code Builder for paywalls, onboarding and promo screens" }
+        "a": {
+          "tier": {
+            "label": "Paywalls module",
+            "kind": "all"
+          },
+          "text": "20+ templates, personalized paywalls, Figma to paywall"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "No-Code Builder for paywalls, onboarding and promo screens"
+        }
       },
       {
         "label": "Template browsing",
-        "a": { "text": "Customizable template library" },
-        "b": { "text": "Filter by screen type, promo type, visual style and industry" }
+        "a": {
+          "text": "Customizable template library"
+        },
+        "b": {
+          "text": "Filter by screen type, promo type, visual style and industry"
+        }
       },
       {
         "label": "AI in the builder",
-        "a": { "text": "AI screen and flow creation via MCP when enabled" },
-        "b": { "tier": { "label": "Pro", "kind": "all" }, "text": "AI localization and AI image generation" }
+        "a": {
+          "text": "AI screen and flow creation via MCP when enabled"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "AI localization and AI image generation"
+        }
       },
       {
         "label": "Journeys",
-        "a": { "tier": { "label": "Journeys module", "kind": "all" }, "text": "In-app campaigns, Flow builder, Apple retention messaging" },
-        "b": { "text": "Multi-page onboarding flows in the No-Code Builder" }
+        "a": {
+          "tier": {
+            "label": "Journeys module",
+            "kind": "all"
+          },
+          "text": "In-app campaigns, Flow builder, Apple retention messaging"
+        },
+        "b": {
+          "text": "Multi-page onboarding flows in the No-Code Builder"
+        }
       },
       {
         "label": "Experiments",
-        "a": { "tier": { "label": "Core product", "kind": "all" }, "text": "Screen, flow and pricing tests with a global holdout" },
-        "b": { "tier": { "label": "Pro", "kind": "all" }, "text": "Remote Configs + A/B: products, content and feature flags" }
+        "a": {
+          "tier": {
+            "label": "Core product",
+            "kind": "all"
+          },
+          "text": "Screen, flow and pricing tests with a global holdout"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Remote Configs + A/B: products, content and feature flags"
+        }
       },
       {
         "label": "Experiment limits",
-        "a": { "text": "Custom-event KPIs need Extended Targeting" },
-        "b": { "text": "Store price points can't be changed through configs" }
+        "a": {
+          "text": "Custom-event KPIs need Extended Targeting"
+        },
+        "b": {
+          "text": "Store price points can't be changed through configs"
+        }
       },
       {
         "label": "Using your own purchase code",
-        "a": { "tier": { "label": "Default", "kind": "all" }, "text": "Observer mode since SDK v6" },
-        "b": { "tier": { "label": "Pro", "kind": "all" }, "text": "Analytics Mode; No-Code screens work with custom purchase handling" }
+        "a": {
+          "tier": {
+            "label": "Default",
+            "kind": "all"
+          },
+          "text": "Observer mode since SDK v6"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Analytics Mode; No-Code screens work with custom purchase handling"
+        }
       },
       {
         "label": "Refund defence",
-        "a": { "tier": { "label": "Not documented", "kind": "none" }, "text": "No refund-dispute product" },
-        "b": { "tier": { "label": "Pro", "kind": "all" }, "text": "Refund Keeper for App Store requests and Play chargebacks" }
+        "a": {
+          "tier": {
+            "label": "Not documented",
+            "kind": "none"
+          },
+          "text": "No refund-dispute product"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Refund Keeper for App Store requests and Play chargebacks"
+        }
       },
       {
         "label": "Web funnels",
-        "a": { "tier": { "label": "On request", "kind": "addon" }, "text": "Web2App with Stripe; redemption link, no sign-in" },
-        "b": { "tier": { "label": "Pro", "kind": "all" }, "text": "Web Funnels with Stripe; emailed link valid 30 days" }
+        "a": {
+          "tier": {
+            "label": "On request",
+            "kind": "addon"
+          },
+          "text": "Web2App with Stripe; redemption link, no sign-in"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Web Funnels with Stripe; emailed link valid 30 days"
+        }
       },
       {
         "label": "Analytics",
-        "a": { "tier": { "label": "Analytics module", "kind": "all" }, "text": "Subscription analytics and flow analysis" },
-        "b": { "tier": { "label": "Pro", "kind": "all" }, "text": "MRR, ARR, LTV, cohort retention, funnels, ML LTV forecasts" }
+        "a": {
+          "tier": {
+            "label": "Analytics module",
+            "kind": "all"
+          },
+          "text": "Subscription analytics and flow analysis"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "MRR, ARR, LTV, cohort retention, funnels, ML LTV forecasts"
+        }
       },
       {
         "label": "Apple Ads",
-        "a": { "text": "No Apple Ads reporting documented" },
-        "b": { "text": "Campaign-to-keyword tracking with day 7 and day 30 ROAS" }
+        "a": {
+          "text": "No Apple Ads reporting documented"
+        },
+        "b": {
+          "text": "Campaign-to-keyword tracking with day 7 and day 30 ROAS"
+        }
       },
       {
         "label": "Integrations",
-        "a": { "text": "20 in the docs' capability matrix" },
-        "b": { "tier": { "label": "Pro", "kind": "all" }, "text": "25 listed, all in Pro, plus webhooks and raw export" }
+        "a": {
+          "text": "20 in the docs' capability matrix"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "25 listed, all in Pro, plus webhooks and raw export"
+        }
       },
       {
         "label": "MMPs documented",
-        "a": { "text": "Adjust, AppsFlyer, Branch" },
-        "b": { "text": "Adjust, AppsFlyer, Branch, Kochava, Singular, Tenjin" }
+        "a": {
+          "text": "Adjust, AppsFlyer, Branch"
+        },
+        "b": {
+          "text": "Adjust, AppsFlyer, Branch, Kochava, Singular, Tenjin"
+        }
       },
       {
         "label": "MCP server",
-        "a": { "tier": { "label": "Beta", "kind": "none" }, "text": "Hosted, enabled per account" },
-        "b": { "tier": { "label": "Pro", "kind": "all" }, "text": "Most of REST API v4, OAuth 2.1 scopes, optional Apple Ads control" }
+        "a": {
+          "tier": {
+            "label": "Beta",
+            "kind": "none"
+          },
+          "text": "Hosted, enabled per account"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Most of REST API v4, OAuth 2.1 scopes, optional Apple Ads control"
+        }
       },
       {
         "label": "Uptime claim",
-        "a": { "text": "Not published" },
-        "b": { "text": "99.99% uptime, under 50ms p95; SLA on Enterprise" }
+        "a": {
+          "text": "Not published"
+        },
+        "b": {
+          "text": "99.99% uptime, under 50ms p95; SLA on Enterprise"
+        }
       }
     ],
     "sourcesNote": "Qonversion puts every feature in Pro, per its pricing page. Purchasely's badges name the pricing-page module where one applies, or 'Core product' for documented features without an add-on label."
   },
   "billing": {
     "label": "What's billed",
-    "heading": { "grad": "What Purchasely and Qonversion", "rest": "bill, and how often." },
+    "heading": {
+      "grad": "What Purchasely and Qonversion",
+      "rest": "bill, and how often."
+    },
     "lede": "Qonversion counts revenue per calendar month and publishes worked examples. Purchasely's billing terms only appear in a contract.",
     "rows": [
       {
         "label": "Revenue processed by the SDK",
-        "a": { "tier": { "label": "Not published", "kind": "none" }, "text": "No unit named" },
-        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "0.8% of all MTR when a month tops $7K" }
+        "a": {
+          "tier": {
+            "label": "Not published",
+            "kind": "none"
+          },
+          "text": "No unit named"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "0.8% of all MTR when a month tops $7K"
+        }
       },
       {
         "label": "Renewals and one-time purchases",
-        "a": { "tier": { "label": "Not published", "kind": "none" }, "text": "Not stated" },
-        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "Counted in MTR" }
+        "a": {
+          "tier": {
+            "label": "Not published",
+            "kind": "none"
+          },
+          "text": "Not stated"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Counted in MTR"
+        }
       },
       {
         "label": "A slow month after a big one",
-        "a": { "tier": { "label": "Not published", "kind": "none" }, "text": "Not stated" },
-        "b": { "tier": { "label": "Free", "kind": "all" }, "text": "At or under $7K is free regardless of earlier months" }
+        "a": {
+          "tier": {
+            "label": "Not published",
+            "kind": "none"
+          },
+          "text": "Not stated"
+        },
+        "b": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "At or under $7K is free regardless of earlier months"
+        }
       },
       {
         "label": "Extra seats or apps",
-        "a": { "tier": { "label": "Not published", "kind": "none" }, "text": "Not stated" },
-        "b": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Unlimited" }
+        "a": {
+          "tier": {
+            "label": "Not published",
+            "kind": "none"
+          },
+          "text": "Not stated"
+        },
+        "b": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "Unlimited"
+        }
       },
       {
         "label": "Add-on features",
-        "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Extended Targeting priced separately" },
-        "b": { "tier": { "label": "None", "kind": "all" }, "text": "No add-ons; everything is in Pro" }
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Extended Targeting priced separately"
+        },
+        "b": {
+          "tier": {
+            "label": "None",
+            "kind": "all"
+          },
+          "text": "No add-ons; everything is in Pro"
+        }
       }
     ],
     "example": {
       "title": "Qonversion's published examples",
       "text": "Qonversion's pricing page gives two worked amounts. Both apply 0.8% to the whole month's revenue, not only the part above $7K.",
-      "cols": ["Monthly MTR", "Rate", "Qonversion bill"],
+      "cols": [
+        "Monthly MTR",
+        "Rate",
+        "Qonversion bill"
+      ],
       "rows": [
-        ["$8,000", "0.8% of $8,000", "$64"],
-        ["$50,000", "0.8% of $50,000", "$400"]
+        [
+          "$8,000",
+          "0.8% of $8,000",
+          "$64"
+        ],
+        [
+          "$50,000",
+          "0.8% of $50,000",
+          "$400"
+        ]
       ],
       "total": "At or under $7,000 MTR, the bill for that month is $0."
     }
@@ -231,55 +517,117 @@
   "deepDives": [
     {
       "label": "Buying model",
-      "heading": { "grad": "All-in-one plan vs modular quote:", "rest": "what each means day to day." },
+      "heading": {
+        "grad": "All-in-one plan vs modular quote:",
+        "rest": "what each means day to day."
+      },
       "lede": "The packaging changes who decides what you can use. With Qonversion, every feature is on from the first day. With Purchasely, the contract and account team decide which modules and add-ons are switched on.",
       "items": [
-        { "title": "Qonversion: nothing to unlock", "text": "Refund Keeper, raw data export, all integrations and experiments sit in the same plan as the paywall builder. Enterprise adds people and an SLA, not features." },
-        { "title": "Purchasely: modules and switches", "text": "Server-side targeting is a paid add-on, Web2App needs a Customer Success manager or Account Executive to enable it, and the MCP server is turned on account by account." },
-        { "title": "What to ask Purchasely", "text": "Which modules the quote covers, what the price scales on, whether Extended Targeting is included, and what changes as revenue grows." }
+        {
+          "title": "Qonversion: nothing to unlock",
+          "text": "Refund Keeper, raw data export, all integrations and experiments sit in the same plan as the paywall builder. Enterprise adds people and an SLA, not features."
+        },
+        {
+          "title": "Purchasely: modules and switches",
+          "text": "Server-side targeting is a paid add-on, Web2App needs a Customer Success manager or Account Executive to enable it, and the MCP server is turned on account by account."
+        },
+        {
+          "title": "What to ask Purchasely",
+          "text": "Which modules the quote covers, what the price scales on, whether Extended Targeting is included, and what changes as revenue grows."
+        }
       ]
     },
     {
       "label": "Paywall optimization",
-      "heading": { "grad": "How Purchasely compares with Qonversion", "rest": "for optimizing mobile app paywalls." },
+      "heading": {
+        "grad": "How Purchasely compares with Qonversion",
+        "rest": "for optimizing mobile app paywalls."
+      },
       "lede": "Both judge tests on subscription outcomes rather than clicks. They differ in what a variant can change and how the result is called.",
       "items": [
-        { "title": "Qonversion", "text": "Experiments vary product identifiers, screen content and feature flags through Remote Configs, and are judged on a primary metric such as trials, conversions, renewals or revenue per user, with automatic winner detection." },
-        { "title": "Purchasely", "text": "Tests compare screens, flows or no screen at all, or show different offerings on the same screen. A variant must stay above 95% for seven days to win." },
-        { "title": "Without switching backends", "text": "Qonversion's experiments work in Analytics Mode and Purchasely's in observer mode, so either can test paywalls over purchase code you already trust." }
+        {
+          "title": "Qonversion",
+          "text": "Experiments vary product identifiers, screen content and feature flags through Remote Configs, and are judged on a primary metric such as trials, conversions, renewals or revenue per user, with automatic winner detection."
+        },
+        {
+          "title": "Purchasely",
+          "text": "Tests compare screens, flows or no screen at all, or show different offerings on the same screen. A variant must stay above 95% for seven days to win."
+        },
+        {
+          "title": "Without switching backends",
+          "text": "Qonversion's experiments work in Analytics Mode and Purchasely's in observer mode, so either can test paywalls over purchase code you already trust."
+        }
       ],
       "airbridgeNote": "Once a paywall wins, Airbridge Core shows which of your Meta, Google Ads, Apple Ads and TikTok campaigns feed it the best subscribers.",
-      "airbridgeLink": { "href": "/en/blog/paywall-conversion-structural-decisions", "text": "What drives paywall conversion" }
+      "airbridgeLink": {
+        "href": "/en/blog/paywall-conversion-structural-decisions",
+        "text": "What drives paywall conversion"
+      }
     }
   ],
   "platforms": {
     "label": "Platforms",
-    "heading": { "grad": "Purchasely vs Qonversion SDKs", "rest": "and platform reach." },
+    "heading": {
+      "grad": "Purchasely vs Qonversion SDKs",
+      "rest": "and platform reach."
+    },
     "sdks": {
-      "a": ["iOS", "Android", "React Native", "Flutter", "Cordova"],
-      "b": ["iOS", "Android", "React Native", "Flutter", "Unity", "Cordova", "Capacitor", "macOS/Catalyst", "watchOS/visionOS", "Web"]
+      "a": [
+        "iOS",
+        "Android",
+        "React Native",
+        "Flutter",
+        "Cordova"
+      ],
+      "b": [
+        "iOS",
+        "Android",
+        "React Native",
+        "Flutter",
+        "Unity",
+        "Cordova",
+        "Capacitor",
+        "macOS/Catalyst",
+        "watchOS/visionOS",
+        "Web"
+      ]
     },
     "rows": [
       {
         "label": "Web payments",
-        "a": { "text": "Stripe" },
-        "b": { "text": "Stripe and Paddle" }
+        "a": {
+          "text": "Stripe"
+        },
+        "b": {
+          "text": "Stripe and Paddle"
+        }
       },
       {
         "label": "Receipt validation",
-        "a": { "text": "In full mode; observer mode leaves it to your system" },
-        "b": { "text": "Directly with the stores, recording revenue even when the app isn't opened" }
+        "a": {
+          "text": "In full mode; observer mode leaves it to your system"
+        },
+        "b": {
+          "text": "Directly with the stores, recording revenue even when the app isn't opened"
+        }
       },
       {
         "label": "Focus",
-        "a": { "text": "Mobile apps only, by Purchasely's own description" },
-        "b": { "text": "Mobile, Apple desktop and wearables, and web" }
+        "a": {
+          "text": "Mobile apps only, by Purchasely's own description"
+        },
+        "b": {
+          "text": "Mobile, Apple desktop and wearables, and web"
+        }
       }
     ],
     "note": "From each vendor's SDK installation docs. Purchasely's native SDKs cover Swift and Objective-C on iOS, Kotlin and Java on Android."
   },
   "scenarios": {
-    "heading": { "grad": "Purchasely or Qonversion", "rest": "for your app?" },
+    "heading": {
+      "grad": "Purchasely or Qonversion",
+      "rest": "for your app?"
+    },
     "items": [
       {
         "title": "How does Purchasely compare with Qonversion for optimizing mobile app paywalls?",
@@ -330,41 +678,150 @@
     }
   ],
   "related": [
-    { "label": "RevenueCat vs Qonversion", "href": "/en/revenuecat-vs-qonversion", "desc": "Two published revenue shares" },
-    { "label": "Purchasely vs Apphud", "href": "/en/purchasely-vs-apphud", "desc": "Refund tools and web2app" },
-    { "label": "Purchasely vs Adapty", "href": "/en/purchasely-vs-adapty", "desc": "No-code paywalls and A/B tests" },
-    { "label": "Purchasely vs RevenueCat", "href": "/en/purchasely-vs-revenuecat", "desc": "Paywalls over a purchase backend" },
-    { "label": "Top paywall builders", "href": "/en/blog/top-3-paywall-builder-solutions-for-subscription-apps", "desc": "Shortlist for subscription apps" },
-    { "label": "Paywall optimization tips", "href": "/en/blog/mobile-paywall-optimization-actionable-tips", "desc": "Practical paywall changes" },
-    { "label": "Refunds and renewals your MMP misses", "href": "/en/blog/subscription-events-mmp-never-shows-billing-failures-refunds-renewals", "desc": "Subscription events beyond installs" }
+    {
+      "label": "RevenueCat vs Qonversion",
+      "href": "/en/revenuecat-vs-qonversion",
+      "desc": "Two published revenue shares"
+    },
+    {
+      "label": "Purchasely vs Apphud",
+      "href": "/en/purchasely-vs-apphud",
+      "desc": "Refund tools and web2app"
+    },
+    {
+      "label": "Purchasely vs Adapty",
+      "href": "/en/purchasely-vs-adapty",
+      "desc": "No-code paywalls and A/B tests"
+    },
+    {
+      "label": "Purchasely vs RevenueCat",
+      "href": "/en/purchasely-vs-revenuecat",
+      "desc": "Paywalls over a purchase backend"
+    },
+    {
+      "label": "Top paywall builders",
+      "href": "/en/blog/top-3-paywall-builder-solutions-for-subscription-apps",
+      "desc": "Shortlist for subscription apps"
+    },
+    {
+      "label": "Paywall optimization tips",
+      "href": "/en/blog/mobile-paywall-optimization-actionable-tips",
+      "desc": "Practical paywall changes"
+    },
+    {
+      "label": "Refunds and renewals your MMP misses",
+      "href": "/en/blog/subscription-events-mmp-never-shows-billing-failures-refunds-renewals",
+      "desc": "Subscription events beyond installs"
+    }
   ],
   "sources": [
-    { "label": "Purchasely pricing", "url": "https://www.purchasely.com/pricing" },
-    { "label": "Purchasely homepage", "url": "https://www.purchasely.com/" },
-    { "label": "Purchasely paywall builder", "url": "https://www.purchasely.com/paywall-builder" },
-    { "label": "Purchasely paywall A/B testing", "url": "https://www.purchasely.com/product/paywall-ab-testing" },
-    { "label": "Purchasely docs: A/B tests", "url": "https://docs.purchasely.com/docs/ab-tests.md" },
-    { "label": "Purchasely docs: running modes", "url": "https://docs.purchasely.com/docs/running-modes.md" },
-    { "label": "Purchasely docs: custom user attributes", "url": "https://docs.purchasely.com/docs/custom-user-attributes.md" },
-    { "label": "Purchasely docs: data stack integrations", "url": "https://docs.purchasely.com/docs/data-stack-integrations.md" },
-    { "label": "Purchasely docs: Web2App capabilities", "url": "https://docs.purchasely.com/docs/web2app-capabilities-and-limitations.md" },
-    { "label": "Purchasely docs: Web2App access", "url": "https://docs.purchasely.com/docs/web2app-getting-access.md" },
-    { "label": "Purchasely docs: MCP", "url": "https://docs.purchasely.com/docs/mcp.md" },
-    { "label": "Purchasely docs: SDK installation", "url": "https://docs.purchasely.com/docs/sdk-installation.md" },
-    { "label": "Qonversion pricing", "url": "https://qonversion.io/pricing" },
-    { "label": "Qonversion homepage", "url": "https://qonversion.io/" },
-    { "label": "Qonversion docs: integrations overview", "url": "https://documentation.qonversion.io/docs/integrations-overview.md" },
-    { "label": "Qonversion docs: AppsFlyer", "url": "https://documentation.qonversion.io/docs/appsflyer.md" },
-    { "label": "Qonversion docs: experiments", "url": "https://documentation.qonversion.io/docs/experiments.md" },
-    { "label": "Qonversion docs: remote config", "url": "https://documentation.qonversion.io/docs/remote-config.md" },
-    { "label": "Qonversion docs: No-Codes", "url": "https://documentation.qonversion.io/docs/no-codes.md" },
-    { "label": "Qonversion docs: No-Codes with custom purchases", "url": "https://documentation.qonversion.io/docs/using-no-codes-with-custom-purchases-handling.md" },
-    { "label": "Qonversion docs: AI localization", "url": "https://documentation.qonversion.io/docs/ai-localization.md" },
-    { "label": "Qonversion docs: Refund Keeper", "url": "https://documentation.qonversion.io/docs/refund-keeper.md" },
-    { "label": "Qonversion docs: Web Funnel", "url": "https://documentation.qonversion.io/docs/web-funnel.md" },
-    { "label": "Qonversion docs: Stripe integration", "url": "https://documentation.qonversion.io/docs/stripe-integration.md" },
-    { "label": "Qonversion docs: MCP server", "url": "https://documentation.qonversion.io/docs/mcp-server.md" },
-    { "label": "Qonversion docs: SDK installation", "url": "https://documentation.qonversion.io/docs/install-sdk.md" },
-    { "label": "Airbridge Help Center: plans and payments", "url": "https://help.airbridge.io/en/guides/plans-and-payments" }
+    {
+      "label": "Purchasely pricing",
+      "url": "https://www.purchasely.com/pricing"
+    },
+    {
+      "label": "Purchasely homepage",
+      "url": "https://www.purchasely.com/"
+    },
+    {
+      "label": "Purchasely paywall builder",
+      "url": "https://www.purchasely.com/paywall-builder"
+    },
+    {
+      "label": "Purchasely paywall A/B testing",
+      "url": "https://www.purchasely.com/product/paywall-ab-testing"
+    },
+    {
+      "label": "Purchasely docs: A/B tests",
+      "url": "https://docs.purchasely.com/docs/ab-tests.md"
+    },
+    {
+      "label": "Purchasely docs: running modes",
+      "url": "https://docs.purchasely.com/docs/running-modes.md"
+    },
+    {
+      "label": "Purchasely docs: custom user attributes",
+      "url": "https://docs.purchasely.com/docs/custom-user-attributes.md"
+    },
+    {
+      "label": "Purchasely docs: data stack integrations",
+      "url": "https://docs.purchasely.com/docs/data-stack-integrations.md"
+    },
+    {
+      "label": "Purchasely docs: Web2App capabilities",
+      "url": "https://docs.purchasely.com/docs/web2app-capabilities-and-limitations.md"
+    },
+    {
+      "label": "Purchasely docs: Web2App access",
+      "url": "https://docs.purchasely.com/docs/web2app-getting-access.md"
+    },
+    {
+      "label": "Purchasely docs: MCP",
+      "url": "https://docs.purchasely.com/docs/mcp.md"
+    },
+    {
+      "label": "Purchasely docs: SDK installation",
+      "url": "https://docs.purchasely.com/docs/sdk-installation.md"
+    },
+    {
+      "label": "Qonversion pricing",
+      "url": "https://qonversion.io/pricing"
+    },
+    {
+      "label": "Qonversion homepage",
+      "url": "https://qonversion.io/"
+    },
+    {
+      "label": "Qonversion docs: integrations overview",
+      "url": "https://documentation.qonversion.io/docs/integrations-overview.md"
+    },
+    {
+      "label": "Qonversion docs: AppsFlyer",
+      "url": "https://documentation.qonversion.io/docs/appsflyer.md"
+    },
+    {
+      "label": "Qonversion docs: experiments",
+      "url": "https://documentation.qonversion.io/docs/experiments.md"
+    },
+    {
+      "label": "Qonversion docs: remote config",
+      "url": "https://documentation.qonversion.io/docs/remote-config.md"
+    },
+    {
+      "label": "Qonversion docs: No-Codes",
+      "url": "https://documentation.qonversion.io/docs/no-codes.md"
+    },
+    {
+      "label": "Qonversion docs: No-Codes with custom purchases",
+      "url": "https://documentation.qonversion.io/docs/using-no-codes-with-custom-purchases-handling.md"
+    },
+    {
+      "label": "Qonversion docs: AI localization",
+      "url": "https://documentation.qonversion.io/docs/ai-localization.md"
+    },
+    {
+      "label": "Qonversion docs: Refund Keeper",
+      "url": "https://documentation.qonversion.io/docs/refund-keeper.md"
+    },
+    {
+      "label": "Qonversion docs: Web Funnel",
+      "url": "https://documentation.qonversion.io/docs/web-funnel.md"
+    },
+    {
+      "label": "Qonversion docs: Stripe integration",
+      "url": "https://documentation.qonversion.io/docs/stripe-integration.md"
+    },
+    {
+      "label": "Qonversion docs: MCP server",
+      "url": "https://documentation.qonversion.io/docs/mcp-server.md"
+    },
+    {
+      "label": "Qonversion docs: SDK installation",
+      "url": "https://documentation.qonversion.io/docs/install-sdk.md"
+    },
+    {
+      "label": "Airbridge Help Center: plans and payments",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
   ]
 }

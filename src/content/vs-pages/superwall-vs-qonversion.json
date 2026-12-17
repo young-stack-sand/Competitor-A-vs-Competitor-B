@@ -1,0 +1,909 @@
+{
+  "slug": "superwall-vs-qonversion",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "Superwall",
+    "site": "superwall.com"
+  },
+  "b": {
+    "name": "Qonversion",
+    "site": "qonversion.io"
+  },
+  "seo": {
+    "title": "Superwall vs Qonversion: Pricing & Features Comparison",
+    "description": "Superwall vs Qonversion: 1% of paywall revenue past $10K or 0.8% of all MTR past $7K. The 80% paywall-share rule, backend features and using both."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge is an attribution platform that sits next to subscription tools like Superwall and Qonversion, and overlaps only with Superwall's built-in attribution; every fact about the two vendors comes from their own pricing pages and documentation.",
+  "hero": {
+    "label": "Paywall and subscription comparison",
+    "heading": {
+      "grad": "Superwall vs Qonversion:",
+      "rest": "a paywall-first tool or an all-in-one backend."
+    },
+    "lede": "Superwall grew out of paywall experimentation and now gives its subscription backend away, charging only when a sale closes on one of its paywalls. Qonversion is a full subscription backend that bundles a no-code builder, refund defense, raw exports and integrations into one rate. Each can be the cheaper of the two, and one number decides which: the share of your revenue that starts on a paywall."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> above both free lines, Superwall is cheaper when less than 80% of revenue converts on its paywalls, and Qonversion is cheaper above that, by 20% when every sale is a paywall sale. Choose Qonversion for refunds sent to MMPs as negative revenue, Refund Keeper and Apple Ads tooling in one plan; choose Superwall for built-in Meta attribution, Stripe checkout in the paywall editor and an Airbridge integration.",
+    "bullets": [
+      "<b>Superwall</b> bills 1% of paywall-attributed revenue once that passes $10K in a month. Entitlements, receipt validation, webhooks, SQL access and revenue analytics are free at any scale.",
+      "<b>Qonversion</b> bills 0.8% of total monthly tracked revenue (MTR) in any calendar month above $7K, and $0 at or under it, with every feature and unlimited seats included.",
+      "<b>The 80% rule:</b> at $30K a month, Superwall costs $300 if every sale is a paywall sale and $150 if half are; Qonversion costs $240 either way.",
+      "<b>Together?</b> Neither vendor documents an integration with the other. Superwall's revenue tracking connects to App Store Connect, Google Play, RevenueCat or Stripe, and Qonversion is not on that list."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/superwall-vs-qonversion for a subscription app team choosing between Superwall and Qonversion. Explain Superwall's paywall-attributed billing (free to $10K, then 1%) and free backend against Qonversion's 0.8% of all MTR above $7K, the paywall share at which they cost the same, Superwall's $25K to $250 example, built-in attribution versus MMP integrations, refunds, web checkout, whether they can be used together, and which works with Airbridge."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "1%",
+      "small": "of paywall revenue past $10K; backend free"
+    },
+    "b": {
+      "big": "0.8%",
+      "small": "of all MTR in months past $7K"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "Superwall vs Qonversion cost calculator:",
+      "rest": "if every sale is a paywall sale."
+    },
+    "lede": "One revenue slider prices both, on gross revenue before store fees. Superwall is shown at its maximum, with all revenue converting on its paywalls; multiply its figure by your real paywall share. Airbridge shows the cost of adding ad attribution.",
+    "a": {
+      "kind": "revShare",
+      "pct": 1,
+      "freeUpToMonthlyRevenue": 10000,
+      "over": "all",
+      "plan": "Paywall product"
+    },
+    "b": {
+      "kind": "revShare",
+      "pct": 0.8,
+      "freeUpToMonthlyRevenue": 7000,
+      "over": "all",
+      "plan": "Pro",
+      "freeInclusive": true
+    },
+    "airbridge": "addon",
+    "defaults": {
+      "paidInstalls": 5000,
+      "mau": 33000,
+      "eventsPerDay": 6,
+      "revenue": 30000
+    },
+    "footnote": "Superwall's fee here assumes a 100% paywall share; its $10K threshold applies to paywall revenue alone, so a lower share can keep it at $0. Qonversion's covers everything it offers, Refund Keeper and raw export included, and is free in a month at exactly $7K. The Airbridge figure is active users × daily events per user × 2.4 data points, at $40 for the first 500,000."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": {
+      "grad": "Superwall and Qonversion costs",
+      "rest": "with a 100% paywall share."
+    },
+    "lede": "This is Superwall's most expensive case. From $7K to $10K, Superwall is free and Qonversion charges $56 to $80. Past $10K, Superwall's 1% runs a quarter above Qonversion's 0.8%. At an 80% paywall share the two lines would sit on top of each other.",
+    "xUnit": "revenue",
+    "maxX": 40000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0.9,
+    "eventsPerDay": 6,
+    "volumes": [
+      7500,
+      9500,
+      15000,
+      25000,
+      40000
+    ],
+    "assumption": "Revenue is gross monthly revenue before Apple, Google or Stripe fees, all of it converting on Superwall paywalls. The Airbridge estimate assumes $0.90 of monthly revenue per active user; that number doesn't move either vendor's line.",
+    "footnote": "Superwall line: 1% of paywall-attributed revenue above $10K, consistent with its published $250-on-$25K example. Qonversion line: 0.8% of the whole month's MTR above $7K, consistent with its $64-at-$8K and $400-at-$50K examples."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "Superwall vs Qonversion pricing:",
+      "rest": "what's free and what's billed."
+    },
+    "lede": "Both publish their whole price on one page. Superwall splits free infrastructure from a billed paywall product; Qonversion charges one rate for the full product.",
+    "cards": [
+      {
+        "co": "Superwall",
+        "big": "1%",
+        "small": "of paywall-attributed revenue",
+        "rows": [
+          [
+            "Free",
+            "Subscription backend at any scale"
+          ],
+          [
+            "Paywall product",
+            "Free to $10K a month of paywall revenue"
+          ],
+          [
+            "Not billed",
+            "Sales outside its paywalls; imported subscribers"
+          ],
+          [
+            "Integrations",
+            "Free on every plan"
+          ]
+        ]
+      },
+      {
+        "co": "Qonversion Pro",
+        "big": "0.8%",
+        "small": "of total monthly tracked revenue",
+        "rows": [
+          [
+            "Free",
+            "Any calendar month at or under $7K"
+          ],
+          [
+            "Included",
+            "Builder, experiments, Refund Keeper, raw export"
+          ],
+          [
+            "Not charged",
+            "Seats, extra apps, feature tiers"
+          ],
+          [
+            "Enterprise",
+            "Adds uptime SLA, CSM, onboarding engineer"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Neither one processes payments, so store and Stripe fees are separate. Superwall says it does not support Amazon or Roku storefronts or track ad revenue."
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": {
+      "grad": "Superwall vs Qonversion:",
+      "rest": "the same app on two bills."
+    },
+    "lede": "Qonversion's lower rate applies to a wider base. Whether that wins depends on how each kind of revenue is treated.",
+    "rows": [
+      {
+        "label": "Sale on a paywall",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "1%, if it's a Superwall paywall and the month is past $10K"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "0.8%, as part of MTR"
+        }
+      },
+      {
+        "label": "Sale without a paywall",
+        "a": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "No Superwall paywall, no fee"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Counts toward MTR"
+        }
+      },
+      {
+        "label": "Renewal",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "When traced to a Superwall paywall, for the subscription's life"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Every renewal processed through the SDK"
+        }
+      },
+      {
+        "label": "Imported subscribers",
+        "a": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "Never billed"
+        },
+        "b": {
+          "tier": {
+            "label": "Not stated",
+            "kind": "none"
+          },
+          "text": "No import exemption published"
+        }
+      },
+      {
+        "label": "Webhooks, lookups, events",
+        "a": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "No per-event or per-user fee"
+        },
+        "b": {
+          "tier": {
+            "label": "Included",
+            "kind": "all"
+          },
+          "text": "All webhooks and integrations in Pro"
+        }
+      }
+    ],
+    "example": {
+      "title": "Superwall's pricing example, priced on Qonversion as well",
+      "text": "Superwall's pricing page describes an app with $50K of monthly subscriptions, $25K of them converting through Superwall paywalls. Qonversion's published rate on the same app:",
+      "cols": [
+        "",
+        "Revenue",
+        "Superwall",
+        "Qonversion"
+      ],
+      "rows": [
+        [
+          "Through Superwall paywalls",
+          "$25,000",
+          "$250",
+          "$200"
+        ],
+        [
+          "Sold another way",
+          "$25,000",
+          "$0",
+          "$200"
+        ]
+      ],
+      "total": "Monthly bill: Superwall $250, Qonversion $400"
+    },
+    "airbridgeNote": "Airbridge Core charges no revenue share: $40 a month includes 500,000 data points, and each one after that costs $0.0001.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/plans-and-payments",
+      "text": "Airbridge plans and data points"
+    }
+  },
+  "fit": {
+    "heading": {
+      "grad": "Superwall or Qonversion:",
+      "rest": "which matches your setup?"
+    },
+    "aPoints": [
+      "Sell a meaningful share of subscriptions outside paywalls, or import a large subscriber base",
+      "Run Meta ads and want install attribution without a separate MMP",
+      "Want a paywall editor with Stripe checkout and Teleport Checkout built in",
+      "Use Airbridge, or plan to"
+    ],
+    "bPoints": [
+      "Convert nearly every subscriber on a paywall and want the lowest rate on it",
+      "Want refunds to reach your MMP and analytics as negative revenue",
+      "Run Apple Ads and want keyword-level ROAS and AI-managed bids",
+      "Ship on watchOS, visionOS, macOS or Cordova"
+    ],
+    "both": [
+      "App Store and Google Play",
+      "Stripe on the web",
+      "No-code paywalls and onboarding",
+      "A/B tests",
+      "Free entry tier",
+      "Unity and Flutter SDKs",
+      "Agent tooling"
+    ],
+    "neither": "Neither is a full MMP: Superwall's own attribution is live for Meta only, and Qonversion's campaign reporting covers Apple Ads, with other networks reached through MMP integrations.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/superwall",
+      "text": "Set up Superwall with Airbridge"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "Superwall vs Qonversion features",
+      "rest": "side by side."
+    },
+    "rows": [
+      {
+        "label": "What the fee covers",
+        "a": {
+          "tier": {
+            "label": "Paywall product",
+            "kind": "paid"
+          },
+          "text": "Paywalls, tests, campaigns, paywall analytics"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "The whole product"
+        }
+      },
+      {
+        "label": "Free threshold",
+        "a": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "$10K a month of paywall revenue"
+        },
+        "b": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "$7K a month of all MTR"
+        }
+      },
+      {
+        "label": "Entitlements and receipts",
+        "a": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "Entitlement and purchase APIs with receipt validation"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Validates with the stores; records revenue without an app open"
+        }
+      },
+      {
+        "label": "Paywall editor",
+        "a": {
+          "text": "One web-standards runtime across seven platforms; Figma or Sketch design requests"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "No-Code paywalls, multi-page onboarding and promo screens"
+        }
+      },
+      {
+        "label": "AI in the editor",
+        "a": {
+          "text": "Chat-based builder plus an editor MCP for coding agents (beta)"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "AI localization and AI image generation"
+        }
+      },
+      {
+        "label": "Experiments",
+        "a": {
+          "text": "Campaigns assign a share of new users per paywall; holdouts measure no-paywall users"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Remote Configs and A/B tests on products, content and flags"
+        }
+      },
+      {
+        "label": "Paywall targeting by campaign",
+        "a": {
+          "text": "acquisition_ attributes from an MMP's SDK callback"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Audience targeting documented, campaign fields not mentioned"
+        }
+      },
+      {
+        "label": "Built-in attribution",
+        "a": {
+          "tier": {
+            "label": "Meta live",
+            "kind": "all"
+          },
+          "text": "Install matching inside the SDK; four networks in beta"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Apple Ads tracked campaign to keyword, D7 and D30 ROAS"
+        }
+      },
+      {
+        "label": "MMP integrations",
+        "a": {
+          "text": "Adjust, Airbridge live; AppsFlyer, Singular beta; Branch, Kochava, Tenjin soon"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Adjust, AppsFlyer, Branch, Kochava, Singular, Tenjin"
+        }
+      },
+      {
+        "label": "Refunds downstream",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Refund handling in integrations not described"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Negative values; net or gross per integration"
+        }
+      },
+      {
+        "label": "Refund defense",
+        "a": {
+          "text": "Refund protection listed among retention features"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Refund Keeper answers Apple refund requests and Play chargeback disputes"
+        }
+      },
+      {
+        "label": "Web checkout",
+        "a": {
+          "text": "Stripe; Teleport Checkout; external-browser App2Web for US storefront"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Stripe-only Web Funnels; Stripe and Paddle integrations"
+        }
+      },
+      {
+        "label": "Data access",
+        "a": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "Query API with SQL"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Raw data export; S3 and GCS among 25 integrations"
+        }
+      },
+      {
+        "label": "MCP and agents",
+        "a": {
+          "text": "Superwall Agents suggest the next test; Demand Score 1 to 100"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "MCP over REST API v4 with OAuth 2.1 scopes"
+        }
+      },
+      {
+        "label": "Airbridge integration",
+        "a": {
+          "tier": {
+            "label": "Documented",
+            "kind": "all"
+          },
+          "text": "Events forwarded unchanged; server-side SKAN values"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not among the 25 integrations"
+        }
+      },
+      {
+        "label": "Stated scale",
+        "a": {
+          "text": "$1.6B+ annual revenue across 12,000+ apps"
+        },
+        "b": {
+          "text": "$1B+ tracked across 5,000+ apps"
+        }
+      }
+    ],
+    "sourcesNote": "Built from Superwall's pricing page, homepage, integrations directory and docs, and Qonversion's pricing page, homepage and docs. Every Qonversion feature is in Pro; Superwall cells are badged only where the product they sit in is clear. \"Not listed\" means not found in the docs reviewed."
+  },
+  "deepDives": [
+    {
+      "label": "Layer vs backend",
+      "heading": {
+        "grad": "Paywall layer or full backend:",
+        "rest": "what each one is built around."
+      },
+      "lede": "On paper both now do purchases, paywalls, experiments and analytics. Their pricing shows what each one considers the product.",
+      "items": [
+        {
+          "title": "Superwall's product is the paywall",
+          "text": "Campaigns combine placements, audiences and paywalls, and give a set percentage of new users to each paywall. The backend underneath, from entitlements to the SQL Query API, carries no fee at any scale."
+        },
+        {
+          "title": "Qonversion's product is the backend",
+          "text": "Receipts are validated directly with the stores, entitlements are checked across devices, and up to 17 event types flow to 25 integrations. The No-Code Builder and experiments sit inside the same 0.8%."
+        },
+        {
+          "title": "Where each stops",
+          "text": "Superwall doesn't process payments, track ad revenue or support Amazon or Roku. Qonversion's Web Funnels take Stripe only, with an emailed redemption link that expires after 30 days."
+        }
+      ]
+    },
+    {
+      "label": "The 80% rule",
+      "heading": {
+        "grad": "When does Superwall cost more than Qonversion?",
+        "rest": "Above an 80% paywall share."
+      },
+      "lede": "Above both thresholds, Superwall charges 1% × paywall share and Qonversion 0.8% of the whole. They meet where the paywall share is 0.8 ÷ 1 = 80%.",
+      "items": [
+        {
+          "title": "At $30K a month",
+          "text": "Qonversion is $240. Superwall is $300 at a 100% share, $240 at 80%, $150 at 50%, and $0 at 30%, because $9K of paywall revenue stays under its $10K line."
+        },
+        {
+          "title": "At $100K a month",
+          "text": "Qonversion is $800. Superwall is $1,000 at 100%, $600 at 60%. Every sale made outside a Superwall paywall pulls its figure down."
+        },
+        {
+          "title": "Below $10K",
+          "text": "With a 100% share, Superwall is free up to $10K and Qonversion free only to $7K. A steady $9K month costs $72 on Qonversion, $864 a year, and nothing on Superwall."
+        }
+      ]
+    },
+    {
+      "label": "Using both",
+      "heading": {
+        "grad": "Can you use Superwall and Qonversion together?",
+        "rest": "What the docs do and don't say."
+      },
+      "lede": "Some teams pair a paywall tool with a separate subscription backend. For this pair, neither vendor documents the combination.",
+      "items": [
+        {
+          "title": "No documented link",
+          "text": "Superwall's integrations need a revenue provider, listed as App Store Connect, Google Play, RevenueCat or Stripe. Qonversion's 25 integrations don't include Superwall. Treat a combined setup as untested until you've built it."
+        },
+        {
+          "title": "Pieces that point that way",
+          "text": "Qonversion can run in Analytics Mode instead of Subscription Management Mode, experiments work in either, and its No-Code screens accept custom purchase handling. Superwall's custom stores let its paywalls sell through an app's own billing system."
+        },
+        {
+          "title": "Two bills on one sale",
+          "text": "If both tracked the same purchases, each would charge on its own base. At $30K a month with every sale on a Superwall paywall: $300 plus $240, or $540. Qonversion publishes no exemption for Analytics Mode."
+        }
+      ],
+      "airbridgeNote": "Superwall sends trial starts, paid starts, renewals and cancellations to Airbridge, sandbox and production alike, once the Airbridge device ID is passed before the first purchase.",
+      "airbridgeLink": {
+        "href": "/en/product/integrations/superwall",
+        "text": "Airbridge for Superwall apps"
+      }
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "Superwall or Qonversion",
+      "rest": "for your app?"
+    },
+    "items": [
+      {
+        "title": "Which is cheaper for a hard-paywall app at $20K a month?",
+        "text": "Qonversion, at $160 against Superwall's $200, if nearly every subscription starts on a paywall."
+      },
+      {
+        "title": "Which is cheaper if half our revenue skips the paywall?",
+        "text": "Superwall. On its own example of $50K with $25K through paywalls, it bills $250, while Qonversion bills $400 on the full $50K."
+      },
+      {
+        "title": "Which is better at $8K a month?",
+        "text": "Superwall, at $0 against Qonversion's $64, as long as paywall revenue stays under $10K."
+      },
+      {
+        "title": "We want refunds to correct our ROAS.",
+        "text": "Qonversion sends refunds to every integration as negative values. Superwall's integration docs reviewed don't describe refund handling, and its Airbridge feed covers trials, renewals and cancellations."
+      },
+      {
+        "title": "We run Apple Ads heavily.",
+        "text": "Qonversion tracks Apple Ads to the keyword with D7 and D30 ROAS, and its MCP server can adjust bids and budgets once support enables it. Superwall lists Apple Search Ads among its integrations."
+      },
+      {
+        "title": "We run Meta ads and have no MMP yet.",
+        "text": "Superwall can attribute installs from Meta inside its SDK and report cost per trial. Qonversion would pass revenue to whichever MMP you add."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Superwall or Qonversion cheaper?",
+      "a": "It depends on your paywall share. Above both thresholds, Superwall is cheaper when under 80% of revenue converts on its paywalls; Qonversion is cheaper above 80%."
+    },
+    {
+      "q": "Can Superwall and Qonversion be used together?",
+      "a": "Neither documents it. Superwall's revenue tracking lists App Store Connect, Google Play, RevenueCat and Stripe, and Qonversion's integrations don't include Superwall. Both would bill on revenue they track."
+    },
+    {
+      "q": "Is Superwall's backend free?",
+      "a": "Yes. Entitlements, purchase and receipt validation, webhooks, the Query API and revenue analytics are free at any scale. Only paywall-attributed revenue above $10K a month is billed."
+    },
+    {
+      "q": "Does Qonversion charge on all revenue above $7K?",
+      "a": "Yes, 0.8% of the entire month's MTR once it passes $7K. A month at or under $7K costs nothing."
+    },
+    {
+      "q": "Which one sends refunds to my MMP?",
+      "a": "Qonversion, as negative values, with net or gross revenue chosen per integration. Superwall's docs reviewed don't describe sending refunds."
+    },
+    {
+      "q": "Which works with Airbridge?",
+      "a": "Superwall documents an Airbridge integration with server-side SKAN conversion values, and Airbridge Core includes it. Qonversion doesn't list Airbridge."
+    },
+    {
+      "q": "Which platforms does each support?",
+      "a": "Both cover iOS, Android, React Native, Flutter, Unity and the web. Superwall adds Expo and a Kotlin Multiplatform beta; Qonversion adds Cordova, Capacitor, macOS, watchOS and visionOS."
+    }
+  ],
+  "platforms": {
+    "label": "Platforms",
+    "heading": {
+      "grad": "Superwall vs Qonversion SDKs",
+      "rest": "and where they sell."
+    },
+    "sdks": {
+      "a": [
+        "iOS",
+        "Android",
+        "React Native",
+        "Flutter",
+        "Expo",
+        "Unity",
+        "Web (React bindings)",
+        "Kotlin Multiplatform (beta)"
+      ],
+      "b": [
+        "iOS",
+        "Android",
+        "React Native",
+        "Flutter",
+        "Unity",
+        "Cordova",
+        "Capacitor",
+        "macOS / Catalyst",
+        "watchOS / visionOS",
+        "Web"
+      ]
+    },
+    "rows": [
+      {
+        "label": "Storefronts",
+        "a": {
+          "text": "Apple and Google stores plus Stripe; Amazon and Roku unsupported"
+        },
+        "b": {
+          "text": "App Store, Google Play; Stripe and Paddle on the web"
+        }
+      },
+      {
+        "label": "Paddle",
+        "a": {
+          "tier": {
+            "label": "Custom store",
+            "kind": "paid"
+          },
+          "text": "Hosted or self-hosted, via custom stores"
+        },
+        "b": {
+          "tier": {
+            "label": "Integration",
+            "kind": "all"
+          },
+          "text": "Documented web payment integration"
+        }
+      },
+      {
+        "label": "Apple wearables and headsets",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not in the SDK list"
+        },
+        "b": {
+          "tier": {
+            "label": "Documented",
+            "kind": "all"
+          },
+          "text": "watchOS and visionOS SDK docs"
+        }
+      }
+    ],
+    "note": "SDK lists come from each vendor's own docs. Superwall's paywall editor docs also list Capacitor among the platforms its runtime renders on, and its SDKs are open source on GitHub."
+  },
+  "related": [
+    {
+      "label": "Superwall vs RevenueCat",
+      "href": "/en/superwall-vs-revenuecat",
+      "desc": "Paywall tool and backend, together or apart"
+    },
+    {
+      "label": "RevenueCat vs Qonversion",
+      "href": "/en/revenuecat-vs-qonversion",
+      "desc": "0.8% against 1% of MTR"
+    },
+    {
+      "label": "Superwall vs Apphud",
+      "href": "/en/superwall-vs-apphud",
+      "desc": "Paywall share against all MTR"
+    },
+    {
+      "label": "Adapty vs Qonversion",
+      "href": "/en/adapty-vs-qonversion",
+      "desc": "Add-on menu or one plan"
+    },
+    {
+      "label": "Adapty vs Superwall",
+      "href": "/en/adapty-vs-superwall",
+      "desc": "Native flows or a web runtime"
+    },
+    {
+      "label": "Airbridge + Superwall",
+      "href": "/en/product/integrations/superwall",
+      "desc": "Superwall events in ad reports"
+    },
+    {
+      "label": "Hard vs soft paywalls",
+      "href": "/en/blog/hard-vs-soft-paywalls",
+      "desc": "How paywall style shapes conversion"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Superwall pricing",
+      "url": "https://superwall.com/pricing"
+    },
+    {
+      "label": "Superwall homepage",
+      "url": "https://superwall.com/"
+    },
+    {
+      "label": "Superwall integrations directory",
+      "url": "https://superwall.com/integrations"
+    },
+    {
+      "label": "Superwall integrations docs",
+      "url": "https://superwall.com/docs/integrations"
+    },
+    {
+      "label": "Superwall Airbridge integration",
+      "url": "https://superwall.com/docs/integrations/airbridge"
+    },
+    {
+      "label": "Superwall as your MMP",
+      "url": "https://superwall.com/docs/integrations/mmp"
+    },
+    {
+      "label": "Superwall: target paywalls by ad campaign",
+      "url": "https://superwall.com/docs/dashboard/dashboard-campaigns/target-by-ad-campaign"
+    },
+    {
+      "label": "Superwall campaigns",
+      "url": "https://superwall.com/docs/dashboard/dashboard-campaigns/campaigns"
+    },
+    {
+      "label": "Superwall paywall editor",
+      "url": "https://superwall.com/docs/dashboard/dashboard-creating-paywalls/paywall-editor-overview"
+    },
+    {
+      "label": "Superwall web checkout",
+      "url": "https://superwall.com/docs/web-checkout"
+    },
+    {
+      "label": "Superwall custom stores",
+      "url": "https://superwall.com/docs/integrations/custom-stores"
+    },
+    {
+      "label": "Qonversion pricing",
+      "url": "https://qonversion.io/pricing"
+    },
+    {
+      "label": "Qonversion homepage",
+      "url": "https://qonversion.io/"
+    },
+    {
+      "label": "Qonversion docs: integrations overview",
+      "url": "https://documentation.qonversion.io/docs/integrations-overview.md"
+    },
+    {
+      "label": "Qonversion docs: No-Codes",
+      "url": "https://documentation.qonversion.io/docs/no-codes.md"
+    },
+    {
+      "label": "Qonversion docs: AI localization",
+      "url": "https://documentation.qonversion.io/docs/ai-localization.md"
+    },
+    {
+      "label": "Qonversion docs: experiments",
+      "url": "https://documentation.qonversion.io/docs/experiments.md"
+    },
+    {
+      "label": "Qonversion docs: remote config",
+      "url": "https://documentation.qonversion.io/docs/remote-config.md"
+    },
+    {
+      "label": "Qonversion docs: Refund Keeper",
+      "url": "https://documentation.qonversion.io/docs/refund-keeper.md"
+    },
+    {
+      "label": "Qonversion docs: Web Funnel",
+      "url": "https://documentation.qonversion.io/docs/web-funnel.md"
+    },
+    {
+      "label": "Qonversion docs: Stripe integration",
+      "url": "https://documentation.qonversion.io/docs/stripe-integration.md"
+    },
+    {
+      "label": "Qonversion docs: MCP server",
+      "url": "https://documentation.qonversion.io/docs/mcp-server.md"
+    },
+    {
+      "label": "Qonversion docs: install SDK",
+      "url": "https://documentation.qonversion.io/docs/install-sdk.md"
+    },
+    {
+      "label": "Airbridge Help Center: Superwall",
+      "url": "https://help.airbridge.io/en/guides/superwall"
+    },
+    {
+      "label": "Airbridge Help Center: plans and payments",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ]
+}

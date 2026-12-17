@@ -1,0 +1,931 @@
+{
+  "slug": "adapty-vs-qonversion",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "Adapty",
+    "site": "adapty.io"
+  },
+  "b": {
+    "name": "Qonversion",
+    "site": "qonversion.io"
+  },
+  "seo": {
+    "title": "Adapty vs Qonversion: Pricing & Features Comparison",
+    "description": "Adapty vs Qonversion: 1% from $5K plus priced add-ons, or 0.8% from $7K with everything in one plan. Month rules, refunds and attribution compared."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge is an ad attribution platform that runs alongside subscription tools such as Adapty and Qonversion instead of competing with them; the facts about both vendors are drawn from their own pricing pages and docs.",
+  "hero": {
+    "label": "Subscription platform comparison",
+    "heading": {
+      "grad": "Adapty vs Qonversion:",
+      "rest": "an add-on menu or one plan with everything."
+    },
+    "lede": "Adapty and Qonversion both run purchases, entitlements, no-code paywalls, experiments and revenue charts, and both take a slice of gross revenue. Adapty's slice is bigger and starts sooner, and it lists six more products with their own percentages. Qonversion puts its whole product into one Pro plan. The useful question is what your invoice looks like once you add the extras you'd actually use."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> Qonversion's base fee is lower at every revenue level above $5K, by 20% once both are charging, and it already includes a refund tool and raw data export. Adapty is the pick if you'll use what it sells on top, such as its own ad attribution, managed Apple Ads or revenue advances, or if you want a documented Airbridge integration.",
+    "bullets": [
+      "<b>Adapty Pro</b> costs nothing under $5K. Once trailing 30-day revenue passes $5K, it bills 1% of all tracked revenue every month after, even months back under $5K.",
+      "<b>Qonversion Pro</b> is free in any calendar month at or under $7K of MTR, then 0.8% of that month's whole MTR. Qonversion's pricing page works it out: $64 on an $8K month, $400 on a $50K month.",
+      "<b>Priced separately at Adapty:</b> Refund Saver 0.2% of revenue, Ads Manager 3.5% of Apple Ads spend, Attribution on a custom quote, Finance from 2.5% per advance and Adapty Mail at 20% of extra revenue.",
+      "<b>Included at Qonversion:</b> Refund Keeper, every integration and webhook, raw data export and priority support, with unlimited apps and seats."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/adapty-vs-qonversion for a subscription app team choosing between Adapty and Qonversion. Compare the base rates (1% from $5K vs 0.8% above $7K), Adapty's rule after first crossing $5K vs Qonversion's calendar-month rule, Adapty's priced add-ons vs Qonversion's single Pro plan, refund tools, how refunds reach attribution tools, Apple Ads features and which one integrates with Airbridge."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "1%",
+      "small": "of tracked revenue past $5K, add-ons extra"
+    },
+    "b": {
+      "big": "0.8%",
+      "small": "of all MTR in months above $7K"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "Adapty vs Qonversion cost calculator:",
+      "rest": "the base fee, side by side."
+    },
+    "lede": "Both percentages are taken from revenue before the stores' cut, so one slider sets both bills. The Airbridge figure shows what adding ad attribution would cost; it bills on data points, not revenue.",
+    "a": {
+      "kind": "revShare",
+      "pct": 1,
+      "freeUpToMonthlyRevenue": 5000,
+      "over": "all",
+      "plan": "Pro"
+    },
+    "b": {
+      "kind": "revShare",
+      "pct": 0.8,
+      "freeUpToMonthlyRevenue": 7000,
+      "over": "all",
+      "plan": "Pro",
+      "freeInclusive": true
+    },
+    "airbridge": "addon",
+    "defaults": {
+      "paidInstalls": 4000,
+      "mau": 30000,
+      "eventsPerDay": 5,
+      "revenue": 15000
+    },
+    "footnote": "List prices before any add-on. The Adapty number assumes the account hasn't crossed $5K before; after it has, 1% applies in every month. Qonversion treats a month at exactly $7K as free. Adapty's Refund Saver, Ads Manager and Attribution would be added to its figure; Qonversion's Refund Keeper is already inside its 0.8%. Airbridge counts active users × daily events × 2.4 data points."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": {
+      "grad": "Adapty vs Qonversion fees",
+      "rest": "as revenue grows to $40K."
+    },
+    "lede": "There is a $5K-to-$7K stretch where Adapty charges $50 to $70 and Qonversion charges nothing. Above $7K both lines climb, and Adapty's stays a quarter higher, because 1% is 1.25 times 0.8%.",
+    "xUnit": "revenue",
+    "maxX": 40000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0.5,
+    "eventsPerDay": 5,
+    "volumes": [
+      6000,
+      7500,
+      10000,
+      20000,
+      40000
+    ],
+    "assumption": "Revenue is gross monthly revenue before Apple, Google or Stripe fees. For the Airbridge line only, each active user is assumed to bring in $0.50 a month; neither vendor's fee depends on user counts.",
+    "footnote": "Adapty line: Pro at 1% of all tracked revenue once trailing 30-day revenue tops $5K, with no add-ons. A single line can't show that Adapty keeps billing in later months under $5K. Qonversion line: 0.8% of the full month's MTR above $7K, matching its $64-at-$8K and $400-at-$50K examples."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "Adapty vs Qonversion pricing:",
+      "rest": "what the percentage buys."
+    },
+    "lede": "Both publish one self-serve paid plan and a custom Enterprise tier. The difference is how much sits outside the percentage.",
+    "cards": [
+      {
+        "co": "Adapty Pro",
+        "big": "1%",
+        "small": "of monthly tracked revenue",
+        "rows": [
+          [
+            "Free",
+            "Under $5K, with most add-ons usable at no cost"
+          ],
+          [
+            "Counts",
+            "Subscriptions, renewals, one-time purchases, gross"
+          ],
+          [
+            "Extras",
+            "Six products priced on their own"
+          ],
+          [
+            "Enterprise",
+            "24/7 Slack, success manager, US or EU data residency"
+          ]
+        ]
+      },
+      {
+        "co": "Qonversion Pro",
+        "big": "0.8%",
+        "small": "of total MTR above $7K",
+        "rows": [
+          [
+            "Free",
+            "Any calendar month at or under $7K"
+          ],
+          [
+            "Counts",
+            "All revenue processed through its SDK that month"
+          ],
+          [
+            "Extras",
+            "None: no seat, app or feature fees"
+          ],
+          [
+            "Enterprise",
+            "Uptime SLA, success manager, onboarding engineer"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Qonversion emails you as you near $7K and shows a bill forecast in the dashboard. If an Adapty payment fails, the SDK keeps selling but dashboard access is restricted until billing is fixed."
+  },
+  "packages": {
+    "vendor": "a",
+    "label": "Adapty's menu",
+    "heading": {
+      "grad": "Adapty plans and add-ons,",
+      "rest": "each with its own rate."
+    },
+    "lede": "Qonversion has nothing to list here: its pricing page says that if a feature is in the product, it's in Pro. Adapty's page is a menu, and the total depends on what you order.",
+    "plans": [
+      "Pro (full stack)",
+      "Builder only",
+      "Enterprise"
+    ],
+    "rows": [
+      {
+        "label": "Price",
+        "cells": [
+          "1% of tracked revenue past $5K",
+          "1% of flow revenue",
+          "Custom"
+        ]
+      },
+      {
+        "label": "Billed on",
+        "cells": [
+          "All revenue Adapty tracks",
+          "Purchases starting on Adapty paywalls, plus renewals",
+          "Scoped to volume"
+        ]
+      },
+      {
+        "label": "Purchase code",
+        "cells": [
+          "Adapty handles purchases",
+          "Your own; SDK in observer mode",
+          "Either"
+        ]
+      },
+      {
+        "label": "Support",
+        "cells": [
+          "Email; live chat once paying",
+          "Set up with sales",
+          "24/7 dedicated Slack channel"
+        ]
+      },
+      {
+        "label": "Uptime",
+        "cells": [
+          "99.99% SLA",
+          "99.99% SLA",
+          "Custom SLAs"
+        ]
+      }
+    ],
+    "addonsHeading": "Add-ons priced separately",
+    "addons": [
+      {
+        "name": "Refund Saver",
+        "text": "Help disputing refunds. 0.2% of monthly revenue, free up to $5K."
+      },
+      {
+        "name": "Ads Manager",
+        "text": "Apple Ads management. 3.5% of monthly ad spend, free up to $5K."
+      },
+      {
+        "name": "Attribution",
+        "text": "Adapty's own install attribution for Meta, TikTok and Google. Custom price, free up to $5K."
+      },
+      {
+        "name": "Adapty Finance",
+        "text": "Advances up to 85% of store proceeds before Apple or Google pay out, from 2.5% per advance."
+      },
+      {
+        "name": "Adapty Mail",
+        "text": "Costs a 20% cut of the additional revenue attributed to it."
+      },
+      {
+        "name": "App Growth Team",
+        "text": "A services add-on on a custom price."
+      }
+    ],
+    "note": "From Adapty's pricing page. The free-up-to-$5K allowances on Refund Saver, Ads Manager and Attribution follow the same threshold as Pro."
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": {
+      "grad": "What Adapty and Qonversion",
+      "rest": "put on the invoice."
+    },
+    "lede": "The rows that change a monthly bill, line by line. Qonversion's column is short because almost everything rolls into one percentage.",
+    "rows": [
+      {
+        "label": "Base product",
+        "a": {
+          "tier": {
+            "label": "1%",
+            "kind": "paid"
+          },
+          "text": "From $5K of trailing 30-day revenue"
+        },
+        "b": {
+          "tier": {
+            "label": "0.8%",
+            "kind": "paid"
+          },
+          "text": "In calendar months above $7K"
+        }
+      },
+      {
+        "label": "A quiet month after a busy one",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "1% continues once you've crossed $5K"
+        },
+        "b": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "Each month is judged on its own"
+        }
+      },
+      {
+        "label": "Refund defense",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "0.2% of monthly revenue"
+        },
+        "b": {
+          "tier": {
+            "label": "Included",
+            "kind": "all"
+          },
+          "text": "Refund Keeper is part of Pro"
+        }
+      },
+      {
+        "label": "Raw data export",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not named on the pricing page"
+        },
+        "b": {
+          "tier": {
+            "label": "Included",
+            "kind": "all"
+          },
+          "text": "In Pro, with S3 and GCS among its integrations"
+        }
+      },
+      {
+        "label": "Apple Ads",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Managed by Ads Manager for 3.5% of spend"
+        },
+        "b": {
+          "tier": {
+            "label": "Included",
+            "kind": "all"
+          },
+          "text": "Apple Ads tracked down to keyword, ROAS compared at D7 and D30"
+        }
+      },
+      {
+        "label": "Seats and apps",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "No seat or app limits stated"
+        },
+        "b": {
+          "tier": {
+            "label": "Unlimited",
+            "kind": "all"
+          },
+          "text": "No seat or per-app fees"
+        }
+      }
+    ],
+    "example": {
+      "title": "Qonversion's own examples, with Adapty alongside",
+      "text": "Qonversion prints two worked prices on its pricing page. Here they are next to Adapty Pro at the same revenue, before any Adapty add-on:",
+      "cols": [
+        "Monthly revenue",
+        "Qonversion",
+        "Adapty Pro"
+      ],
+      "rows": [
+        [
+          "$8,000",
+          "$64",
+          "$80"
+        ],
+        [
+          "$50,000",
+          "$400",
+          "$500"
+        ]
+      ],
+      "total": "Qonversion is 20% lower in both; adding Refund Saver widens the gap by 0.2% of revenue"
+    },
+    "airbridgeNote": "Airbridge Core doesn't scale with revenue at all: $40 a month includes 500,000 data points, with $0.0001 per extra point.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/plans-and-payments",
+      "text": "How Airbridge bills"
+    }
+  },
+  "fit": {
+    "heading": {
+      "grad": "Adapty or Qonversion:",
+      "rest": "who each one suits."
+    },
+    "aPoints": [
+      "Want attribution, Apple Ads management or cash advances from your subscription vendor",
+      "Build multi-screen flows from Figma frames, with an AI editor and version history",
+      "Sell on the web through PayPal, Solidgate or FastSpring as well as Stripe and Paddle",
+      "Send subscription events to Airbridge through a documented integration"
+    ],
+    "bPoints": [
+      "Want one predictable percentage with no add-ons to price",
+      "Have seasonal revenue that drops under $7K in some months",
+      "Need refunds to show as negative revenue in your MMP and analytics tools",
+      "Ship watchOS, visionOS or Cordova apps, or want unlimited seats"
+    ],
+    "both": [
+      "Gross-revenue billing",
+      "No-code paywalls and onboarding",
+      "Remote config and A/B tests",
+      "LTV forecasts",
+      "Stripe and Paddle",
+      "MCP server",
+      "Refund tooling"
+    ],
+    "neither": "Neither one is a multi-network MMP: Adapty's own attribution covers three networks natively, and Qonversion's documented attribution runs through MMP and ad-network integrations.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/adapty",
+      "text": "Adapty in the Airbridge Help Center"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "Adapty vs Qonversion features,",
+      "rest": "row by row."
+    },
+    "rows": [
+      {
+        "label": "Free allowance",
+        "a": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "Under $5K of trailing 30-day revenue"
+        },
+        "b": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "At or under $7K MTR, every calendar month"
+        }
+      },
+      {
+        "label": "Rate",
+        "a": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "1% of all tracked revenue"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "0.8% of all MTR, not just the excess"
+        }
+      },
+      {
+        "label": "Paywall and onboarding builder",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Flow Builder: quizzes, variables, conditional navigation, native rendering"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "No-Code Builder: paywalls, multi-page onboarding, promo screens"
+        }
+      },
+      {
+        "label": "Templates and AI",
+        "a": {
+          "text": "Template, blank canvas or Figma import; AI Editor from text or screenshot"
+        },
+        "b": {
+          "text": "Templates filtered by screen, promo type, style and industry; AI localization and images"
+        }
+      },
+      {
+        "label": "Experiments",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Bayesian probability to be best; crossplacement tests"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Judged on a subscription metric; automatic winner; store prices can't be varied"
+        }
+      },
+      {
+        "label": "Keeping your own purchase code",
+        "a": {
+          "tier": {
+            "label": "Builder only",
+            "kind": "paid"
+          },
+          "text": "Observer mode at 1% of flow revenue"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Analytics Mode; experiments still work; No-Code with custom purchases"
+        }
+      },
+      {
+        "label": "Refund defense",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Refund Saver, 0.2% of revenue"
+        },
+        "b": {
+          "tier": {
+            "label": "Included",
+            "kind": "all"
+          },
+          "text": "Refund Keeper: App Store requests and Play chargebacks"
+        }
+      },
+      {
+        "label": "Refunds sent to integrations",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Attribution docs reviewed don't describe a refund event"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "As negative values, to every integration"
+        }
+      },
+      {
+        "label": "Revenue sent to partners",
+        "a": {
+          "text": "Synthetic early-retention events to 5 MMPs"
+        },
+        "b": {
+          "text": "Net by default or gross, per integration or event; up to 17 events"
+        }
+      },
+      {
+        "label": "MMPs documented",
+        "a": {
+          "text": "Adjust, Airbridge, AppsFlyer, Branch, Singular, Tenjin and 3 ad sources"
+        },
+        "b": {
+          "text": "Adjust, AppsFlyer, Branch, Kochava, Singular, Tenjin"
+        }
+      },
+      {
+        "label": "Airbridge integration",
+        "a": {
+          "tier": {
+            "label": "Documented",
+            "kind": "all"
+          },
+          "text": "Attribution in; trial, subscribe, unsubscribe out"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not among its 25 integrations"
+        }
+      },
+      {
+        "label": "Own ad attribution",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Meta, TikTok, Google Ads with spend; no IDFA needed"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "No own product found; Apple Ads reporting is its ad-side feature"
+        }
+      },
+      {
+        "label": "Apple Ads",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Ads Manager runs campaigns for 3.5% of spend"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Keyword-level ROAS; bids and budgets via MCP once support enables it"
+        }
+      },
+      {
+        "label": "Web sales",
+        "a": {
+          "text": "Web paywalls on five checkouts, routed by storefront"
+        },
+        "b": {
+          "text": "Stripe-only Web Funnels; emailed redeem link valid 30 days"
+        }
+      },
+      {
+        "label": "Uptime",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "99.99% SLA"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "SLA on Enterprise; 99.99% uptime and sub-50ms p95 stated"
+        }
+      },
+      {
+        "label": "Stated scale",
+        "a": {
+          "text": "30,000+ apps, $5B revenue tracked"
+        },
+        "b": {
+          "text": "5,000+ apps, $1B+ tracked revenue"
+        }
+      }
+    ],
+    "sourcesNote": "Sources: Adapty's pricing page, homepage and docs; Qonversion's pricing page, homepage and documentation. Qonversion features are all in Pro, so its badges mark the plan rather than a gate. \"Not listed\" means not found in the pages reviewed."
+  },
+  "deepDives": [
+    {
+      "label": "Bundled vs priced",
+      "heading": {
+        "grad": "Adapty's add-ons vs Qonversion's bundle:",
+        "rest": "pricing a realistic stack."
+      },
+      "lede": "Comparing base rates flatters whichever vendor sells more separately. Price the stack you would actually run.",
+      "items": [
+        {
+          "title": "Base plus refund help",
+          "text": "At $20K a month, Adapty Pro is $200 and Refund Saver $40: $240. Qonversion is $160 with Refund Keeper already inside. The gap is $80 a month, or $960 a year."
+        },
+        {
+          "title": "Adding Apple Ads",
+          "text": "With $10K a month of Apple Ads spend run through Adapty's Ads Manager, add $350. Qonversion's equivalent is reporting plus optional bid and budget changes by an AI assistant, which is a tool, not a managed service."
+        },
+        {
+          "title": "What only Adapty sells",
+          "text": "Its own install attribution, revenue advances of up to 85% of store proceeds and Adapty Mail have no Qonversion counterpart. If you'd buy them anyway, a single vendor may outweigh the lower base rate."
+        }
+      ]
+    },
+    {
+      "label": "Refunds downstream",
+      "heading": {
+        "grad": "When a subscriber is refunded:",
+        "rest": "what your other tools see."
+      },
+      "lede": "A refund changes revenue after the ad network has already been told about the sale. How each vendor reports it decides whether campaign ROAS gets corrected.",
+      "items": [
+        {
+          "title": "Qonversion",
+          "text": "Every integration gets refunds as negative revenue. Each integration, or each event, can carry net revenue (the default) or gross. Of up to 17 events sent, downgrades are the one type left out."
+        },
+        {
+          "title": "Adapty",
+          "text": "Its charts track refund events and refund money. To Airbridge it sends trial starts, subscriptions, renewals and cancellations, with no refund event in the documented list; Stripe and Paddle sales don't reach Airbridge through it."
+        },
+        {
+          "title": "Stopping the refund first",
+          "text": "Qonversion's Refund Keeper answers App Store requests for subscriptions and non-consumables, and Google Play chargebacks, but not ordinary Play refunds or consumables. Adapty's pricing page describes Refund Saver as dispute help without that breakdown."
+        }
+      ],
+      "airbridgeNote": "Through Adapty, Airbridge receives trial, subscription and cancellation events matched on the Airbridge device ID, and attribution can take up to 24 hours to show on profiles.",
+      "airbridgeLink": {
+        "href": "/en/blog/airbridge-adapty-integration",
+        "text": "How Adapty connects to Airbridge"
+      }
+    },
+    {
+      "label": "Month rules",
+      "heading": {
+        "grad": "Busy months and quiet months:",
+        "rest": "two different clocks."
+      },
+      "lede": "Both thresholds look like free tiers. Only one of them resets.",
+      "items": [
+        {
+          "title": "Adapty's one-way door",
+          "text": "The first time trailing 30-day revenue passes $5K, billing starts and doesn't switch off. A later $3K month still costs $30."
+        },
+        {
+          "title": "Qonversion's calendar",
+          "text": "Each month stands alone. A $9K month costs $72 and a $6K month after it costs nothing, however high earlier months were."
+        },
+        {
+          "title": "A seasonal year",
+          "text": "Six months at $9K and six at $4K: Adapty bills 6 × $90 + 6 × $40 = $780. Qonversion bills 6 × $72 = $432, and the quiet half is free."
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "Adapty or Qonversion",
+      "rest": "for your app?"
+    },
+    "items": [
+      {
+        "title": "Which is cheaper between $5K and $7K a month?",
+        "text": "Qonversion, at $0. Adapty charges $50 to $70 in that range and keeps charging afterwards."
+      },
+      {
+        "title": "Which is cheaper at $40K a month?",
+        "text": "Qonversion at $320 against Adapty at $400, before Adapty add-ons. Refund Saver would take Adapty to $480."
+      },
+      {
+        "title": "We want attribution without a separate MMP.",
+        "text": "Adapty's Attribution add-on matches iOS installs without IDFA for Meta, TikTok and Google Ads, with spend refreshed every four hours. Qonversion's docs describe attribution through MMP and ad-network integrations, not a product of its own."
+      },
+      {
+        "title": "Our team is big and has many apps.",
+        "text": "Qonversion charges nothing per seat or per app. Adapty's pricing page doesn't list seat limits either; its Enterprise tier adds a dedicated Slack channel and data residency."
+      },
+      {
+        "title": "We want an AI agent to touch Apple Ads.",
+        "text": "Qonversion's MCP server can pause campaigns and change keyword bids and daily budgets once support enables campaign management. Adapty's agent tools focus on flows, analytics and A/B tests, with Apple Ads handled by its paid Ads Manager."
+      },
+      {
+        "title": "We use Airbridge for attribution.",
+        "text": "Adapty documents the integration and is one of the integrations Airbridge Core supports. Qonversion doesn't list Airbridge."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Adapty or Qonversion cheaper?",
+      "a": "Qonversion, on list price. It's free to $7K against Adapty's $5K, and 0.8% against 1% above that. Adapty's add-ons, such as Refund Saver, add to the gap."
+    },
+    {
+      "q": "Does Qonversion have add-ons?",
+      "a": "Its pricing page says no: one Pro plan with all features, no seat fees, per-app fees or tiers. Enterprise adds services like an SLA and a success manager, not features."
+    },
+    {
+      "q": "What does Adapty charge for its add-ons?",
+      "a": "Refund Saver 0.2% of monthly revenue, Ads Manager 3.5% of Apple Ads spend, Attribution custom (each free up to $5K), Finance from 2.5% per advance and Adapty Mail 20% of extra revenue."
+    },
+    {
+      "q": "Does Qonversion charge 0.8% only on revenue above $7K?",
+      "a": "No. Once a month passes $7K, 0.8% applies to that month's whole MTR, which is why $8K costs $64."
+    },
+    {
+      "q": "Can I keep my own purchase code?",
+      "a": "Yes with either. Adapty's Builder-only plan runs its SDK in observer mode for 1% of flow revenue. Qonversion's Analytics Mode keeps your purchase handling, and experiments still work."
+    },
+    {
+      "q": "Which one integrates with Airbridge?",
+      "a": "Adapty. It shows Airbridge attribution on user profiles and sends trial, subscription and cancellation events to Airbridge. Qonversion has no Airbridge integration listed."
+    },
+    {
+      "q": "Which platforms do they support?",
+      "a": "Both cover iOS, Android, React Native, Flutter, Unity and Capacitor. Adapty adds Kotlin Multiplatform and FlutterFlow; Qonversion adds Cordova, macOS, watchOS, visionOS and a web SDK."
+    }
+  ],
+  "related": [
+    {
+      "label": "Adapty vs Apphud",
+      "href": "/en/adapty-vs-apphud",
+      "desc": "Refund tools and two kinds of Flows"
+    },
+    {
+      "label": "RevenueCat vs Qonversion",
+      "href": "/en/revenuecat-vs-qonversion",
+      "desc": "0.8% from $7K against 1% from $2.5K"
+    },
+    {
+      "label": "Adapty vs RevenueCat",
+      "href": "/en/adapty-vs-revenuecat",
+      "desc": "Add-ons against one plan"
+    },
+    {
+      "label": "Purchasely vs Qonversion",
+      "href": "/en/purchasely-vs-qonversion",
+      "desc": "Published price against a quote"
+    },
+    {
+      "label": "Apphud vs Qonversion",
+      "href": "/en/apphud-vs-qonversion",
+      "desc": "The lowest thresholds compared"
+    },
+    {
+      "label": "Superwall vs Qonversion",
+      "href": "/en/superwall-vs-qonversion",
+      "desc": "Paywall layer or full backend"
+    },
+    {
+      "label": "Airbridge and Adapty",
+      "href": "/en/blog/airbridge-adapty-integration",
+      "desc": "What the integration sends"
+    },
+    {
+      "label": "Subscription events your MMP misses",
+      "href": "/en/blog/subscription-events-mmp-never-shows-billing-failures-refunds-renewals",
+      "desc": "Refunds, renewals, billing failures"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Adapty pricing",
+      "url": "https://adapty.io/pricing/"
+    },
+    {
+      "label": "Adapty homepage",
+      "url": "https://adapty.io/"
+    },
+    {
+      "label": "Adapty docs home",
+      "url": "https://adapty.io/docs/"
+    },
+    {
+      "label": "Adapty attribution integrations",
+      "url": "https://adapty.io/docs/attribution-integration"
+    },
+    {
+      "label": "Adapty Airbridge integration",
+      "url": "https://adapty.io/docs/airbridge"
+    },
+    {
+      "label": "Adapty Attribution",
+      "url": "https://adapty.io/docs/user-acquisition"
+    },
+    {
+      "label": "Adapty Flow & Paywall Builder",
+      "url": "https://adapty.io/docs/adapty-flow-builder"
+    },
+    {
+      "label": "Adapty A/B tests",
+      "url": "https://adapty.io/docs/ab-tests"
+    },
+    {
+      "label": "Adapty A/B test maths",
+      "url": "https://adapty.io/docs/maths-behind-it"
+    },
+    {
+      "label": "Adapty charts",
+      "url": "https://adapty.io/docs/charts"
+    },
+    {
+      "label": "Adapty web paywall",
+      "url": "https://adapty.io/docs/web-paywall"
+    },
+    {
+      "label": "Qonversion pricing",
+      "url": "https://qonversion.io/pricing"
+    },
+    {
+      "label": "Qonversion homepage",
+      "url": "https://qonversion.io/"
+    },
+    {
+      "label": "Qonversion docs: integrations overview",
+      "url": "https://documentation.qonversion.io/docs/integrations-overview.md"
+    },
+    {
+      "label": "Qonversion docs: No-Codes",
+      "url": "https://documentation.qonversion.io/docs/no-codes.md"
+    },
+    {
+      "label": "Qonversion docs: No-Codes with custom purchases",
+      "url": "https://documentation.qonversion.io/docs/using-no-codes-with-custom-purchases-handling.md"
+    },
+    {
+      "label": "Qonversion docs: AI localization",
+      "url": "https://documentation.qonversion.io/docs/ai-localization.md"
+    },
+    {
+      "label": "Qonversion docs: experiments",
+      "url": "https://documentation.qonversion.io/docs/experiments.md"
+    },
+    {
+      "label": "Qonversion docs: Refund Keeper",
+      "url": "https://documentation.qonversion.io/docs/refund-keeper.md"
+    },
+    {
+      "label": "Qonversion docs: Web Funnel",
+      "url": "https://documentation.qonversion.io/docs/web-funnel.md"
+    },
+    {
+      "label": "Qonversion docs: MCP server",
+      "url": "https://documentation.qonversion.io/docs/mcp-server.md"
+    },
+    {
+      "label": "Qonversion docs: install SDK",
+      "url": "https://documentation.qonversion.io/docs/install-sdk.md"
+    },
+    {
+      "label": "Airbridge Help Center: Adapty",
+      "url": "https://help.airbridge.io/en/guides/adapty"
+    },
+    {
+      "label": "Airbridge Help Center: plans and payments",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ]
+}

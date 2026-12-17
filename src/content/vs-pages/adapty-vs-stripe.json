@@ -1,0 +1,353 @@
+{
+  "slug": "adapty-vs-stripe",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "Adapty", "site": "adapty.io" },
+  "b": { "name": "Stripe", "site": "stripe.com" },
+  "seo": {
+    "title": "Adapty vs Stripe: Pricing & Features Comparison",
+    "description": "Adapty vs Stripe for app subscriptions: Adapty's 1% vs Stripe Billing's 0.7% plus card fees, how Adapty reads Stripe, web paywalls and attribution."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge sells neither subscriptions nor payments; it has a documented two-way integration with Adapty and none with Stripe. Facts about Adapty and Stripe come from their own pricing pages and documentation, listed at the bottom.",
+  "hero": {
+    "label": "Paywalls on top of payments",
+    "heading": { "grad": "Adapty vs Stripe:", "rest": "what Adapty adds when Stripe already takes the money." },
+    "lede": "Stripe charges the card and runs the subscription on the web. Adapty never processes a payment: it reads App Store, Google Play and Stripe purchases into one profile, and builds the paywalls and tests that sell them. This page covers how the two connect, what each fee is charged on, and where the data stops."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> Adapty is not a Stripe replacement; it sits on top of your Stripe account. Use Stripe alone for a web-only product whose access you grant from webhooks. Add Adapty when the same subscribers also buy in the App Store or Google Play, or when you want a no-code paywall builder and Bayesian A/B tests in front of Stripe checkout. Expect to pay both: Adapty's 1% of tracked revenue once you pass $5,000 a month, plus Stripe's processing and its 0.7% Billing fee on subscriptions.",
+    "bullets": [
+      "<b>Adapty Pro</b> is free until revenue over the last 30 days passes $5,000. From then on it takes 1% of each month's tracked revenue, Stripe sales included, even if a later month falls under $5,000.",
+      "<b>Stripe</b> charges 2.9% + $0.30 for each successful domestic card payment, and its Billing product adds 0.7% of subscription volume on pay-as-you-go.",
+      "<b>Adapty reads Stripe through a webhook</b> with 10 supported event types, covering Checkout, hosted pages, Payment Links and custom flows. Only flat-rate and package prices map to Adapty products.",
+      "<b>Adapty's web paywalls</b> host a checkout on Stripe, Paddle, PayPal, Solidgate or FastSpring and attach the purchase to the user's Adapty profile through the link.",
+      "<b>Attribution gap:</b> Adapty's Airbridge integration doesn't carry Stripe or Paddle purchases. App Store and Google Play events do reach Airbridge."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/adapty-vs-stripe for a subscription app team selling in the stores and on the web. Explain that Adapty (1% of tracked revenue after $5,000 a month, no payment processing) reads Stripe purchases through a webhook and adds paywalls and A/B tests, while Stripe charges 2.9% + $0.30 per card payment plus 0.7% Billing. Cover Adapty's Stripe limitations, web paywall storefront rules, and the fact that Stripe purchases don't reach Airbridge through Adapty."
+  },
+  "priceStrip": {
+    "a": { "big": "1%", "small": "of tracked revenue after $5,000 a month" },
+    "b": { "big": "0.7%", "small": "Billing fee, plus 2.9% + $0.30 per card payment" }
+  },
+  "estimator": {
+    "heading": { "grad": "Adapty vs Stripe cost calculator:", "rest": "Adapty's share and Stripe's Billing fee." },
+    "lede": "Both fees are percentages of revenue, so the calculator sets them side by side on one monthly figure. If you run Adapty on Stripe, you pay both lines plus Stripe's processing. The Airbridge box is what adding ad attribution would cost.",
+    "a": { "kind": "revShare", "pct": 1, "freeUpToMonthlyRevenue": 5000, "over": "all", "plan": "Pro" },
+    "b": { "kind": "revShare", "pct": 0.7, "plan": "Billing (pay-as-you-go)" },
+    "airbridge": "addon",
+    "defaults": { "paidInstalls": 10000, "mau": 30000, "eventsPerDay": 6, "revenue": 20000 },
+    "footnote": "Stripe's processing is excluded: 2.9% + $0.30 per successful domestic card payment, with 1.5% more for international cards and 1% more when currency is converted. On $20,000 of card sales the percentage part alone is $580. Adapty counts App Store and Google Play revenue too, before store cuts; Stripe's Billing fee covers only what Stripe bills. Once Adapty starts charging, it keeps charging under $5,000, which the calculator can't show. Airbridge: monthly users × events per day × 2.4 data points."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": { "grad": "Adapty's 1% and Stripe's 0.7%", "rest": "across monthly revenue." },
+    "lede": "Stripe's Billing fee starts on the first subscription dollar. Adapty's line sits at zero until $5,000, then jumps to 1% of the whole amount. Above that point, Adapty costs more than Stripe's Billing fee on the same revenue, though in practice Adapty also counts store revenue Stripe never sees.",
+    "xUnit": "revenue",
+    "maxX": 100000,
+    "mauPerPaid": 3,
+    "revenuePerMau": 0.67,
+    "eventsPerDay": 6,
+    "volumes": [2500, 5000, 10000, 25000, 50000, 100000],
+    "assumption": "Both lines use one monthly revenue figure, as if every dollar were a Stripe subscription that Adapty also tracks. The Airbridge line assumes $0.67 of revenue per monthly user at 6 events per user a day.",
+    "footnote": "Adapty: 1% of monthly tracked revenue once trailing 30-day revenue passes $5,000. Stripe: 0.7% of Billing volume, pay-as-you-go, without card processing. Stripe's $620 annual Billing plan (up to $100,000 a month, 0.67% above) isn't drawn."
+  },
+  "pricing": {
+    "heading": { "grad": "Adapty vs Stripe pricing:", "rest": "a revenue share and a payments bill." },
+    "lede": "Adapty publishes one main rate and several priced add-ons. Stripe's cost is built up from per-payment processing, a Billing fee for subscriptions and optional products.",
+    "cards": [
+      {
+        "co": "Adapty Pro",
+        "big": "1%",
+        "small": "of monthly tracked revenue",
+        "rows": [
+          ["Free", "Until trailing 30-day revenue passes $5,000"],
+          ["After that", "1% every month, even below $5,000"],
+          ["Counts", "Store and web revenue, before Apple, Google or Stripe take their cut"],
+          ["Builder only", "1% of revenue started on Adapty flows, for apps that keep their purchase code"]
+        ]
+      },
+      {
+        "co": "Stripe Billing",
+        "big": "0.7%",
+        "small": "of subscription volume",
+        "rows": [
+          ["Card processing", "2.9% + $0.30 per successful domestic charge"],
+          ["Annual plan", "$620 a month covers $100,000 of volume; 0.67% beyond"],
+          ["Large volume", "Custom pricing from $1,000,000 a month"],
+          ["Merchant of record", "Managed Payments, 3.5% per transaction on top"]
+        ]
+      }
+    ],
+    "footnote": "Adapty add-ons: Refund Saver at 0.2% of monthly revenue, Ads Manager at 3.5% of Apple Ads spend and Adapty Attribution at custom pricing, each free up to $5,000 a month. Stripe add-ons: Stripe Tax Basic at 0.5% per transaction and Radar from $0.05 per screened payment."
+  },
+  "fit": {
+    "heading": { "grad": "Adapty, Stripe, or both:", "rest": "which setup fits your app?" },
+    "aPoints": [
+      "Sell in the App Store and Google Play and want Stripe buyers on the same profile",
+      "Want native paywalls and onboarding flows that change without an app release",
+      "Want Bayesian A/B tests on price, trial and design",
+      "Want subscription events sent to an MMP such as Airbridge"
+    ],
+    "bPoints": [
+      "Sell only on the web and grant access from webhooks",
+      "Need tiered, usage-based or customer-chosen prices",
+      "Need invoices, quotes or B2B billing",
+      "Want Stripe as merchant of record for tax in 80+ countries"
+    ],
+    "both": [
+      "Web checkout",
+      "Subscription analytics",
+      "Refund handling tools",
+      "React Native SDK",
+      "AI tools for coding agents"
+    ],
+    "neither": "Neither ties a Stripe web purchase to the ad that brought the user through Adapty's Airbridge integration. Measure that path separately.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/adapty", "text": "Airbridge + Adapty guide" }
+  },
+  "table": {
+    "heading": { "grad": "Adapty vs Stripe features,", "rest": "side by side." },
+    "rows": [
+      {
+        "label": "What it does",
+        "a": { "text": "Paywalls, A/B tests, analytics and entitlements; processes no payments" },
+        "b": { "text": "Processes payments; Billing runs recurring subscriptions" }
+      },
+      {
+        "label": "Rate",
+        "a": { "tier": { "label": "Pro", "kind": "paid" }, "text": "1% of tracked revenue after $5,000 in 30 days" },
+        "b": { "tier": { "label": "Pay-as-you-go", "kind": "paid" }, "text": "0.7% Billing + 2.9% and $0.30 per card payment" }
+      },
+      {
+        "label": "Store purchases",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "App Store, Google Play and custom stores" },
+        "b": { "tier": { "label": "Not handled", "kind": "none" }, "text": "Apple and Google process their own purchases" }
+      },
+      {
+        "label": "Reading Stripe data",
+        "a": { "text": "Webhook or Adapty Stripe app; 10 event types including checkout.session.completed and charge.refunded" },
+        "b": { "text": "Native" }
+      },
+      {
+        "label": "Price models",
+        "a": { "tier": { "label": "Limited", "kind": "none" }, "text": "Flat-rate and package prices only from Stripe; first line item only" },
+        "b": { "tier": { "label": "Billing", "kind": "paid" }, "text": "15+ pricing models; usage-based via Metronome" }
+      },
+      {
+        "label": "Paywall builder",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Flow & Paywall Builder, rendered natively, SDK v4+, Figma import" },
+        "b": { "tier": { "label": "Not offered", "kind": "none" }, "text": "Checkout studio configures the payment page, not a paywall" }
+      },
+      {
+        "label": "A/B tests",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Bayesian; ARPU at 14 days as the revenue proxy" },
+        "b": { "tier": { "label": "Not listed", "kind": "none" }, "text": "No paywall or price testing in Billing" }
+      },
+      {
+        "label": "Web checkout",
+        "a": { "text": "Web paywalls host checkout on Stripe, Paddle, PayPal, Solidgate or FastSpring" },
+        "b": { "text": "Checkout and Payment Links, included with Payments" }
+      },
+      {
+        "label": "Refunds",
+        "a": { "text": "Stripe: full refunds only; one-off Checkout refunds not applied yet" },
+        "b": { "text": "Disputes handled for you under Managed Payments" }
+      },
+      {
+        "label": "Failed payments",
+        "a": { "text": "Grace periods from Stripe not supported" },
+        "b": { "tier": { "label": "Billing", "kind": "paid" }, "text": "Smart Retries; Stripe reports 55% of failed payments recovered on average" }
+      },
+      {
+        "label": "Revenue analytics",
+        "a": { "text": "Revenue, MRR, ARR, ARPPU, refunds; predicted LTV for 3 to 24 months" },
+        "b": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Billing analytics; Sigma from $15 and Revenue Recognition from $25 a month" }
+      },
+      {
+        "label": "Ad attribution",
+        "a": { "text": "9 MMP partners, plus the Adapty Attribution add-on for Meta, TikTok and Google Ads" },
+        "b": { "tier": { "label": "Not offered", "kind": "none" }, "text": "Measures checkout conversion per integration, not ad campaigns" }
+      },
+      {
+        "label": "Accounts",
+        "a": { "text": "One Stripe account per Adapty app" },
+        "b": { "text": "100+ payment methods in 135+ currencies" }
+      },
+      {
+        "label": "Reliability and security",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "99.99% uptime SLA, SOC 2 Type II" },
+        "b": { "text": "Billing metering up to 100K events a second" }
+      },
+      {
+        "label": "AI",
+        "a": { "text": "Adapty MCP server, agent skills, CLI and AI Growth Autopilot" },
+        "b": { "text": "Agent skills, plugins and a CLI quickstart for coding agents" }
+      }
+    ],
+    "sourcesNote": "Adapty rows come from adapty.io/pricing and Adapty's docs, including its Stripe integration page. Stripe rows come from stripe.com pricing and docs.stripe.com. Sources are listed at the end."
+  },
+  "billing": {
+    "label": "Fee stack",
+    "heading": { "grad": "Selling through Adapty on Stripe:", "rest": "every fee on a web subscription." },
+    "lede": "A web subscription that Adapty tracks and Stripe bills goes through several meters. Here they are with who sets each one.",
+    "rows": [
+      {
+        "label": "Card processing",
+        "a": { "tier": { "label": "Not charged", "kind": "all" }, "text": "Adapty doesn't process payments" },
+        "b": { "tier": { "label": "Per payment", "kind": "top" }, "text": "2.9% + $0.30 for a domestic card; +1.5% international" }
+      },
+      {
+        "label": "Subscription engine",
+        "a": { "tier": { "label": "Not charged", "kind": "all" }, "text": "Reads Stripe subscriptions; doesn't run them" },
+        "b": { "tier": { "label": "0.7%", "kind": "top" }, "text": "Billing fee on subscription payments; one-off invoices are 0.4% under Invoicing" }
+      },
+      {
+        "label": "Revenue share",
+        "a": { "tier": { "label": "1%", "kind": "top" }, "text": "On tracked revenue once 30-day revenue passes $5,000" },
+        "b": { "tier": { "label": "None", "kind": "all" }, "text": "No platform share on top of Billing" }
+      },
+      {
+        "label": "Fees Adapty assumes in reports",
+        "a": { "tier": { "label": "4.5% flat", "kind": "paid" }, "text": "Deducted from one-off Stripe purchases in charts and integration events; tax set to zero" },
+        "b": { "text": "Actual fees vary by card, country and currency" }
+      },
+      {
+        "label": "Apple commission on link-outs",
+        "a": { "tier": { "label": "By storefront", "kind": "paid" }, "text": "None on the US storefront; 15% in the EU on purchases within 7 days of the link tap" },
+        "b": { "text": "Stripe documents the US iOS case only" }
+      },
+      {
+        "label": "Tax",
+        "a": { "tier": { "label": "Not listed", "kind": "none" }, "text": "Not an Adapty product; configure it with the payment provider" },
+        "b": { "tier": { "label": "Optional", "kind": "addon" }, "text": "Stripe Tax Basic 0.5%, or Managed Payments 3.5% as merchant of record" }
+      }
+    ],
+    "airbridgeNote": "Store purchases tracked by Adapty reach Airbridge as trial, subscribe and unsubscribe events. Airbridge Core includes the Adapty integration from $40 a month.",
+    "airbridgeLink": { "href": "/en/blog/airbridge-adapty-integration", "text": "Airbridge + Adapty" }
+  },
+  "platforms": {
+    "label": "SDKs",
+    "heading": { "grad": "Adapty vs Stripe SDKs", "rest": "and payment coverage." },
+    "sdks": {
+      "a": ["iOS (Swift)", "Android (Kotlin)", "React Native", "Flutter", "Unity", "Kotlin Multiplatform", "Capacitor", "FlutterFlow"],
+      "b": ["iOS", "Android", "React Native", "Stripe.js", "React Stripe.js", "Ruby", "Python", "Go", "Java", "Node", "PHP", ".NET"]
+    },
+    "rows": [
+      {
+        "label": "App Store and Google Play",
+        "a": { "tier": { "label": "Supported", "kind": "all" }, "text": "Validated purchases and native paywalls" },
+        "b": { "tier": { "label": "Not covered", "kind": "none" }, "text": "Store purchases bypass Stripe" }
+      },
+      {
+        "label": "Web payment providers",
+        "a": { "text": "Stripe and Paddle as stores; PayPal, Solidgate and FastSpring through web paywalls" },
+        "b": { "text": "Stripe only, with 100+ payment methods" }
+      },
+      {
+        "label": "Unity",
+        "a": { "tier": { "label": "Supported", "kind": "all" }, "text": "Unity SDK" },
+        "b": { "tier": { "label": "Not listed", "kind": "none" }, "text": "No Unity SDK among Stripe's official ones" }
+      },
+      {
+        "label": "Server",
+        "a": { "text": "Server-side and web API" },
+        "b": { "text": "Seven server libraries plus Terraform and OpenAPI" }
+      }
+    ],
+    "note": "SDK lists from each vendor's docs. On the web side, Adapty can't map PayPal, FastSpring or one-off Solidgate sales to a product, so those buyers simply get the premium access level."
+  },
+  "deepDives": [
+    {
+      "label": "Stripe in Adapty",
+      "heading": { "grad": "How Adapty reads your Stripe account:", "rest": "events, IDs and limits." },
+      "lede": "Adapty learns about Stripe purchases from a webhook. You install the Adapty Stripe app or add a restricted API key, then point Stripe at Adapty's endpoint. It works for Checkout, hosted pages, Payment Links and custom web flows.",
+      "items": [
+        { "title": "Matching the buyer", "text": "Set customer_user_id in Checkout Session or Subscription metadata, or pass client_reference_id on a Payment Link, and use the same ID in the app. Without one, the purchase stays anonymous." },
+        { "title": "What gets dropped", "text": "Partial refunds, coupon details, every line item after the first, and events for a changed price, which creates a new price_id, are lost without an error." },
+        { "title": "Events it accepts", "text": "checkout.session.completed, charge.refunded, payment_intent.succeeded, invoice.created and invoice.updated, plus five customer.subscription events." }
+      ]
+    },
+    {
+      "label": "Web paywalls",
+      "heading": { "grad": "Adapty web paywalls vs Stripe Checkout:", "rest": "who builds the page." },
+      "lede": "With Stripe alone you link to Checkout or a Payment Link and build the <a href=\"/en/glossary/paywall\">paywall</a> in your app. Adapty's web paywall editor hosts the checkout itself and adds the user's profile ID to the link, so no sign-in is needed.",
+      "items": [
+        { "title": "Storefront rules", "text": "On the US storefront an app can link to a web paywall without Apple's entitlement. In the EU it needs the entitlement, and Apple takes 15% on purchases within 7 days of the tap." },
+        { "title": "After purchase", "text": "The web purchase stays on the profile that made it. Restore covers only store purchases, so it won't bring back web access." },
+        { "title": "Testing", "text": "Adapty A/B tests compare paywalls, onboardings and flows. Test purchases are left out of analytics and paywall metrics." }
+      ]
+    },
+    {
+      "label": "Attribution",
+      "heading": { "grad": "Which purchases reach your MMP:", "rest": "store yes, Stripe no." },
+      "lede": "Adapty's Airbridge integration is two-way: Airbridge attribution shows on Adapty profiles, and Adapty sends airbridge.startTrial, airbridge.subscribe and airbridge.unsubscribe events. Its docs say Stripe and Paddle purchases don't go through it.",
+      "items": [
+        { "title": "Store purchases", "text": "Matched on the Airbridge device UUID set with setIntegrationIdentifier. Attribution data can take up to 24 hours to arrive in Adapty." },
+        { "title": "Stripe purchases", "text": "Adapty's Stripe docs list forwarding to Adjust, Amplitude, AppsFlyer, Firebase, Mixpanel, PostHog and webhooks, valued with the flat 4.5% fee." },
+        { "title": "Adapty Attribution", "text": "A separate add-on for web-to-app campaigns on Meta, TikTok and Google Ads: spend refreshes every 4 hours, purchases show in about 30 minutes." }
+      ],
+      "airbridgeNote": "Airbridge Core takes Adapty's App Store and Google Play subscription events and measures Meta, Google Ads, Apple Ads and TikTok, from $40 a month.",
+      "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/adapty", "text": "Set up Adapty with Airbridge" }
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "Adapty or Stripe", "rest": "for your next step?" },
+    "items": [
+      { "title": "We already bill on Stripe. Do we need Adapty?", "text": "Only if you also sell in the stores, or want paywalls and A/B tests you don't have to build. Adapty connects to your existing Stripe account through its app or a restricted key." },
+      { "title": "Is Adapty cheaper than Stripe Billing?", "text": "Below $5,000 a month Adapty is free; above it, 1% beats nothing but costs more than 0.7%. They also bill different revenue, and with Adapty on Stripe you pay both plus processing." },
+      { "title": "Can Adapty handle usage-based or tiered Stripe plans?", "text": "No. Adapty's Stripe integration supports flat-rate and package pricing only; tiered, usage-based and customer-chosen prices don't map." },
+      { "title": "Which handles taxes on web sales?", "text": "Stripe, through Stripe Tax or Managed Payments as merchant of record. Adapty processes no payments, so tax stays with the provider." },
+      { "title": "Which is better for EU users clicking out of an iOS app?", "text": "Adapty's docs cover the rules: Apple's entitlement for the region and 15% on purchases in the first 7 days. Stripe's app-to-web guide documents the US case." },
+      { "title": "Will Stripe web sales show up in our MMP?", "text": "Not through Adapty's Airbridge integration, which excludes Stripe and Paddle. Store purchases do flow through it." }
+    ]
+  },
+  "faq": [
+    { "q": "Does Adapty replace Stripe?", "a": "No. Adapty says it does not process payments. It reads purchases from the App Store, Google Play and Stripe, and adds paywalls, A/B tests and analytics on top." },
+    { "q": "How much does Adapty cost with Stripe?", "a": "Adapty's 1% applies to all tracked revenue, Stripe sales included, measured before Stripe's fees, once 30-day revenue passes $5,000. Stripe's own processing and Billing fees are charged separately." },
+    { "q": "What does Stripe charge for subscriptions?", "a": "2.9% + $0.30 per successful domestic card payment, plus 0.7% of Billing volume on pay-as-you-go, or $620 a month on the annual plan for up to $100,000 of monthly volume." },
+    { "q": "Does Adapty support Stripe Payment Links?", "a": "Yes. Pass client_reference_id on the link and set profile creation to use it. One-time purchases from Checkout or Payment Links are recorded from checkout.session.completed." },
+    { "q": "Which web payment providers does Adapty support?", "a": "Web paywalls can check out with Stripe, Paddle, PayPal, Solidgate or FastSpring. PayPal, FastSpring and one-off Solidgate purchases grant a generic premium access level because they can't be matched to products." },
+    { "q": "Do Stripe purchases reach Airbridge through Adapty?", "a": "No. Adapty's Airbridge docs say Stripe and Paddle purchases don't go through that integration. App Store and Google Play events do. See the <a href=\"https://help.airbridge.io/en/guides/adapty\">Airbridge Adapty guide</a>." },
+    { "q": "Does Adapty have a free plan?", "a": "Pro is free while 30-day revenue stays under $5,000, with nearly every feature. After the first time you cross it, 1% is charged every month, even when revenue drops back." }
+  ],
+  "related": [
+    { "label": "RevenueCat vs Stripe", "href": "/en/revenuecat-vs-stripe", "desc": "Another backend on Stripe" },
+    { "label": "Superwall vs Stripe", "href": "/en/superwall-vs-stripe", "desc": "A paywall layer on Stripe" },
+    { "label": "Adapty vs RevenueCat", "href": "/en/adapty-vs-revenuecat", "desc": "Two subscription backends" },
+    { "label": "Adapty vs Superwall", "href": "/en/adapty-vs-superwall", "desc": "Two paywall builders" },
+    { "label": "Airbridge and Adapty", "href": "/en/blog/airbridge-adapty-integration", "desc": "How the integration works" },
+    { "label": "Connect Stripe revenue to ad campaigns", "href": "/en/blog/connect-stripe-revenue-ad-campaigns", "desc": "Tying web payments to ads" },
+    { "label": "Web-to-app vs app-to-web", "href": "/en/blog/web-to-app-vs-app-to-web", "desc": "Two ways to sell outside the store" },
+    { "label": "Top paywall builders", "href": "/en/blog/top-3-paywall-builder-solutions-for-subscription-apps", "desc": "Paywall tools compared" }
+  ],
+  "sources": [
+    { "label": "Adapty pricing", "url": "https://adapty.io/pricing/" },
+    { "label": "Adapty docs home", "url": "https://adapty.io/docs/" },
+    { "label": "Adapty: Stripe integration", "url": "https://adapty.io/docs/stripe" },
+    { "label": "Adapty web paywalls", "url": "https://adapty.io/docs/web-paywall" },
+    { "label": "Adapty Flow & Paywall Builder", "url": "https://adapty.io/docs/adapty-flow-builder" },
+    { "label": "Adapty A/B tests", "url": "https://adapty.io/docs/ab-tests" },
+    { "label": "Adapty A/B test maths", "url": "https://adapty.io/docs/maths-behind-it" },
+    { "label": "Adapty charts", "url": "https://adapty.io/docs/charts" },
+    { "label": "Adapty predicted LTV", "url": "https://adapty.io/docs/predicted-ltv-and-revenue" },
+    { "label": "Adapty attribution integrations", "url": "https://adapty.io/docs/attribution-integration" },
+    { "label": "Adapty: Airbridge integration", "url": "https://adapty.io/docs/airbridge" },
+    { "label": "Adapty Attribution", "url": "https://adapty.io/docs/user-acquisition" },
+    { "label": "Adapty homepage", "url": "https://adapty.io/" },
+    { "label": "Stripe pricing", "url": "https://stripe.com/pricing" },
+    { "label": "Stripe card surcharges", "url": "https://stripe.com/pricing/local-payment-methods" },
+    { "label": "Stripe Billing pricing", "url": "https://stripe.com/billing/pricing" },
+    { "label": "Stripe Billing", "url": "https://stripe.com/billing" },
+    { "label": "Stripe: in-app digital goods", "url": "https://docs.stripe.com/mobile/digital-goods" },
+    { "label": "Stripe: iOS digital goods with Checkout", "url": "https://docs.stripe.com/mobile/digital-goods/checkout" },
+    { "label": "Stripe Managed Payments pricing", "url": "https://support.stripe.com/questions/stripe-managed-payments-pricing-and-payment-methods" },
+    { "label": "Stripe SDKs", "url": "https://docs.stripe.com/sdks" },
+    { "label": "Airbridge Help Center: Adapty", "url": "https://help.airbridge.io/en/guides/adapty" },
+    { "label": "Airbridge pricing", "url": "https://www.airbridge.io/en/pricing" }
+  ]
+}

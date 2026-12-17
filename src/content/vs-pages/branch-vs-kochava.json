@@ -1,0 +1,464 @@
+{
+  "slug": "branch-vs-kochava",
+  "locale": "en",
+  "category": "MMP",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "Branch", "site": "branch.io" },
+  "b": { "name": "Kochava", "site": "kochava.com" },
+  "seo": {
+    "title": "Branch vs Kochava: Pricing & Features Comparison",
+    "description": "Branch vs Kochava from their own docs: quote vs $0, $500 and $2,000 plans, CTV gates, fraud, data retention, MMM, MCP and support response times."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge competes with both Branch and Kochava. Every fact about them on this page comes from their own pricing pages, help centers and product pages, listed in the sources at the bottom.",
+  "hero": {
+    "label": "Links vs omnichannel measurement",
+    "heading": { "grad": "Branch vs Kochava:", "rest": "plan gates, pricing and response times." },
+    "lede": "Branch built its business on links that survive the install. Kochava built its on measuring every screen, the living-room TV included. The real gap between them is where each one parks the features you'd pay for: CTV, fraud tooling, data retention, modeling and support."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> pick Branch if links across email, SMS, social, QR and web are the job and you want published support targets down to 1 hour for an outage; expect a quote for every tier. Pick Kochava if you want a price before the sales call ($0, from $500 or from $2,000 a month), CTV measurement on the free plan and marketing mix modeling (AIM) from the same vendor.",
+    "bullets": [
+      "<b>Price:</b> Branch lists Basics, Essentials and Enterprise with no prices and meters usage in volume credits or MAU. Kochava lists $0 for 10,000 attributed conversions a month, Foundation from $500 for 33,000 and Enterprise from $2,000 with 200,000 MAU.",
+      "<b>CTV sits at opposite ends of the ladder:</b> Branch reserves CTV/OTT attribution for Enterprise, while Kochava's free plan already measures mobile and CTV.",
+      "<b>Retention:</b> Branch keeps event data for 365 days, blocked fraud events for 60 and webhook data for 7. Kochava ties retention to the plan: 30, 180 or 365+ days.",
+      "<b>Modeling:</b> Kochava sells AIM marketing mix modeling with pulse-style incrementality tests. Branch documents no MMM or incrementality product.",
+      "<b>AI access:</b> Branch MCP is a read-only, invite-only beta. Kochava's MCP server is public on GitHub, with tools that read and write.",
+      "<b>Only buying Meta, Google Ads, Apple Ads and TikTok?</b> Airbridge Core includes attribution, deferred deep links and QR codes for those four from $40 a month; Kochava Foundation starts at $500 for 15,000 paid installs."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/branch-vs-kochava for a mobile marketer. Compare Branch and Kochava on pricing, CTV, fraud prevention, data retention, MMM and incrementality, AI and MCP access, and support response times, and say which team each one fits. Include the cheaper alternative the page mentions."
+  },
+  "priceStrip": {
+    "a": { "big": "Quote", "small": "Basics, Essentials, Enterprise; 30-day trial" },
+    "b": { "big": "$0 / $500 / $2K", "small": "monthly starting prices, Free to Enterprise" }
+  },
+  "estimator": {
+    "heading": { "grad": "Branch vs Kochava cost calculator:", "rest": "what does each list at your volume?" },
+    "lede": "Kochava prints a starting price for each plan step, based on attributed conversions. Branch prints none, so its column reads as a quote. Airbridge is estimated from users and events, the same way its pricing page does it.",
+    "a": { "kind": "quote" },
+    "b": {
+      "kind": "tiers",
+      "unit": "paidInstalls",
+      "tiers": [
+        { "upTo": 10000, "monthly": 0, "name": "Free App Analytics" },
+        { "upTo": 33000, "monthly": 500, "name": "Foundation" },
+        { "upTo": null, "monthly": null, "name": "Enterprise, from $2,000/mo" }
+      ]
+    },
+    "airbridge": "compare",
+    "defaults": { "paidInstalls": 15000, "mau": 30000, "eventsPerDay": 6, "revenue": 0 },
+    "footnote": "Kochava figures are starting prices, and no overage rate is published. Under 10,000 conversions its free plan credits paid media from self-attributing networks only. Branch publishes no price for any tier and counts usage in volume credits or MAU. Airbridge: monthly active users × events per day × 2.4 data points, with Meta, Google Ads, Apple Ads and TikTok on Core."
+  },
+  "pricing": {
+    "heading": { "grad": "Branch vs Kochava pricing:", "rest": "three unpriced tiers or three price tags." },
+    "lede": "Both sell three measurement tiers. Only Kochava prints what they cost.",
+    "cards": [
+      {
+        "co": "Branch Basics → Essentials → Enterprise",
+        "big": "Quote",
+        "small": "no price on any tier",
+        "rows": [
+          ["Trial", "30-day self-serve trial on Basics; credit card required at sign-up"],
+          ["Meter", "Volume credits for end-user actions tracked, attributed and reported, or MAU on some contracts"],
+          ["Entry limits", "Basics: 3 ad partners, 3 data-partner webhooks, 3 ad-partner postbacks"],
+          ["Self-serve overage", "Credits above the plan's allowance are charged; the rate isn't published"]
+        ]
+      },
+      {
+        "co": "Kochava Free → Foundation → Enterprise",
+        "big": "$500",
+        "small": "a month to start Foundation",
+        "rows": [
+          ["Free", "Free App Analytics: 10,000 attributed conversions and 500,000 app events a month"],
+          ["Foundation", "From $500 a month, 33,000 conversions included"],
+          ["Enterprise", "From $2,000 a month with 200,000 MAU; billed on conversions or on MAU"],
+          ["Payment", "Monthly or annual prepay; ACH or wire preferred, with checks and cards also taken"]
+        ]
+      }
+    ],
+    "footnote": "Branch trial terms come from its billing help center. Kochava's figures are \"starting at\" prices from kochava.com/pricing, which also offers free trials of Foundation and Enterprise. Neither vendor publishes a per-unit overage rate."
+  },
+  "fit": {
+    "heading": { "grad": "Branch or Kochava:", "rest": "which one fits your team?" },
+    "aPoints": [
+      "Links are the product: email, SMS, social, referral, QR and web-to-app journeys",
+      "You want dynamic QR codes you can re-point after printing and brand with your own colors and logo",
+      "You want published first-response targets: 1 hour for an outage on Enhanced or Premium support",
+      "You want event-level exports in Parquet as well as CSV and JSON"
+    ],
+    "bPoints": [
+      "You want a published price, and a free plan that holds up to 10,000 conversions a month",
+      "You buy CTV and want it measured before you reach the top plan",
+      "You want MMM and incrementality tests (AIM) from the vendor that runs your attribution",
+      "You want an MCP server that agents can write through, not only read"
+    ],
+    "both": ["Deferred deep linking", "QR codes", "SKAN and AdAttributionKit", "Fraud prevention", "Roku and tvOS SDKs", "SOC 2 Type II"],
+    "neither": "Spending mostly on Meta, Google Ads, Apple Ads and TikTok, and nothing on TV? A tiered contract with CTV and MMM may be more than you need.",
+    "airbridgeLink": { "href": "/en/pricing", "text": "Compare Airbridge plans" }
+  },
+  "table": {
+    "heading": { "grad": "Branch vs Kochava features,", "rest": "and the tier that unlocks each one." },
+    "rows": [
+      {
+        "label": "Published price",
+        "a": { "tier": { "label": "Quote", "kind": "none" }, "text": "No price on Basics, Essentials or Enterprise" },
+        "b": { "tier": { "label": "Published", "kind": "all" }, "text": "$0, from $500 and from $2,000 a month" }
+      },
+      {
+        "label": "Usage meter",
+        "a": { "text": "Volume credits, or MAU on some contracts" },
+        "b": { "text": "Attributed conversions (installs and re-engagements), or MAU on Enterprise" }
+      },
+      {
+        "label": "Partner reach on the entry plan",
+        "a": { "tier": { "label": "Basics", "kind": "paid" }, "text": "3 ad partners, 3 webhooks, 3 postbacks; unlimited from Essentials" },
+        "b": { "tier": { "label": "Free", "kind": "all" }, "text": "Self-attributing networks only; every integrated partner from Foundation" }
+      },
+      {
+        "label": "CTV / OTT attribution",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Household-level, with a 1-, 2- or 3-day window" },
+        "b": { "tier": { "label": "Free+", "kind": "all" }, "text": "Mobile and CTV measured on Free App Analytics" }
+      },
+      {
+        "label": "Web measurement",
+        "a": { "text": "Web SDK and web attribution in the plan matrix; tier not readable" },
+        "b": { "tier": { "label": "Foundation+", "kind": "paid" }, "text": "Free covers mobile and CTV only" }
+      },
+      {
+        "label": "Fraud prevention",
+        "a": { "tier": { "label": "Essentials+", "kind": "paid" }, "text": "Ivy rules refreshed every three hours; universal rules can't be switched off" },
+        "b": { "tier": { "label": "Free+", "kind": "all" }, "text": "AI-powered fraud prevention on the free plan" }
+      },
+      {
+        "label": "Custom fraud rules",
+        "a": { "text": "Custom Rules on any attribution signal; plan not stated" },
+        "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Fraud console and custom fraud prevention" }
+      },
+      {
+        "label": "Data retention",
+        "a": { "text": "Events 365 days, blocked events 60, webhooks 7; aggregates up to 24 months" },
+        "b": { "tier": { "label": "By plan", "kind": "paid" }, "text": "30 days Free, 180 Foundation, 365+ Enterprise" }
+      },
+      {
+        "label": "Attribution windows",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Click and impression windows from about 1.5 minutes to 90 days" },
+        "b": { "tier": { "label": "Foundation+", "kind": "paid" }, "text": "Clicks up to 30 days and views up to 24 hours, each down to 1 minute; fixed on Free" }
+      },
+      {
+        "label": "Event-level exports",
+        "a": { "text": "CSV, JSON or Parquet; up to 60 days and 2,000,000 rows per export by default" },
+        "b": { "tier": { "label": "Foundation+", "kind": "paid" }, "text": "Row-level reports; unlimited raw queries on Enterprise" }
+      },
+      {
+        "label": "Delivery to your cloud",
+        "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Scheduled Log Exports to S3 or Google Cloud Storage, in hourly partitions" },
+        "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Custom ETL; Kochava Query sends SQL results to S3 or SFTP" }
+      },
+      {
+        "label": "Cost data",
+        "a": { "tier": { "label": "Premium plan", "kind": "paid" }, "text": "ROI Hub: 20+ ad partners by API, file or email import for the rest" },
+        "b": { "tier": { "label": "Foundation+", "kind": "paid" }, "text": "API plus file import; its help list names 32 cost partners" }
+      },
+      {
+        "label": "Ad revenue",
+        "a": { "tier": { "label": "Not documented", "kind": "none" }, "text": "Only a legacy MoPub help article found" },
+        "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Listed on Enterprise, with AppLovin MAX and ironSource connections" }
+      },
+      {
+        "label": "MMM and incrementality",
+        "a": { "tier": { "label": "Not documented", "kind": "none" }, "text": "No product or help page found" },
+        "b": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "AIM in two tiers, with pulse incrementality tests" }
+      },
+      {
+        "label": "MCP server",
+        "a": { "tier": { "label": "Closed beta", "kind": "none" }, "text": "Invite-only and read-only" },
+        "b": { "text": "Public on GitHub; read and write tools, plus agentic sign-up" }
+      },
+      {
+        "label": "Support response",
+        "a": { "text": "Sev 1: 1 business day Standard, 4 hours Enhanced, 2 hours Premium" },
+        "b": { "text": "24-hour tickets on Free and Foundation; 4 hours on Enterprise" }
+      }
+    ],
+    "sourcesNote": "Branch from branch.io/pricing and help.branch.io; Kochava from kochava.com/pricing and support.kochava.com. Facts taken from a search result rather than the page itself are worded cautiously. Every source is listed at the bottom."
+  },
+  "billing": {
+    "label": "Usage meters",
+    "heading": { "grad": "Volume credits vs attributed conversions:", "rest": "what Branch and Kochava count." },
+    "lede": "Branch and Kochava meter different things, so a Branch quote can't be laid next to Kochava's price list until you translate the units.",
+    "rows": [
+      {
+        "label": "Main unit",
+        "a": { "text": "Volume credits: end-user actions tracked, attributed and reported on in Branch" },
+        "b": { "text": "Attributed conversions: an install or a re-engagement credited to a media source" }
+      },
+      {
+        "label": "Alternative unit",
+        "a": { "tier": { "label": "Some contracts", "kind": "paid" }, "text": "Unique monthly active users across web and app" },
+        "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "MAU instead of conversions; MAU definition not published" }
+      },
+      {
+        "label": "Owned channels",
+        "a": { "tier": { "label": "Not stated", "kind": "none" }, "text": "Branch doesn't publish which actions are left out of credits" },
+        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "A conversion credited to an owned source, such as a SmartLink, counts" }
+      },
+      {
+        "label": "Event allowance",
+        "a": { "tier": { "label": "Not published", "kind": "none" }, "text": "Included credit amounts aren't published" },
+        "b": { "tier": { "label": "Free plan", "kind": "all" }, "text": "500,000 app events a month alongside the 10,000 conversions" }
+      },
+      {
+        "label": "Past the allowance",
+        "a": { "text": "Self-serve accounts are charged for credits above the plan" },
+        "b": { "text": "Free accounts are contacted about upgrade options" }
+      },
+      {
+        "label": "Payment method",
+        "a": { "text": "Online subscriptions take credit cards only; without one, new apps can't create Ad or Short Links" },
+        "b": { "text": "ACH or wire preferred; checks and cards through a self-serve portal" }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core meters data points instead: 500,000 a month for $40, then $0.0001 each, with attribution unlimited.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/plans-and-payments", "text": "How Airbridge counts usage" }
+  },
+  "ladders": {
+    "label": "Support and retention ladders",
+    "heading": { "grad": "Support and data retention:", "rest": "how each tier steps up." },
+    "lede": "Branch publishes response targets by severity and one retention policy for everyone. Kochava ties both the response time and the retention length to the measurement plan you buy.",
+    "pairs": [
+      {
+        "title": "First-response targets",
+        "a": {
+          "product": "Branch support tiers",
+          "steps": [
+            { "name": "Standard", "price": "Included", "items": ["Email, 9 AM to 5 PM regional hours", "Outage (Sev 0): 2 hours", "Sev 1: 1 business day"] },
+            { "name": "Enhanced", "price": "Not published", "items": ["Outage (Sev 0): 1 hour", "Sev 1: 4 hours"] },
+            { "name": "Premium", "price": "Priced separately", "tag": "Weekends", "items": ["Outage (Sev 0): 1 hour", "Sev 1: 2 hours", "No SLA for self-serve accounts"] }
+          ]
+        },
+        "b": {
+          "product": "Kochava support by plan",
+          "steps": [
+            { "name": "Free App Analytics", "price": "$0", "items": ["Support tickets", "24-hour response"] },
+            { "name": "Foundation", "price": "From $500/mo", "items": ["Support tickets", "24-hour response"] },
+            { "name": "Enterprise", "price": "From $2,000/mo", "tag": "Dedicated team", "items": ["Client Success Team", "4-hour response"] }
+          ]
+        }
+      },
+      {
+        "title": "How long data stays",
+        "a": {
+          "product": "Branch retention policy",
+          "steps": [
+            { "name": "Webhook data", "price": "7 days", "items": ["Postback records also go after 7 days"] },
+            { "name": "Blocked fraud events", "price": "60 days", "items": ["Per the Custom Exports API docs"] },
+            { "name": "Event data", "price": "365 days", "items": ["Device-matching data deleted after 30 days of inactivity (90 for some products)"] },
+            { "name": "Aggregated metrics", "price": "Up to 24 months", "items": ["Reporting totals"] }
+          ]
+        },
+        "b": {
+          "product": "Kochava retention by plan",
+          "steps": [
+            { "name": "Free App Analytics", "price": "30 days", "items": ["Summary performance reports"] },
+            { "name": "Foundation", "price": "180 days", "items": ["Lifetime install deduplication", "Row-level reporting"] },
+            { "name": "Enterprise", "price": "365+ days", "items": ["Lifetime install deduplication", "Unlimited raw data queries"] }
+          ]
+        }
+      }
+    ],
+    "airbridgeNote": "Raw data export and fraud protection come with Airbridge Growth, on custom pricing.",
+    "airbridgeLink": { "href": "/en/product/data-export", "text": "Airbridge data export" }
+  },
+  "platforms": {
+    "label": "Platforms",
+    "heading": { "grad": "Branch vs Kochava SDKs", "rest": "and the TV screens each one reaches." },
+    "sdks": {
+      "a": ["iOS", "Android", "Web", "macOS", "Windows (C++)", "tvOS", "Roku", "React Native", "Flutter", "Unity", "Cordova/Ionic", "Xamarin/MAUI"],
+      "b": ["iOS", "Android", "tvOS", "Roku", "Windows/Xbox One", "Web", "Unity", "Flutter", "React Native", "Cordova", "Xamarin"]
+    },
+    "rows": [
+      {
+        "label": "Roku",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Native SDK; Branch says it was the first MMP to offer Roku attribution" },
+        "b": { "tier": { "label": "Free+", "kind": "all" }, "text": "Roku SDK, part of what Kochava calls the largest streaming SDK library" }
+      },
+      {
+        "label": "Fire TV, Android TV, Apple TV",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "SDK-based household measurement" },
+        "b": { "text": "Fire TV and Apple TV named among its streaming platforms" }
+      },
+      {
+        "label": "Smart TVs and Xbox",
+        "a": { "text": "Samsung, LG and Xbox through a connected SDK or server-to-server" },
+        "b": { "text": "Windows and Xbox One SDK; Enterprise adds all connected devices" }
+      },
+      {
+        "label": "Desktop",
+        "a": { "text": "macOS and Windows (C++) SDKs" },
+        "b": { "text": "Desktop web from Foundation; Windows SDK" }
+      },
+      {
+        "label": "Beyond screens",
+        "a": { "tier": { "label": "Not listed", "kind": "none" }, "text": "Linear TV, outdoor and store visits aren't listed" },
+        "b": { "text": "Linear TV, OOH/DOOH and store visits named on its homepage" }
+      },
+      {
+        "label": "Unity games on iOS",
+        "a": { "text": "Unity plugin doesn't support SKAN 4 or later yet" },
+        "b": { "text": "Unity SDK; SKAN and AAK on every plan" }
+      }
+    ],
+    "note": "SDK lists come from Branch's developer hub and Kochava's SDK download page. Branch's smart-TV and Xbox route comes from a search result of its household measurement guide. Kochava doesn't publish which plan each streaming SDK needs beyond Free covering mobile and CTV."
+  },
+  "deepDives": [
+    {
+      "label": "CTV",
+      "heading": { "grad": "CTV on Enterprise vs CTV on Free:", "rest": "Branch and Kochava." },
+      "lede": "<a href=\"/en/glossary/connected-tv-ctv\">Connected TV</a> is where the two price ladders disagree most. Branch calls CTV/OTT attribution a premium feature and keeps it for Enterprise. Kochava's free plan already lists mobile and CTV, and its paid steps add web and then every connected device.",
+      "items": [
+        { "title": "Branch's household match", "text": "Devices on a shared IP address are grouped into a household, and TV-to-TV, TV-to-web and web-to-TV conversions are credited inside a 1-, 2- or 3-day window. In server-to-server setups the viewer's IP must be passed, or the campaign gets no credit." },
+        { "title": "Kochava's streaming reach", "text": "Kochava claims the largest SDK library for streaming apps and names Roku, Fire TV and Apple TV. SmartLinks for TV appear in the links section of its plan matrix." },
+        { "title": "What to ask", "text": "Kochava's pricing page doesn't give a CTV lookback window, and Branch doesn't give an Enterprise price. Ask Kochava for the window and Branch for the number before you compare." }
+      ]
+    },
+    {
+      "label": "MMM and incrementality",
+      "heading": { "grad": "Marketing mix modeling:", "rest": "Kochava AIM, and the gap at Branch." },
+      "lede": "Kochava sells AIM, its MMM product, apart from the measurement plans, priced on the ad spend analyzed and the number of models (each a geo, product or brand and platform combination). Branch has blog posts on the topic but no MMM or incrementality product page. Kochava says AIM can run next to another vendor's MMP, so attributing with Branch doesn't rule it out.",
+      "items": [
+        { "title": "AIM Essentials", "text": "Month-to-month. It needs only total daily conversions, and the first model arrives in one to two weeks." },
+        { "title": "AIM Enterprise", "text": "Opens with a paid 90-day proof of concept and a first model in six to eight weeks, then adds retrospective analysis, model diagnostics, in-platform tests and data science support. Models refresh weekly." },
+        { "title": "Pulse tests", "text": "AIM incrementality tests switch one campaign off and on for 14 to 90 days and count as conclusive at p < 0.05 with power above 80%. You pause and resume the campaign yourself." }
+      ]
+    },
+    {
+      "label": "AI and MCP",
+      "heading": { "grad": "Agents and MCP:", "rest": "read-only beta vs read and write." },
+      "lede": "Both vendors expose their data to AI assistants through the Model Context Protocol, at very different stages of release.",
+      "items": [
+        { "title": "Branch MCP", "text": "Closed beta, invited per user, read-only. It returns aggregate clicks, installs, opens and revenue events by campaign and country to Claude, Claude Code and ChatGPT Codex. Link creation and multi-app support aren't included yet." },
+        { "title": "Kochava for Advertisers MCP", "text": "Public on GitHub, with read and write tools for attribution, reporting and campaign or tracker management. An agent can even sign an app up for Free App Analytics." },
+        { "title": "Assistants in the product", "text": "Branch's Ivy builds dashboards and tagged links from plain-English prompts; its advanced features start on Essentials. Kochava's StationOne hub runs OpenAI, Anthropic and Ollama models, with Agent Forge for building agents." }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "Branch or Kochava", "rest": "for your kind of team?" },
+    "items": [
+      {
+        "title": "Which handles QR codes and cross-channel link routing better?",
+        "text": "Branch, when links are the main job. Its QR codes are dynamic, take custom colors, shapes and logos, and credit installs, opens, sign-ups and purchases to the scan; links route by device, OS, install status, campaign and channel. Kochava's SmartLinks include deferred deep links and QR codes on Free, with Universal Links and App Links from Foundation."
+      },
+      {
+        "title": "Which is cheaper for a small business?",
+        "text": "Kochava, on paper: $0 up to 10,000 attributed conversions a month, then Foundation from $500. Branch's Basics trial lasts 30 days with a card on file, and every tier after it is quoted. Kochava's free plan credits paid media from self-attributing networks only, so check your channel mix first."
+      },
+      {
+        "title": "Which fits a streaming or CTV advertiser?",
+        "text": "Kochava lists CTV on every plan, Free included. Branch needs Enterprise for CTV/OTT, but its household matching covers TV-to-web and web-to-TV paths and it claims to be the first MMP with Roku attribution."
+      },
+      {
+        "title": "Which suits a team that wants MMM next to attribution?",
+        "text": "Kochava. AIM Essentials runs month-to-month with a first model in one to two weeks. Branch documents no MMM, though Kochava says AIM can sit beside another MMP, Branch included."
+      },
+      {
+        "title": "Which responds faster when tracking breaks?",
+        "text": "Branch publishes the tighter targets: an outage gets a first response in 2 hours on Standard and 1 hour on Enhanced or Premium. Kochava promises 24 hours on Free and Foundation and 4 hours on Enterprise. Branch's SLA times don't cover self-serve customers."
+      },
+      {
+        "title": "Which keeps raw data longer on a mid-tier plan?",
+        "text": "Branch keeps event data for 365 days whatever the tier, though blocked fraud events go after 60 days. Kochava keeps 180 days on Foundation and 365+ only on Enterprise, with lifetime install deduplication on both paid plans."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Branch or Kochava cheaper?",
+      "a": "Only Kochava publishes prices: $0 to 10,000 attributed conversions a month, Foundation from $500 for 33,000 and Enterprise from $2,000. Branch quotes every tier and meters volume credits or MAU, so ask for a quote in the same unit Kochava uses before comparing."
+    },
+    {
+      "q": "Does Branch have a free plan like Kochava's?",
+      "a": "No permanent one. Branch offers a free trial on Basics, described in its help center as 30 days, self-serve, with a credit card at sign-up. Kochava's Free App Analytics has no time limit but caps you at 10,000 conversions and 500,000 app events a month and 30 days of data."
+    },
+    {
+      "q": "Which includes fraud prevention on the entry plan?",
+      "a": "Kochava: AI-powered fraud prevention is on Free App Analytics, and the fraud console and custom rules are Enterprise. Branch positions fraud protection on Essentials and up. It says it blocks 7.5 billion events a day on average, about 25% of what it sees, and Ivy rewrites pre-attribution rules every three hours."
+    },
+    {
+      "q": "How long do Branch and Kochava keep my data?",
+      "a": "Branch keeps event data 365 days, blocked fraud events 60 days and webhook data 7 days, with aggregated metrics up to 24 months. Kochava keeps 30 days on Free, 180 on Foundation and 365+ on Enterprise."
+    },
+    {
+      "q": "Can I use Kochava AIM with Branch?",
+      "a": "Kochava says AIM is designed to run alongside an existing MMP, including ones other than Kochava. AIM Essentials needs only total daily conversions, which any MMP can export."
+    },
+    {
+      "q": "Do Branch and Kochava support SKAN and AdAttributionKit?",
+      "a": "Both do. Branch handles SKAN 4 postback sequences 0, 1 and 2 and lets you set the 24-hour timer cutoff; its AdAttributionKit support covers Apple Ads only, on iOS 26.2 and later, with Ads enabled. Kochava includes <a href=\"/en/glossary/skadnetwork-skan\">SKAN</a> and AAK on every plan, with four conversion models and a lock-window setting."
+    },
+    {
+      "q": "Branch vs AppsFlyer vs Kochava: which publishes pricing for a small business?",
+      "a": "AppsFlyer and Kochava do; Branch doesn't. AppsFlyer charges $0.07 per conversion after a 12,000-conversion Welcome Package. Kochava is free to 10,000 attributed conversions a month and lists Foundation from $500."
+    },
+    {
+      "q": "Is there a cheaper alternative to Branch and Kochava?",
+      "a": "If you buy Meta, Google Ads, Apple Ads and TikTok, Airbridge Core starts at $40 a month with 500,000 data points included and a 14-day free trial. It includes deferred deep links, short links, QR codes and SKAN 4 reporting. A typical 30,000-user app stays within the $40 plan."
+    }
+  ],
+  "related": [
+    { "label": "Airbridge vs Branch", "href": "/en/compare/airbridge-vs-branch", "desc": "How Airbridge compares with Branch" },
+    { "label": "Adjust vs Kochava", "href": "/en/adjust-vs-kochava", "desc": "Quote-only packages vs published plans" },
+    { "label": "AppsFlyer vs Kochava", "href": "/en/appsflyer-vs-kochava", "desc": "Per-conversion rate vs plan steps" },
+    { "label": "Adjust vs Branch", "href": "/en/adjust-vs-branch", "desc": "Fraud, CTV and quote-only pricing" },
+    { "label": "Branch vs AppsFlyer", "href": "/en/branch-vs-appsflyer", "desc": "Deep links and attribution" },
+    { "label": "Singular vs Kochava", "href": "/en/singular-vs-kochava", "desc": "Two published price lists" },
+    { "label": "Branch alternatives", "href": "/en/blog/branch-alternatives-2027", "desc": "Options if Branch's quote doesn't fit" },
+    { "label": "Marketing incrementality", "href": "/en/blog/marketing-incrementality", "desc": "How lift tests work" }
+  ],
+  "sources": [
+    { "label": "Branch pricing", "url": "https://www.branch.io/pricing/" },
+    { "label": "Branch billing overview", "url": "https://help.branch.io/using-branch/docs/how-billing-works" },
+    { "label": "Branch usage and volume credits", "url": "https://help.branch.io/account-hub/billing-usage-new" },
+    { "label": "Branch self-serve gating", "url": "https://help.branch.io/docs/self-serve-gating" },
+    { "label": "Branch deep linking", "url": "https://www.branch.io/deep-linking/" },
+    { "label": "Branch QR codes", "url": "https://www.branch.io/qr-codes/" },
+    { "label": "Branch fraud protection", "url": "https://www.branch.io/products/fraud-protection/" },
+    { "label": "Branch fraud rules", "url": "https://help.branch.io/docs/fraud-rules" },
+    { "label": "Branch Ivy AI", "url": "https://www.branch.io/products/ivyai/" },
+    { "label": "Branch CTV attribution", "url": "https://www.branch.io/products/ctv-attribution/" },
+    { "label": "Branch household measurement", "url": "https://help.branch.io/marketer-hub/docs/household-measurement" },
+    { "label": "Branch SKAdNetwork overview", "url": "https://help.branch.io/marketer-hub/skadnetwork" },
+    { "label": "Branch Apple Ads and AdAttributionKit", "url": "https://help.branch.io/docs/apple-ads-and-ad-attribution-kit" },
+    { "label": "Branch attribution windows", "url": "https://help.branch.io/docs/attribution-windows" },
+    { "label": "Branch Custom Exports API", "url": "https://help.branch.io/apidocs/custom-exports-api" },
+    { "label": "Branch Data Feeds", "url": "https://www.branch.io/data-feeds/" },
+    { "label": "Branch Scheduled Log Exports", "url": "https://help.branch.io/apidocs/scheduled-log-exports-cloud-setup" },
+    { "label": "Branch data retention policy", "url": "https://help.branch.io/docs/data-retention-policy" },
+    { "label": "Branch ROI Hub", "url": "https://help.branch.io/docs/roi-hub" },
+    { "label": "Branch support guide", "url": "https://help.branch.io/docs/support-guide" },
+    { "label": "Branch trust center", "url": "https://trust.branch.io/" },
+    { "label": "Branch MCP", "url": "https://help.branch.io/docs/branch-mcp" },
+    { "label": "Branch native SDKs", "url": "https://help.branch.io/developer-hub/native-sdks-overview" },
+    { "label": "Kochava pricing", "url": "https://www.kochava.com/pricing/" },
+    { "label": "Kochava Free App Analytics", "url": "https://www.kochava.com/product/free-app-analytics/" },
+    { "label": "Kochava homepage", "url": "https://www.kochava.com/" },
+    { "label": "Kochava ad fraud prevention", "url": "https://www.kochava.com/product/ad-fraud-prevention/" },
+    { "label": "Kochava SDK downloads", "url": "https://www.kochava.com/download-the-sdk/" },
+    { "label": "Kochava product and partnership bulletin (MCP, StationOne)", "url": "https://www.kochava.com/blog/kochava-product-partnership-updates-bulletin-q3-2026/" },
+    { "label": "Kochava SKAdNetwork integration", "url": "https://support.kochava.com/articles/integrations/31711-skadnetwork-integration/" },
+    { "label": "Kochava data reporting exports", "url": "https://www.kochava.com/data-reporting-exports/" },
+    { "label": "Kochava Query", "url": "https://www.kochava.com/query/" },
+    { "label": "Kochava cost data aggregator", "url": "https://www.kochava.com/product/measurement/cost-data-aggregator/" },
+    { "label": "Kochava cost media partner list", "url": "https://support.kochava.com/articles/cost/35893-cost-media-partner-list/" },
+    { "label": "Kochava ad revenue bulletin", "url": "https://www.kochava.com/blog/kochava-product-partnership-updates-bulletin-q2-2024/" },
+    { "label": "Kochava AIM marketing mix modeling", "url": "https://www.kochava.com/product/marketing-mix-modeling/" },
+    { "label": "Kochava AIM incrementality tests", "url": "https://support.kochava.com/articles/aim-mmm-incrementality-tests" },
+    { "label": "AppsFlyer pricing", "url": "https://www.appsflyer.com/pricing/" },
+    { "label": "Airbridge pricing", "url": "https://www.airbridge.io/en/pricing" },
+    { "label": "Airbridge Help Center: plans, plan limits and payment", "url": "https://help.airbridge.io/en/guides/plans-and-payments" }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "slug": "branch-vs-tenjin",
+  "locale": "en",
+  "category": "MMP",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "Branch", "site": "branch.io" },
+  "b": { "name": "Tenjin", "site": "tenjin.com" },
+  "seo": {
+    "title": "Branch vs Tenjin: Pricing & Features Comparison",
+    "description": "Branch vs Tenjin: quoted plans vs published tiers, 20+ vs 1000+ cost sources, deep links, ad revenue, fraud, read-only vs read-write MCP and support SLAs."
+  },
+  "author": { "name": "Hyunjong Choi", "role": "GTM Lead, Airbridge", "url": "https://www.linkedin.com/in/hyunjong-choi/" },
+  "disclosure": "Airbridge competes with Branch and Tenjin in attribution and deep linking. Every claim about either vendor is drawn from that vendor's own pricing page, help center or developer docs, linked under Sources.",
+  "hero": {
+    "label": "MMP and deep linking comparison",
+    "heading": { "grad": "Branch vs Tenjin:", "rest": "a link platform or a UA ledger?" },
+    "lede": "Branch began with links and grew attribution around them: routing, branded domains, QR codes and web-to-app banners, sold on quoted plans. Tenjin began with user acquisition for games: spend, ad revenue and ROI, sold on tiers with the price on the page. They overlap on install attribution and SKAN, and part ways almost everywhere else."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> pick Branch when links are the product (email, SMS, social, QR and web-to-app journeys), or when you need CTV and a published support SLA, and you are ready to negotiate a quote. Pick Tenjin for a price you can read today ($0 to $1,000 a month up to 100,000 conversions), spend from 1000+ ad networks, ad revenue on every plan and an MCP server that can write.",
+    "bullets": [
+      "<b>Branch</b> publishes three tiers (Basics, Essentials, Enterprise) and their gates, but no prices. Usage is metered in volume credits or, on some contracts, monthly active users.",
+      "<b>Tenjin</b> publishes six: Free to 2,000 conversions, S $200, M $400, L $700, XL $1,000 for 100,000, and a quoted Enterprise.",
+      "<b>Cost data:</b> Branch's ROI Hub connects 20+ of the largest ad partners by API and needs a premium plan. Tenjin claims 1000+ networks on every plan.",
+      "<b>Support:</b> Branch publishes response targets, down to 2 hours for a severity-1 issue on Premium support. Tenjin publishes none.",
+      "<b>Deep linking</b> is Branch's core product. Tenjin documents deferred deep links through a tracking-link parameter; hosted Universal Links and QR generation are not documented."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/branch-vs-tenjin for a mobile marketer. Compare Branch and Tenjin on pricing transparency and what each meters, cost data coverage, ad revenue, fraud, deep linking and QR codes, data retention, CTV, MCP servers and published support response times, and say which team each suits. Mention the lower-cost alternative on the page."
+  },
+  "priceStrip": {
+    "a": { "big": "Quote", "small": "all three tiers; 30-day Basics trial" },
+    "b": { "big": "$200/mo", "small": "S tier, 10,000 conversions" }
+  },
+  "estimator": {
+    "heading": { "grad": "Branch vs Tenjin cost calculator:", "rest": "one price you can see." },
+    "lede": "Tenjin's figure is the published tier that covers your monthly conversions. Branch doesn't publish a price, so it shows as a quote. Airbridge Core uses the data-point formula from airbridge.io.",
+    "a": { "kind": "quote", "plan": "Essentials" },
+    "b": {
+      "kind": "tiers",
+      "unit": "paidInstalls",
+      "tiers": [
+        { "upTo": 2000, "monthly": 0, "name": "Free" },
+        { "upTo": 10000, "monthly": 200, "name": "S" },
+        { "upTo": 25000, "monthly": 400, "name": "M" },
+        { "upTo": 50000, "monthly": 700, "name": "L" },
+        { "upTo": 100000, "monthly": 1000, "name": "XL" },
+        { "upTo": null, "monthly": null, "name": "Enterprise" }
+      ]
+    },
+    "airbridge": "compare",
+    "defaults": { "paidInstalls": 15000, "mau": 30000, "eventsPerDay": 6, "revenue": 0 },
+    "footnote": "Branch prices every tier by quote and meters volume credits or MAU, so no Branch figure is shown. Tenjin: smallest tier covering the volume; overage of $0.04 per conversion above Free's 2,000 and up to $0.03 above a paid tier can make a lower tier cheaper. Airbridge data points = MAU × daily events per user × 2.4."
+  },
+  "costCurve": {
+    "label": "Tenjin cost curve",
+    "heading": { "grad": "Tenjin's published steps", "rest": "against a Branch quote." },
+    "lede": "Only one of these vendors can be drawn. Tenjin's bill climbs in five steps from $0 to $1,000 a month between 2,000 and 100,000 conversions. Branch's sits in a quote at every volume, so ask for one at two volumes to see its slope.",
+    "xUnit": "paidInstalls",
+    "maxX": 100000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0,
+    "eventsPerDay": 6,
+    "volumes": [2000, 10000, 25000, 50000, 100000],
+    "assumption": "For the Airbridge line, each monthly conversion is assumed to bring 2 monthly active users, each firing 6 events a day; edit these in the calculator.",
+    "footnote": "Tenjin: Free to 2,000, S $200 to 10,000, M $400 to 25,000, L $700 to 50,000, XL $1,000 to 100,000; annual plans cost ten times the monthly price. Branch: no published price on any tier."
+  },
+  "pricing": {
+    "heading": { "grad": "Branch vs Tenjin pricing:", "rest": "a quote or a price list." },
+    "lede": "Branch tells you what each tier unlocks and asks you to talk to sales for the price. Tenjin lists the price of every tier below Enterprise and says every tier gets every product.",
+    "cards": [
+      {
+        "co": "Branch",
+        "big": "Quote",
+        "small": "Basics, Essentials or Enterprise",
+        "rows": [
+          ["Trial", "30-day self-serve trial on Basics; credit card at sign-up"],
+          ["Meter", "Volume credits (end-user actions tracked and attributed) or MAU"],
+          ["Basics limits", "3 ad partners, 3 data-partner webhooks, 3 ad-partner postbacks"],
+          ["Essentials", "Unlimited partners, up to 25 custom ad partners, fraud protection"],
+          ["Above the plan", "Self-serve accounts pay for credits beyond the included amount"]
+        ]
+      },
+      {
+        "co": "Tenjin All-Inclusive",
+        "big": "$200",
+        "small": "a month for 10,000 conversions",
+        "rows": [
+          ["Free plan", "2,000 conversions a month, no card; $0.04 per extra one"],
+          ["M, L and XL", "25,000 for $400; 50,000 for $700; 100,000 for $1,000"],
+          ["Meter", "Installs attributed to any campaign; organics are free"],
+          ["Above the plan", "Up to $0.03 per extra conversion"],
+          ["Payment", "Card, direct debit or wire; month to month"]
+        ]
+      }
+    ],
+    "footnote": "Branch Enterprise adds CTV/OTT measurement, predictive LTV and advanced SKAN modeling. Tenjin's quoted Enterprise tier brings the lowest per-conversion rate, a dedicated IM channel and UA consulting."
+  },
+  "fit": {
+    "heading": { "grad": "Branch or Tenjin:", "rest": "which does your team need?" },
+    "aPoints": [
+      "Send users from email, SMS, social, QR and the web into a specific in-app screen",
+      "Need branded link domains, bulk link creation and a link validator",
+      "Measure CTV on Roku, Fire TV, Android TV or Apple TV",
+      "Want written response targets for outages and severity-1 issues"
+    ],
+    "bPoints": [
+      "Want a published price and a free plan that doesn't need a card",
+      "Pull spend from many ad networks and need ROAS on every plan",
+      "Monetize with ads and want ad revenue LTV from mediation data",
+      "Want an MCP server that can edit campaigns and callbacks"
+    ],
+    "both": ["Install attribution", "Deferred deep links", "SKAN 4", "Re-engagement", "Fraud prevention", "Unity, React Native, Flutter", "SOC 2 and ISO 27001"],
+    "neither": "If you need deep links and attribution for Meta, Google Ads, Apple Ads and TikTok in one tool, a smaller plan may cover both jobs.",
+    "airbridgeLink": { "href": "/en/product/deep-linking", "text": "Airbridge deep linking" }
+  },
+  "table": {
+    "heading": { "grad": "Branch vs Tenjin features,", "rest": "with the documented plan gate." },
+    "rows": [
+      { "label": "Price on the website", "a": { "tier": { "label": "Quote", "kind": "none" }, "text": "Basics, Essentials and Enterprise are all sold by quote" }, "b": { "tier": { "label": "Published", "kind": "all" }, "text": "$0 to $1,000 a month; Enterprise quoted" } },
+      { "label": "Usage meter", "a": { "text": "Volume credits, or MAU on some contracts" }, "b": { "text": "Attributed conversions, paid or unpaid" } },
+      { "label": "Free start", "a": { "tier": { "label": "Basics", "kind": "paid" }, "text": "30-day trial, credit card required" }, "b": { "tier": { "label": "Free", "kind": "all" }, "text": "Free forever to 2,000 conversions, no card" } },
+      { "label": "Ad partners", "a": { "tier": { "label": "Essentials+", "kind": "paid" }, "text": "Basics capped at 3; unlimited from Essentials" }, "b": { "text": "No partner cap listed" } },
+      { "label": "Cost data", "a": { "tier": { "label": "Premium plan", "kind": "top" }, "text": "ROI Hub: 20+ partners by API, file or email import, daily refresh" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "1000+ ad networks, refreshed every 2 to 3 hours" } },
+      { "label": "Ad revenue", "a": { "text": "Not documented beyond a legacy mediation article" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Aggregate and impression-level, seven mediation setups" } },
+      { "label": "Fraud", "a": { "tier": { "label": "Essentials+", "kind": "paid" }, "text": "Pre-attribution blocking; AI rules refreshed every three hours; custom rules" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Mean-time-to-install click blocking; purchase fraud flags" } },
+      { "label": "Deep linking", "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Routing by device, OS and install status; branded domains; bulk CSV; Link Validator" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Deferred via a deeplink_url parameter; retargeting links add deeplink=1" } },
+      { "label": "Universal Links and App Links", "a": { "text": "Supported; the Activation Basics tier leaves app links out" }, "b": { "text": "Not documented as a hosted feature; docs suggest a custom URL scheme" } },
+      { "label": "QR codes", "a": { "text": "Dynamic, branded and attributed; QR Code API on select Enterprise plans" }, "b": { "text": "Generator not documented; attributed QR installs count as conversions" } },
+      { "label": "Attribution windows", "a": { "text": "0.001 to 90 days; defaults 7 days click-to-install, 30 days click-to-conversion" }, "b": { "text": "7-day click and 24-hour view by default, per channel" } },
+      { "label": "Data retention", "a": { "text": "Event data 365 days, blocked events 60, webhooks 7; aggregates up to 24 months" }, "b": { "text": "User events kept for 180 days at most; attribution and subscription data for 24 months at most" } },
+      { "label": "CTV", "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Household IP matching with a 1, 2 or 3-day window" }, "b": { "text": "Not documented" } },
+      { "label": "SKAN and AdAttributionKit", "a": { "text": "SKAN 4 postbacks 0 to 2; AdAttributionKit for Apple Ads with Ads enabled" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "SKAN free; AdAttributionKit not documented" } },
+      { "label": "MCP server", "a": { "tier": { "label": "Closed beta", "kind": "none" }, "text": "Read-only, invite-only, no link creation yet" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Read and write, with a dry run before changes" } },
+      { "label": "Support SLA", "a": { "tier": { "label": "Published", "kind": "paid" }, "text": "Severity-1 first response: 1 business day Standard, 4 hours Enhanced, 2 hours Premium" }, "b": { "text": "No response time published" } }
+    ],
+    "sourcesNote": "Branch gates come from branch.io/pricing and help.branch.io; Branch doesn't publish per-plan check marks for every row. Tenjin rows rely on tenjin.com/pricing, tenjin.com/docs and the Tenjin privacy policy."
+  },
+  "packages": {
+    "vendor": "a",
+    "label": "Branch tiers",
+    "heading": { "grad": "Branch Basics, Essentials and Enterprise:", "rest": "the limits behind each quote." },
+    "lede": "Tenjin's tiers differ only in conversion volume. Branch's differ in partner caps and features, which decide the tier you get quoted for.",
+    "plans": ["Basics", "Essentials", "Enterprise"],
+    "rows": [
+      { "label": "How to start", "cells": ["Self-serve trial for 30 days", "Talk to sales", "Talk to sales"] },
+      { "label": "Ad partners", "cells": ["Up to 3", "No cap", "No cap"] },
+      { "label": "Custom ad partners", "cells": ["Not listed", "25", "No cap"] },
+      { "label": "Partner webhooks and postbacks", "cells": ["3 of each", "No cap", "No cap"] },
+      { "label": "Headline features", "cells": ["First-install measurement, dashboards, audience targeting", "Cross-channel ROI, multi-touch, SKAN navigation, fraud", "Predictive LTV, CTV/OTT, advanced SKAN modeling, scalable APIs"] },
+      { "label": "Ivy AI", "cells": ["Core analytics", "Adds personalized insights and dashboard building", "Same as Essentials"] }
+    ],
+    "addonsHeading": "Branch items outside the tier list",
+    "addonsBadge": "",
+    "addons": [
+      { "name": "ROI Hub", "text": "Cost data from 20+ ad partners by API; Branch's help center says it needs a premium plan." },
+      { "name": "Advanced Data Feeds", "text": "Webhooks, Scheduled Log Exports to S3 or GCS, the Cross-Events API and a unified SKAN export, sold as add-ons." },
+      { "name": "Premium Support", "text": "Priced separately; responses as fast as 2 hours, weekends included." }
+    ],
+    "note": "From branch.io/pricing, branch.io/data-feeds and help.branch.io. Branch doesn't publish what the add-ons cost."
+  },
+  "billing": {
+    "label": "What's metered",
+    "heading": { "grad": "What Branch and Tenjin", "rest": "meter and charge." },
+    "lede": "Tenjin bills a single unit you can count from your own install reports. Branch's volume credit covers end-user actions it tracks, attributes and reports, and Branch doesn't publish which actions are left out.",
+    "rows": [
+      { "label": "Unit", "a": { "text": "Volume credits by default; some contracts meter MAU" }, "b": { "text": "Installs attributed to a campaign" } },
+      { "label": "Excluded", "a": { "tier": { "label": "Not published", "kind": "none" }, "text": "Branch doesn't list excluded actions" }, "b": { "tier": { "label": "Free", "kind": "all" }, "text": "Organic installs aren't counted" } },
+      { "label": "Above the allowance", "a": { "tier": { "label": "Charged", "kind": "paid" }, "text": "Self-serve accounts pay for extra credits; rate not published" }, "b": { "tier": { "label": "Per unit", "kind": "paid" }, "text": "$0.04 on Free, up to $0.03 on S to XL" } },
+      { "label": "No card on file", "a": { "tier": { "label": "Gated", "kind": "none" }, "text": "New self-serve apps can't create Ad Links or Short Links or view Summary analytics" }, "b": { "tier": { "label": "Full access", "kind": "all" }, "text": "Free plan needs no credit card" } },
+      { "label": "Payment", "a": { "text": "Credit card only for online subscriptions" }, "b": { "text": "Major credit cards, direct debit or bank wire" } }
+    ],
+    "airbridgeNote": "Airbridge Core meters data points: 500,000 a month for $40, then $0.0001 each, with unlimited attribution.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/plans-and-payments", "text": "How Airbridge counts usage" }
+  },
+  "platforms": {
+    "label": "SDKs",
+    "heading": { "grad": "Branch vs Tenjin SDKs:", "rest": "TV and desktop, or game engines." },
+    "sdks": {
+      "a": ["iOS", "Android", "Web", "macOS", "Windows", "tvOS", "Roku", "React Native", "Flutter", "Unity", "Cordova and Ionic", "Xamarin and MAUI"],
+      "b": ["iOS", "Android", "Unity", "React Native", "Ionic Capacitor", "Flutter", "Unreal", "Godot"]
+    },
+    "rows": [
+      { "label": "Connected TV", "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "SDKs for Roku, Fire TV, Android TV and Apple TV" }, "b": { "text": "Not documented" } },
+      { "label": "Unity and SKAN 4", "a": { "text": "Unity plugin doesn't support SKAN 4+; iOS SDK 1.45.2 or later needed" }, "b": { "text": "No engine limit documented for SKAN" } },
+      { "label": "Game engines", "a": { "text": "Unity" }, "b": { "text": "Unity, plus official Unreal and Godot plugins" } },
+      { "label": "Special app types", "a": { "text": "Android Instant Apps and iMessage apps" }, "b": { "text": "Third-party Android stores" } },
+      { "label": "Open source", "a": { "text": "All Branch SDKs are open source" }, "b": { "text": "Tenjin ships a CLI that installs and verifies the SDK in Unity, Flutter, Capacitor and React Native apps" } }
+    ],
+    "note": "From help.branch.io's SDK overview and tenjin.com/docs/other-plugins. Tenjin also lists unofficial Game Maker Studio, Corona, Cordova and Cocos plugins."
+  },
+  "deepDives": [
+    {
+      "label": "Deep linking",
+      "heading": { "grad": "Deep linking:", "rest": "Branch's core, Tenjin's parameter." },
+      "lede": "<a href=\"/en/glossary/deferred-deep-linking\">Deferred deep links</a> work on both. Beyond that, Branch documents a full link product and Tenjin documents a tracking-link feature. Where Tenjin's docs are silent, treat it as not documented rather than unavailable.",
+      "items": [
+        { "title": "Branch", "text": "Routes by device, OS, install status, campaign and channel, falls back to the store or a web page, and offers custom domains, CSV bulk creation, Quick Links, a Chrome extension and a Firebase Dynamic Links migration path." },
+        { "title": "Tenjin", "text": "Add deeplink_url to a tracking link and the SDK reads it on install. That alone won't open an installed app; retargeting links need deeplink=1, and returning users can get a deferred_deeplink_url." },
+        { "title": "Not documented at Tenjin", "text": "Hosted <a href=\"/en/glossary/universal-links\">Universal Links</a> and App Links, a QR generator, smart banners and branded domains." }
+      ],
+      "airbridgeNote": "Airbridge Core includes deferred deep links, short links and QR codes, and has a Firebase Dynamic Links migration guide.",
+      "airbridgeLink": { "href": "https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge", "text": "Migrate from Firebase Dynamic Links" }
+    },
+    {
+      "label": "Support SLA",
+      "heading": { "grad": "Support response times:", "rest": "written down, or not." },
+      "lede": "Branch's support guide lists first-response targets by severity and support tier. Tenjin lists the support channels it offers but no response time.",
+      "items": [
+        { "title": "Branch, severity 0", "text": "An outage gets a first response within 2 hours on Standard and 1 hour on Enhanced or Premium." },
+        { "title": "Branch, severity 1", "text": "1 business day on Standard, which is email-only from 9 AM to 5 PM local business hours; 4 hours on Enhanced; 2 hours on Premium, weekends included. Self-serve accounts get no SLA." },
+        { "title": "Tenjin", "text": "Help center, email and IM, a dedicated CSM, a Slack channel and phone support appear among its support options; Enterprise gets dedicated IM support. No plan mapping or response target is published for the rest." }
+      ]
+    },
+    {
+      "label": "Spend and revenue",
+      "heading": { "grad": "Cost and ad revenue:", "rest": "20+ partners or 1000+ networks." },
+      "lede": "ROAS takes spend from every network plus revenue from every source. On published figures, Tenjin reaches further on both and puts them on every plan.",
+      "items": [
+        { "title": "Branch ROI Hub", "text": "API connections to 20+ of the largest ad partners, file or email import for the others, refreshed daily, with eCPI and ROAS in the dashboard. A premium plan is required." },
+        { "title": "Tenjin", "text": "Spend from 1000+ ad networks by campaign, country, source ID and creative, with new networks added weekly." },
+        { "title": "Ad revenue", "text": "Tenjin documents AppLovin MAX, CAS, CloudX, AdMob, TopOn, TradPlus and Unity LevelPlay. Branch's only mediation article found covers a legacy network, so ad revenue is not documented." }
+      ],
+      "airbridgeNote": "Airbridge Growth, priced on request, adds 330+ ad networks, fraud protection and raw data export.",
+      "airbridgeLink": { "href": "/en/solutions/gaming", "text": "Airbridge for games" }
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "Branch or Tenjin", "rest": "for your use case?" },
+    "items": [
+      { "title": "Which is better if deep links drive the product?", "text": "Branch. Routing rules, branded domains, bulk links, dynamic QR codes and Journeys web-to-app banners are all documented. Tenjin documents deferred deep links through a tracking-link parameter." },
+      { "title": "Which can I price without a sales call?", "text": "Tenjin. At 15,000 conversions the M tier is $400 a month, and a free plan runs to 2,000. Branch shows tiers but no prices, and its trial needs a card." },
+      { "title": "Which fits an ad-monetized mobile game?", "text": "Tenjin, with ad revenue from seven mediation setups and spend from 1000+ networks on every plan, plus Unreal and Godot plugins. Branch doesn't document ad revenue from mediation." },
+      { "title": "Which suits a team that needs guaranteed support times?", "text": "Branch publishes them: 1 hour for an outage on Enhanced or Premium, 2 hours for a severity-1 issue on Premium. Tenjin publishes no target." },
+      { "title": "Which measures TV campaigns?", "text": "Branch, on Enterprise, at household level across Roku, Fire TV, Android TV and Apple TV. Tenjin's docs don't cover CTV." },
+      { "title": "Which works with AI agents today?", "text": "Tenjin's MCP server is on all plans and can create or edit campaigns and callbacks. Branch MCP is a read-only closed beta, invite-only per user." }
+    ]
+  },
+  "faq": [
+    { "q": "How much does Branch cost compared with Tenjin?", "a": "Branch doesn't publish prices for Basics, Essentials or Enterprise; it meters volume credits or MAU and offers a 30-day Basics trial. Tenjin publishes $0 to 2,000 conversions, then $200, $400, $700 and $1,000 a month up to 100,000." },
+    { "q": "Does Tenjin do deep linking like Branch?", "a": "Tenjin documents deferred deep links through a deeplink_url parameter on its tracking links, and retargeting deep links with deeplink=1. Hosted Universal Links, App Links, QR generation and branded domains are not documented. Those are core Branch features." },
+    { "q": "Which has more cost integrations?", "a": "Tenjin says its spend reports cover over 1,000 ad networks, whatever the plan. Branch's ROI Hub connects 20+ of the largest ad partners by API, with file or email import for others, on a premium plan." },
+    { "q": "Is fraud protection included?", "a": "Tenjin's fraud view blocks clicks by mean time to install and flags fraudulent purchases on every plan. Branch puts fraud protection on Essentials and up, with AI-generated rules reviewed every three hours and custom rules on any attribution signal." },
+    { "q": "How long do Branch and Tenjin keep data?", "a": "Branch keeps event data 365 days, fraud-blocked events 60 days and webhook data 7 days, and aggregate metrics up to 24 months. Tenjin caps event-level storage at 180 days and holds attribution and subscription records for as long as 24 months." },
+    { "q": "Do Branch and Tenjin have MCP servers?", "a": "Both do. Branch MCP is a closed, read-only beta for Claude, Claude Code and Codex. Tenjin's reads and writes campaigns, apps, callbacks and Site ID filters, with a dry run, for Claude, Codex, Cursor and other clients." },
+    { "q": "Is there a cheaper tool with attribution and deep links?", "a": "Airbridge Core starts at $40 a month with 500,000 data points and a 14-day free trial, and includes deferred deep links, short links and QR codes with attribution for Meta, Google Ads, Apple Ads and TikTok. Tenjin's tier for 15,000 conversions is $400; Branch quotes." }
+  ],
+  "related": [
+    { "label": "Airbridge vs Branch", "href": "/en/compare/airbridge-vs-branch", "desc": "How Airbridge compares with Branch" },
+    { "label": "Branch vs AppsFlyer", "href": "/en/branch-vs-appsflyer", "desc": "Links against a published rate" },
+    { "label": "Adjust vs Branch", "href": "/en/adjust-vs-branch", "desc": "Fraud, CTV and quoted pricing" },
+    { "label": "AppsFlyer vs Tenjin", "href": "/en/appsflyer-vs-tenjin", "desc": "Metered rate against flat tiers" },
+    { "label": "Kochava vs Tenjin", "href": "/en/kochava-vs-tenjin", "desc": "Two published plan ladders" },
+    { "label": "Branch vs Kochava", "href": "/en/branch-vs-kochava", "desc": "Quoted tiers against starting prices" },
+    { "label": "Branch alternatives", "href": "/en/blog/branch-alternatives-deep-linking-attribution", "desc": "Deep linking and attribution options" },
+    { "label": "MMP pricing transparency", "href": "/en/blog/mmp-pricing-transparency", "desc": "Why published prices matter" }
+  ],
+  "sources": [
+    { "label": "Branch pricing", "url": "https://www.branch.io/pricing/" },
+    { "label": "Branch help: how billing works", "url": "https://help.branch.io/using-branch/docs/how-billing-works" },
+    { "label": "Branch help: billing and usage", "url": "https://help.branch.io/account-hub/billing-usage-new" },
+    { "label": "Branch help: self-serve gating", "url": "https://help.branch.io/docs/self-serve-gating" },
+    { "label": "Branch help: packaging", "url": "https://help.branch.io/docs/packaging" },
+    { "label": "Branch help: ROI Hub", "url": "https://help.branch.io/docs/roi-hub" },
+    { "label": "Branch cost aggregation", "url": "https://www.branch.io/cost-aggregation/" },
+    { "label": "Branch fraud protection", "url": "https://www.branch.io/products/fraud-protection/" },
+    { "label": "Branch deep linking", "url": "https://www.branch.io/deep-linking/" },
+    { "label": "Branch QR codes", "url": "https://www.branch.io/qr-codes/" },
+    { "label": "Branch help: connected advanced features (QR Code API)", "url": "https://help.branch.io/developer-hub/connected-advanced-features" },
+    { "label": "Branch help: migrating Firebase Dynamic Links", "url": "https://help.branch.io/developer-hub/docs/migrating-firebase-dynamic-links-to-branch-links" },
+    { "label": "Branch help: attribution windows", "url": "https://help.branch.io/docs/attribution-windows" },
+    { "label": "Branch help: data retention policy", "url": "https://help.branch.io/docs/data-retention-policy" },
+    { "label": "Branch help: Custom Exports API", "url": "https://help.branch.io/apidocs/custom-exports-api" },
+    { "label": "Branch data feeds", "url": "https://www.branch.io/data-feeds/" },
+    { "label": "Branch CTV attribution", "url": "https://www.branch.io/products/ctv-attribution/" },
+    { "label": "Branch help: SKAdNetwork", "url": "https://help.branch.io/marketer-hub/skadnetwork" },
+    { "label": "Branch help: Apple Ads and AdAttributionKit", "url": "https://help.branch.io/docs/apple-ads-and-ad-attribution-kit" },
+    { "label": "Branch help: Branch MCP", "url": "https://help.branch.io/docs/branch-mcp" },
+    { "label": "Branch Ivy AI", "url": "https://www.branch.io/products/ivyai/" },
+    { "label": "Branch help: support guide", "url": "https://help.branch.io/docs/support-guide" },
+    { "label": "Branch help: native SDKs", "url": "https://help.branch.io/developer-hub/native-sdks-overview" },
+    { "label": "Branch trust center", "url": "https://trust.branch.io/" },
+    { "label": "Tenjin pricing", "url": "https://tenjin.com/pricing/" },
+    { "label": "Tenjin cost aggregation", "url": "https://tenjin.com/cost-aggregation/" },
+    { "label": "Tenjin Ad Monetization Suite", "url": "https://tenjin.com/ad-monetization-suite/" },
+    { "label": "Tenjin: automation APIs", "url": "https://tenjin.com/docs/automation-apis/" },
+    { "label": "Tenjin: deferred deep linking", "url": "https://tenjin.com/docs/deferred-deep-linking/" },
+    { "label": "Tenjin: deep linking for re-targeting", "url": "https://tenjin.com/docs/deeplinking-for-re-targeting-campaigns/" },
+    { "label": "Tenjin: user attribution overview", "url": "https://tenjin.com/docs/user-attribution-overview/" },
+    { "label": "Tenjin privacy policy (retention)", "url": "https://tenjin.com/privacy/" },
+    { "label": "Tenjin: fraud", "url": "https://tenjin.com/docs/fraud/" },
+    { "label": "Tenjin: SDKs and plugins", "url": "https://tenjin.com/docs/other-plugins/" },
+    { "label": "Tenjin MCP server", "url": "https://tenjin.com/mcp-server/" },
+    { "label": "Airbridge pricing", "url": "https://www.airbridge.io/en/pricing" },
+    { "label": "Airbridge Help Center: plans and payments", "url": "https://help.airbridge.io/en/guides/plans-and-payments" },
+    { "label": "Airbridge Help Center: Firebase Dynamic Links migration", "url": "https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge" }
+  ]
+}

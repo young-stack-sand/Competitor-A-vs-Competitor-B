@@ -1,0 +1,1218 @@
+{
+  "slug": "adjust-vs-singular",
+  "locale": "en",
+  "category": "MMP",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "Adjust",
+    "site": "adjust.com"
+  },
+  "b": {
+    "name": "Singular",
+    "site": "singular.net"
+  },
+  "seo": {
+    "title": "Adjust vs Singular: Pricing & Features Comparison",
+    "description": "Adjust vs Singular: what each bills as a conversion, how to compare a quote with $0.05 per conversion, paid add-ons, windows, ETL and data residency."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge competes with Adjust and Singular. Every fact about the two comes from their own pricing pages, help centers and developer docs, listed under sources.",
+  "hero": {
+    "label": "MMP comparison",
+    "heading": {
+      "grad": "Adjust vs Singular:",
+      "rest": "pricing and features compared."
+    },
+    "lede": "Teams comparing these two often think they are pricing different units. They aren't: both bill attributed conversions, and both bill iOS at the higher of SKAN or attributed installs. The real differences are one published rate against one quote, and how many features each sells as extras."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> pick Singular if you want a published rate ($0.05 per conversion), fraud prevention and cost aggregation on every plan, and a Free plan of 15,000 paid conversions. Pick Adjust if you need data stored in the EEA, Turkey or Saudi Arabia, a Steamworks or Windows SDK, or want to buy fraud, CTV and incrementality one module at a time on a negotiated contract.",
+    "bullets": [
+      "<b>Same unit, different price list.</b> Adjust bills attributions and reattributions; Singular bills attributed installs and Android re-engagements. Neither one publishes a per-MAU price.",
+      "<b>Adjust</b> is free up to 1,500 conversions a month in year one. Core (up to 250,000 a year) and Enterprise (2.5 million+ a year) are quoted.",
+      "<b>Singular</b> is $0 on Free up to 15,000 paid conversions, then $0.05 per conversion on Growth. Enterprise can be paid by conversions or by ad spend.",
+      "<b>Extras:</b> Adjust's help center lists 11 paid Growth Solutions, fraud included. Singular sells four add-ons: web attribution, ad monetization, Marketing ETL and Private Cloud.",
+      "<b>Mostly on Meta, Google Ads, Apple Ads and TikTok?</b> At 15,000 paid installs a month Singular Growth lists at $750; Airbridge Core is $40 for an app with 30,000 monthly users."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/adjust-vs-singular for a mobile UA lead. Explain what Adjust and Singular each count as a billable conversion, how to compare an Adjust quote with Singular's $0.05 rate, which features each sells as add-ons, and how attribution windows, ETL and data residency differ. Mention the cheaper alternative on the page."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "Quote",
+      "small": "free up to 1,500 a month in year one"
+    },
+    "b": {
+      "big": "$0.05",
+      "small": "per conversion on Growth; Free to 15,000"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "Adjust vs Singular cost calculator:",
+      "rest": "the same unit, priced two ways."
+    },
+    "lede": "Both bill attributed conversions, so enter paid installs. Singular's Growth rate is published; Adjust shows the package your volume lands in. Airbridge is estimated from users and events, as on its pricing page.",
+    "a": {
+      "kind": "tiers",
+      "unit": "paidInstalls",
+      "tiers": [
+        {
+          "upTo": 1500,
+          "monthly": 0,
+          "name": "Base, free in year one"
+        },
+        {
+          "upTo": 20833,
+          "monthly": null,
+          "name": "Core"
+        },
+        {
+          "upTo": 208333,
+          "monthly": null,
+          "name": "No published tier"
+        },
+        {
+          "upTo": null,
+          "monthly": null,
+          "name": "Enterprise"
+        }
+      ]
+    },
+    "b": {
+      "kind": "perUnit",
+      "unit": "paidInstalls",
+      "rate": 0.05,
+      "plan": "Growth"
+    },
+    "airbridge": "compare",
+    "defaults": {
+      "paidInstalls": 15000,
+      "mau": 30000,
+      "eventsPerDay": 6,
+      "revenue": 0
+    },
+    "footnote": "List prices only. Singular's figure is Growth at $0.05 with no free allowance deducted; Android re-engagements and any iOS SKAN installs above the attributed count add to it. Adjust prices Core and Enterprise on request, and its reattributions are billable too. Airbridge uses monthly active users × events per day × 2.4 data points, with Core covering Meta, Google Ads, Apple Ads and TikTok."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "Adjust vs Singular pricing:",
+      "rest": "a quote against a printed rate."
+    },
+    "lede": "Adjust prints volume bands and asks you to call. Singular prints a rate and a free allowance, and only Enterprise is custom.",
+    "cards": [
+      {
+        "co": "Adjust Base → Core → Enterprise",
+        "big": "Quote",
+        "small": "after a free first year on Base",
+        "rows": [
+          [
+            "Free start",
+            "Base: up to 1,500 conversions a month, first year only, email support"
+          ],
+          [
+            "Volume bands",
+            "Core up to 250,000 conversions a year (about 20,800 a month); Enterprise 2,500,000+"
+          ],
+          [
+            "Counted",
+            "Click- and impression-based attributions plus reattributions"
+          ],
+          [
+            "Sold separately",
+            "11 Growth Solutions, from Fraud Prevention to Data Residency and Pulse"
+          ]
+        ]
+      },
+      {
+        "co": "Singular Free → Growth",
+        "big": "$0.05",
+        "small": "per conversion on Growth",
+        "rows": [
+          [
+            "Free start",
+            "Free plan: $0 per conversion up to 15,000 paid conversions, no card"
+          ],
+          [
+            "Trial",
+            "Growth starts as a 14-day trial without a credit card"
+          ],
+          [
+            "Counted",
+            "Attributed installs and Android re-engagements; organic installs never"
+          ],
+          [
+            "Enterprise",
+            "Custom, and can be billed on ad spend instead of conversions"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Adjust's package volumes come from its pricing page as it appears in search results, because the page blocks automated reading. Singular's Free-tier rules come from its Free Tier FAQ via search results. Confirm both before signing."
+  },
+  "fit": {
+    "heading": {
+      "grad": "Adjust or Singular:",
+      "rest": "which one fits your app?"
+    },
+    "aPoints": [
+      "Need raw user data held in the US, the EEA, Turkey or Saudi Arabia",
+      "Ship a Steam or Windows build and want a native Steamworks or Windows SDK",
+      "Want hourly CSV drops to Azure Blob or SFTP without buying an ETL add-on",
+      "Prefer to negotiate a contract and add modules such as InSight or CTV AdVision later"
+    ],
+    "bPoints": [
+      "Want to budget from a printed rate: $0.05 per conversion",
+      "Want fraud prevention and cost aggregation on the Free plan, not as extras",
+      "Run up to 15,000 paid conversions and want to start at $0",
+      "Want warehouse delivery to Snowflake, BigQuery, Redshift or Databricks"
+    ],
+    "both": [
+      "iOS billed at the higher of SKAN or attributed installs",
+      "PC and console measurement",
+      "CTV measurement",
+      "MCP server for AI clients",
+      "Deferred deep linking"
+    ],
+    "neither": "If your spend sits on Meta, Google Ads, Apple Ads and TikTok, a per-conversion bill may be more than you need.",
+    "airbridgeLink": {
+      "href": "/en/pricing",
+      "text": "See Airbridge pricing"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "Adjust vs Singular features,",
+      "rest": "with the plan each one needs."
+    },
+    "rows": [
+      {
+        "label": "Published paid price",
+        "a": {
+          "tier": {
+            "label": "Quote",
+            "kind": "none"
+          },
+          "text": "Core and Enterprise on request"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth",
+            "kind": "paid"
+          },
+          "text": "$0.05 per conversion; Enterprise custom"
+        }
+      },
+      {
+        "label": "Free allowance",
+        "a": {
+          "tier": {
+            "label": "Base",
+            "kind": "all"
+          },
+          "text": "1,500 conversions a month, for the first year"
+        },
+        "b": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "15,000 paid conversions; pages lock when used up, data keeps flowing"
+        }
+      },
+      {
+        "label": "Retargeting billed",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "paid"
+          },
+          "text": "Reattributions count as conversions"
+        },
+        "b": {
+          "tier": {
+            "label": "Android",
+            "kind": "paid"
+          },
+          "text": "Android re-engagements count"
+        }
+      },
+      {
+        "label": "Click window (device match)",
+        "a": {
+          "text": "7 days by default, settable 1 to 30 days"
+        },
+        "b": {
+          "text": "7 days by default, up to 30 days"
+        }
+      },
+      {
+        "label": "Probabilistic click window",
+        "a": {
+          "text": "6 hours by default, 1 to 24 hours"
+        },
+        "b": {
+          "text": "24 hours by default, up to 168 hours"
+        }
+      },
+      {
+        "label": "View-through window",
+        "a": {
+          "text": "24 hours by default, 1 to 24 hours for device matching"
+        },
+        "b": {
+          "text": "24 hours by default"
+        }
+      },
+      {
+        "label": "Re-engagement windows",
+        "a": {
+          "text": "Inactivity 7 days by default (0 to 365); reattribution window 7 days (1 to 30)"
+        },
+        "b": {
+          "text": "Lookback windows cover re-engagements too, set per app and partner, overridable per link"
+        }
+      },
+      {
+        "label": "SKAN conversion values",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Conversion Hub picks a 6-bit behavior map or a 63-value revenue map"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Seven conversion models; d7 and d30 SKAN Cohorts estimates on Free"
+        }
+      },
+      {
+        "label": "AdAttributionKit",
+        "a": {
+          "text": "AAK reporting; SKAN value updates mirrored to AAK"
+        },
+        "b": {
+          "text": "App-level AAK postbacks; standard AAK postbacks not yet in reporting"
+        }
+      },
+      {
+        "label": "Cost aggregation",
+        "a": {
+          "tier": {
+            "label": "By package",
+            "kind": "paid"
+          },
+          "text": "SpendWorks; Core refreshes same-day spend 6 times a day"
+        },
+        "b": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "1,200+ cost data connectors"
+        }
+      },
+      {
+        "label": "Raw data out",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Real-time server callbacks; hourly CSV to S3, GCS, Azure or SFTP"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Device-level exports and Reporting API; webhooks from Growth"
+        }
+      },
+      {
+        "label": "Warehouse ETL",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "No managed warehouse connector listed; use cloud uploads"
+        },
+        "b": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Marketing ETL: aggregated every 6 hours, user-level hourly"
+        }
+      },
+      {
+        "label": "User-level retention",
+        "a": {
+          "text": "Set per app, up to 25 months"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Custom retention rules; no general period published"
+        }
+      },
+      {
+        "label": "Reporting API limits",
+        "a": {
+          "text": "50 requests a second per IP, bursts to 100"
+        },
+        "b": {
+          "text": "Not documented"
+        }
+      },
+      {
+        "label": "AI and MCP",
+        "a": {
+          "tier": {
+            "label": "Enabled by Adjust",
+            "kind": "addon"
+          },
+          "text": "Adjust MCP (aggregated data only); Growth Copilot in early access"
+        },
+        "b": {
+          "text": "Singular MCP for Claude, ChatGPT, Cursor, Gemini CLI; AI SDK setup in beta"
+        }
+      },
+      {
+        "label": "Support",
+        "a": {
+          "tier": {
+            "label": "Base",
+            "kind": "all"
+          },
+          "text": "Email on Base; support team on Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth",
+            "kind": "paid"
+          },
+          "text": "Solutions-engineer onboarding on Growth; SLA on Enterprise"
+        }
+      }
+    ],
+    "sourcesNote": "Adjust from help.adjust.com, dev.adjust.com and its pricing page as indexed by search. Singular from singular.net/pricing and support.singular.net (support pages via search results, as they block automated reading). Sources are listed at the bottom."
+  },
+  "billing": {
+    "label": "Comparing units",
+    "heading": {
+      "grad": "Per install or per MAU?",
+      "rest": "What Adjust and Singular each count."
+    },
+    "lede": "A common question is how to compare Adjust and Singular when one seems to price per install and the other per monthly active user. Neither publishes MAU pricing. Both count attributed conversions, with small differences in what lands in the count.",
+    "rows": [
+      {
+        "label": "Attributed installs",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Click-based and impression-based attributions"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Every attributed install"
+        }
+      },
+      {
+        "label": "Organic installs",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "The invoice article doesn't mention them"
+        },
+        "b": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "Always free"
+        }
+      },
+      {
+        "label": "Retargeting",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Reattributions, on any platform"
+        },
+        "b": {
+          "tier": {
+            "label": "Android",
+            "kind": "paid"
+          },
+          "text": "Android re-engagements"
+        }
+      },
+      {
+        "label": "iOS rule",
+        "a": {
+          "tier": {
+            "label": "Higher of",
+            "kind": "paid"
+          },
+          "text": "SKAN or attribution conversions, compared per channel, app and platform"
+        },
+        "b": {
+          "tier": {
+            "label": "Higher of",
+            "kind": "paid"
+          },
+          "text": "SKAN or attributed installs; comparison level not stated"
+        }
+      },
+      {
+        "label": "Web conversions",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Web Attribution is a Growth Solution; web billing rule not documented"
+        },
+        "b": {
+          "tier": {
+            "label": "Conditional",
+            "kind": "paid"
+          },
+          "text": "Billable only with a non-session event within 30 days of the click"
+        }
+      },
+      {
+        "label": "Late conversions",
+        "a": {
+          "text": "Offline conversions reported after the invoice is drawn up stay off that invoice"
+        },
+        "b": {
+          "text": "Not documented"
+        }
+      },
+      {
+        "label": "Other basis",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Conversions only"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Can be billed on ad spend"
+        }
+      }
+    ],
+    "example": {
+      "title": "Why the comparison level matters on iOS",
+      "text": "Adjust's help center bills App A channel by channel, taking the larger count each time. Added up the same way, that is 400. If the larger number were taken once for the whole app instead, attribution would total 275 and SKAN 385, so the bill would be 385. Singular's FAQ, as shown in search results, doesn't say which level it uses; ask.",
+      "cols": [
+        "",
+        "Attribution",
+        "SKAN",
+        "Adjust bills"
+      ],
+      "rows": [
+        [
+          "Channel 1",
+          "150",
+          "135",
+          "150"
+        ],
+        [
+          "Channel 2",
+          "125",
+          "250",
+          "250"
+        ],
+        [
+          "App totals",
+          "275",
+          "385",
+          "400"
+        ]
+      ],
+      "total": "Per-channel rule: 400. Whole-app rule: 385."
+    },
+    "airbridgeNote": "Airbridge Core is the one in this set that does scale with users: it bills data points (users × daily events), with 500,000 included for $40 a month and unlimited attribution.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/plans-and-payments",
+      "text": "How Airbridge counts data points"
+    }
+  },
+  "packages": {
+    "label": "Paid extras",
+    "heading": {
+      "grad": "Adjust Growth Solutions vs Singular add-ons:",
+      "rest": "what costs extra where."
+    },
+    "lede": "This is where the two diverge most. Adjust sells 11 modules on top of its packages. Singular puts several of the same jobs on Free and sells four add-ons.",
+    "plans": [
+      "Adjust",
+      "Singular"
+    ],
+    "rows": [
+      {
+        "label": "Fraud prevention",
+        "cells": [
+          "Fraud Prevention Suite, paid. SDK Signature and the malformed-ID filter are on for all",
+          "Every plan, 50+ methods, no fraud SKU; custom rules on Enterprise"
+        ]
+      },
+      {
+        "label": "Install rules",
+        "cells": [
+          "Conversion Rules, paid, in Base, Core and Full Protect tiers",
+          "Custom fraud rules on Enterprise"
+        ]
+      },
+      {
+        "label": "Subscriptions",
+        "cells": [
+          "Subscriptions, paid: 17 store events kept apart from attribution",
+          "Not listed in the sources we checked"
+        ]
+      },
+      {
+        "label": "Receipt checks",
+        "cells": [
+          "Purchase verification, paid: passed, failed, not verified or unknown",
+          "iOS install receipts checked with Apple as part of fraud prevention"
+        ]
+      },
+      {
+        "label": "Incrementality",
+        "cells": [
+          "InSight, paid: synthetic controls trained on 12 weeks, read at 3, 7 or 14 days",
+          "Audience Incrementality holdouts (92/8 in the help example), up to two partners; plan not documented"
+        ]
+      },
+      {
+        "label": "Web",
+        "cells": [
+          "Web Attribution, paid; click-based only, no cookies",
+          "Web attribution add-on: URL builder, web SDK, cross-subdomain"
+        ]
+      },
+      {
+        "label": "PC and console",
+        "cells": [
+          "PC and Console, paid",
+          "Documented; plan not stated"
+        ]
+      },
+      {
+        "label": "Connected TV",
+        "cells": [
+          "CTV AdVision, paid",
+          "Documented; plan not stated"
+        ]
+      },
+      {
+        "label": "Data location",
+        "cells": [
+          "Data Residency, paid: US, EEA, Turkey or Saudi Arabia",
+          "Private Cloud, an Enterprise add-on"
+        ]
+      },
+      {
+        "label": "Audiences",
+        "cells": [
+          "Audiences, paid: 17 filters, up to 10 groups, synced every 12 hours",
+          "Audience builder with hourly syncs on Enterprise"
+        ]
+      },
+      {
+        "label": "Alerts",
+        "cells": [
+          "Pulse, paid: thresholds, anomalies, partner connections",
+          "Not listed"
+        ]
+      },
+      {
+        "label": "Ad revenue",
+        "cells": [
+          "AdMob, AppLovin MAX and LevelPlay sources; not on the Growth Solutions list",
+          "Ad monetization analytics and ad revenue attribution, add-on"
+        ]
+      },
+      {
+        "label": "Warehouse delivery",
+        "cells": [
+          "Hourly cloud uploads, listed for all plans",
+          "Marketing ETL, add-on below Enterprise"
+        ]
+      }
+    ],
+    "addonsHeading": "Singular's four add-ons",
+    "addons": [
+      {
+        "name": "Web attribution",
+        "text": "URL builder, web SDK and attribution across subdomains."
+      },
+      {
+        "name": "Ad monetization",
+        "text": "eCPM, ARPDAU and fill rates from AppLovin MAX, LevelPlay, AdMob, Meta Audience Network and Chartboost."
+      },
+      {
+        "name": "Marketing ETL",
+        "text": "Snowflake, BigQuery, Redshift, Databricks, S3, SFTP, Tableau or Looker; customizable schemas on Enterprise."
+      },
+      {
+        "name": "Private Cloud",
+        "text": "A dedicated environment, Enterprise only."
+      }
+    ],
+    "note": "Adjust's list of paid Growth Solutions is taken from its InSight help article; the pricing page itself couldn't be read directly. Ask both vendors to price each extra as its own line item so the quotes line up."
+  },
+  "deepDives": [
+    {
+      "label": "Price math",
+      "heading": {
+        "grad": "How to compare an Adjust quote",
+        "rest": "with Singular's $0.05 rate."
+      },
+      "lede": "Because both bill the same unit, you can turn any Adjust quote into a per-conversion figure and set it against Singular's. Here is the arithmetic at a few volumes.",
+      "items": [
+        {
+          "title": "Break-even per year",
+          "text": "At 15,000 attributed installs a month (180,000 a year), Singular Growth lists at $9,000 a year. An Adjust Core quote below that is cheaper on the core unit, before add-ons."
+        },
+        {
+          "title": "Top of Adjust Core",
+          "text": "Core's band ends at 250,000 conversions a year. At that volume Singular Growth lists at $12,500 a year, a useful ceiling for a Core quote."
+        },
+        {
+          "title": "If a quote is per MAU",
+          "text": "Neither vendor publishes one. If you hold an MAU-based quote from anyone, multiply its rate by your MAU and divide by your yearly attributed conversions to get an equivalent rate."
+        }
+      ],
+      "airbridgeNote": "Airbridge's pricing page shows its rate and its data-point formula, so the same check takes a minute.",
+      "airbridgeLink": {
+        "href": "/en/pricing",
+        "text": "Airbridge pricing"
+      }
+    },
+    {
+      "label": "Data pipelines",
+      "heading": {
+        "grad": "ETL cadence, retention and residency:",
+        "rest": "Adjust vs Singular data."
+      },
+      "lede": "If your BI team owns the decision, these numbers matter more than the dashboard. Adjust pushes raw rows by default; Singular sells a managed ETL with a stated delivery time.",
+      "items": [
+        {
+          "title": "Delivery speed",
+          "text": "Adjust server callbacks fire per event, and cloud uploads land hourly. Singular's ETL ships aggregated data every 6 hours and user-level data hourly, with 95% of events within 3 hours."
+        },
+        {
+          "title": "Retention",
+          "text": "Adjust lets each app keep user-level data and consent for up to 25 months. Singular removes Snapchat user data two months after attribution and TikTok and X data after six, then marks those users organic."
+        },
+        {
+          "title": "Residency",
+          "text": "Adjust's residency regions are the US, the EEA, Turkey and Saudi Arabia, but Audiences, subscriptions, ad revenue and uninstalls aren't available with it (Audiences is, inside the EU). Singular offers a Private Cloud on Enterprise."
+        }
+      ],
+      "airbridgeNote": "Airbridge's Growth plan includes raw data export.",
+      "airbridgeLink": {
+        "href": "/en/product/data-export",
+        "text": "Airbridge data export"
+      }
+    },
+    {
+      "label": "Apple Ads",
+      "heading": {
+        "grad": "Apple Ads with Adjust or Singular:",
+        "rest": "what each documents."
+      },
+      "lede": "Both integrate with Apple Ads; the details people ask about are deep links, AdAttributionKit and cost data.",
+      "items": [
+        {
+          "title": "Adjust",
+          "text": "Apple Ads supports neither deep linking nor deferred deep linking through Adjust. Ads on Apple News and Stocks are measured through AdAttributionKit."
+        },
+        {
+          "title": "Singular",
+          "text": "Apple Ads is a self-attributing integration with last-click rules; a separate data connector pulls spend, looking back 30 days (per Singular's help center in search results)."
+        },
+        {
+          "title": "SKAN postbacks",
+          "text": "Singular takes SKAN and AAK postbacks through one Info.plist endpoint and recommends setting up both. Adjust shows SKAN data in Datascape within up to 72 hours."
+        }
+      ],
+      "airbridgeNote": "Apple Ads is one of the four channels in Airbridge Core.",
+      "airbridgeLink": {
+        "href": "/en/product/ios-skan",
+        "text": "Airbridge for iOS and SKAN"
+      }
+    }
+  ],
+  "platforms": {
+    "label": "PC, console, CTV",
+    "heading": {
+      "grad": "Adjust vs Singular SDKs,",
+      "rest": "PC, console and CTV."
+    },
+    "sdks": {
+      "a": [
+        "Android",
+        "iOS",
+        "Unity",
+        "Flutter",
+        "React Native",
+        "Cordova",
+        "Cocos2d-x",
+        ".NET MAUI",
+        "Corona",
+        "Web",
+        "Smart Banner",
+        "Windows",
+        "Steamworks",
+        "Adobe Experience extension"
+      ],
+      "b": [
+        "iOS",
+        "Android",
+        "Web",
+        "React Native (bare and Expo)",
+        "Flutter",
+        "Unity",
+        "Cordova/Ionic",
+        "Unreal Engine",
+        "Server-to-server"
+      ]
+    },
+    "rows": [
+      {
+        "label": "PC stores",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Steam, Epic Games, Microsoft PC, native Windows and Mac"
+        },
+        "b": {
+          "text": "Steam, Epic Games Store and GOG"
+        }
+      },
+      {
+        "label": "Consoles",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "PlayStation, Nintendo and Xbox, including CTV-to-console paths"
+        },
+        "b": {
+          "text": "PlayStation, Nintendo Switch and Xbox"
+        }
+      },
+      {
+        "label": "How games connect",
+        "a": {
+          "text": "Native Steamworks and Windows SDKs"
+        },
+        "b": {
+          "text": "No console SDK: web SDK, server-to-server events and a shared match ID"
+        }
+      },
+      {
+        "label": "CTV devices",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Fire TV, Android TV, Apple TV, LG, Roku, Samsung, Vizio and Google Marketing Platform"
+        },
+        "b": {
+          "text": "Household-IP matching; Roku Ads Manager integration"
+        }
+      },
+      {
+        "label": "CTV window",
+        "a": {
+          "text": "Not documented"
+        },
+        "b": {
+          "text": "24-hour impression lookback, adjustable 1 to 72 hours"
+        }
+      },
+      {
+        "label": "Kids apps",
+        "a": {
+          "text": "Not documented"
+        },
+        "b": {
+          "text": "Kids Apps SDKs for iOS, Android, Unity, Flutter, React Native and Cordova"
+        }
+      }
+    ],
+    "note": "SDK lists from dev.adjust.com and Singular's help center. Singular's PC, console and CTV pages don't say which plan they need; ask before you count them as included."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": {
+      "grad": "Adjust vs Singular cost",
+      "rest": "as attributed installs grow."
+    },
+    "lede": "Singular draws a straight line at $0.05 per conversion. Adjust's price isn't published past Base, so its packages show as bands; the Singular line inside each band is the number to beat when Adjust quotes you.",
+    "xUnit": "paidInstalls",
+    "maxX": 100000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0,
+    "eventsPerDay": 6,
+    "volumes": [
+      1500,
+      7500,
+      15000,
+      20833,
+      50000,
+      100000
+    ],
+    "assumption": "Airbridge's line assumes two monthly active users per paid install and six events per user a day. Change either in the calculator.",
+    "footnote": "Singular: Growth at $0.05 × attributed installs, without the Free plan's 15,000 deducted and without Android re-engagements. Adjust: Base free to 1,500 a month in the first year; Core to 250,000 a year (20,833 a month); Enterprise from 2.5 million a year (208,333 a month). No Adjust paid price is published."
+  },
+  "scenarios": {
+    "heading": {
+      "grad": "Adjust or Singular",
+      "rest": "for your situation?"
+    },
+    "items": [
+      {
+        "title": "We're comparing Adjust and Singular on price but the units look different. How do we compare them?",
+        "text": "Both bill attributed conversions, not MAU. Ask Adjust for an annual quote, divide it by your yearly attributed installs plus reattributions, and compare that with $0.05. Then add each vendor's extras you need."
+      },
+      {
+        "title": "Which is cheaper for a small app?",
+        "text": "Under 1,500 conversions a month Adjust Base costs nothing for a year. Up to 15,000 paid conversions, Singular Free costs nothing and includes fraud prevention and cost data."
+      },
+      {
+        "title": "Which suits a PC or console game?",
+        "text": "Both measure Steam, Epic, PlayStation, Nintendo and Xbox. Adjust ships Steamworks and Windows SDKs and sells the feature as an add-on; Singular uses its web SDK plus server events, and also lists GOG."
+      },
+      {
+        "title": "Which works for an EU or Middle East data requirement?",
+        "text": "Adjust documents regional storage in the EEA, Turkey and Saudi Arabia as a paid add-on. Singular documents a Private Cloud on Enterprise but names no regions in the sources we checked."
+      },
+      {
+        "title": "Which integrates with Apple Ads?",
+        "text": "Both. Adjust reports Apple Ads and AdAttributionKit but can't deep link Apple Ads traffic. Singular attributes Apple Ads as a self-attributing network and pulls its cost through a data connector."
+      },
+      {
+        "title": "Singular vs Adjust vs AppsFlyer: how does the third one fit?",
+        "text": "AppsFlyer is the other MMP with a printed rate, $0.07 per conversion on Growth after 12,000 free. Our AppsFlyer vs Adjust and AppsFlyer vs Singular pages compare it in detail."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Does Adjust charge per MAU?",
+      "a": "Not according to its documentation. Adjust's invoice article counts conversions: click- and impression-based attributions and reattributions. On iOS it bills SKAN or attribution conversions, whichever is higher, per channel, app and platform."
+    },
+    {
+      "q": "Does Singular charge per install?",
+      "a": "Per attributed conversion: attributed installs and Android re-engagements, with iOS counted at the higher of attributed or SKAN installs. Organic installs are always free, and Enterprise can choose ad spend as the basis instead."
+    },
+    {
+      "q": "Is Adjust or Singular cheaper?",
+      "a": "Singular is the only one with a printed rate, $0.05 a conversion. Adjust can be cheaper if its quote works out below that, or if you stay under 1,500 a month in year one. Count the add-ons: fraud prevention is included at Singular and paid at Adjust."
+    },
+    {
+      "q": "What happens when Singular's free conversions run out?",
+      "a": "Its Free Tier FAQ, as shown in search results, says account pages are blocked until you buy more conversions or upgrade. Incoming data is not blocked."
+    },
+    {
+      "q": "How many add-ons does Adjust sell?",
+      "a": "Its help center names 11 paid Growth Solutions: Fraud Prevention, Subscriptions, Purchase verification, InSight, Web Attribution, PC and Console, CTV AdVision, Data Residency, Audiences, Pulse and Conversion Rules."
+    },
+    {
+      "q": "Which has longer attribution windows?",
+      "a": "Device-matched click windows match: 7 days by default, up to 30. For probabilistic matching, Singular defaults to 24 hours and allows up to 168; Adjust defaults to 6 hours and allows up to 24. See our <a href=\"/en/glossary/attribution-window\">attribution window</a> glossary entry."
+    },
+    {
+      "q": "Is there a cheaper alternative to both?",
+      "a": "Airbridge Core starts at $40 a month with 500,000 data points and unlimited attribution, and a 14-day free trial. It covers Meta, Google Ads, Apple Ads and TikTok with deferred deep links and SKAN 4 reporting included."
+    }
+  ],
+  "related": [
+    {
+      "label": "Airbridge vs Adjust",
+      "href": "/en/compare/airbridge-vs-adjust",
+      "desc": "How Airbridge compares with Adjust"
+    },
+    {
+      "label": "Airbridge vs Singular",
+      "href": "/en/compare/airbridge-vs-singular",
+      "desc": "How Airbridge compares with Singular"
+    },
+    {
+      "label": "AppsFlyer vs Adjust",
+      "href": "/en/appsflyer-vs-adjust",
+      "desc": "Published rate against a quote"
+    },
+    {
+      "label": "AppsFlyer vs Singular",
+      "href": "/en/appsflyer-vs-singular",
+      "desc": "Two printed per-conversion rates"
+    },
+    {
+      "label": "Adjust vs Kochava",
+      "href": "/en/adjust-vs-kochava",
+      "desc": "Quotes, retention and omnichannel"
+    },
+    {
+      "label": "Singular vs Tenjin",
+      "href": "/en/singular-vs-tenjin",
+      "desc": "Rate per conversion vs flat tiers"
+    },
+    {
+      "label": "MMP pricing for freemium apps",
+      "href": "/en/blog/mmp-pricing-freemium-apps",
+      "desc": "Per-install and per-user pricing side by side"
+    },
+    {
+      "label": "Singular alternatives",
+      "href": "/en/blog/best-singular-alternatives-in-2026-key-features-to-evaluate-before-you-switch",
+      "desc": "What to check before switching"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Adjust pricing (Base, Core, Enterprise)",
+      "url": "https://www.adjust.com/pricing/"
+    },
+    {
+      "label": "Adjust Help Center: manage invoices (billable conversions)",
+      "url": "https://help.adjust.com/en/article/manage-invoices"
+    },
+    {
+      "label": "Adjust Help Center: InSight and Growth Solutions",
+      "url": "https://help.adjust.com/en/article/insight"
+    },
+    {
+      "label": "Adjust Help Center: attribution windows",
+      "url": "https://help.adjust.com/en/article/attribution-windows"
+    },
+    {
+      "label": "Adjust Help Center: SKAN Conversion Hub Smart setup",
+      "url": "https://help.adjust.com/en/article/conversion-hub-smart-setup"
+    },
+    {
+      "label": "Adjust Help Center: Apple Ads reporting",
+      "url": "https://help.adjust.com/en/article/apple-ads-reporting"
+    },
+    {
+      "label": "Adjust Help Center: deep link support by network",
+      "url": "https://help.adjust.com/en/article/deep-link-support"
+    },
+    {
+      "label": "Adjust Help Center: Fraud Prevention Suite",
+      "url": "https://help.adjust.com/en/article/fraud-prevention-features"
+    },
+    {
+      "label": "Adjust Help Center: Conversion Rules",
+      "url": "https://help.adjust.com/en/article/set-up-conversion-rules"
+    },
+    {
+      "label": "Adjust Help Center: Subscriptions",
+      "url": "https://help.adjust.com/en/article/subscriptions"
+    },
+    {
+      "label": "Adjust Help Center: Purchase verification",
+      "url": "https://help.adjust.com/en/article/purchase-verification"
+    },
+    {
+      "label": "Adjust Help Center: Audiences",
+      "url": "https://help.adjust.com/en/article/audiences"
+    },
+    {
+      "label": "Adjust Help Center: sharing audiences",
+      "url": "https://help.adjust.com/en/article/share-audiences-with-partners"
+    },
+    {
+      "label": "Adjust Help Center: Pulse",
+      "url": "https://help.adjust.com/en/article/pulse"
+    },
+    {
+      "label": "Adjust Help Center: server callbacks",
+      "url": "https://help.adjust.com/en/article/server-callbacks"
+    },
+    {
+      "label": "Adjust Help Center: cloud storage uploads",
+      "url": "https://help.adjust.com/en/article/cloud-storage-uploads-setup"
+    },
+    {
+      "label": "Adjust developer docs: Report Service API rate limits",
+      "url": "https://dev.adjust.com/en/api/rs-api/rate-limits/"
+    },
+    {
+      "label": "Adjust Help Center: consent expiry and data retention",
+      "url": "https://help.adjust.com/en/article/consent-expiry-data-retention"
+    },
+    {
+      "label": "Adjust Help Center: Data Residency",
+      "url": "https://help.adjust.com/en/article/data-residency"
+    },
+    {
+      "label": "Adjust Help Center: SpendWorks",
+      "url": "https://help.adjust.com/en/article/spendworks-adjust-ad-spend-solution"
+    },
+    {
+      "label": "Adjust Help Center: ad revenue reporting",
+      "url": "https://help.adjust.com/en/article/ad-revenue-reporting"
+    },
+    {
+      "label": "Adjust Help Center: PC and console measurement",
+      "url": "https://help.adjust.com/en/article/measurement-for-pc-and-console-games"
+    },
+    {
+      "label": "Adjust Help Center: CTV AdVision",
+      "url": "https://help.adjust.com/en/article/ctv-advision"
+    },
+    {
+      "label": "Adjust Help Center: Web Attribution",
+      "url": "https://help.adjust.com/en/article/web-attribution"
+    },
+    {
+      "label": "Adjust Help Center: Growth Copilot",
+      "url": "https://help.adjust.com/en/article/growth-copilot"
+    },
+    {
+      "label": "Adjust Help Center: Adjust MCP",
+      "url": "https://help.adjust.com/en/article/adjust-mcp"
+    },
+    {
+      "label": "Adjust developer docs: SDKs",
+      "url": "https://dev.adjust.com/en/sdk/"
+    },
+    {
+      "label": "Singular pricing",
+      "url": "https://www.singular.net/pricing/"
+    },
+    {
+      "label": "Singular Free Tier FAQ",
+      "url": "https://support.singular.net/hc/en-us/articles/20605832449307-Singular-s-FREE-Tier-FAQ"
+    },
+    {
+      "label": "Singular Web Attribution FAQ",
+      "url": "https://support.singular.net/hc/en-us/articles/360041876791-Web-Attribution-FAQ"
+    },
+    {
+      "label": "Singular: understanding mobile app attribution (windows)",
+      "url": "https://support.singular.net/hc/en-us/articles/115000526963"
+    },
+    {
+      "label": "Singular: re-engagement FAQ",
+      "url": "https://support.singular.net/hc/en-us/articles/360044494651"
+    },
+    {
+      "label": "Singular SKAdNetwork",
+      "url": "https://www.singular.net/skadnetwork/"
+    },
+    {
+      "label": "Singular: SKAN and AAK postbacks",
+      "url": "https://support.singular.net/hc/en-us/articles/4405749380379"
+    },
+    {
+      "label": "Singular product updates",
+      "url": "https://support.singular.net/hc/en-us/articles/360061042971"
+    },
+    {
+      "label": "Singular fraud prevention",
+      "url": "https://www.singular.net/fraud-prevention/"
+    },
+    {
+      "label": "Singular mobile attribution",
+      "url": "https://www.singular.net/mobile-attribution/"
+    },
+    {
+      "label": "Singular cost aggregation",
+      "url": "https://www.singular.net/cost-aggregation/"
+    },
+    {
+      "label": "Singular Marketing ETL",
+      "url": "https://www.singular.net/marketing-data/marketing-etl"
+    },
+    {
+      "label": "Singular: export logs and user-level data FAQ",
+      "url": "https://support.singular.net/hc/en-us/articles/360001216992"
+    },
+    {
+      "label": "Singular ad monetization analytics",
+      "url": "https://www.singular.net/marketing-analytics/ad-monetization-analytics/"
+    },
+    {
+      "label": "Singular Audiences FAQ",
+      "url": "https://support.singular.net/hc/en-us/articles/360025454492"
+    },
+    {
+      "label": "Singular PC and console",
+      "url": "https://www.singular.net/pc-and-console/"
+    },
+    {
+      "label": "Singular CTV FAQ",
+      "url": "https://support.singular.net/hc/en-us/articles/13581281810331"
+    },
+    {
+      "label": "Singular and Roku partnership",
+      "url": "https://www.singular.net/blog/singular-and-roku-partner-to-drive-ctv-performance-at-scale/"
+    },
+    {
+      "label": "Singular Kids Apps SDKs FAQ",
+      "url": "https://support.singular.net/hc/en-us/articles/8662482470555-Kids-Apps-SDKs-FAQ"
+    },
+    {
+      "label": "Singular MCP",
+      "url": "https://support.singular.net/hc/en-us/articles/37923459892507-Singular-MCP"
+    },
+    {
+      "label": "Singular: AI SDK integration via MCP",
+      "url": "https://support.singular.net/hc/en-us/articles/58445691719323-AI-SDK-Integration-via-Singular-MCP"
+    },
+    {
+      "label": "Singular: Apple Ads attribution integration",
+      "url": "https://support.singular.net/hc/en-us/articles/115003234483"
+    },
+    {
+      "label": "Singular: Apple Ads data connector",
+      "url": "https://support.singular.net/hc/en-us/articles/360040997432"
+    },
+    {
+      "label": "Airbridge pricing",
+      "url": "https://www.airbridge.io/en/pricing"
+    },
+    {
+      "label": "Airbridge Help Center: plans, plan limits and payment",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ]
+}

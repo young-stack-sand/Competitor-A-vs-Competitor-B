@@ -1,0 +1,257 @@
+{
+  "slug": "superwall-vs-apphud",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "Superwall", "site": "superwall.com" },
+  "b": { "name": "Apphud", "site": "apphud.com" },
+  "seo": {
+    "title": "Superwall vs Apphud: Pricing & Features Comparison",
+    "description": "Superwall vs Apphud: 1% of paywall revenue past $10K or 0.99% of all MTR. Billing math, built-in attribution and web2app checkout compared."
+  },
+  "author": { "name": "Hyunjong Choi", "role": "GTM Lead, Airbridge", "url": "https://www.linkedin.com/in/hyunjong-choi/" },
+  "disclosure": "Airbridge provides ad attribution that sits beside paywall and subscription tools like Superwall and Apphud, and it competes with Superwall's built-in attribution; the vendor facts on this page come from Superwall's and Apphud's own sites and docs.",
+  "hero": {
+    "label": "Paywall and subscription comparison",
+    "heading": { "grad": "Superwall vs Apphud:", "rest": "which revenue does the 1% apply to?" },
+    "lede": "Superwall and Apphud both stay free to $10K a month and charge about 1% beyond it. The difference is the base. Apphud counts every dollar of gross revenue across your apps. Superwall counts only sales that close on its paywalls and gives the rest of its backend away. The more of your revenue that starts somewhere else, the further the bills drift apart."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> if nearly all your revenue starts on a paywall, the two cost about the same; the smaller the paywall share, the cheaper Superwall gets, down to half of Apphud's bill in Superwall's own $50K example. Apphud is the pick for two-way MMP data, Figma-designed screens, LTV predictions and Mi Store; Superwall for built-in Meta attribution, Stripe checkout tooling and an Airbridge integration.",
+    "bullets": [
+      "<b>Superwall</b> keeps entitlements, receipt validation, webhooks, SQL access and revenue analytics free at any scale. Its paywall product is free to $10K a month of paywall-attributed revenue, then 1% of that revenue.",
+      "<b>Apphud</b> is free to $10K of monthly tracked revenue (MTR) on one seat; Pro is 0.99% with a $49 floor and Expert 1.19% with a $59 floor, both $0 in months under $1K.",
+      "<b>Attribution:</b> Superwall attributes installs itself for Meta, with Google, Reddit, TikTok and ChatGPT Ads in beta. Apphud has no attribution of its own but exchanges data both ways with 11 providers.",
+      "<b>Web2app:</b> Superwall sells on the web through Stripe checkout, Teleport Checkout and custom stores including Paddle. Apphud's Flows funnel add-on takes Stripe or Paddle and is granted on request."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/superwall-vs-apphud for a subscription app team choosing between Superwall and Apphud. Explain paywall-attributed billing (1% past $10K) against Apphud's all-MTR billing (0.99%/1.19% with $49/$59 minimums), Superwall's $25K to $250 example, the free backend, built-in attribution versus two-way MMP integrations, web checkout and Flows, and which one integrates with Airbridge."
+  },
+  "priceStrip": {
+    "a": { "big": "1%", "small": "of paywall-attributed revenue over $10K" },
+    "b": { "big": "0.99%", "small": "of all MTR on Pro over $10K" }
+  },
+  "estimator": {
+    "heading": { "grad": "Superwall vs Apphud cost calculator:", "rest": "worst case for Superwall." },
+    "lede": "The slider treats every dollar as paywall revenue, the case where Superwall bills the most. Scale its figure down by your real paywall share. Apphud is on Free up to $10K and Pro above it. Airbridge shows the attribution cost on top.",
+    "a": { "kind": "revShare", "pct": 1, "freeUpToMonthlyRevenue": 10000, "over": "all", "plan": "Paywall product" },
+    "b": { "kind": "revShare", "pct": 0.99, "freeUpToMonthlyRevenue": 10000, "over": "all", "plan": "Pro (min $49/mo)" },
+    "airbridge": "addon",
+    "defaults": { "paidInstalls": 6000, "mau": 35000, "eventsPerDay": 5, "revenue": 25000 },
+    "footnote": "The Superwall number assumes 100% of revenue converts on Superwall paywalls; sales elsewhere and imported subscribers carry no fee, and its threshold is measured on paywall revenue alone. Apphud's $0 up to $10K means its one-seat Free plan, without A/B tests or integrations; Pro costs at least $49 in any month over $1K, Expert 1.19% with a $59 floor. The Airbridge box multiplies active users by daily events per user by 2.4."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": { "grad": "Superwall and Apphud fees", "rest": "when every sale starts on a paywall." },
+    "lede": "With a 100% paywall share the lines are almost one: both free to $10K, then 1% against 0.99%. That's the ceiling for Superwall. Any revenue that starts outside its paywalls lowers its line and leaves Apphud's where it is.",
+    "xUnit": "revenue",
+    "maxX": 50000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0.7,
+    "eventsPerDay": 5,
+    "volumes": [5000, 9000, 12000, 25000, 50000],
+    "assumption": "Revenue is gross monthly revenue before store fees, all of it converting on Superwall paywalls. Monthly revenue per active user of $0.70 is assumed for the Airbridge estimate only.",
+    "footnote": "Superwall line: 1% of paywall-attributed revenue above $10K, with renewals traced back to the paywall that sold them; this matches its $250-on-$25K example. Apphud line: Free to $10K MTR, then Pro at 0.99% of all MTR across your apps. On Expert, Apphud's line would rise to 1.19%."
+  },
+  "pricing": {
+    "heading": { "grad": "Superwall vs Apphud pricing:", "rest": "a free backend or tiered plans." },
+    "lede": "Superwall separates its backend, which never bills, from its paywall product, which does. Apphud prices the whole platform together and gates features by plan.",
+    "cards": [
+      {
+        "co": "Superwall",
+        "big": "1%",
+        "small": "of paywall-attributed revenue",
+        "rows": [
+          ["Free", "Backend at any scale; paywalls to $10K a month"],
+          ["Not billed", "Sales outside its paywalls, imported subscribers"],
+          ["No fees for", "Webhooks, entitlement lookups, events, users"],
+          ["Integrations", "Free on every plan"]
+        ]
+      },
+      {
+        "co": "Apphud",
+        "big": "0.99%",
+        "small": "Pro, or 1.19% on Expert",
+        "rows": [
+          ["Free", "Up to $10K MTR, one seat"],
+          ["Billed on", "Gross MTR across all apps, sandbox excluded"],
+          ["Floors", "$49 Pro, $59 Expert; none under $1K"],
+          ["Integrations", "From Pro; custom builder on Expert"]
+        ]
+      }
+    ],
+    "footnote": "Superwall publishes no named tiers beyond these two products. Apphud's Enterprise plan is custom, for apps above $100K a month, with unlimited seats."
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": { "grad": "Superwall vs Apphud:", "rest": "which dollars carry a fee." },
+    "lede": "Same app, same revenue, two very different bases. This table walks through each kind of revenue and whether it is billed.",
+    "rows": [
+      {
+        "label": "Purchase on the vendor's paywall",
+        "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "1% once paywall revenue passes $10K" },
+        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "Part of MTR" }
+      },
+      {
+        "label": "Purchase made without a Superwall paywall",
+        "a": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Not paywall-attributed" },
+        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "Part of MTR" }
+      },
+      {
+        "label": "Renewals",
+        "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "If the first purchase came from a Superwall paywall, for the subscription's life" },
+        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "All renewals count toward MTR" }
+      },
+      {
+        "label": "Subscribers brought from another backend",
+        "a": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Imports never carry a fee" },
+        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "No import exemption published; tracked renewals are MTR" }
+      },
+      {
+        "label": "Revenue from your other apps",
+        "a": { "tier": { "label": "Paywall only", "kind": "paid" }, "text": "Only what converts on Superwall paywalls" },
+        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "MTR adds up all apps on the account" }
+      }
+    ],
+    "example": {
+      "title": "Superwall's pricing example, with Apphud alongside",
+      "text": "Superwall's pricing page takes an app earning $50K a month, $25K of it through Superwall paywalls. Apphud's published rates applied to the same app:",
+      "cols": ["", "Revenue", "Superwall", "Apphud Pro", "Apphud Expert"],
+      "rows": [["Converted on paywalls", "$25,000", "$250", "$247.50", "$297.50"], ["Sold elsewhere", "$25,000", "$0", "$247.50", "$297.50"]],
+      "total": "Monthly bill: Superwall $250, Apphud Pro $495, Apphud Expert $595"
+    },
+    "airbridgeNote": "Airbridge Core bills data points, not revenue: 500,000 a month for $40, then $0.0001 each.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/plans-and-payments", "text": "Airbridge pricing explained" }
+  },
+  "fit": {
+    "heading": { "grad": "Superwall or Apphud:", "rest": "which fits how you sell?" },
+    "aPoints": [
+      "Sell a good share of subscriptions outside paywalls, or are moving subscribers from RevenueCat",
+      "Want install attribution for Meta ads without a separate MMP",
+      "Need one paywall runtime across iOS, Android, Flutter, React Native, Capacitor, Unity and Web",
+      "Send subscription events to Airbridge, including server-side SKAN conversion values"
+    ],
+    "bPoints": [
+      "Want your MMP's campaign, ad set and click data inside revenue charts",
+      "Need LTV predictions with 1-month to 1-year horizons (Expert)",
+      "Sell on Mi Store, or want deferred deep links from your subscription vendor",
+      "Need a daily data export to S3 or Google Cloud Storage"
+    ],
+    "both": ["App Store and Google Play", "Stripe on the web", "No-code paywalls", "A/B tests", "$10K free threshold", "Unity SDK", "Agent tooling"],
+    "neither": "Neither covers every ad network on its own: Superwall's attribution is live only for Meta, and Apphud relies on whichever MMP you connect.",
+    "airbridgeLink": { "href": "/en/product/integrations/superwall", "text": "Airbridge + Superwall" }
+  },
+  "table": {
+    "heading": { "grad": "Superwall vs Apphud features,", "rest": "with the plan each needs." },
+    "rows": [
+      { "label": "Fee base", "a": { "tier": { "label": "Paywall product", "kind": "paid" }, "text": "Paywall-attributed revenue only" }, "b": { "tier": { "label": "Pro / Expert", "kind": "paid" }, "text": "All gross MTR, every app" } },
+      { "label": "Backend", "a": { "tier": { "label": "Free", "kind": "all" }, "text": "Entitlements, receipt validation, webhooks, analytics at any scale" }, "b": { "tier": { "label": "Free+", "kind": "all" }, "text": "IAP infrastructure on Free to $10K; server webhooks on Expert" } },
+      { "label": "Data access", "a": { "tier": { "label": "Free", "kind": "all" }, "text": "Query API with SQL" }, "b": { "tier": { "label": "Expert+", "kind": "top" }, "text": "ETL to S3 or GCS and an Analytics API" } },
+      { "label": "Paywall rendering", "a": { "text": "One web-standards runtime; paywalls preloaded and cached" }, "b": { "text": "Figma designs published as HTML and drawn natively; not on Unity" } },
+      { "label": "Custom design help", "a": { "text": "Figma or Sketch requests: 3 to 5 business days on Enterprise, about 4 weeks otherwise" }, "b": { "text": "You design from Apphud's Figma templates" } },
+      { "label": "Experiments", "a": { "text": "Campaigns split new users by percentage; holdouts see no paywall" }, "b": { "tier": { "label": "Pro+", "kind": "paid" }, "text": "Up to 6 arms including control; p ≤ 0.05 for significance" } },
+      { "label": "Paywalls by ad campaign", "a": { "text": "Reads MMP campaign fields; mappings for four MMPs" }, "b": { "text": "Target offers by attribution source in Mission Control" } },
+      { "label": "Built-in attribution", "a": { "tier": { "label": "Meta live", "kind": "all" }, "text": "Google, Reddit, TikTok, ChatGPT Ads in beta; iOS and Android" }, "b": { "tier": { "label": "Pro+", "kind": "paid" }, "text": "Apple Search Ads attribution only" } },
+      { "label": "MMP integrations", "a": { "text": "Adjust and Airbridge live; AppsFlyer and Singular beta; three more coming" }, "b": { "tier": { "label": "Pro+", "kind": "paid" }, "text": "11 providers, data both ways" } },
+      { "label": "Airbridge integration", "a": { "tier": { "label": "Documented", "kind": "all" }, "text": "Webhook events forwarded; SKAN values server-side" }, "b": { "tier": { "label": "Not listed", "kind": "none" }, "text": "Not among Apphud's integrations" } },
+      { "label": "Web checkout", "a": { "text": "Stripe checkout, Teleport Checkout, custom stores incl. Paddle" }, "b": { "tier": { "label": "Free+", "kind": "all" }, "text": "Stripe and Paddle; Flows funnels on request" } },
+      { "label": "Deferred deep links", "a": { "tier": { "label": "Not listed", "kind": "none" }, "text": "Not in the pages reviewed" }, "b": { "tier": { "label": "Expert+", "kind": "top" }, "text": "Included on Expert" } },
+      { "label": "Retention and refunds", "a": { "text": "Refund protection, trial reminders, surveys on paywalls, a Customer Center" }, "b": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Rules on Pro; refund contesting at 7% of value won" } },
+      { "label": "Predictive scoring", "a": { "text": "Demand Score rates conversion likelihood 1 to 100" }, "b": { "tier": { "label": "Expert+", "kind": "top" }, "text": "sBG LTV model, refreshed daily" } },
+      { "label": "AI and agents", "a": { "text": "Superwall Agents, dashboard AI; chat builder and editor MCP in beta" }, "b": { "tier": { "label": "Expert+", "kind": "top" }, "text": "Public MCP server, about 200 tools" } },
+      { "label": "Stated scale", "a": { "text": "12,000+ apps, $1.6B+ annual revenue managed" }, "b": { "text": "14,000+ apps, 1.5B+ revenue tracked" } }
+    ],
+    "sourcesNote": "Superwall facts come from its pricing page, homepage, integrations directory and docs; Apphud facts from its pricing page, homepage and docs. Superwall ties nothing to named tiers, so its cells carry a badge only where a status applies. \"Not listed\" means absent from the pages we read."
+  },
+  "deepDives": [
+    {
+      "label": "Paywall share",
+      "heading": { "grad": "Your paywall share", "rest": "decides which one is cheaper." },
+      "lede": "Above both free lines, Superwall bills 1% of paywall revenue and Apphud Pro 0.99% of everything. Superwall is cheaper whenever less than 99% of revenue starts on its paywalls.",
+      "items": [
+        { "title": "$30K a month, three mixes", "text": "All of it via paywalls: Superwall $300, Apphud Pro $297. 60% via paywalls: Superwall $180. 30% via paywalls is $9K, under Superwall's free line, so $0, while Apphud Pro still bills $297." },
+        { "title": "What lowers the share", "text": "Subscriptions sold on your own screens, subscribers imported from a previous backend, and renewals of purchases that didn't start on a Superwall paywall. None of these carry a Superwall fee." },
+        { "title": "What keeps it high", "text": "Superwall traces renewals to the paywall and placement that earned them for the life of the subscription, so a paywall-first app pays on its renewal base too, year after year." }
+      ]
+    },
+    {
+      "label": "Attribution",
+      "heading": { "grad": "Superwall as your MMP vs Apphud's partners:", "rest": "two routes to campaign data." },
+      "lede": "Superwall matches installs to ad clicks inside its own SDK. Apphud leaves the matching to an MMP and then pulls the result into its charts.",
+      "items": [
+        { "title": "Superwall's matching", "text": "One match per install, to a click within 24 hours on iOS or 7 days on Android, with no IDFA or ATT prompt; anything unmatched is Organic. It reports ROAS, cost per trial and cost per paid user, and needs SuperwallKit 4.19.2 or later." },
+        { "title": "Privacy defaults", "text": "Superwall doesn't send conversions to ad networks for iOS users who denied or restricted tracking, though those installs are still attributed. Some networks offer a reduced-data option." },
+        { "title": "Apphud's exchange", "text": "Network, campaign, ad set, ad and click ID arrive from the MMP; trials, renewals, refunds and purchases go back. A separate deeplink campaign route feeds Meta's Conversions API, TikTok Events API and Google Ads." }
+      ],
+      "airbridgeNote": "Superwall's Airbridge integration needs the Airbridge device ID set before any purchase, on iOS SDK 4.18.2, Android 2.8.8, Expo 1.7.0 or Flutter 2.8.0 and up.",
+      "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/superwall", "text": "Superwall setup in the Airbridge Help Center" }
+    },
+    {
+      "label": "Web2app",
+      "heading": { "grad": "Selling outside the app stores:", "rest": "Superwall checkout vs Apphud Flows." },
+      "lede": "Both let you take payment on the web and hand the subscription to the app. Superwall builds checkout into its paywall editor; Apphud sells a separate funnel product.",
+      "items": [
+        { "title": "Superwall", "text": "Stripe checkout via the Superwall Stripe app, with Stripe Managed Payments covering tax in 80+ countries. Teleport Checkout is designed in the paywall editor for iOS SDK 4.18.0+. Its docs limit the external-browser App2Web flow to the US App Store storefront." },
+        { "title": "Apphud", "text": "Flows is a no-code web-to-app funnel with Stripe and Paddle checkout, for premium plans on request. Install attribution works with any provider. Stripe and Paddle subscriptions are also supported on the Free plan." },
+        { "title": "Getting the buyer into the app", "text": "Apphud's Expert plan adds deferred deep links to carry web context into the first app open. Superwall supports Paddle and other billing systems through custom stores on its paywalls." }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "Superwall or Apphud", "rest": "for your app?" },
+    "items": [
+      { "title": "Which is cheaper at $8K a month?", "text": "Both $0: Superwall's paywall product and Apphud's Free plan each stretch to $10K. If you need Apphud's A/B tests, Pro costs $79.20." },
+      { "title": "Which is cheaper at $50K if half our sales skip the paywall?", "text": "Superwall at $250, by its own example. Apphud Pro is $495 and Expert $595, since Apphud counts the whole $50K." },
+      { "title": "Do we still need an MMP?", "text": "With Superwall, maybe not if Meta is your only network, since that's the one live in its built-in attribution. With Apphud, yes: it reads attribution from an MMP rather than producing it." },
+      { "title": "We sell subscriptions on the web first.", "text": "Superwall's Stripe checkout and Teleport Checkout live inside the paywall editor. Apphud's Flows build a full web funnel with Stripe or Paddle, granted on request." },
+      { "title": "We want MMP data in our revenue charts.", "text": "Apphud's integrations bring campaign fields in, so cohort, LTV and ARPU charts filter by source. Superwall reads acquisition_ fields from an MMP's SDK callback to target paywalls by campaign." },
+      { "title": "We're leaving RevenueCat.", "text": "Superwall documents an import using a RevenueCat API key, and imported subscribers are never billed. Apphud can start in observer mode next to your current backend." }
+    ]
+  },
+  "faq": [
+    { "q": "Is Superwall or Apphud cheaper?", "a": "With every sale on a paywall they're within a dollar per $10K above the threshold. The less revenue converts on Superwall paywalls, the cheaper Superwall is, because Apphud bills all MTR." },
+    { "q": "Does Superwall charge on all my revenue?", "a": "No. Only paywall-attributed revenue, with renewals traced back to the paywall. Sales made elsewhere and imported subscribers aren't billed, and the backend is free." },
+    { "q": "What is Apphud's minimum monthly fee?", "a": "$49 on Pro and $59 on Expert when the percentage comes out lower, waived in any month with MTR under $1K." },
+    { "q": "Does Superwall replace an MMP?", "a": "For Meta it can attribute installs and report ROAS and cost per trial. Google, Reddit, TikTok and ChatGPT Ads are in beta, and it covers iOS and Android only." },
+    { "q": "What happens when Apphud's Free plan passes $10K?", "a": "You get 14 days' grace, after which the dashboard locks until you upgrade. Purchases and receipt validation carry on." },
+    { "q": "Which one integrates with Airbridge?", "a": "Superwall. It forwards trial, subscription, renewal and cancellation events to Airbridge and supports server-side SKAN conversion values. Apphud doesn't list Airbridge." },
+    { "q": "Which SDKs do they support?", "a": "Both have iOS, Android, React Native, Flutter and Unity. Superwall adds Expo, Web and a Kotlin Multiplatform beta; Apphud covers macOS and Mi Store, but its paywall screens don't run on Unity." }
+  ],
+  "related": [
+    { "label": "Superwall vs RevenueCat", "href": "/en/superwall-vs-revenuecat", "desc": "Paywall layer and backend" },
+    { "label": "Adapty vs Superwall", "href": "/en/adapty-vs-superwall", "desc": "$5K and $10K thresholds" },
+    { "label": "RevenueCat vs Apphud", "href": "/en/revenuecat-vs-apphud", "desc": "Apphud's tiers and floors" },
+    { "label": "Superwall vs Qonversion", "href": "/en/superwall-vs-qonversion", "desc": "Paywall billing against 0.8%" },
+    { "label": "Apphud vs Qonversion", "href": "/en/apphud-vs-qonversion", "desc": "Cheapest thresholds compared" },
+    { "label": "Airbridge + Superwall", "href": "/en/product/integrations/superwall", "desc": "Subscription events in ad reports" },
+    { "label": "Web-to-app funnels explained", "href": "/en/blog/web-to-app-funnels-explained", "desc": "How web checkout flows work" },
+    { "label": "Web-to-app attribution", "href": "/en/blog/web-to-app-attribution-web-checkout", "desc": "Tracking web checkout to install" }
+  ],
+  "sources": [
+    { "label": "Superwall pricing", "url": "https://superwall.com/pricing" },
+    { "label": "Superwall homepage", "url": "https://superwall.com/" },
+    { "label": "Superwall integrations directory", "url": "https://superwall.com/integrations" },
+    { "label": "Superwall integrations docs", "url": "https://superwall.com/docs/integrations" },
+    { "label": "Superwall Airbridge integration", "url": "https://superwall.com/docs/integrations/airbridge" },
+    { "label": "Superwall as your MMP", "url": "https://superwall.com/docs/integrations/mmp" },
+    { "label": "Superwall: target paywalls by ad campaign", "url": "https://superwall.com/docs/dashboard/dashboard-campaigns/target-by-ad-campaign" },
+    { "label": "Superwall campaigns", "url": "https://superwall.com/docs/dashboard/dashboard-campaigns/campaigns" },
+    { "label": "Superwall paywall editor", "url": "https://superwall.com/docs/dashboard/dashboard-creating-paywalls/paywall-editor-overview" },
+    { "label": "Superwall web checkout", "url": "https://superwall.com/docs/web-checkout" },
+    { "label": "Superwall custom stores", "url": "https://superwall.com/docs/integrations/custom-stores" },
+    { "label": "Superwall: move from RevenueCat", "url": "https://superwall.com/docs/integrations/move-from-revenuecat" },
+    { "label": "Apphud pricing", "url": "https://apphud.com/pricing" },
+    { "label": "Apphud homepage", "url": "https://apphud.com/" },
+    { "label": "Apphud docs: attribution", "url": "https://docs.apphud.com/docs/attribution.md" },
+    { "label": "Apphud docs: deeplink campaign integrations", "url": "https://docs.apphud.com/docs/integrations.md" },
+    { "label": "Apphud docs: paywall screens", "url": "https://docs.apphud.com/docs/paywall-screens.md" },
+    { "label": "Apphud docs: Mission Control", "url": "https://docs.apphud.com/docs/mission-control.md" },
+    { "label": "Apphud docs: A/B tests", "url": "https://docs.apphud.com/docs/experiments.md" },
+    { "label": "Apphud docs: predictions", "url": "https://docs.apphud.com/docs/predictions.md" },
+    { "label": "Apphud docs: Win Back Refunds add-on", "url": "https://docs.apphud.com/docs/win-back-refunds-add-on.md" },
+    { "label": "Apphud docs: Flows", "url": "https://docs.apphud.com/docs/flow-introduction.md" },
+    { "label": "Apphud docs: MCP", "url": "https://docs.apphud.com/docs/mcp.md" },
+    { "label": "Apphud docs: SDK integration", "url": "https://docs.apphud.com/docs/sdk-integration.md" },
+    { "label": "Airbridge Help Center: Superwall", "url": "https://help.airbridge.io/en/guides/superwall" },
+    { "label": "Airbridge Help Center: plans and payments", "url": "https://help.airbridge.io/en/guides/plans-and-payments" }
+  ]
+}

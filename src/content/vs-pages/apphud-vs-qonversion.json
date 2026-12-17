@@ -1,0 +1,921 @@
+{
+  "slug": "apphud-vs-qonversion",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "Apphud",
+    "site": "apphud.com"
+  },
+  "b": {
+    "name": "Qonversion",
+    "site": "qonversion.io"
+  },
+  "seo": {
+    "title": "Apphud vs Qonversion: Pricing & Features Comparison",
+    "description": "Apphud vs Qonversion: $10K free then 0.99%, or $7K free then 0.8%. Where each is cheaper, MCP servers, refund tools and the dashboard lock compared."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge sells ad attribution, not subscription infrastructure, so it doesn't compete with Apphud or Qonversion; both vendors' facts here come from their own pricing pages and documentation.",
+  "hero": {
+    "label": "Subscription platform comparison",
+    "heading": {
+      "grad": "Apphud vs Qonversion:",
+      "rest": "the two lowest published rates, head to head."
+    },
+    "lede": "Among subscription backends with self-serve pricing, these two print the most generous numbers: Apphud's free plan reaches $10K of monthly revenue, and Qonversion's paid rate is 0.8%. They can't both be cheapest everywhere. This page finds the revenue band where each one wins, then compares what the money unlocks, from MCP servers to refund tools."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> Apphud is cheaper only between $7K and $10K a month, and only if its one-seat Free plan is enough; everywhere else Qonversion's single plan costs the same or less, by 19% of Apphud Pro's fee above $10K. Choose Apphud for its two-way MMP integrations, Mi Store support or a 200-tool MCP server on Expert.",
+    "bullets": [
+      "<b>Apphud</b> is free to $10K of monthly tracked revenue (MTR) on one seat. Pro is 0.99% with a $49 floor, Expert 1.19% with a $59 floor; paid plans are $0 in a month below $1K.",
+      "<b>Qonversion</b> is free in any calendar month at or under $7K MTR, then 0.8% of the whole month's revenue, with every feature, unlimited seats and unlimited apps.",
+      "<b>Crossover:</b> from $7K to $10K, Apphud Free beats Qonversion by up to $80 a month. Above $10K, Apphud Pro costs 0.19 points more: $38 at $20K, $190 at $100K.",
+      "<b>Over the limit:</b> Apphud gives a Free account 14 days' grace past $10K, then locks the dashboard while purchases keep validating. Qonversion's pricing page describes reminder emails and a bill forecast, not a lock."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/apphud-vs-qonversion for a subscription app team comparing Apphud and Qonversion on price. Explain the free thresholds ($10K vs $7K), the rates (0.99%/1.19% with $49/$59 minimums vs 0.8%), the revenue band where each is cheaper, what Apphud's Free plan leaves out, the 14-day grace period and dashboard lock, the MCP servers, refund tools and attribution integrations."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "$10K",
+      "small": "free; then 0.99% on Pro ($49 floor)"
+    },
+    "b": {
+      "big": "0.8%",
+      "small": "of all MTR in months over $7K"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "Apphud vs Qonversion cost calculator:",
+      "rest": "who wins at your revenue?"
+    },
+    "lede": "Both rates apply to gross revenue before store fees. Apphud is priced on Free up to $10K and Pro above, the cheapest way to use it. Airbridge appears as the attribution cost you'd add on top.",
+    "a": {
+      "kind": "revShare",
+      "pct": 0.99,
+      "freeUpToMonthlyRevenue": 10000,
+      "over": "all",
+      "plan": "Pro (min $49/mo)"
+    },
+    "b": {
+      "kind": "revShare",
+      "pct": 0.8,
+      "freeUpToMonthlyRevenue": 7000,
+      "over": "all",
+      "plan": "Pro",
+      "freeInclusive": true
+    },
+    "airbridge": "addon",
+    "defaults": {
+      "paidInstalls": 4000,
+      "mau": 30000,
+      "eventsPerDay": 6,
+      "revenue": 12000
+    },
+    "footnote": "Apphud's $0 under $10K is the Free plan: one seat, no A/B tests, Rules, integrations or cohorts. Matching Qonversion's feature set means Pro, which costs at least $49 in any month between $1K and $4,950. Expert (1.19%, $59 floor) is needed for its MCP server, LTV predictions and exports. Qonversion counts a month at exactly $7K as free. Airbridge uses active users × daily events × 2.4."
+  },
+  "costCurve": {
+    "label": "Crossover chart",
+    "heading": {
+      "grad": "Where Apphud and Qonversion",
+      "rest": "swap places on price."
+    },
+    "lede": "The lines cross twice. Qonversion starts charging at $7K while Apphud Free is still at zero; at $10K Apphud jumps past it to about $99 against $80, and stays above from then on.",
+    "xUnit": "revenue",
+    "maxX": 30000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0.4,
+    "eventsPerDay": 6,
+    "volumes": [
+      3000,
+      8000,
+      9500,
+      15000,
+      30000
+    ],
+    "assumption": "Revenue is monthly gross revenue before platform fees, the base both vendors bill on. A $0.40 monthly revenue per active user is assumed only to size the Airbridge estimate.",
+    "footnote": "Apphud line: Free up to $10K, then Pro at 0.99% of all MTR. A team that needs Pro features below $10K pays 0.99% with a $49 floor, which sits above Qonversion at every level between $1K and $10K. Qonversion line: 0.8% of total MTR in months above $7K."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "Apphud vs Qonversion pricing:",
+      "rest": "four plans against one."
+    },
+    "lede": "Apphud spreads features over Free, Pro, Expert and Enterprise. Qonversion has one self-serve plan and an Enterprise tier that adds people, not features.",
+    "cards": [
+      {
+        "co": "Apphud",
+        "big": "0.99%",
+        "small": "Pro; Expert is 1.19%",
+        "rows": [
+          [
+            "Free plan",
+            "To $10K MTR, 1 seat, email support"
+          ],
+          [
+            "Seats",
+            "5 on Pro, 10 on Expert, unlimited on Enterprise"
+          ],
+          [
+            "Floors",
+            "$49 Pro, $59 Expert, waived under $1K"
+          ],
+          [
+            "Enterprise",
+            "Over $100K a month; ACH or wire, prepay discounts"
+          ]
+        ]
+      },
+      {
+        "co": "Qonversion Pro",
+        "big": "0.8%",
+        "small": "of total monthly tracked revenue",
+        "rows": [
+          [
+            "Free",
+            "Any month at or under $7K, all features"
+          ],
+          [
+            "Seats and apps",
+            "Unlimited, no per-app fee"
+          ],
+          [
+            "Floors",
+            "None published"
+          ],
+          [
+            "Enterprise",
+            "Uptime SLA, success manager, onboarding engineer"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Apphud's Pro and Expert have no free trial; Qonversion needs no credit card and has no trial clock. Apphud's MTR sums all your apps and excludes sandbox revenue; Qonversion's MTR is revenue processed through its SDK in a calendar month."
+  },
+  "billing": {
+    "label": "Billing rules",
+    "heading": {
+      "grad": "Apphud vs Qonversion billing rules,",
+      "rest": "and both at the same revenue."
+    },
+    "lede": "Two vendors that both say \"percentage of MTR\" still differ on floors, seats, refunds and what happens on the day you cross the line.",
+    "rows": [
+      {
+        "label": "Revenue counted",
+        "a": {
+          "text": "Gross, all apps, subscriptions and one-time, before store fees and VAT"
+        },
+        "b": {
+          "text": "Everything through the SDK in the month: purchases, renewals, one-time"
+        }
+      },
+      {
+        "label": "Monthly floor",
+        "a": {
+          "tier": {
+            "label": "$49 / $59",
+            "kind": "paid"
+          },
+          "text": "Pro and Expert, except months under $1K"
+        },
+        "b": {
+          "tier": {
+            "label": "None",
+            "kind": "all"
+          },
+          "text": "$0 up to $7K, then a plain 0.8%"
+        }
+      },
+      {
+        "label": "Crossing the free line",
+        "a": {
+          "tier": {
+            "label": "Lock",
+            "kind": "top"
+          },
+          "text": "14 days' grace, then no dashboard until you upgrade"
+        },
+        "b": {
+          "tier": {
+            "label": "Notice",
+            "kind": "all"
+          },
+          "text": "Emails near $7K and a bill forecast in the dashboard"
+        }
+      },
+      {
+        "label": "Refund contesting",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "7% of the value won back, Pro and up"
+        },
+        "b": {
+          "tier": {
+            "label": "Included",
+            "kind": "all"
+          },
+          "text": "Refund Keeper inside the 0.8%"
+        }
+      },
+      {
+        "label": "Extra seats",
+        "a": {
+          "tier": {
+            "label": "By plan",
+            "kind": "paid"
+          },
+          "text": "Move up a plan for more than 1, 5 or 10"
+        },
+        "b": {
+          "tier": {
+            "label": "Included",
+            "kind": "all"
+          },
+          "text": "No seat fees"
+        }
+      }
+    ],
+    "example": {
+      "title": "Qonversion's published examples, priced on Apphud too",
+      "text": "Qonversion's pricing page works through $8K and $50K months. The Apphud columns apply its published rates to the same revenue:",
+      "cols": [
+        "Monthly MTR",
+        "Qonversion",
+        "Apphud Free",
+        "Apphud Pro",
+        "Apphud Expert"
+      ],
+      "rows": [
+        [
+          "$8,000",
+          "$64",
+          "$0",
+          "$79.20",
+          "$95.20"
+        ],
+        [
+          "$50,000",
+          "$400",
+          "Not available",
+          "$495",
+          "$595"
+        ]
+      ],
+      "total": "At $50K, Qonversion is $95 a month below Apphud Pro and $195 below Expert"
+    },
+    "airbridgeNote": "Airbridge Core isn't a revenue share: $40 a month with 500,000 data points included and $0.0001 per data point beyond.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/plans-and-payments",
+      "text": "Airbridge usage and billing"
+    }
+  },
+  "fit": {
+    "heading": {
+      "grad": "Apphud or Qonversion:",
+      "rest": "match them to your app."
+    },
+    "aPoints": [
+      "Earn $7K to $10K a month and can live on one seat without A/B tests or integrations",
+      "Want your MMP's campaign data inside revenue, LTV and ARPU charts",
+      "Sell through Mi Store, or design paywalls in Figma",
+      "Need deferred deep links from the same vendor (Expert)"
+    ],
+    "bPoints": [
+      "Want every feature from the first dollar, with no floors or seat counts",
+      "Earn more than $10K a month and want the lowest published rate",
+      "Want refunds pushed to MMPs as negative revenue, and refund defense included",
+      "Ship watchOS, visionOS, Cordova or a web SDK"
+    ],
+    "both": [
+      "App Store and Google Play",
+      "Stripe and Paddle",
+      "No-code paywalls",
+      "A/B tests",
+      "LTV forecasts",
+      "S3 and GCS exports",
+      "Observer or analytics mode",
+      "MCP server"
+    ],
+    "neither": "Neither is among the subscription tools Airbridge documents an integration with (RevenueCat, Adapty and Superwall), and neither attributes installs to ad campaigns on its own.",
+    "airbridgeLink": {
+      "href": "/en/blog/best-mmp-subscription-apps-2027",
+      "text": "Choosing an MMP for a subscription app"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "Apphud vs Qonversion features",
+      "rest": "and their plan gates."
+    },
+    "rows": [
+      {
+        "label": "Free allowance",
+        "a": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "To $10K MTR; 1 seat; core features only"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "At or under $7K MTR; full product"
+        }
+      },
+      {
+        "label": "Paid rate",
+        "a": {
+          "tier": {
+            "label": "Pro / Expert",
+            "kind": "paid"
+          },
+          "text": "0.99% or 1.19% of all MTR"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "0.8% of all MTR"
+        }
+      },
+      {
+        "label": "Seats",
+        "a": {
+          "tier": {
+            "label": "By plan",
+            "kind": "paid"
+          },
+          "text": "1 / 5 / 10 / unlimited"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Unlimited seats and apps"
+        }
+      },
+      {
+        "label": "Paywall builder",
+        "a": {
+          "tier": {
+            "label": "Free+",
+            "kind": "all"
+          },
+          "text": "Figma templates, HTML rendered natively; no Unity"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "No-Code paywalls, multi-page onboarding, promo screens"
+        }
+      },
+      {
+        "label": "Targeting",
+        "a": {
+          "tier": {
+            "label": "Free+",
+            "kind": "all"
+          },
+          "text": "Mission Control: behavior, device, geo, attribution source"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Remote Configs aimed at audiences without a release"
+        }
+      },
+      {
+        "label": "A/B tests",
+        "a": {
+          "tier": {
+            "label": "Pro+",
+            "kind": "paid"
+          },
+          "text": "Control plus up to five variants; p-value cut-off 0.05"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Winner picked on a subscription metric; flags as string, number, boolean or JSON"
+        }
+      },
+      {
+        "label": "LTV forecasts",
+        "a": {
+          "tier": {
+            "label": "Expert+",
+            "kind": "top"
+          },
+          "text": "sBG model, renewals only, recalibrated weekly"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "ML-powered LTV predictions"
+        }
+      },
+      {
+        "label": "Refund defense",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "7% of won-back value; Play chargebacks, not self-service refunds"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "App Store requests and Play chargebacks; no consumables"
+        }
+      },
+      {
+        "label": "MMP integrations",
+        "a": {
+          "tier": {
+            "label": "Pro+",
+            "kind": "paid"
+          },
+          "text": "11, two-way: campaign data in, events out"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "6 MMPs plus Facebook Ads, Google Ads, Asapty, SplitMetrics"
+        }
+      },
+      {
+        "label": "Refunds sent to partners",
+        "a": {
+          "text": "Refund events forwarded with trials and renewals"
+        },
+        "b": {
+          "text": "Negative values; net or gross per integration"
+        }
+      },
+      {
+        "label": "Exports and webhooks",
+        "a": {
+          "tier": {
+            "label": "Expert+",
+            "kind": "top"
+          },
+          "text": "Daily S3 or GCS exports, server webhooks, Analytics API"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Raw data export, webhooks, S3 and GCS integrations"
+        }
+      },
+      {
+        "label": "MCP server",
+        "a": {
+          "tier": {
+            "label": "Expert+",
+            "kind": "top"
+          },
+          "text": "About 200 tools; read, write and admin scopes"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Most of REST API v4; Apple Ads bids and budgets once enabled"
+        }
+      },
+      {
+        "label": "Web funnels",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Flows with Stripe or Paddle, on request"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Web Funnels on Stripe; 30-day emailed redeem link"
+        }
+      },
+      {
+        "label": "Deferred deep links",
+        "a": {
+          "tier": {
+            "label": "Expert+",
+            "kind": "top"
+          },
+          "text": "Included on Expert"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not found in the docs reviewed"
+        }
+      },
+      {
+        "label": "Uptime",
+        "a": {
+          "tier": {
+            "label": "Expert+",
+            "kind": "top"
+          },
+          "text": "99.99% API uptime SLA"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "SLA on Enterprise; 99.99% uptime, p95 under 50ms stated"
+        }
+      },
+      {
+        "label": "Stated scale",
+        "a": {
+          "text": "14,000+ apps; 1.5B+ revenue tracked"
+        },
+        "b": {
+          "text": "5,000+ apps; $1B+ tracked revenue"
+        }
+      }
+    ],
+    "sourcesNote": "Taken from Apphud's pricing page, homepage and docs and Qonversion's pricing page, homepage and documentation. Every Qonversion feature sits in Pro, so its badge says Pro even where it's free. \"Not listed\" means we didn't find it, not that it can't be done."
+  },
+  "deepDives": [
+    {
+      "label": "Threshold maths",
+      "heading": {
+        "grad": "$10K at 0.99% or $7K at 0.8%:",
+        "rest": "the crossover in numbers."
+      },
+      "lede": "A higher free line and a lower rate pull in opposite directions. Split revenue into bands and the answer is clear in each one.",
+      "items": [
+        {
+          "title": "Up to $7K",
+          "text": "Both $0, if Apphud's Free plan covers you. If you need Apphud Pro for A/B tests or integrations, it's $49 a month between $1K and $4,950, then 0.99%, while Qonversion is still free."
+        },
+        {
+          "title": "$7K to $10K",
+          "text": "Apphud Free's only winning band. Qonversion costs $56 to $80 here; at a steady $9K that's $864 a year, the price of full features against Apphud's one-seat core."
+        },
+        {
+          "title": "Above $10K",
+          "text": "Apphud Pro costs 0.99 ÷ 0.8 = 1.24 times Qonversion. A steady $15K is $1,782 a year against $1,440; at $100K a month, $11,880 against $9,600. Expert widens that to 1.49 times."
+        }
+      ]
+    },
+    {
+      "label": "MCP servers",
+      "heading": {
+        "grad": "Apphud's and Qonversion's MCP servers:",
+        "rest": "breadth or ad control."
+      },
+      "lede": "Both let an AI assistant work on your subscription data. They differ in where the server sits in the price list and what it can change.",
+      "items": [
+        {
+          "title": "Apphud",
+          "text": "A public server at mcp.apphud.com with about 200 tools across analytics, customers, paywalls, placements and experiments, split into read, write and admin scopes. It needs Expert, so 1.19% of MTR with a $59 floor."
+        },
+        {
+          "title": "Qonversion",
+          "text": "Covers most of REST API v4, from customers and entitlements to experiments and integrations, under OAuth 2.1 scopes, and asks for confirmation before changes on organization connections. Included in Pro."
+        },
+        {
+          "title": "The Apple Ads difference",
+          "text": "Qonversion's server can read an Apple Ads report and, once support enables campaign management, pause campaigns or change keyword bids and daily budgets. Apphud's documented tool areas don't include ad campaigns."
+        }
+      ]
+    },
+    {
+      "label": "Over the limit",
+      "heading": {
+        "grad": "Outgrowing the free tier:",
+        "rest": "a locked dashboard or a forecast."
+      },
+      "lede": "Purchases keep working with both. What changes is whether you can still see your numbers.",
+      "items": [
+        {
+          "title": "Apphud Free past $10K",
+          "text": "A 14-day grace period starts. After it the dashboard is locked, while receipt validation and purchase processing continue, so subscribers notice nothing but your team loses its charts."
+        },
+        {
+          "title": "Qonversion past $7K",
+          "text": "Qonversion emails you as you approach $7K and shows a forecast of the bill in the dashboard. Its pricing page describes no lock; the month is simply billed at 0.8%."
+        },
+        {
+          "title": "Months back under the line",
+          "text": "Apphud's paid plans charge $0 in a month under $1K. Qonversion bills each calendar month on its own, so any month at or under $7K is free, whatever came before."
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "Apphud or Qonversion",
+      "rest": "at your revenue?"
+    },
+    "items": [
+      {
+        "title": "Which is cheaper at $3K a month?",
+        "text": "Both are $0 if Apphud Free is enough. If you need A/B tests or integrations, Apphud Pro is $49 and Qonversion is still $0 with everything included."
+      },
+      {
+        "title": "Which is cheaper at $9K a month?",
+        "text": "Apphud Free at $0, against Qonversion's $72. Apphud Pro would be $89.10, so the saving depends on staying on one seat without integrations."
+      },
+      {
+        "title": "Which is cheaper at $30K a month?",
+        "text": "Qonversion at $240. Apphud Pro is $297 and Expert $357."
+      },
+      {
+        "title": "Which helps more with refunds?",
+        "text": "Both contest App Store refunds and Google Play chargebacks. Apphud keeps 7% of what it wins and needs Pro; Qonversion's Refund Keeper is part of the 0.8%. Neither covers ordinary Play Store refunds."
+      },
+      {
+        "title": "We want an AI assistant to run Apple Ads.",
+        "text": "Qonversion's MCP server can change bids and budgets once support turns campaign management on. Apphud's MCP is broader across subscription data but needs Expert and doesn't manage ads."
+      },
+      {
+        "title": "We have several apps and a large team.",
+        "text": "Qonversion has no seat or app fees. Apphud sums MTR across all your apps and caps seats at 10 below Enterprise, which starts above $100K a month."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Apphud or Qonversion cheaper?",
+      "a": "Qonversion at most revenue levels. Apphud is cheaper only from $7K to $10K a month on its Free plan. Above $10K, Apphud Pro's 0.99% is above Qonversion's 0.8%."
+    },
+    {
+      "q": "What is Apphud's minimum fee?",
+      "a": "$49 a month on Pro and $59 on Expert, applied when the percentage comes to less. Either plan is free in a month with MTR under $1K."
+    },
+    {
+      "q": "Does Qonversion charge 0.8% on all revenue once I pass $7K?",
+      "a": "Yes, on the whole month's MTR, not just the part over $7K. A month at or under $7K is free."
+    },
+    {
+      "q": "What happens if I pass Apphud's $10K limit on Free?",
+      "a": "After a 14-day grace period the dashboard locks until you upgrade. Receipts are still validated and purchases still processed."
+    },
+    {
+      "q": "Which MCP server can do more?",
+      "a": "Apphud's has about 200 tools with read, write and admin scopes, on Expert. Qonversion's covers most of its REST API, can manage Apple Ads once enabled, and comes with Pro."
+    },
+    {
+      "q": "Do Apphud or Qonversion integrate with Airbridge?",
+      "a": "Neither lists Airbridge. Airbridge documents subscription integrations with RevenueCat, Adapty and Superwall."
+    },
+    {
+      "q": "Which supports more platforms?",
+      "a": "Qonversion documents SDKs for iOS, Android, React Native, Flutter, Unity, Cordova, Capacitor, macOS, watchOS, visionOS and Web. Apphud covers iOS and macOS, Android, React Native, Flutter and Unity, and adds Mi Store."
+    }
+  ],
+  "platforms": {
+    "label": "Platforms",
+    "heading": {
+      "grad": "Apphud vs Qonversion SDKs",
+      "rest": "and storefronts."
+    },
+    "sdks": {
+      "a": [
+        "iOS / macOS",
+        "Android",
+        "React Native",
+        "Flutter",
+        "Unity"
+      ],
+      "b": [
+        "iOS",
+        "Android",
+        "React Native",
+        "Flutter",
+        "Unity",
+        "Cordova",
+        "Capacitor",
+        "macOS / Catalyst",
+        "watchOS / visionOS",
+        "Web"
+      ]
+    },
+    "rows": [
+      {
+        "label": "Mi Store",
+        "a": {
+          "tier": {
+            "label": "Documented",
+            "kind": "all"
+          },
+          "text": "Store credentials covered in the docs"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not found in the docs reviewed"
+        }
+      },
+      {
+        "label": "No-code screens on Unity",
+        "a": {
+          "tier": {
+            "label": "No",
+            "kind": "none"
+          },
+          "text": "Paywall screens on iOS, Android, Flutter, React Native"
+        },
+        "b": {
+          "tier": {
+            "label": "Not stated",
+            "kind": "none"
+          },
+          "text": "No-Code docs don't list SDK limits"
+        }
+      },
+      {
+        "label": "Open-source SDKs",
+        "a": {
+          "tier": {
+            "label": "Yes",
+            "kind": "all"
+          },
+          "text": "All documented SDKs"
+        },
+        "b": {
+          "tier": {
+            "label": "Not stated",
+            "kind": "none"
+          },
+          "text": "Not mentioned in the docs reviewed"
+        }
+      }
+    ],
+    "note": "From each vendor's SDK installation docs. Both connect Stripe and Paddle for web payments."
+  },
+  "related": [
+    {
+      "label": "RevenueCat vs Qonversion",
+      "href": "/en/revenuecat-vs-qonversion",
+      "desc": "Qonversion against a $2.5K threshold"
+    },
+    {
+      "label": "RevenueCat vs Apphud",
+      "href": "/en/revenuecat-vs-apphud",
+      "desc": "Apphud's tiers against one plan"
+    },
+    {
+      "label": "Adapty vs Apphud",
+      "href": "/en/adapty-vs-apphud",
+      "desc": "Refund tools priced two ways"
+    },
+    {
+      "label": "Adapty vs Qonversion",
+      "href": "/en/adapty-vs-qonversion",
+      "desc": "Add-on menu or one plan"
+    },
+    {
+      "label": "Purchasely vs Apphud",
+      "href": "/en/purchasely-vs-apphud",
+      "desc": "Published plans against a quote"
+    },
+    {
+      "label": "Superwall vs Apphud",
+      "href": "/en/superwall-vs-apphud",
+      "desc": "Paywall-only billing against MTR"
+    },
+    {
+      "label": "MCP for mobile attribution",
+      "href": "/en/blog/ai-agent-mcp-mobile-attribution",
+      "desc": "AI agents and marketing data"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apphud pricing",
+      "url": "https://apphud.com/pricing"
+    },
+    {
+      "label": "Apphud homepage",
+      "url": "https://apphud.com/"
+    },
+    {
+      "label": "Apphud docs: attribution",
+      "url": "https://docs.apphud.com/docs/attribution.md"
+    },
+    {
+      "label": "Apphud docs: paywall screens",
+      "url": "https://docs.apphud.com/docs/paywall-screens.md"
+    },
+    {
+      "label": "Apphud docs: Mission Control",
+      "url": "https://docs.apphud.com/docs/mission-control.md"
+    },
+    {
+      "label": "Apphud docs: A/B tests",
+      "url": "https://docs.apphud.com/docs/experiments.md"
+    },
+    {
+      "label": "Apphud docs: predictions",
+      "url": "https://docs.apphud.com/docs/predictions.md"
+    },
+    {
+      "label": "Apphud docs: Win Back Refunds add-on",
+      "url": "https://docs.apphud.com/docs/win-back-refunds-add-on.md"
+    },
+    {
+      "label": "Apphud docs: Flows",
+      "url": "https://docs.apphud.com/docs/flow-introduction.md"
+    },
+    {
+      "label": "Apphud docs: MCP",
+      "url": "https://docs.apphud.com/docs/mcp.md"
+    },
+    {
+      "label": "Apphud docs: SDK integration",
+      "url": "https://docs.apphud.com/docs/sdk-integration.md"
+    },
+    {
+      "label": "Apphud docs: Mi Store credentials",
+      "url": "https://docs.apphud.com/docs/mi-store-credentials.md"
+    },
+    {
+      "label": "Qonversion pricing",
+      "url": "https://qonversion.io/pricing"
+    },
+    {
+      "label": "Qonversion homepage",
+      "url": "https://qonversion.io/"
+    },
+    {
+      "label": "Qonversion docs: integrations overview",
+      "url": "https://documentation.qonversion.io/docs/integrations-overview.md"
+    },
+    {
+      "label": "Qonversion docs: No-Codes",
+      "url": "https://documentation.qonversion.io/docs/no-codes.md"
+    },
+    {
+      "label": "Qonversion docs: experiments",
+      "url": "https://documentation.qonversion.io/docs/experiments.md"
+    },
+    {
+      "label": "Qonversion docs: remote config",
+      "url": "https://documentation.qonversion.io/docs/remote-config.md"
+    },
+    {
+      "label": "Qonversion docs: Refund Keeper",
+      "url": "https://documentation.qonversion.io/docs/refund-keeper.md"
+    },
+    {
+      "label": "Qonversion docs: Web Funnel",
+      "url": "https://documentation.qonversion.io/docs/web-funnel.md"
+    },
+    {
+      "label": "Qonversion docs: MCP server",
+      "url": "https://documentation.qonversion.io/docs/mcp-server.md"
+    },
+    {
+      "label": "Qonversion docs: install SDK",
+      "url": "https://documentation.qonversion.io/docs/install-sdk.md"
+    },
+    {
+      "label": "Airbridge Help Center: plans and payments",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ]
+}

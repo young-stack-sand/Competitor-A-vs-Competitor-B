@@ -1,0 +1,455 @@
+{
+  "slug": "branch-vs-singular",
+  "locale": "en",
+  "category": "MMP",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "Branch", "site": "branch.io" },
+  "b": { "name": "Singular", "site": "singular.net" },
+  "seo": {
+    "title": "Branch vs Singular: Pricing & Features Comparison",
+    "description": "Branch vs Singular from their own docs: quote vs $0.05 per conversion, CTV and PC/console reach, 20+ vs 1,200+ cost connectors, exports, incrementality."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge competes with Branch and with Singular. The facts below are taken from each vendor's own pricing page, help center and product pages, all cited at the end of the page.",
+  "hero": {
+    "label": "Links vs cost and ROI analytics",
+    "heading": { "grad": "Branch vs Singular:", "rest": "links, cost data and how far each one measures." },
+    "lede": "Branch grew out of deep linking; Singular grew out of marketing cost and ROI analytics. Both now sell attribution, links and fraud tools. They part ways on price transparency, on how many ad networks feed cost data, and on whether measurement reaches TVs, PCs and consoles."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> choose Branch if links and web-to-app journeys drive your growth and you're ready to negotiate an Enterprise contract for CTV. Choose Singular if you want a published rate ($0.05 per paid conversion, with a free plan up to 15,000), cost data from 1,200+ connectors, PC and console measurement, or incrementality tests and MMM.",
+    "bullets": [
+      "<b>Branch</b> publishes Basics, Essentials and Enterprise without prices. Usage is metered in volume credits or MAU, and Basics stops at 3 ad partners.",
+      "<b>Singular</b> publishes Free (up to 15,000 paid conversions, no card), Growth at $0.05 per conversion, and Enterprise priced on ad spend or conversions.",
+      "<b>Cost data:</b> Branch's ROI Hub connects 20+ ad partners by API and needs a premium plan. Singular claims 1,200+ cost connectors and includes cost aggregation on Free.",
+      "<b>Beyond the phone:</b> both match CTV by household IP. Singular adds Steam, Epic, GOG, PlayStation, Xbox and Switch; Branch documents no PC or console attribution product.",
+      "<b>Airbridge Core</b> covers Meta, Google Ads, Apple Ads and TikTok, with deferred deep links and QR codes, from $40 a month. At 15,000 paid installs, Singular Growth lists $750."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/branch-vs-singular for a mobile marketing lead. Compare Branch and Singular on pricing, what each bills, cost data coverage, CTV, PC and console, data exports and warehouses, incrementality and MMM, and deep linking, and say which team each one fits. Include the cheaper alternative the page mentions."
+  },
+  "priceStrip": {
+    "a": { "big": "Quote", "small": "30-day trial with a card on file" },
+    "b": { "big": "$0.05", "small": "per paid conversion; free plan, no card" }
+  },
+  "estimator": {
+    "heading": { "grad": "Branch vs Singular cost calculator:", "rest": "a quote vs a published rate." },
+    "lede": "Singular publishes a rate per paid conversion. Branch publishes none, so its column shows a quote. The Airbridge figure uses the data-point formula from airbridge.io/pricing.",
+    "a": { "kind": "quote" },
+    "b": { "kind": "perUnit", "unit": "paidInstalls", "rate": 0.05, "plan": "Growth" },
+    "airbridge": "compare",
+    "defaults": { "paidInstalls": 15000, "mau": 30000, "eventsPerDay": 6, "revenue": 0 },
+    "footnote": "Singular: $0.05 on every paid conversion at the Growth rate. The Free plan's 15,000 paid conversions aren't deducted, because the pricing page doesn't say whether they reset monthly. Branch: no price published; self-serve plans are charged for volume credits above the included amount. Airbridge: MAU × events per day × 2.4 data points; Core channels are Meta, Google Ads, Apple Ads and TikTok."
+  },
+  "pricing": {
+    "heading": { "grad": "Branch vs Singular pricing:", "rest": "what you can know before a sales call." },
+    "lede": "Singular prints a rate and a free tier. Branch prints plan names, partner limits and trial terms.",
+    "cards": [
+      {
+        "co": "Branch Basics → Essentials → Enterprise",
+        "big": "Quote",
+        "small": "on every tier",
+        "rows": [
+          ["Free start", "30-day self-serve trial on Basics, credit card required"],
+          ["Usage", "Volume credits or monthly active users"],
+          ["Basics caps", "Three each: ad partners, webhooks to data partners, postbacks to ad partners"],
+          ["Without a card", "New self-serve apps can't create Ad Links or Short Links"]
+        ]
+      },
+      {
+        "co": "Singular Free → Growth → Enterprise",
+        "big": "$0.05",
+        "small": "per paid conversion on Growth",
+        "rows": [
+          ["Free plan", "Up to 15,000 paid conversions, no credit card"],
+          ["Trial", "Growth: 14 days, no card"],
+          ["Organic installs", "Always free"],
+          ["Enterprise", "Custom, priced on ad spend or on conversions"]
+        ]
+      }
+    ],
+    "footnote": "Branch's trial and card rules come from its billing and self-serve gating help pages. Singular's free-tier rules come from its Free Tier FAQ as shown in search results, because the help center blocks automated access."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": { "grad": "Branch vs Singular cost", "rest": "as paid installs grow." },
+    "lede": "Only one vendor draws a line here: Singular at $0.05 per paid conversion, which is $250 at 5,000 a month, $750 at 15,000 and $2,500 at 50,000. Branch publishes no price, so it shows as a quote band across the whole range. Airbridge Core follows users and events rather than installs.",
+    "xUnit": "paidInstalls",
+    "maxX": 50000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0,
+    "eventsPerDay": 6,
+    "volumes": [5000, 15000, 25000, 50000],
+    "assumption": "For the Airbridge line: each monthly paid install brings 2 monthly active users, each firing 6 events a day. Both inputs can be changed in the calculator.",
+    "footnote": "Singular: $0.05 × paid conversions, no free allowance deducted. Singular Enterprise can instead be priced on ad spend, which isn't charted. Branch: quote only, metered in volume credits or MAU."
+  },
+  "fit": {
+    "heading": { "grad": "Branch or Singular:", "rest": "which one fits your team?" },
+    "aPoints": [
+      "Links are central: email, SMS, social, referral, QR and web-to-app banners",
+      "Non-technical teammates need to create links and QR codes from a Chrome extension or the dashboard",
+      "You want event exports in Parquet and a Query API reaching back two years",
+      "You need published support targets, down to 1 hour for an outage"
+    ],
+    "bPoints": [
+      "You want a price before talking to sales: $0.05 per paid conversion",
+      "Cost and ROI across many networks matter more than link features",
+      "You ship a game on Steam, Epic, PlayStation, Xbox or Switch",
+      "You want holdout incrementality tests and MMM from the same vendor"
+    ],
+    "both": ["Deferred deep linking", "QR codes and branded domains", "Household CTV matching", "SKAN 4", "MCP servers", "ISO 27001"],
+    "neither": "Spending on Meta, Google Ads, Apple Ads and TikTok only? You may not need a full link suite or 1,200 cost connectors.",
+    "airbridgeLink": { "href": "/en/pricing", "text": "See Airbridge pricing" }
+  },
+  "table": {
+    "heading": { "grad": "Branch vs Singular features,", "rest": "and where each one is gated." },
+    "rows": [
+      {
+        "label": "Published price",
+        "a": { "tier": { "label": "Quote", "kind": "none" }, "text": "No price on any tier" },
+        "b": { "tier": { "label": "Growth", "kind": "paid" }, "text": "$0.05 per paid conversion" }
+      },
+      {
+        "label": "Free tier",
+        "a": { "tier": { "label": "Trial", "kind": "paid" }, "text": "30 days on Basics, credit card required" },
+        "b": { "tier": { "label": "Free", "kind": "all" }, "text": "Up to 15,000 paid conversions, no card" }
+      },
+      {
+        "label": "Ad partners on the entry plan",
+        "a": { "tier": { "label": "Basics", "kind": "paid" }, "text": "3; unlimited plus 25 custom partners on Essentials" },
+        "b": { "tier": { "label": "No cap listed", "kind": "all" }, "text": "Singular publishes no partner limit on any plan" }
+      },
+      {
+        "label": "Cost aggregation",
+        "a": { "tier": { "label": "Premium plan", "kind": "paid" }, "text": "ROI Hub: 20+ partners by API, daily refresh" },
+        "b": { "tier": { "label": "Free+", "kind": "all" }, "text": "1,200+ connectors, down to creative and keyword" }
+      },
+      {
+        "label": "Connected TV",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Household match; 1-, 2- or 3-day window" },
+        "b": { "text": "Household match; 24-hour default, 1 to 72 hours; plan not stated" }
+      },
+      {
+        "label": "PC and console",
+        "a": { "tier": { "label": "Not documented", "kind": "none" }, "text": "Windows and macOS SDKs, no attribution product" },
+        "b": { "text": "Six storefronts and consoles, Steam to Switch; plan not published" }
+      },
+      {
+        "label": "Web attribution",
+        "a": { "text": "Web SDK; web attribution in the plan matrix" },
+        "b": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "URL builder, web SDK, cross-subdomain" }
+      },
+      {
+        "label": "Fraud prevention",
+        "a": { "tier": { "label": "Essentials+", "kind": "paid" }, "text": "Ivy AI rules, Tag mode before Block mode" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "50+ methods; custom rules on Enterprise" }
+      },
+      {
+        "label": "Ad revenue",
+        "a": { "tier": { "label": "Not documented", "kind": "none" }, "text": "Only a legacy MoPub article found" },
+        "b": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Ad monetization analytics and attribution" }
+      },
+      {
+        "label": "Incrementality",
+        "a": { "tier": { "label": "Not documented", "kind": "none" }, "text": "Blog content only" },
+        "b": { "text": "Audience holdout tests; plan not stated" }
+      },
+      {
+        "label": "Marketing mix modeling",
+        "a": { "tier": { "label": "Not documented", "kind": "none" }, "text": "No product page" },
+        "b": { "text": "Bayesian MMM described on Singular's blog" }
+      },
+      {
+        "label": "Warehouse delivery",
+        "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Advanced Data Feeds: S3 or GCS, hourly" },
+        "b": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Marketing ETL: Snowflake, BigQuery, Redshift, Databricks" }
+      },
+      {
+        "label": "Attribution windows",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "About 1.5 minutes to 90 days" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "7-day click default, 30 maximum; 24-hour view" }
+      },
+      {
+        "label": "AdAttributionKit",
+        "a": { "text": "Apple Ads only, iOS 26.2 and later, Ads enabled" },
+        "b": { "text": "App-level AAK postbacks; standard ones not yet in reporting" }
+      },
+      {
+        "label": "MCP server",
+        "a": { "tier": { "label": "Closed beta", "kind": "none" }, "text": "Read-only, invite-only" },
+        "b": { "text": "Reporting via get_report; write access not documented" }
+      },
+      {
+        "label": "Security attestations",
+        "a": { "text": "Trust center: SOC 2 Type II plus four ISO standards (27001, 27701, 27017, 27018)" },
+        "b": { "text": "SOC 1, SOC 2, ISO 27001, CSA STAR (type not stated)" }
+      }
+    ],
+    "sourcesNote": "Branch from branch.io/pricing, help.branch.io and trust.branch.io. Singular from singular.net and support.singular.net; most Singular help-center facts come from search results because the site blocks automated access. All sources are listed at the bottom."
+  },
+  "billing": {
+    "label": "Usage meters",
+    "heading": { "grad": "Credits or conversions:", "rest": "how Branch and Singular meter usage." },
+    "lede": "Singular counts paid conversions and spells out the edge cases. Branch counts volume credits and leaves most of the edges to the contract.",
+    "rows": [
+      {
+        "label": "Unit",
+        "a": { "text": "Volume credits for end-user actions tracked, attributed and reported" },
+        "b": { "text": "Paid conversions: attributed installs and Android re-engagements" }
+      },
+      {
+        "label": "Organic installs",
+        "a": { "tier": { "label": "Not stated", "kind": "none" }, "text": "Excluded actions aren't published" },
+        "b": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Always free" }
+      },
+      {
+        "label": "iOS and SKAN",
+        "a": { "tier": { "label": "Not stated", "kind": "none" }, "text": "No SKAN-specific counting rule published" },
+        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "Higher of attributed or SKAN installs" }
+      },
+      {
+        "label": "Web",
+        "a": { "tier": { "label": "Not stated", "kind": "none" }, "text": "Not broken out" },
+        "b": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "A device counts only after a non-session event within 30 days of the click" }
+      },
+      {
+        "label": "Contract alternative",
+        "a": { "tier": { "label": "Some contracts", "kind": "paid" }, "text": "Monthly active users across web and app" },
+        "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Ad spend instead of conversions" }
+      },
+      {
+        "label": "Above the allowance",
+        "a": { "text": "Self-serve: extra credits are charged" },
+        "b": { "text": "Free: pages lock until you buy more or upgrade; data still collected" }
+      },
+      {
+        "label": "Payment",
+        "a": { "text": "Online subscriptions accept credit cards only" },
+        "b": { "text": "Free plan and Growth trial need no card" }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core bills data points: 500,000 a month included for $40, then $0.0001 each, with unlimited attribution.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/plans-and-payments", "text": "How Airbridge counts usage" }
+  },
+  "ladders": {
+    "label": "Data export ladders",
+    "heading": { "grad": "Raw data and warehouses:", "rest": "what's included and what's extra." },
+    "lede": "Both include basic exports and charge extra for scheduled delivery to your own storage or warehouse. The included formats, limits and refresh rates differ.",
+    "pairs": [
+      {
+        "title": "From export API to warehouse",
+        "a": {
+          "product": "Branch Data Feeds",
+          "steps": [
+            { "name": "Included", "price": "In the Growth Platform", "items": ["Daily and Custom Exports APIs: CSV, JSON or Parquet", "Up to 60 days and 2,000,000 rows per export", "Query API with two years of slices; Aggregate and Cohort APIs"] },
+            { "name": "Advanced Data Feeds", "price": "Add-on", "items": ["Webhooks and outbound integrations", "Scheduled Log Exports to S3 or GCS in hourly partitions", "Unified Analytics Export: SKAN and non-SKAN in one feed"] }
+          ]
+        },
+        "b": {
+          "product": "Singular data access",
+          "steps": [
+            { "name": "Free", "price": "$0", "items": ["Device-level exports", "Reporting API", "GDPR and CCPA API suite"] },
+            { "name": "Growth", "price": "$0.05 / conversion", "items": ["Real-time webhooks and BI postbacks", "Marketing ETL as an add-on"] },
+            { "name": "Enterprise", "price": "Custom", "items": ["ETL with customizable schemas", "Private Cloud add-on", "Custom retention rules"] }
+          ]
+        }
+      }
+    ],
+    "airbridgeNote": "Raw data export is part of Airbridge's Growth plan, on custom pricing.",
+    "airbridgeLink": { "href": "/en/product/data-export", "text": "Airbridge data export" }
+  },
+  "platforms": {
+    "label": "Platforms",
+    "heading": { "grad": "Branch vs Singular SDKs:", "rest": "TVs, PCs, consoles and kids apps." },
+    "sdks": {
+      "a": ["iOS", "Android", "Web", "macOS", "Windows (C++)", "tvOS", "Roku", "React Native", "Flutter", "Unity", "Cordova/Ionic", "Xamarin/MAUI"],
+      "b": ["iOS", "Android", "Web", "React Native (bare and Expo)", "Flutter", "Unity", "Cordova/Ionic", "Unreal Engine", "Server-to-server"]
+    },
+    "rows": [
+      {
+        "label": "TV apps",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "SDKs for Roku, Fire TV, Android TV and Apple TV; others via connector or S2S" },
+        "b": { "tier": { "label": "Not documented", "kind": "none" }, "text": "No TV-app SDK listed; CTV via impressions and S2S" }
+      },
+      {
+        "label": "Roku",
+        "a": { "text": "Branch says it was the first MMP with Roku attribution" },
+        "b": { "text": "Roku Ads Manager integration, deduplicated against other channels" }
+      },
+      {
+        "label": "PC",
+        "a": { "tier": { "label": "Not documented", "kind": "none" }, "text": "Windows (C++) and macOS SDKs exist; no PC attribution page" },
+        "b": { "text": "Steam, Epic Games Store and GOG through the web SDK plus S2S game events" }
+      },
+      {
+        "label": "Console",
+        "a": { "text": "Xbox only through the CTV connector" },
+        "b": { "text": "Switch, PlayStation and Xbox, no console SDK needed" }
+      },
+      {
+        "label": "Unity on iOS",
+        "a": { "text": "SKAN 4+ not yet supported in the Unity plugin; iOS SDK v1.45.2+ needed natively" },
+        "b": { "text": "Recent SDKs need iOS 15 and the Unity LTS editor the docs specify" }
+      },
+      {
+        "label": "Kids apps",
+        "a": { "tier": { "label": "Not listed", "kind": "none" }, "text": "No dedicated kids SDK found" },
+        "b": { "text": "Kids Apps SDKs on iOS, Android, Unity, Flutter, React Native and Cordova" }
+      }
+    ],
+    "note": "SDK lists come from Branch's developer hub and Singular's help center. Branch's TV-platform list comes partly from a search result of its household measurement guide; Singular doesn't publish which plan covers CTV, PC or console."
+  },
+  "deepDives": [
+    {
+      "label": "CTV",
+      "heading": { "grad": "CTV measurement:", "rest": "two household matches, different windows." },
+      "lede": "Both credit a TV ad view to later activity through devices sharing a household IP address. They differ on lookback windows, on which paths they measure, and on where the feature sits in the price list.",
+      "items": [
+        { "title": "Branch", "text": "Enterprise only. TV-to-TV, TV-to-web and web-to-TV conversions are credited inside a 1-, 2- or 3-day window. In server-to-server setups the viewer's IP has to be passed or the campaign gets nothing." },
+        { "title": "Singular", "text": "Impression lookback defaults to 24 hours and can be set from 1 to 72. CTV-to-web needs Cross-Browser Attribution and is set up per CTV partner by a solutions engineer. Plan placement isn't published." },
+        { "title": "The window gap", "text": "Branch's shortest window equals Singular's longest: 1 day versus up to 72 hours. If your viewers install days after a spot airs, ask each to show a sample of late conversions." }
+      ]
+    },
+    {
+      "label": "PC and console",
+      "heading": { "grad": "PC and console games:", "rest": "documented at Singular, not at Branch." },
+      "lede": "<a href=\"/en/glossary/pc-and-console\">PC and console</a> measurement is the clearest one-sided difference in this pair.",
+      "items": [
+        { "title": "Singular's main method", "text": "No console SDK. The web SDK on landing pages, server-to-server game events and a shared match ID connect a campaign to Steam, Epic Games Store, GOG, Nintendo Switch, PlayStation or Xbox." },
+        { "title": "Singular's fallback", "text": "Singular Links with probabilistic matching on IP address and timing. It still needs the web SDK on marketing landing pages." },
+        { "title": "Branch", "text": "Has Windows (C++) and macOS SDKs, and reaches Xbox through its CTV connector, but publishes no PC or console attribution product." }
+      ]
+    },
+    {
+      "label": "Cost and lift",
+      "heading": { "grad": "Cost data and incrementality:", "rest": "20+ partners vs 1,200+ connectors." },
+      "lede": "<a href=\"/en/glossary/cost-aggregation\">Cost aggregation</a> is where Singular started, and the coverage gap shows it. Branch's ROI Hub needs a premium plan; Singular's cost aggregation is on Free.",
+      "items": [
+        { "title": "Branch ROI Hub", "text": "Over 20 large ad partners by API, refreshed daily: spend, impressions, clicks, installs and purchases by partner, campaign, creative and ad group, with eCPI and ROAS. Others come in by file or email using date, campaign_name and cost columns." },
+        { "title": "Singular", "text": "1,200+ claimed connectors with cost down to creative, audience, bid, publisher, keyword and geo, plus agency, affiliate, podcast, influencer and offline spend. Creative IQ tags creatives across 17 dimensions." },
+        { "title": "Proving lift", "text": "Singular's Audience Incrementality holds out part of a segment (92/8 in its example) for up to two partners and 15 events, and its blog describes a Bayesian MMM. Branch documents neither." }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "Branch or Singular", "rest": "for your kind of team?" },
+    "items": [
+      {
+        "title": "AppsFlyer vs Branch vs Singular: which ones publish a price?",
+        "text": "Two of the three. AppsFlyer charges $0.07 per conversion after a 12,000-conversion Welcome Package; Singular charges $0.05 on Growth after a free plan of up to 15,000 paid conversions. Branch names its tiers but not their prices."
+      },
+      {
+        "title": "Which is better for deep linking and web-to-app?",
+        "text": "Branch has more link tooling: Journeys smart banners, bulk links by CSV or API, a Link Validator, Quick Links and a Chrome extension. Singular includes deep and deferred deep links from Free, adds custom link domains on Growth, and keeps web-to-app banners and its link manager API for Enterprise."
+      },
+      {
+        "title": "Which is better for a game on PC, console and mobile?",
+        "text": "Singular, which documents Steam, Epic, GOG, PlayStation, Xbox and Switch alongside mobile. Branch has desktop SDKs but no PC or console attribution product."
+      },
+      {
+        "title": "Which gives better ROI reporting across many ad networks?",
+        "text": "Singular, on coverage: 1,200+ claimed cost connectors on every plan against Branch's 20+ API partners on a premium plan. If you only buy from a handful of large networks, the gap shrinks."
+      },
+      {
+        "title": "Which is easier to start without a sales call?",
+        "text": "Singular. Its Free plan and the 14-day Growth trial need no card. Branch's 30-day Basics trial needs one, and without it new self-serve apps can't create Ad Links or Short Links or call link APIs."
+      },
+      {
+        "title": "Which fits a security-conscious enterprise?",
+        "text": "Both carry ISO 27001 and SOC 2. Branch's trust center adds ISO 27701, 27017 and 27018 and names SOC 2 Type II. Singular cites AES-256 at rest and offers SSO, 2FA and a Private Cloud add-on on Enterprise."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Branch or Singular cheaper?",
+      "a": "Singular is the only one with a price: $0.05 per paid conversion on Growth, or $750 at 15,000 a month, with organic installs free. Branch quotes every tier, so ask for its price in paid conversions to compare like for like."
+    },
+    {
+      "q": "Does Branch have a free plan like Singular's?",
+      "a": "No. Branch offers a 30-day self-serve trial on Basics with a credit card at sign-up. Singular's Free plan covers up to 15,000 paid conversions with no card; when they run out, account pages lock until you buy more or upgrade, though data keeps flowing."
+    },
+    {
+      "q": "Which includes fraud prevention on every plan?",
+      "a": "Singular, with 50+ detection methods and no separate fraud SKU; custom rules need Enterprise. Branch positions fraud protection on Essentials and up, says it blocks 7.5 billion events a day on average, and refreshes Ivy's AI rules every three hours."
+    },
+    {
+      "q": "How do their attribution windows compare?",
+      "a": "Branch windows run from 0.001 of a day to 90 days, with search-result defaults of 1 day click-to-session, 7 days click-to-install and 30 days click-to-conversion. Singular defaults to a 7-day click window (30 maximum), 24-hour probabilistic (168 hours maximum) and 24-hour view-through. See <a href=\"/en/glossary/attribution-window\">attribution windows</a>."
+    },
+    {
+      "q": "Do Branch and Singular support AdAttributionKit?",
+      "a": "Partly. Branch supports AAK for Apple Ads campaigns only, on iOS 26.2 and later, with Ads enabled. Singular takes SKAN and AAK postbacks through one Info.plist endpoint; per its product updates, app-level AAK copies are supported while standard AAK postbacks aren't yet in reporting."
+    },
+    {
+      "q": "Do Branch and Singular have MCP servers?",
+      "a": "Yes. Branch MCP is a closed, invite-only, read-only beta for aggregate analytics. Singular's MCP server works with Claude, ChatGPT, Cursor and Gemini CLI and runs reports from plain-language questions; write access isn't documented."
+    },
+    {
+      "q": "Is there a cheaper alternative to Branch and Singular?",
+      "a": "If you buy Meta, Google Ads, Apple Ads and TikTok, Airbridge Core starts at $40 a month with 500,000 data points and a 14-day free trial. It includes deferred deep links, short links, QR codes and SKAN 4 reporting, so both the link and attribution jobs fit one plan."
+    }
+  ],
+  "related": [
+    { "label": "Airbridge vs Branch", "href": "/en/compare/airbridge-vs-branch", "desc": "How Airbridge compares with Branch" },
+    { "label": "Airbridge vs Singular", "href": "/en/compare/airbridge-vs-singular", "desc": "How Airbridge compares with Singular" },
+    { "label": "Branch vs AppsFlyer", "href": "/en/branch-vs-appsflyer", "desc": "Deep links and attribution" },
+    { "label": "AppsFlyer vs Singular", "href": "/en/appsflyer-vs-singular", "desc": "Rates, cost data and exports" },
+    { "label": "Branch vs Kochava", "href": "/en/branch-vs-kochava", "desc": "Plan gates and support targets" },
+    { "label": "Singular vs Kochava", "href": "/en/singular-vs-kochava", "desc": "Per-conversion line vs plan steps" },
+    { "label": "Branch alternatives for deep linking", "href": "/en/blog/branch-alternatives-deep-linking-attribution", "desc": "Links plus attribution options" },
+    { "label": "Singular alternatives", "href": "/en/blog/best-singular-alternatives-in-2026-key-features-to-evaluate-before-you-switch", "desc": "What to check before you switch" }
+  ],
+  "sources": [
+    { "label": "Branch pricing", "url": "https://www.branch.io/pricing/" },
+    { "label": "Branch billing overview", "url": "https://help.branch.io/using-branch/docs/how-billing-works" },
+    { "label": "Branch usage and volume credits", "url": "https://help.branch.io/account-hub/billing-usage-new" },
+    { "label": "Branch self-serve gating", "url": "https://help.branch.io/docs/self-serve-gating" },
+    { "label": "Branch deep linking", "url": "https://www.branch.io/deep-linking/" },
+    { "label": "Branch Quick Links", "url": "https://www.branch.io/quick-links/" },
+    { "label": "Branch web-to-app Journeys", "url": "https://help.branch.io/marketer-hub/docs/web-to-app" },
+    { "label": "Branch fraud protection", "url": "https://www.branch.io/products/fraud-protection/" },
+    { "label": "Branch CTV attribution", "url": "https://www.branch.io/products/ctv-attribution/" },
+    { "label": "Branch household measurement", "url": "https://help.branch.io/marketer-hub/docs/household-measurement" },
+    { "label": "Branch Apple Ads and AdAttributionKit", "url": "https://help.branch.io/docs/apple-ads-and-ad-attribution-kit" },
+    { "label": "Branch SKAdNetwork overview", "url": "https://help.branch.io/marketer-hub/skadnetwork" },
+    { "label": "Branch attribution windows", "url": "https://help.branch.io/docs/attribution-windows" },
+    { "label": "Branch Custom Exports API", "url": "https://help.branch.io/apidocs/custom-exports-api" },
+    { "label": "Branch Data Feeds", "url": "https://www.branch.io/data-feeds/" },
+    { "label": "Branch Scheduled Log Exports", "url": "https://help.branch.io/apidocs/scheduled-log-exports-cloud-setup" },
+    { "label": "Branch ROI Hub", "url": "https://help.branch.io/docs/roi-hub" },
+    { "label": "Branch cost aggregation", "url": "https://www.branch.io/cost-aggregation/" },
+    { "label": "Branch cost data via email import", "url": "https://help.branch.io/docs/cost-data-via-email-import" },
+    { "label": "Branch support guide", "url": "https://help.branch.io/docs/support-guide" },
+    { "label": "Branch trust center", "url": "https://trust.branch.io/" },
+    { "label": "Branch MCP", "url": "https://help.branch.io/docs/branch-mcp" },
+    { "label": "Branch native SDKs", "url": "https://help.branch.io/developer-hub/native-sdks-overview" },
+    { "label": "Singular pricing", "url": "https://www.singular.net/pricing/" },
+    { "label": "Singular Free Tier FAQ", "url": "https://support.singular.net/hc/en-us/articles/20605832449307-Singular-s-FREE-Tier-FAQ" },
+    { "label": "Singular Web Attribution FAQ", "url": "https://support.singular.net/hc/en-us/articles/360041876791-Web-Attribution-FAQ" },
+    { "label": "Singular cost aggregation", "url": "https://www.singular.net/cost-aggregation/" },
+    { "label": "Singular mobile attribution", "url": "https://www.singular.net/mobile-attribution/" },
+    { "label": "Singular fraud prevention", "url": "https://www.singular.net/fraud-prevention/" },
+    { "label": "Singular attribution windows", "url": "https://support.singular.net/hc/en-us/articles/115000526963" },
+    { "label": "Singular SKAN and AAK postbacks", "url": "https://support.singular.net/hc/en-us/articles/4405749380379" },
+    { "label": "Singular product updates", "url": "https://support.singular.net/hc/en-us/articles/360061042971" },
+    { "label": "Singular CTV FAQ", "url": "https://support.singular.net/hc/en-us/articles/13581281810331" },
+    { "label": "Singular and Roku", "url": "https://www.singular.net/blog/singular-and-roku-partner-to-drive-ctv-performance-at-scale/" },
+    { "label": "Singular PC and console", "url": "https://www.singular.net/pc-and-console/" },
+    { "label": "Singular PC and console integration guide", "url": "https://support.singular.net/hc/en-us/articles/19147380039579" },
+    { "label": "Singular Marketing ETL", "url": "https://www.singular.net/marketing-data/marketing-etl" },
+    { "label": "Singular Audiences and incrementality FAQ", "url": "https://support.singular.net/hc/en-us/articles/360025454492" },
+    { "label": "Singular MMM", "url": "https://www.singular.net/blog/mmm-easy-button/" },
+    { "label": "Singular omnichannel measurement", "url": "https://www.singular.net/omnichannel-measurement/" },
+    { "label": "Singular Unity SDK", "url": "https://support.singular.net/hc/en-us/articles/360037635452" },
+    { "label": "Singular Kids Apps SDKs", "url": "https://support.singular.net/hc/en-us/articles/8662482470555-Kids-Apps-SDKs-FAQ" },
+    { "label": "Singular data security and privacy", "url": "https://www.singular.net/data-security-privacy/" },
+    { "label": "Singular MCP", "url": "https://support.singular.net/hc/en-us/articles/37923459892507-Singular-MCP" },
+    { "label": "AppsFlyer pricing", "url": "https://www.appsflyer.com/pricing/" },
+    { "label": "Airbridge pricing", "url": "https://www.airbridge.io/en/pricing" },
+    { "label": "Airbridge Help Center: plans, plan limits and payment", "url": "https://help.airbridge.io/en/guides/plans-and-payments" }
+  ]
+}

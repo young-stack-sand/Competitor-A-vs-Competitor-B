@@ -1,0 +1,369 @@
+{
+  "slug": "superwall-vs-stripe",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "Superwall", "site": "superwall.com" },
+  "b": { "name": "Stripe", "site": "stripe.com" },
+  "seo": {
+    "title": "Superwall vs Stripe: Pricing & Features Comparison",
+    "description": "Superwall vs Stripe: 1% of paywall-attributed revenue vs 0.7% Billing plus card fees, App2Web checkout on Stripe, and what each one actually processes."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge sells neither paywalls nor payments; it has a documented integration with Superwall and none with Stripe. Everything about Superwall and Stripe here comes from their own pricing pages and docs, listed at the bottom.",
+  "hero": {
+    "label": "Paywalls and payments",
+    "heading": { "grad": "Superwall vs Stripe:", "rest": "the paywall that sells, and the processor that charges." },
+    "lede": "Superwall decides who sees which paywall and when. It never touches the money: Apple, Google or Stripe do. When a Superwall paywall sends a buyer to the web, the checkout runs on Stripe. So the real questions are which meter each one runs, and which revenue lands on both."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> you don't pick between them; Superwall's web checkout runs on Stripe. Choose Stripe on its own when you sell on the web and don't need in-app paywall testing. Put Superwall in front when paywall design, placements and experiments drive conversion in your iOS or Android app. Superwall bills only revenue that converts through its paywalls (1% above $10,000 a month), while Stripe bills every payment it processes.",
+    "bullets": [
+      "<b>Superwall has one meter:</b> paywall-attributed revenue. Free to $10,000 a month, then 1% of it. Its infrastructure (entitlements, receipt validation, webhooks, SQL Query API) is free at any volume.",
+      "<b>Superwall's own example:</b> an app making $50,000 a month, half of it through Superwall paywalls, pays $250. With no paywalls at all, it pays $0.",
+      "<b>Stripe</b> takes 2.9% + $0.30 per successful domestic card charge, and Billing adds 0.7% of subscription volume on pay-as-you-go.",
+      "<b>Superwall web checkout is powered by Stripe</b> and needs the Superwall Stripe app installed. Its App2Web flow sends US App Store users from a paywall to Stripe checkout in Safari.",
+      "<b>Superwall forwards events to Airbridge</b> without transformation, including trial starts, paid starts, renewals and cancellations."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/superwall-vs-stripe for a subscription app team. Explain that Superwall bills 1% of paywall-attributed revenue above $10,000 a month, never processes payments, and runs web checkout (App2Web, US storefront) on Stripe, while Stripe charges 2.9% + $0.30 per card payment plus 0.7% Billing. Say which revenue each one bills, how they work together, and how Airbridge gets Superwall events."
+  },
+  "priceStrip": {
+    "a": { "big": "1%", "small": "of paywall-attributed revenue above $10,000 a month" },
+    "b": { "big": "0.7%", "small": "Billing, plus 2.9% + $0.30 per card charge" }
+  },
+  "estimator": {
+    "heading": { "grad": "Superwall vs Stripe cost calculator:", "rest": "the paywall fee and the Billing fee." },
+    "lede": "Enter the monthly revenue that converts through Superwall paywalls and is billed by Stripe. Superwall's fee and Stripe's Billing fee are both percentages of it. Card processing comes on top for every Stripe payment. The Airbridge box shows what attribution would add.",
+    "a": { "kind": "revShare", "pct": 1, "freeUpToMonthlyRevenue": 10000, "over": "all", "plan": "Paywall product" },
+    "b": { "kind": "revShare", "pct": 0.7, "plan": "Billing (pay-as-you-go)" },
+    "airbridge": "addon",
+    "defaults": { "paidInstalls": 10000, "mau": 30000, "eventsPerDay": 6, "revenue": 20000 },
+    "footnote": "Stripe processing isn't in the figure: 2.9% + $0.30 per successful domestic card charge, 1.5% more for international cards, 1% more with currency conversion. Revenue sold without a Superwall paywall carries no Superwall fee, and store purchases never reach Stripe, so the two meters rarely cover identical revenue. Airbridge estimate: monthly users × events per day × 2.4 data points."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": { "grad": "Superwall's 1% and Stripe's 0.7%", "rest": "as paywall revenue grows." },
+    "lede": "Superwall's line stays flat at zero up to $10,000 a month of paywall revenue, then steps up to 1% of all of it. Stripe's Billing line rises from the first dollar. Neither line includes card processing.",
+    "xUnit": "revenue",
+    "maxX": 100000,
+    "mauPerPaid": 3,
+    "revenuePerMau": 0.67,
+    "eventsPerDay": 6,
+    "volumes": [5000, 10000, 15000, 25000, 50000, 100000],
+    "assumption": "Every dollar on the x axis is a subscription that converts through a Superwall paywall and is billed by Stripe on the web. For the Airbridge line, revenue per monthly user is $0.67 at 6 events per user a day.",
+    "footnote": "Superwall: free to $10,000 a month of paywall-attributed revenue, then 1% of the full paywall-attributed amount, per its pricing example. Stripe: 0.7% of Billing volume, pay-as-you-go; the $620 annual plan isn't drawn."
+  },
+  "pricing": {
+    "heading": { "grad": "Superwall vs Stripe pricing:", "rest": "one meter against a fee stack." },
+    "lede": "Superwall charges for one thing, paywall conversions, and gives the rest away. Stripe charges for moving money, then for each product layered on top.",
+    "cards": [
+      {
+        "co": "Superwall paywalls",
+        "big": "1%",
+        "small": "of paywall-attributed revenue",
+        "rows": [
+          ["Free", "Up to $10,000 a month of paywall revenue"],
+          ["Renewals", "Traced back to the paywall and placement that earned them, for the subscription's life"],
+          ["Never billed", "Sales made without a Superwall paywall; imported subscribers"],
+          ["Infrastructure", "Entitlements, validation, webhooks, Query API: free at any scale"]
+        ]
+      },
+      {
+        "co": "Stripe",
+        "big": "2.9% + $0.30",
+        "small": "per domestic card charge",
+        "rows": [
+          ["Billing", "0.7% of subscription volume, or $620 a month up to $100,000"],
+          ["Card surcharges", "International +1.5%; currency conversion +1%; manual entry +0.5%"],
+          ["Merchant of record", "Managed Payments: 3.5% per transaction on top"],
+          ["Other add-ons", "Tax Basic 0.5%; Radar $0.05 per screen; Sigma from $15 a month"]
+        ]
+      }
+    ],
+    "footnote": "Superwall integrations are listed as free on every plan, and no per-event or per-user fees are published. Stripe's custom pricing (IC+, volume discounts) is available through sales, and Billing is custom above $1,000,000 a month."
+  },
+  "fit": {
+    "heading": { "grad": "Superwall, Stripe, or both:", "rest": "what fits your app?" },
+    "aPoints": [
+      "Want to test paywall design, placement and timing without app releases",
+      "Want campaigns with audiences, percentage splits and no-paywall holdouts",
+      "Sell mostly through the App Store and Google Play",
+      "Want web checkout added to an existing paywall for US iOS users"
+    ],
+    "bPoints": [
+      "Sell on the web and build your own checkout pages",
+      "Need invoices, quotes or usage-based plans",
+      "Need card payments outside a subscription app",
+      "Want Stripe as merchant of record for indirect tax"
+    ],
+    "both": [
+      "Web checkout (Superwall's runs on Stripe)",
+      "Customer self-service",
+      "iOS, Android and React Native SDKs",
+      "Stripe Managed Payments as merchant of record",
+      "AI tools for builders"
+    ],
+    "neither": "Stripe doesn't connect a payment to an ad. Superwall can, through its MMP integrations or its built-in attribution, but only for revenue that converts through its paywalls.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/superwall", "text": "Airbridge + Superwall guide" }
+  },
+  "table": {
+    "heading": { "grad": "Superwall vs Stripe features,", "rest": "row by row." },
+    "rows": [
+      {
+        "label": "Role",
+        "a": { "text": "Paywall and subscription layer; processes no payments" },
+        "b": { "text": "Payment processor; Billing runs subscriptions" }
+      },
+      {
+        "label": "What's metered",
+        "a": { "tier": { "label": "Paywall product", "kind": "paid" }, "text": "Revenue converting through a Superwall-rendered paywall" },
+        "b": { "tier": { "label": "Per charge", "kind": "paid" }, "text": "Each payment, plus Billing volume for subscriptions" }
+      },
+      {
+        "label": "Free allowance",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "$10,000 a month of paywall revenue; infrastructure free at any size" },
+        "b": { "tier": { "label": "None", "kind": "none" }, "text": "No setup or monthly fee, but no free volume" }
+      },
+      {
+        "label": "Stores covered",
+        "a": { "text": "App Store, Google Play, Stripe; custom stores such as Paddle. No Amazon or Roku" },
+        "b": { "tier": { "label": "Web only", "kind": "none" }, "text": "Store purchases go through Apple and Google" }
+      },
+      {
+        "label": "Paywall editor",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "One runtime for iOS, Android, React Native, Flutter, Capacitor, Unity and web" },
+        "b": { "tier": { "label": "Not offered", "kind": "none" }, "text": "Checkout pages only" }
+      },
+      {
+        "label": "Experiments",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Campaigns split new users by percentage, with holdouts that see no paywall" },
+        "b": { "tier": { "label": "Not listed", "kind": "none" }, "text": "No paywall or price tests" }
+      },
+      {
+        "label": "Web checkout",
+        "a": { "text": "Powered by Stripe; the Superwall Stripe app is required" },
+        "b": { "text": "Checkout, Payment Links and Stripe.js" }
+      },
+      {
+        "label": "Link out from iOS",
+        "a": { "tier": { "label": "US storefront", "kind": "paid" }, "text": "App2Web opens Stripe checkout in Safari or the default browser" },
+        "b": { "tier": { "label": "US", "kind": "paid" }, "text": "External Checkout page for US iOS apps; Session expires after 24 hours" }
+      },
+      {
+        "label": "Merchant of record",
+        "a": { "text": "Optional, by choosing Stripe as merchant of record for eligible web payments" },
+        "b": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Managed Payments, 3.5% per transaction, tax in 80+ countries" }
+      },
+      {
+        "label": "Ad attribution",
+        "a": { "text": "Built-in for Meta, with Google, Reddit, TikTok and ChatGPT Ads in beta; 24-hour iOS and 7-day Android match windows" },
+        "b": { "tier": { "label": "Not offered", "kind": "none" }, "text": "Conversion per checkout integration, not per ad" }
+      },
+      {
+        "label": "MMP integrations",
+        "a": { "text": "Live for Adjust and Airbridge, beta for AppsFlyer and Singular, Branch and Kochava coming" },
+        "b": { "tier": { "label": "Not listed", "kind": "none" }, "text": "No MMP integration in Stripe's docs used here" }
+      },
+      {
+        "label": "Self-service",
+        "a": { "text": "Customer Center, trial reminders, paywall surveys, refund protection" },
+        "b": { "tier": { "label": "Billing", "kind": "paid" }, "text": "Hosted portal: cancel, pause, change plan, update cards, 40 locales" }
+      },
+      {
+        "label": "Failed payments",
+        "a": { "tier": { "label": "Not listed", "kind": "none" }, "text": "Payment retries aren't among Superwall's listed features" },
+        "b": { "tier": { "label": "Billing", "kind": "paid" }, "text": "Smart Retries; Stripe says users recover 55% of failed payments on average" }
+      },
+      {
+        "label": "Data access",
+        "a": { "tier": { "label": "Free", "kind": "all" }, "text": "Query API with SQL access; webhooks" },
+        "b": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Sigma from $15 a month" }
+      },
+      {
+        "label": "Scale claimed",
+        "a": { "text": "$1.6B+ annual subscription revenue across 12,000+ apps" },
+        "b": { "text": "350,000+ companies on Stripe Billing" }
+      },
+      {
+        "label": "AI",
+        "a": { "text": "Superwall Agents, a 1-100 Demand Score, and a beta AI Chat Builder with Editor MCP" },
+        "b": { "text": "AI-trained Smart Retries; agent skills and CLI for coding agents" }
+      }
+    ],
+    "sourcesNote": "Superwall rows come from superwall.com/pricing and Superwall's docs; its web checkout details were read on the docs page and also seen in a search listing. Stripe rows come from stripe.com and docs.stripe.com. Sources are listed below."
+  },
+  "billing": {
+    "label": "Which revenue is billed",
+    "heading": { "grad": "Which revenue Superwall and Stripe", "rest": "each put on your invoice." },
+    "lede": "The two meters overlap only where a Superwall paywall sends a buyer to Stripe. Everywhere else, only one of them charges.",
+    "rows": [
+      {
+        "label": "App Store or Google Play sale via a Superwall paywall",
+        "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "Counts toward the 1% above $10,000" },
+        "b": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Stripe never processes it" }
+      },
+      {
+        "label": "Stripe web sale via a Superwall paywall",
+        "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "Paywall-attributed, so it counts" },
+        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "Processing, plus Billing for subscriptions" }
+      },
+      {
+        "label": "Stripe sale with no Superwall paywall",
+        "a": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Revenue Superwall didn't help earn is never billed" },
+        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "Processing and Billing as usual" }
+      },
+      {
+        "label": "Renewals",
+        "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "If traced back to a Superwall paywall" },
+        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "Each renewal charge on Stripe" }
+      },
+      {
+        "label": "Imported subscribers",
+        "a": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Including subscribers moved from RevenueCat" },
+        "b": { "text": "Not applicable" }
+      },
+      {
+        "label": "Webhooks and lookups",
+        "a": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Webhook delivery, entitlement lookups, historical imports" },
+        "b": { "text": "Not documented on Stripe's pricing pages" }
+      }
+    ],
+    "example": {
+      "title": "Superwall's own pricing example",
+      "text": "Superwall's pricing page works through an app with $50,000 a month in subscriptions:",
+      "cols": ["", "Monthly revenue", "Superwall fee"],
+      "rows": [
+        ["Converted through Superwall paywalls", "$25,000", "$250"],
+        ["Sold some other way", "$25,000", "$0"]
+      ],
+      "total": "Superwall bill: $250 a month; with no paywalls it would be $0"
+    },
+    "airbridgeNote": "Superwall sends trial, subscribe and unsubscribe events to Airbridge, which matches them to Meta, Google Ads, Apple Ads and TikTok campaigns on Airbridge Core.",
+    "airbridgeLink": { "href": "/en/product/integrations/superwall", "text": "Airbridge + Superwall" }
+  },
+  "platforms": {
+    "label": "SDKs",
+    "heading": { "grad": "Superwall vs Stripe SDKs", "rest": "and where they run." },
+    "sdks": {
+      "a": ["iOS", "Android", "React Native", "Flutter", "Expo", "Unity", "Web"],
+      "b": ["iOS", "Android", "React Native", "Stripe.js", "React Stripe.js", "Ruby", "Python", "Go", "Java", "Node", "PHP", ".NET"]
+    },
+    "rows": [
+      {
+        "label": "iOS",
+        "a": { "tier": { "label": "Supported", "kind": "all" }, "text": "Paywalls; Teleport Checkout from SDK 4.18.0" },
+        "b": { "text": "External Checkout documented for the US" }
+      },
+      {
+        "label": "Android",
+        "a": { "tier": { "label": "Supported", "kind": "all" }, "text": "Paywalls on Google Play" },
+        "b": { "text": "In-app processing as a third-party processor, documented for the US" }
+      },
+      {
+        "label": "Web",
+        "a": { "tier": { "label": "Supported", "kind": "all" }, "text": "Web SDK with React bindings; checkout on Stripe" },
+        "b": { "tier": { "label": "Supported", "kind": "all" }, "text": "Stripe.js and hosted Checkout" }
+      },
+      {
+        "label": "Open source",
+        "a": { "text": "SDKs on GitHub; Kotlin Multiplatform in beta" },
+        "b": { "text": "Not stated in the sources used here" }
+      }
+    ],
+    "note": "SDK lists from each vendor's site and docs. Superwall's minimum SDKs for the Airbridge integration: iOS 4.18.2, Android 2.8.8, Expo 1.7.0, Flutter 2.8.0."
+  },
+  "deepDives": [
+    {
+      "label": "App2Web",
+      "heading": { "grad": "Superwall web checkout on Stripe:", "rest": "what its docs describe." },
+      "lede": "Superwall's web checkout page says checkout is powered by Stripe, with an option to make Stripe the merchant of record for eligible payments. The Superwall Stripe app is required: with keys created by hand in Stripe, the payment sheet never opens.",
+      "items": [
+        { "title": "App2Web", "text": "For US storefront customers, an iOS paywall can link to Stripe checkout in Safari or the user's default browser. The docs don't describe other storefronts." },
+        { "title": "Getting back in the app", "text": "In the default Redeem mode, the buyer downloads the app and taps a redemption link; the SDK calls willRedeemLink, then didRedeemLink with the result. Redirect mode sends them to your own URL." },
+        { "title": "Teleport Checkout", "text": "A checkout page designed in the paywall editor, for iOS apps on SDK 4.18.0 or later. Stripe Managed Payments covers tax in 80+ countries." }
+      ],
+      "airbridgeNote": "Airbridge Core includes deferred deep links and short links, so a web buyer's return to the app can be measured too.",
+      "airbridgeLink": { "href": "/en/product/deep-linking", "text": "Airbridge deep linking" }
+    },
+    {
+      "label": "The meter",
+      "heading": { "grad": "Paywall-attributed revenue:", "rest": "what Superwall counts and skips." },
+      "lede": "Superwall says it has exactly one meter. A purchase is billable when it converts through a Superwall-rendered <a href=\"/en/glossary/paywall\">paywall</a>, and its renewals stay attributed to that paywall and placement for life.",
+      "items": [
+        { "title": "Skipped", "text": "Subscriptions sold anywhere else, subscribers imported from a previous backend, webhook delivery, entitlement lookups and historical imports." },
+        { "title": "Web sales", "text": "The pricing page doesn't spell out web checkout. Under its rule, a Stripe sale counts only if a Superwall paywall converted it." },
+        { "title": "Compared with Stripe", "text": "Stripe charges every successful payment it processes, whatever screen led to it, plus 0.7% on subscription volume." }
+      ]
+    },
+    {
+      "label": "Attribution",
+      "heading": { "grad": "From paywall to ad campaign:", "rest": "Superwall's options." },
+      "lede": "Stripe reports payments, not the ad behind them. Superwall offers two routes: forwarding events to an <a href=\"/en/glossary/mobile-measurement-partner-mmp\">MMP</a>, or its own install attribution.",
+      "items": [
+        { "title": "To Airbridge", "text": "Superwall forwards webhook events untransformed: trial start to airbridge.startTrial, paid starts and renewals to airbridge.subscribe, cancellations to airbridge.unsubscribe. Pass the Airbridge device ID before any purchase." },
+        { "title": "Superwall as your MMP", "text": "Matches an install to a recent ad click within 24 hours on iOS or 7 days on Android, without IDFA. iOS and Android only." },
+        { "title": "Targeting by campaign", "text": "acquisition_ attributes from an MMP's SDK callback can target paywalls by campaign; docs map AppsFlyer, Adjust, Branch and Singular." }
+      ],
+      "airbridgeNote": "Airbridge Core includes the Superwall integration and measures Meta, Google Ads, Apple Ads and TikTok, from $40 a month.",
+      "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/superwall", "text": "Set up Superwall with Airbridge" }
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "Superwall or Stripe", "rest": "for your situation?" },
+    "items": [
+      { "title": "Superwall vs RevenueCat vs Stripe: what does each one do?", "text": "Superwall runs paywalls and experiments, RevenueCat is a subscription backend, and Stripe processes web payments. Superwall's infrastructure is free, and it documents a path to import subscribers from RevenueCat without billing them." },
+      { "title": "We sell on the web with Stripe. Is Superwall worth adding?", "text": "If you also have an iOS or Android app whose paywall you want to test, yes. If all sales happen on your website, Stripe alone covers checkout, and Superwall would bill nothing it didn't convert." },
+      { "title": "Which is cheaper at $20,000 a month?", "text": "If all $20,000 converts through Superwall and bills on Stripe: Superwall $200, Stripe Billing $140, plus Stripe processing. Under $10,000 of paywall revenue, Superwall costs nothing." },
+      { "title": "Can US iPhone users buy on the web from a Superwall paywall?", "text": "Yes. App2Web opens Stripe checkout in Safari for US storefront customers, and the buyer returns to the app through a redemption link." },
+      { "title": "Who handles sales tax and VAT on web purchases?", "text": "Stripe. Superwall's checkout can make Stripe merchant of record for eligible payments, and Stripe's Managed Payments costs 3.5% per transaction." },
+      { "title": "Which helps more with failed renewals?", "text": "On the web, Stripe's Smart Retries. Superwall's retention tools work earlier: trial reminders, cancellation surveys and Apple Retention Messaging campaigns." }
+    ]
+  },
+  "faq": [
+    { "q": "Does Superwall process payments?", "a": "No. Superwall's pricing page says Apple, Google and Stripe process payments. Superwall renders paywalls, runs experiments and tracks subscriptions." },
+    { "q": "How much does Superwall cost?", "a": "The subscription infrastructure is free. Paywalls are free up to $10,000 a month in paywall-attributed revenue, then 1% of that revenue. Integrations are free on every plan." },
+    { "q": "What does Stripe charge for subscriptions?", "a": "2.9% + $0.30 per successful domestic card charge, plus 0.7% of Billing volume on pay-as-you-go. The annual Billing plan is $620 a month for up to $100,000 of volume." },
+    { "q": "Does Superwall use Stripe for web checkout?", "a": "Yes. Superwall's docs say web checkout is powered by Stripe and requires the Superwall Stripe app. Paddle can be sold through custom store products." },
+    { "q": "Does Superwall charge on revenue that doesn't go through a paywall?", "a": "No. Subscriptions sold without a Superwall paywall and subscribers imported from another backend are never billed." },
+    { "q": "Is App2Web available outside the US?", "a": "Superwall's docs describe it for US storefront customers only. Stripe's own app-to-web guide is also written for US iOS apps." },
+    { "q": "Can Superwall send subscription events to Airbridge?", "a": "Yes. It forwards trials, paid starts, renewals and cancellations, and supports server-side SKAdNetwork conversion values. See the <a href=\"https://help.airbridge.io/en/guides/superwall\">Airbridge Superwall guide</a>." }
+  ],
+  "related": [
+    { "label": "Superwall vs RevenueCat", "href": "/en/superwall-vs-revenuecat", "desc": "Paywall layer vs backend" },
+    { "label": "RevenueCat vs Stripe", "href": "/en/revenuecat-vs-stripe", "desc": "Backend on Stripe" },
+    { "label": "Adapty vs Stripe", "href": "/en/adapty-vs-stripe", "desc": "Paywalls and analytics on Stripe" },
+    { "label": "Adapty vs Superwall", "href": "/en/adapty-vs-superwall", "desc": "Two paywall builders" },
+    { "label": "Airbridge + Superwall", "href": "/en/product/integrations/superwall", "desc": "Subscription events in Airbridge" },
+    { "label": "Web-to-app attribution with web checkout", "href": "/en/blog/web-to-app-attribution-web-checkout", "desc": "Measuring web checkout funnels" },
+    { "label": "Paywall conversion rate calculator", "href": "/en/paywall-conversion-rate-calculator", "desc": "Benchmark your paywall" },
+    { "label": "Hard vs soft paywalls", "href": "/en/blog/hard-vs-soft-paywalls", "desc": "Choosing a paywall type" }
+  ],
+  "sources": [
+    { "label": "Superwall pricing", "url": "https://superwall.com/pricing" },
+    { "label": "Superwall homepage", "url": "https://superwall.com/" },
+    { "label": "Superwall web checkout", "url": "https://superwall.com/docs/web-checkout" },
+    { "label": "Superwall custom stores", "url": "https://superwall.com/docs/integrations/custom-stores" },
+    { "label": "Superwall integrations directory", "url": "https://superwall.com/integrations" },
+    { "label": "Superwall: Airbridge integration", "url": "https://superwall.com/docs/integrations/airbridge" },
+    { "label": "Superwall as your MMP", "url": "https://superwall.com/docs/integrations/mmp" },
+    { "label": "Superwall: target paywalls by ad campaign", "url": "https://superwall.com/docs/dashboard/dashboard-campaigns/target-by-ad-campaign" },
+    { "label": "Superwall campaigns", "url": "https://superwall.com/docs/dashboard/dashboard-campaigns/campaigns" },
+    { "label": "Superwall paywall editor", "url": "https://superwall.com/docs/dashboard/dashboard-creating-paywalls/paywall-editor-overview" },
+    { "label": "Superwall: move from RevenueCat", "url": "https://superwall.com/docs/integrations/move-from-revenuecat" },
+    { "label": "Stripe pricing", "url": "https://stripe.com/pricing" },
+    { "label": "Stripe card surcharges", "url": "https://stripe.com/pricing/local-payment-methods" },
+    { "label": "Stripe Billing pricing", "url": "https://stripe.com/billing/pricing" },
+    { "label": "Stripe Billing", "url": "https://stripe.com/billing" },
+    { "label": "Stripe: in-app digital goods", "url": "https://docs.stripe.com/mobile/digital-goods" },
+    { "label": "Stripe: iOS digital goods with Checkout", "url": "https://docs.stripe.com/mobile/digital-goods/checkout" },
+    { "label": "Stripe customer portal", "url": "https://docs.stripe.com/customer-management" },
+    { "label": "Stripe Managed Payments", "url": "https://stripe.com/managed-payments" },
+    { "label": "Stripe SDKs", "url": "https://docs.stripe.com/sdks" },
+    { "label": "Airbridge Help Center: Superwall", "url": "https://help.airbridge.io/en/guides/superwall" },
+    { "label": "Airbridge pricing", "url": "https://www.airbridge.io/en/pricing" }
+  ]
+}

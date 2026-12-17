@@ -1,0 +1,280 @@
+{
+  "slug": "singular-vs-tenjin",
+  "locale": "en",
+  "category": "MMP",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "Singular", "site": "singular.net" },
+  "b": { "name": "Tenjin", "site": "tenjin.com" },
+  "seo": {
+    "title": "Singular vs Tenjin: Pricing & Features Comparison",
+    "description": "Singular vs Tenjin: $0.05 per conversion vs flat tiers, where the bills cross, ad revenue and web add-ons, 1,200+ vs 1000+ cost sources, SKAN and windows."
+  },
+  "author": { "name": "Hyunjong Choi", "role": "GTM Lead, Airbridge", "url": "https://www.linkedin.com/in/hyunjong-choi/" },
+  "disclosure": "Airbridge competes with Singular and Tenjin as a mobile measurement partner. Facts about both vendors come from their own pricing pages, help centers and docs, listed under Sources.",
+  "hero": {
+    "label": "MMP comparison",
+    "heading": { "grad": "Singular vs Tenjin:", "rest": "a five-cent rate against a staircase." },
+    "lede": "Singular and Tenjin both bill attributed conversions and both publish the price. Singular charges $0.05 for each one on Growth, so the bill rises in a straight line. Tenjin sells flat tiers, so the bill jumps and then holds. This page works out where the two meet, which Singular features are sold as add-ons, and what each measures beyond the phone."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> above 4,000 conversions a month Tenjin's list price is lower at every published volume, reaching $1,000 against Singular's $5,000 at 100,000, and ad revenue comes bundled. Pick Singular if you need its 1,200+ cost connectors, seven SKAN conversion models, CTV, PC and console attribution, or an Enterprise SLA.",
+    "bullets": [
+      "<b>Singular Growth</b> costs $0.05 per conversion with no published minimum, after a Free plan of 15,000 paid conversions. A 14-day Growth trial needs no credit card.",
+      "<b>Tenjin</b> is free to 2,000 conversions a month, then $200 for 10,000, $400 for 25,000, $700 for 50,000 and $1,000 for 100,000. Enterprise is quoted.",
+      "<b>The meters differ.</b> Singular counts attributed installs and Android re-engagements, and on iOS the higher of attributed or SKAN installs. Tenjin counts installs from any tracked campaign, paid or not.",
+      "<b>Add-ons vs all-in.</b> Singular's plan comparison lists ad monetization analytics, ad revenue attribution, web attribution and ETL as add-ons. Tenjin's pricing page says it has no add-ons.",
+      "<b>At 15,000 conversions</b> Singular lists $750 and Tenjin $400. Airbridge Core is $40 for a 30,000-user app."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/singular-vs-tenjin for a mobile UA manager. Compare Singular's $0.05 per-conversion pricing with Tenjin's flat tiers and say where the costs cross, then compare what each bills, ad revenue, web attribution, cost connectors, SKAN, attribution windows, CTV and PC/console, data exports, MCP and support. Say which team each suits and mention the cheaper alternative the page covers."
+  },
+  "priceStrip": {
+    "a": { "big": "$0.05", "small": "per conversion on Growth" },
+    "b": { "big": "$200/mo", "small": "S tier, 10,000 conversions" }
+  },
+  "estimator": {
+    "heading": { "grad": "Singular vs Tenjin cost calculator:", "rest": "rate or tier at your volume." },
+    "lede": "Set monthly attributed conversions. Singular's figure is $0.05 times the volume; Tenjin's is the smallest tier that covers it. Airbridge Core is priced on data points.",
+    "a": { "kind": "perUnit", "unit": "paidInstalls", "rate": 0.05, "plan": "Growth" },
+    "b": {
+      "kind": "tiers",
+      "unit": "paidInstalls",
+      "tiers": [
+        { "upTo": 2000, "monthly": 0, "name": "Free" },
+        { "upTo": 10000, "monthly": 200, "name": "S" },
+        { "upTo": 25000, "monthly": 400, "name": "M" },
+        { "upTo": 50000, "monthly": 700, "name": "L" },
+        { "upTo": 100000, "monthly": 1000, "name": "XL" },
+        { "upTo": null, "monthly": null, "name": "Enterprise" }
+      ]
+    },
+    "airbridge": "compare",
+    "defaults": { "paidInstalls": 15000, "mau": 30000, "eventsPerDay": 6, "revenue": 0 },
+    "footnote": "List prices. Singular's Free plan covers 15,000 paid conversions; the pricing page doesn't say whether that allowance resets, so the calculator leaves it out. Singular's add-ons are not priced publicly. Tenjin bills $0.04 per conversion above Free's 2,000 and up to $0.03 above a paid tier, so overage can beat the next tier. Airbridge: monthly active users × events per day × 2.4."
+  },
+  "costCurve": {
+    "label": "Crossover chart",
+    "heading": { "grad": "Singular vs Tenjin cost:", "rest": "where a line meets a staircase." },
+    "lede": "Singular's line adds $50 for every 1,000 conversions. Tenjin's S tier costs $200, which Singular's line reaches at 4,000 conversions. From there to 100,000 the line stays above every Tenjin step, and the gap widens to $4,000 a month at the top.",
+    "xUnit": "paidInstalls",
+    "maxX": 100000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0,
+    "eventsPerDay": 6,
+    "volumes": [2000, 4000, 10000, 15000, 25000, 50000, 100000],
+    "assumption": "The Airbridge line assumes 2 monthly active users per monthly attributed conversion and 6 events per user per day. Use the calculator to test your own numbers.",
+    "footnote": "Singular: $0.05 × conversions on Growth, with no free allowance applied. Tenjin: Free to 2,000, S $200 to 10,000, M $400 to 25,000, L $700 to 50,000, XL $1,000 to 100,000, then a quote. Below 4,000, Singular's line sits under Tenjin's S tier, but Tenjin Free plus $0.04 overage stays under both."
+  },
+  "pricing": {
+    "heading": { "grad": "Singular vs Tenjin pricing:", "rest": "per conversion, or per tier." },
+    "lede": "Both publish a free plan, a self-serve price and a quoted Enterprise plan. Effective cost per conversion at the top of each Tenjin tier is $0.020 on S, $0.016 on M, $0.014 on L and $0.010 on XL, against Singular's flat $0.05.",
+    "cards": [
+      {
+        "co": "Singular Growth",
+        "big": "$0.05",
+        "small": "per attributed conversion",
+        "rows": [
+          ["Free plan", "15,000 paid conversions, no credit card; pages lock when used up, data keeps flowing"],
+          ["Trial", "Growth starts as a 14-day trial without a card"],
+          ["Counted", "Attributed installs, Android re-engagements; on iOS the higher of attributed or SKAN installs"],
+          ["Listed add-ons", "Ad monetization analytics, ad revenue attribution, web attribution, ETL"],
+          ["Enterprise", "Custom; pay by ad spend or by conversions"]
+        ]
+      },
+      {
+        "co": "Tenjin All-Inclusive",
+        "big": "$200",
+        "small": "a month for 10,000 conversions",
+        "rows": [
+          ["Free plan", "2,000 conversions a month with every product; $0.04 each above"],
+          ["Larger tiers", "$400 for 25,000, $700 for 50,000, $1,000 for 100,000"],
+          ["Counted", "Installs attributed to any campaign, paid or unpaid; organics free"],
+          ["Listed add-ons", "None"],
+          ["Annual", "Ten times the monthly price, for example $4,000 a year for M"]
+        ]
+      }
+    ],
+    "footnote": "Singular Enterprise adds a dedicated CSM, an enterprise-grade SLA, cross-device attribution, 365-day cohorts and SSO. Tenjin Enterprise adds its lowest per-conversion price, dedicated IM support and UA consulting."
+  },
+  "fit": {
+    "heading": { "grad": "Singular or Tenjin:", "rest": "which fits your UA team?" },
+    "aPoints": [
+      "Ship on PC or console (Steam, Epic, Switch, PlayStation, Xbox, GOG) or run CTV campaigns",
+      "Want cost from 1,200+ connectors including agency, influencer and offline spend",
+      "Rely on SKAN modeling: seven conversion models and d7 and d30 revenue estimates",
+      "Need warehouse delivery to Snowflake, BigQuery, Redshift or Databricks"
+    ],
+    "bPoints": [
+      "Attribute more than 4,000 conversions a month and want the lower list price",
+      "Earn most revenue from ads and want ad revenue LTV without an add-on",
+      "Prefer one product list on every plan, with nothing to negotiate",
+      "Want an MCP server that edits campaigns and callbacks, not just reads"
+    ],
+    "both": ["Published self-serve price", "Free plan", "Cost aggregation", "SKAN", "Deferred deep links", "Fraud prevention", "Raw data exports", "MCP server"],
+    "neither": "If all your spend runs through Meta, Google Ads, Apple Ads and TikTok, paying per conversion or per tier may be more than the job needs.",
+    "airbridgeLink": { "href": "/en/pricing", "text": "See Airbridge pricing" }
+  },
+  "table": {
+    "heading": { "grad": "Singular vs Tenjin features,", "rest": "and where each one sits." },
+    "rows": [
+      { "label": "Published price", "a": { "tier": { "label": "Growth", "kind": "paid" }, "text": "$0.05 per conversion; no minimum listed" }, "b": { "tier": { "label": "S to XL", "kind": "paid" }, "text": "$200 to $1,000 a month for 10,000 to 100,000 conversions" } },
+      { "label": "Free plan", "a": { "tier": { "label": "Free", "kind": "all" }, "text": "15,000 paid conversions; reset period not stated" }, "b": { "tier": { "label": "Free", "kind": "all" }, "text": "2,000 conversions every month" } },
+      { "label": "Ad revenue", "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Ad monetization analytics and ad revenue attribution listed as add-ons" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Aggregate and impression-level ad revenue LTV included" } },
+      { "label": "Cost connectors", "a": { "tier": { "label": "Free+", "kind": "all" }, "text": "1,200+ cost data connectors" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "1000+ ad networks" } },
+      { "label": "Cost detail", "a": { "text": "Creative, audience, bid, publisher, keyword and geo; agency, influencer and offline costs" }, "b": { "text": "Campaign, country, source ID and creative, as deep as each network allows" } },
+      { "label": "Web attribution", "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "URL builder, web SDK and cross-subdomain attribution" }, "b": { "text": "Web-to-app tracking links; a web SDK is not documented" } },
+      { "label": "SKAN", "a": { "tier": { "label": "Free+", "kind": "all" }, "text": "Seven conversion models; SKAN Cohorts estimate d7 and d30 revenue" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Free; your own schema, ad revenue mapped to values" } },
+      { "label": "AdAttributionKit", "a": { "text": "App-level postbacks supported; standard postbacks not yet in reports" }, "b": { "text": "Not documented" } },
+      { "label": "Default windows", "a": { "text": "7-day click (30 max), 24-hour probabilistic (168 max), 24-hour view" }, "b": { "text": "7-day click and 24-hour view; probabilistic has its own toggles" } },
+      { "label": "Window overrides", "a": { "text": "Per app and partner, and per tracking link" }, "b": { "text": "Per channel, copyable to every channel at once" } },
+      { "label": "CTV, PC and console", "a": { "text": "CTV with a 1 to 72-hour lookback; Steam, Epic, Switch, PlayStation, Xbox, GOG" }, "b": { "text": "Not documented" } },
+      { "label": "Warehouse delivery", "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Marketing ETL: user-level hourly, aggregated every 6 hours" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Hourly Parquet to S3 or GCS, open beta" } },
+      { "label": "Fraud", "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "50+ detection methods; custom rules on Enterprise" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Mean-time-to-install click blocking; purchase fraud flags" } },
+      { "label": "Cohorts and LTV", "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Cohorts up to 365 days" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Lifetime cohorts; LTV predicted to D365 from Day 2 and Day 4" } },
+      { "label": "MCP server", "a": { "text": "Reports from plain-language questions; write tools not documented" }, "b": { "text": "Reads and writes campaigns, apps, callbacks, Site ID filters" } },
+      { "label": "Support and SLA", "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Technical support on Growth; CSM and enterprise-grade SLA on Enterprise" }, "b": { "text": "Dedicated IM and UA consulting on Enterprise; no SLA published" } }
+    ],
+    "sourcesNote": "Singular plan gates come from singular.net/pricing; some help-center facts come from search results because support.singular.net blocks automated reads. Tenjin facts come from tenjin.com/pricing and its docs."
+  },
+  "packages": {
+    "vendor": "a",
+    "label": "Singular plans",
+    "heading": { "grad": "Singular pricing plans:", "rest": "what Free, Growth and Enterprise add." },
+    "lede": "Tenjin has one product list for every tier, so the plan detail that matters here is Singular's. These gates come from its pricing page.",
+    "plans": ["Free", "Growth", "Enterprise"],
+    "rows": [
+      { "label": "Price", "cells": ["$0, 15,000 paid conversions", "$0.05 per conversion", "Custom, by ad spend or conversions"] },
+      { "label": "Support", "cells": ["Not listed", "Technical support, Customer Experience Team, 1-on-1 onboarding", "Dedicated CSM, enterprise-grade SLA"] },
+      { "label": "Links", "cells": ["Deep links and deferred deep links", "Adds custom link domains", "Adds link manager API, web-to-app banners"] },
+      { "label": "Data out", "cells": ["Device-level exports, Reporting API", "Adds webhooks and BI postbacks", "Adds customizable ETL schemas"] },
+      { "label": "Attribution", "cells": ["Mobile, SKAN, fraud prevention", "Same as Free", "Adds cross-device, SDK plus S2S"] },
+      { "label": "Analysis", "cells": ["ROI, cost, creative reports, SKAN cohort prediction", "Same as Free", "Adds 365-day cohorts, audiences"] },
+      { "label": "Access control", "cells": ["GDPR and CCPA API", "GDPR and CCPA API", "Adds SSO, 2FA, custom retention rules"] }
+    ],
+    "addonsHeading": "Items Singular lists as add-ons",
+    "addonsBadge": "Listed as add-on",
+    "addons": [
+      { "name": "Ad monetization analytics", "text": "Ad revenue from AppLovin MAX, LevelPlay, AdMob, Meta Audience Network and Chartboost, with eCPM, ARPDAU and fill rate." },
+      { "name": "Ad revenue attribution", "text": "Fed by mediation SDK events, user-level mediation APIs or Singular's estimate, with real-time postbacks to networks." },
+      { "name": "Web attribution", "text": "URL builder, web SDK and cross-subdomain attribution." },
+      { "name": "Marketing ETL", "text": "Snowflake, BigQuery, Redshift, Databricks, S3, SFTP, Tableau and Looker; 95% of user-level events land within 3 hours." },
+      { "name": "Private Cloud", "text": "A dedicated environment, offered on Enterprise." }
+    ],
+    "note": "The Free card also lists ad monetization reporting and attribution, so ask Singular which part of ad revenue needs the add-on. Add-on prices are not published."
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": { "grad": "What Singular and Tenjin", "rest": "count as a conversion." },
+    "lede": "A conversion is not the same unit at both vendors, so check your mix before comparing totals. Retargeting-heavy Android apps and iOS apps with many SKAN installs count more on Singular; apps with many influencer or email campaigns count more on Tenjin.",
+    "rows": [
+      { "label": "Paid installs", "a": { "tier": { "label": "Counted", "kind": "top" }, "text": "Attributed installs" }, "b": { "tier": { "label": "Counted", "kind": "top" }, "text": "Installs attributed to a campaign" } },
+      { "label": "Unpaid campaigns", "a": { "tier": { "label": "Not stated", "kind": "none" }, "text": "Email, SMS and cross-promo tracking included; billing treatment not spelled out" }, "b": { "tier": { "label": "Counted", "kind": "top" }, "text": "Also counts attributed influencer, QR, cross-promo and email installs" } },
+      { "label": "Android re-engagements", "a": { "tier": { "label": "Counted", "kind": "top" }, "text": "Billable" }, "b": { "tier": { "label": "Not stated", "kind": "none" }, "text": "Measured; billing not stated" } },
+      { "label": "iOS and SKAN", "a": { "tier": { "label": "Counted", "kind": "top" }, "text": "The higher of attributed installs or SKAN installs" }, "b": { "tier": { "label": "Free", "kind": "all" }, "text": "SKAdNetwork solution free for all customers" } },
+      { "label": "Web", "a": { "tier": { "label": "Conditional", "kind": "paid" }, "text": "Billable if the device sends a non-session event within 30 days of the click" }, "b": { "text": "Web-to-app link installs count as attributed installs" } },
+      { "label": "Organic installs", "a": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Always free" }, "b": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Not counted or charged" } },
+      { "label": "Past the allowance", "a": { "tier": { "label": "Per unit", "kind": "paid" }, "text": "Free plan pages lock until you buy more or upgrade" }, "b": { "tier": { "label": "Per unit", "kind": "paid" }, "text": "$0.04 on Free, up to $0.03 on paid tiers" } }
+    ],
+    "airbridgeNote": "Airbridge Core counts data points, not conversions: 500,000 a month for $40, then $0.0001 each.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/plans-and-payments", "text": "How Airbridge counts usage" }
+  },
+  "deepDives": [
+    {
+      "label": "Crossover math",
+      "heading": { "grad": "When Singular's rate beats", "rest": "Tenjin's tiers, and when it doesn't." },
+      "lede": "A per-unit price beats a flat tier only while volume stays under the tier price divided by the rate. With Singular at $0.05, those break-even points are 4,000 conversions for Tenjin S, 8,000 for M, 14,000 for L and 20,000 for XL.",
+      "items": [
+        { "title": "Only one gap", "text": "Each break-even except S falls below the start of its own tier, so Tenjin is lower across M, L and XL. The single band where Singular's list price wins is 2,001 to 3,999 conversions against Tenjin S." },
+        { "title": "Overage closes it", "text": "On Tenjin Free, 3,000 conversions cost $40 in overage against Singular's $150. Free plus overage stays the cheaper Tenjin option until 7,000, where it matches S at $200." },
+        { "title": "Free allowances", "text": "Singular's 15,000 free conversions can cover a launch month on their own. Tenjin's 2,000 come back every month." }
+      ],
+      "airbridgeNote": "Airbridge Core does not charge per conversion: from $40 a month with 500,000 data points and unlimited attribution.",
+      "airbridgeLink": { "href": "/en/pricing", "text": "Airbridge pricing" }
+    },
+    {
+      "label": "Ad revenue",
+      "heading": { "grad": "Ad-monetized apps:", "rest": "a listed add-on or part of the bundle." },
+      "lede": "For a game paid by ads, <a href=\"/en/glossary/return-on-ad-spend-roas\">ROAS</a> needs ad revenue next to spend. Both vendors pull it from <a href=\"/en/glossary/mediation-platform\">mediation platforms</a>; they package it differently.",
+      "items": [
+        { "title": "Singular", "text": "Reports eCPM, ARPDAU and fill rate from MAX, LevelPlay, AdMob, Meta Audience Network and Chartboost, and can post ad revenue to networks in real time. The plan comparison lists both ad revenue products as add-ons." },
+        { "title": "Tenjin", "text": "Aggregate ad revenue LTV is free in the ROI dashboard. Seven mediation setups are documented, including CloudX, TopOn and TradPlus, and data refreshes every 2 to 3 hours." },
+        { "title": "Ask before you sign", "text": "Get Singular's add-on price in writing and add it to the $0.05 rate when you compare totals." }
+      ],
+      "airbridgeLink": { "href": "/en/solutions/gaming", "text": "Airbridge for games" },
+      "airbridgeNote": "Airbridge's Growth plan, priced on request, adds 330+ ad networks and raw data export."
+    },
+    {
+      "label": "Beyond mobile",
+      "heading": { "grad": "TV, PC and console:", "rest": "Singular's wider map." },
+      "lede": "Tenjin's docs cover iOS, Android and third-party Android stores. Singular documents several more surfaces; plan gating for them isn't published.",
+      "items": [
+        { "title": "PC and console", "text": "Steam, Epic Games Store, Nintendo Switch, PlayStation, Xbox and GOG, using the web SDK, server-side game events and a shared match ID rather than a console SDK." },
+        { "title": "Connected TV", "text": "A TV ad view is matched to a later mobile install on the same household IP, with a 24-hour default lookback that can run from 1 to 72 hours." },
+        { "title": "Web", "text": "Web attribution is an add-on, and a web conversion counts only if the device sends a non-session event within 30 days of the click." }
+      ],
+      "airbridgeLink": { "href": "/en/solutions/pc-console-gaming", "text": "Airbridge for PC and console games" }
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "Singular or Tenjin", "rest": "in practice." },
+    "items": [
+      { "title": "Which costs less at 15,000 conversions a month?", "text": "Tenjin's M tier at $400 a month. Singular's Growth rate comes to $750 at the same volume, before any add-ons." },
+      { "title": "Is Singular ever cheaper than Tenjin?", "text": "At list prices, only between 2,001 and 3,999 conversions if you'd otherwise buy Tenjin's S tier. Staying on Tenjin Free and paying $0.04 overage is lower still." },
+      { "title": "Which suits a hybrid-casual game?", "text": "Tenjin, if ad revenue drives LTV and you want it without an extra contract. Singular, if you need its SKAN cohort estimates or later plan to ship the same game on PC or console." },
+      { "title": "Which is better for a studio shipping to Steam or consoles?", "text": "Singular documents Steam, Epic, Switch, PlayStation, Xbox and GOG attribution. Tenjin's docs don't cover PC or console." },
+      { "title": "Which has more ad network cost data?", "text": "Singular claims 1,200+ cost connectors; Tenjin claims 1000+ ad networks. Both are on the free plans, so check that your long-tail networks are on each list." },
+      { "title": "Which works better with AI agents?", "text": "Tenjin's MCP server can change campaigns, apps and callbacks after a dry run. Singular's MCP runs reports from plain-language questions and can help write SDK code in beta." }
+    ]
+  },
+  "faq": [
+    { "q": "How much does Singular cost compared with Tenjin?", "a": "Singular Growth is $0.05 per attributed conversion. Tenjin is $0 to 2,000 conversions, $200 to 10,000, $400 to 25,000, $700 to 50,000 and $1,000 to 100,000. At 50,000 conversions that is $2,500 against $700." },
+    { "q": "Does the Singular free plan reset every month?", "a": "Singular's pricing page lists 15,000 paid conversions on Free without saying whether they renew. Its help center says that when they run out, account pages lock until you buy more or upgrade, while data collection carries on." },
+    { "q": "Is ad revenue included on Singular and Tenjin?", "a": "Tenjin includes ad revenue on every plan and says it has no add-ons. Singular's plan comparison lists ad monetization analytics and ad revenue attribution as add-ons, with no published price." },
+    { "q": "How do their default attribution windows compare?", "a": "Both default to a 7-day click and a 24-hour view window. Singular's click window goes up to 30 days and its probabilistic window runs 24 hours by default, up to 168. Tenjin lets you override windows per channel." },
+    { "q": "Which has better SKAN support?", "a": "Singular offers seven conversion models, SKAN 4 with three postbacks over 35 days, and d7 and d30 revenue estimates with confidence intervals. Tenjin's SKAN tools are free and let you upload your own schema and map ad revenue to values." },
+    { "q": "Can I send data to my warehouse?", "a": "Tenjin's Cloud Data Exporter writes hourly Parquet files to S3 or Google Cloud Storage on every plan, in open beta. Singular's Marketing ETL reaches Snowflake, BigQuery, Redshift and Databricks and is listed as an add-on below Enterprise." },
+    { "q": "Is there a cheaper option than Singular or Tenjin?", "a": "Airbridge Core starts at $40 a month with 500,000 data points and a 14-day free trial, for Meta, Google Ads, Apple Ads and TikTok. At 15,000 conversions Singular lists $750 and Tenjin $400; a 30,000-user app at 6 events a day stays within Core's $40." }
+  ],
+  "related": [
+    { "label": "Airbridge vs Singular", "href": "/en/compare/airbridge-vs-singular", "desc": "How Airbridge compares with Singular" },
+    { "label": "AppsFlyer vs Singular", "href": "/en/appsflyer-vs-singular", "desc": "Two per-conversion rates" },
+    { "label": "AppsFlyer vs Tenjin", "href": "/en/appsflyer-vs-tenjin", "desc": "Metered rate against flat tiers" },
+    { "label": "Kochava vs Tenjin", "href": "/en/kochava-vs-tenjin", "desc": "Two published plan ladders" },
+    { "label": "Branch vs Tenjin", "href": "/en/branch-vs-tenjin", "desc": "Quoted plans against published tiers" },
+    { "label": "Best Singular alternatives", "href": "/en/blog/best-singular-alternatives-in-2026-key-features-to-evaluate-before-you-switch", "desc": "Features to check before you switch" },
+    { "label": "MMP conversion fees and ROI", "href": "/en/blog/mmp-conversion-fee-roi", "desc": "When per-conversion pricing pays off" },
+    { "label": "Cross-platform game measurement", "href": "/en/blog/cross-platform-gaming-measurement", "desc": "Measuring players across devices" }
+  ],
+  "sources": [
+    { "label": "Singular pricing and plan comparison", "url": "https://www.singular.net/pricing/" },
+    { "label": "Singular help: Free Tier FAQ", "url": "https://support.singular.net/hc/en-us/articles/20605832449307-Singular-s-FREE-Tier-FAQ" },
+    { "label": "Singular help: web attribution FAQ", "url": "https://support.singular.net/hc/en-us/articles/360041876791-Web-Attribution-FAQ" },
+    { "label": "Singular cost aggregation", "url": "https://www.singular.net/cost-aggregation/" },
+    { "label": "Singular SKAdNetwork", "url": "https://www.singular.net/skadnetwork/" },
+    { "label": "Singular help: AdAttributionKit and product updates", "url": "https://support.singular.net/hc/en-us/articles/360061042971" },
+    { "label": "Singular help: attribution windows", "url": "https://support.singular.net/hc/en-us/articles/115000526963" },
+    { "label": "Singular help: partner lookback configuration", "url": "https://support.singular.net/hc/en-us/articles/360044494651" },
+    { "label": "Singular mobile attribution", "url": "https://www.singular.net/mobile-attribution/" },
+    { "label": "Singular fraud prevention", "url": "https://www.singular.net/fraud-prevention/" },
+    { "label": "Singular help: CTV attribution", "url": "https://support.singular.net/hc/en-us/articles/13581281810331" },
+    { "label": "Singular PC and console", "url": "https://www.singular.net/pc-and-console/" },
+    { "label": "Singular Marketing ETL", "url": "https://www.singular.net/marketing-data/marketing-etl" },
+    { "label": "Singular ad monetization analytics", "url": "https://www.singular.net/marketing-analytics/ad-monetization-analytics/" },
+    { "label": "Singular help: ad revenue attribution", "url": "https://support.singular.net/hc/en-us/articles/28125633935643" },
+    { "label": "Singular help: Singular MCP", "url": "https://support.singular.net/hc/en-us/articles/37923459892507-Singular-MCP" },
+    { "label": "Singular help: AI SDK integration via MCP", "url": "https://support.singular.net/hc/en-us/articles/58445691719323-AI-SDK-Integration-via-Singular-MCP" },
+    { "label": "Tenjin pricing", "url": "https://tenjin.com/pricing/" },
+    { "label": "Tenjin cost aggregation", "url": "https://tenjin.com/cost-aggregation/" },
+    { "label": "Tenjin Ad Monetization Suite", "url": "https://tenjin.com/ad-monetization-suite/" },
+    { "label": "Tenjin: automation APIs", "url": "https://tenjin.com/docs/automation-apis/" },
+    { "label": "Tenjin docs", "url": "https://tenjin.com/docs/" },
+    { "label": "Tenjin: user attribution overview", "url": "https://tenjin.com/docs/user-attribution-overview/" },
+    { "label": "Tenjin: attribution window setup", "url": "https://tenjin.com/docs/attribution-window-setup/" },
+    { "label": "Tenjin: web to app overview", "url": "https://tenjin.com/docs/web-to-app-overview/" },
+    { "label": "Tenjin: Cloud Data Exporter", "url": "https://tenjin.com/docs/cloud-data-exporter/" },
+    { "label": "Tenjin: fraud", "url": "https://tenjin.com/docs/fraud/" },
+    { "label": "Tenjin LTV Prediction", "url": "https://tenjin.com/ltv-prediction/" },
+    { "label": "Tenjin MCP server", "url": "https://tenjin.com/mcp-server/" },
+    { "label": "Airbridge pricing", "url": "https://www.airbridge.io/en/pricing" },
+    { "label": "Airbridge Help Center: plans and payments", "url": "https://help.airbridge.io/en/guides/plans-and-payments" }
+  ]
+}

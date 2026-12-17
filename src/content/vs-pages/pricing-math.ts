@@ -10,7 +10,7 @@ export type PriceModel =
   /** Rate per unit (e.g. $0.07 per paid install). Optional free units per month, or a one-off free allowance in year one. */
   | { kind: "perUnit"; unit: Unit; rate: number; freeMonthly?: number; freeAnnualFirstYear?: number; minMonthly?: number; plan?: string }
   /** Share of revenue (e.g. 1% of tracked revenue). `over: "excess"` charges only revenue above the free threshold. */
-  | { kind: "revShare"; pct: number; freeUpToMonthlyRevenue?: number; over?: "all" | "excess"; flatMonthly?: number; plan?: string }
+  | { kind: "revShare"; pct: number; freeUpToMonthlyRevenue?: number; over?: "all" | "excess"; flatMonthly?: number; plan?: string; /** true when a month exactly at the threshold is still free */ freeInclusive?: boolean }
   /** Published tiers by monthly volume. monthly: null means that tier is quote-only. upTo: null means no upper limit. */
   | { kind: "tiers"; unit: Unit; tiers: { upTo: number | null; monthly: number | null; name: string }[] }
   | { kind: "free"; plan?: string }
@@ -49,7 +49,7 @@ export function priceAt(m: PriceModel, x: Inputs): Price {
     case "revShare": {
       const r = x.revenue;
       const free = m.freeUpToMonthlyRevenue ?? 0;
-      if (r < free) return { monthly: m.flatMonthly ?? 0, tier: m.plan, detail: `Free up to ${usd(free)} of monthly revenue.` };
+      if (r < free || (m.freeInclusive && r === free)) return { monthly: m.flatMonthly ?? 0, tier: m.plan, detail: `Free up to ${usd(free)} of monthly revenue.` };
       const base = m.over === "excess" ? r - free : r;
       return {
         monthly: (base * m.pct) / 100 + (m.flatMonthly ?? 0),

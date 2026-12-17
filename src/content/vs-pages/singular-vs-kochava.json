@@ -1,0 +1,480 @@
+{
+  "slug": "singular-vs-kochava",
+  "locale": "en",
+  "category": "MMP",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "Singular", "site": "singular.net" },
+  "b": { "name": "Kochava", "site": "kochava.com" },
+  "seo": {
+    "title": "Singular vs Kochava: Pricing & Features Comparison",
+    "description": "Singular vs Kochava from their own docs: $0.05 per conversion vs $0/$500/$2,000 plans, cost connectors, web and ad revenue gates, PC and console, MMM."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge competes with both Singular and Kochava. Every fact about them on this page comes from their own pricing pages, help centers, product pages and blogs, listed in the sources at the bottom.",
+  "hero": {
+    "label": "Two published price lists",
+    "heading": { "grad": "Singular vs Kochava:", "rest": "a per-conversion line vs a plan staircase." },
+    "lede": "Both vendors print prices, which few MMPs do. Singular charges $0.05 for each paid conversion on Growth; Kochava sells flat steps at $0, from $500 and from $2,000 a month. Which costs less depends on where your volume lands, and on which features each one keeps behind an add-on or a higher step."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> from 10,000 to 33,000 paid installs a month, Kochava Foundation's $500 starting price sits below Singular's Growth list price ($500 to $1,650). Choose Kochava for a flat monthly bill, CTV on the free plan and productized MMM (AIM). Choose Singular for cost data from 1,200+ connectors on every plan, PC and console games, and a bill that tracks each paid conversion.",
+    "bullets": [
+      "<b>Singular</b> lists Free (up to 15,000 paid conversions, no credit card), Growth at $0.05 per conversion and custom Enterprise, which can be priced on ad spend instead.",
+      "<b>Kochava</b> lists Free App Analytics ($0 for 10,000 attributed conversions a month), Foundation (from $500 for 33,000) and Enterprise (from $2,000 with 200,000 MAU).",
+      "<b>The crossover:</b> Singular's line hits $500 at 10,000 paid installs and $2,000 at 40,000, which is where Kochava's Enterprise starting price sits.",
+      "<b>The gates point opposite ways:</b> web attribution is a Singular add-on but part of Kochava Foundation; cost aggregation is on Singular's Free plan but starts at Kochava Foundation; ad revenue is a Singular add-on and a Kochava Enterprise feature.",
+      "<b>Four channels only?</b> Airbridge Core covers Meta, Google Ads, Apple Ads and TikTok from $40 a month for a typical 30,000-user app."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/singular-vs-kochava for a mobile user acquisition lead. Compare Singular and Kochava on published pricing and the cost curve, what each bills, cost aggregation, web and ad revenue plan gates, PC and console, CTV, MMM and incrementality, and say which team each one fits. Include the cheaper alternative the page mentions."
+  },
+  "priceStrip": {
+    "a": { "big": "$0.05", "small": "per paid conversion on Growth" },
+    "b": { "big": "$500/mo", "small": "Foundation start; $0 below 10,000" }
+  },
+  "estimator": {
+    "heading": { "grad": "Singular vs Kochava cost calculator:", "rest": "line or step at your volume?" },
+    "lede": "Singular bills each paid conversion at a published rate. Kochava bills the plan step your attributed conversions fall into. Airbridge bills data points, estimated the way its pricing page does it.",
+    "a": { "kind": "perUnit", "unit": "paidInstalls", "rate": 0.05, "plan": "Growth" },
+    "b": {
+      "kind": "tiers",
+      "unit": "paidInstalls",
+      "tiers": [
+        { "upTo": 10000, "monthly": 0, "name": "Free App Analytics" },
+        { "upTo": 33000, "monthly": 500, "name": "Foundation" },
+        { "upTo": null, "monthly": null, "name": "Enterprise, from $2,000/mo" }
+      ]
+    },
+    "airbridge": "compare",
+    "defaults": { "paidInstalls": 15000, "mau": 30000, "eventsPerDay": 6, "revenue": 0 },
+    "footnote": "Singular: the Growth rate of $0.05 on every paid conversion. Its Free plan covers up to 15,000 paid conversions, but the pricing page doesn't say whether that allowance resets each month, so nothing is deducted here. Kochava: published starting prices; Enterprise is quoted from $2,000, and below 10,000 conversions the free plan credits self-attributing networks only. Airbridge: MAU × events per day × 2.4 data points."
+  },
+  "pricing": {
+    "heading": { "grad": "Singular vs Kochava pricing:", "rest": "a rate you multiply or a step you buy." },
+    "lede": "Singular's bill moves with each paid conversion. Kochava's stays put inside a step and jumps at the limit.",
+    "cards": [
+      {
+        "co": "Singular Free → Growth → Enterprise",
+        "big": "$0.05",
+        "small": "per paid conversion on Growth",
+        "rows": [
+          ["Free plan", "Up to 15,000 paid conversions, no credit card; cost aggregation and fraud prevention included"],
+          ["Trial", "Growth starts as a 14-day free trial, no card"],
+          ["Billed on", "Attributed installs and Android re-engagements; on iOS, attributed or SKAN installs, whichever is higher"],
+          ["Enterprise", "Custom, paid on ad spend or on conversions"]
+        ]
+      },
+      {
+        "co": "Kochava Free → Foundation → Enterprise",
+        "big": "$0–$2,000",
+        "small": "monthly starting prices by plan",
+        "rows": [
+          ["Free App Analytics", "$0 for 10,000 attributed conversions and 500,000 app events a month"],
+          ["Foundation", "From $500 a month for 33,000 conversions"],
+          ["Enterprise", "From $2,000 a month, 200,000 MAU included"],
+          ["Sold separately", "AIM (MMM), Search Ads Maven, Atlas Performance and Foundry lift studies"]
+        ]
+      }
+    ],
+    "footnote": "Singular's free-tier and billable-conversion rules come from its Free Tier FAQ as shown in search results, because its help center blocks automated access. Kochava's are \"starting at\" prices; it publishes no overage rate. Confirm both before you sign."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": { "grad": "Singular vs Kochava cost", "rest": "from zero to 60,000 paid installs." },
+    "lede": "Singular's Growth price is a straight line at $0.05 per paid conversion. Kochava's is a staircase: $0 to 10,000, a $500 starting price to 33,000, then an Enterprise quote that begins at $2,000. The line meets the $500 step at 10,000 installs, sits at $1,650 (more than three times the step) at 33,000 and reaches $2,000 at 40,000.",
+    "xUnit": "paidInstalls",
+    "maxX": 60000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0,
+    "eventsPerDay": 6,
+    "volumes": [5000, 10000, 20000, 33000, 40000, 60000],
+    "assumption": "The Airbridge line assumes 2 monthly active users for every monthly paid install and 6 events per user per day. Change either in the calculator above.",
+    "footnote": "Singular: $0.05 × paid conversions, with no free allowance deducted. Kochava: starting prices from kochava.com/pricing; above 33,000 it is an Enterprise quote, even though that plan starts at $2,000. Singular Enterprise can be priced on ad spend, which this chart doesn't model."
+  },
+  "fit": {
+    "heading": { "grad": "Singular or Kochava:", "rest": "which one fits your team?" },
+    "aPoints": [
+      "You need cost data from many networks, plus agency, affiliate, influencer and offline spend",
+      "You ship on Steam, Epic, PlayStation, Xbox or Switch as well as mobile",
+      "You'd rather pay per paid conversion than jump between plan steps",
+      "You want SKAN revenue estimates with confidence intervals and cohorts up to 365 days"
+    ],
+    "bPoints": [
+      "You want a flat monthly bill: from $500 for up to 33,000 conversions",
+      "You buy CTV and want it measured on the free plan",
+      "You want MMM sold as a product with pilots and a published process (AIM)",
+      "You need web measurement without buying an add-on"
+    ],
+    "both": ["Published prices", "Fraud prevention on every plan", "Deferred deep links and QR codes", "SKAN and AdAttributionKit", "MCP servers", "Unity, Flutter, React Native"],
+    "neither": "Buying just Meta, Google Ads, Apple Ads and TikTok? Both bills climb with installs; Airbridge Core bills data points instead, from $40 a month.",
+    "airbridgeLink": { "href": "/en/pricing", "text": "See Airbridge pricing" }
+  },
+  "table": {
+    "heading": { "grad": "Singular vs Kochava features,", "rest": "and the plan each one sits on." },
+    "rows": [
+      {
+        "label": "Paid entry price",
+        "a": { "tier": { "label": "Growth", "kind": "paid" }, "text": "$0.05 per paid conversion" },
+        "b": { "tier": { "label": "Foundation", "kind": "paid" }, "text": "From $500 a month for 33,000 conversions" }
+      },
+      {
+        "label": "Free plan",
+        "a": { "tier": { "label": "Free", "kind": "all" }, "text": "Up to 15,000 paid conversions; no credit card" },
+        "b": { "tier": { "label": "Free", "kind": "all" }, "text": "10,000 conversions a month; self-attributing networks only" }
+      },
+      {
+        "label": "Web attribution",
+        "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "URL builder, web SDK, cross-subdomain attribution" },
+        "b": { "tier": { "label": "Foundation+", "kind": "paid" }, "text": "Mobile, CTV and web in one plan" }
+      },
+      {
+        "label": "Cost aggregation",
+        "a": { "tier": { "label": "Free+", "kind": "all" }, "text": "1,200+ cost data connectors claimed" },
+        "b": { "tier": { "label": "Foundation+", "kind": "paid" }, "text": "API plus file import; no total published" }
+      },
+      {
+        "label": "Ad revenue",
+        "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Ad monetization analytics and ad revenue attribution" },
+        "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Ad revenue measurement" }
+      },
+      {
+        "label": "PC and console",
+        "a": { "text": "Steam, Epic, GOG, Switch, PlayStation, Xbox; plan not stated" },
+        "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "All connected devices; Windows and Xbox One SDK" }
+      },
+      {
+        "label": "Connected TV",
+        "a": { "text": "Household IP match, 1 to 72-hour lookback; plan not stated" },
+        "b": { "tier": { "label": "Free+", "kind": "all" }, "text": "Mobile and CTV from the free plan" }
+      },
+      {
+        "label": "Fraud prevention",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "50+ detection methods, no separate fraud SKU" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "AI-powered, from Free App Analytics" }
+      },
+      {
+        "label": "Custom fraud rules",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Core detection and fraud reports on every tier" },
+        "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Fraud console plus custom prevention" }
+      },
+      {
+        "label": "SKAN conversion models",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Seven models; d7 and d30 revenue estimates with confidence intervals" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Four Kochava models, the Facebook SDK, or manual mapping" }
+      },
+      {
+        "label": "Cross-device identity",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Cross-device attribution" },
+        "b": { "tier": { "label": "Foundation+", "kind": "paid" }, "text": "IdentityLink identity resolution" }
+      },
+      {
+        "label": "History you can analyze",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Cohorts up to 365 days; custom retention rules" },
+        "b": { "tier": { "label": "By plan", "kind": "paid" }, "text": "Retention of 30, 180 or 365+ days" }
+      },
+      {
+        "label": "Warehouse delivery",
+        "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "ETL to Snowflake, BigQuery, Redshift, Databricks, S3 and more" },
+        "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Custom ETL; S3 and SFTP documented" }
+      },
+      {
+        "label": "Server-to-server",
+        "a": { "text": "SDK, S2S or hybrid with stated feature parity" },
+        "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "SDK only on Free and Foundation" }
+      },
+      {
+        "label": "Marketing mix modeling",
+        "a": { "text": "Proprietary Bayesian MMM, described on Singular's blog" },
+        "b": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "AIM, priced on ad spend and model count" }
+      },
+      {
+        "label": "Support",
+        "a": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Technical support from Growth; SLA and CSM on Enterprise" },
+        "b": { "text": "24-hour tickets; dedicated team with 4-hour response on Enterprise" }
+      }
+    ],
+    "sourcesNote": "Singular from singular.net/pricing, its product pages and support.singular.net (often via search results, since the help center blocks automated access). Kochava from kochava.com/pricing and support.kochava.com. All sources are at the bottom."
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": { "grad": "Paid conversions vs attributed conversions:", "rest": "the fine print." },
+    "lede": "The two units sound alike. The differences hide in what counts: owned media, SKAN installs on iOS, web visitors and app events.",
+    "rows": [
+      {
+        "label": "New installs",
+        "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "Attributed installs" },
+        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "Acquisitions credited to a paid or owned source" }
+      },
+      {
+        "label": "Re-engagements",
+        "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "Android re-engagements" },
+        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "Post-install re-engagements credited to a source" }
+      },
+      {
+        "label": "Organic installs",
+        "a": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Always free" },
+        "b": { "tier": { "label": "Not stated", "kind": "none" }, "text": "Not addressed on the pricing page" }
+      },
+      {
+        "label": "iOS with SKAN",
+        "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "The higher of attributed installs and SKAN installs" },
+        "b": { "tier": { "label": "Not stated", "kind": "none" }, "text": "No separate SKAN counting rule published" }
+      },
+      {
+        "label": "Web visitors",
+        "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Billable only after a non-session event within 30 days of the ad click" },
+        "b": { "tier": { "label": "Not stated", "kind": "none" }, "text": "Web is measured from Foundation; counting rule not published" }
+      },
+      {
+        "label": "Free allowance",
+        "a": { "tier": { "label": "Period not stated", "kind": "none" }, "text": "Up to 15,000 paid conversions on Free" },
+        "b": { "tier": { "label": "Monthly", "kind": "all" }, "text": "Resets monthly: 10,000 conversions plus 500,000 app events" }
+      },
+      {
+        "label": "When it runs out",
+        "a": { "text": "Dashboard pages lock until you buy more or upgrade; data collection carries on" },
+        "b": { "text": "Kochava support reaches out about upgrading" }
+      },
+      {
+        "label": "Other basis",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Pay on ad spend instead of conversions" },
+        "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Pay on MAU instead of conversions" }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core doesn't count conversions: it bills data points, 500,000 a month included for $40, with attribution unlimited.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/plans-and-payments", "text": "How Airbridge counts usage" }
+  },
+  "ladders": {
+    "label": "Plan and data-access ladders",
+    "heading": { "grad": "Free to Enterprise:", "rest": "what each Singular and Kochava step adds." },
+    "lede": "Both climb in three measurement steps. The order in which features unlock, especially data access, is where they differ.",
+    "pairs": [
+      {
+        "title": "Measurement steps",
+        "a": {
+          "product": "Singular",
+          "steps": [
+            { "name": "Free", "price": "$0", "tag": "No card", "items": ["Up to 15,000 paid conversions", "Cost aggregation, fraud prevention, deep links", "SKAN cohort prediction, creative reporting"] },
+            { "name": "Growth", "price": "$0.05 / conversion", "tag": "14-day trial", "items": ["Technical support, solutions-engineer onboarding", "Custom link domains", "Webhooks and BI postbacks"] },
+            { "name": "Enterprise", "price": "Custom", "items": ["Cross-device attribution, 365-day cohorts", "Custom fraud rules, audiences, SSO", "Enterprise SLA, dedicated CSM"] }
+          ]
+        },
+        "b": {
+          "product": "Kochava",
+          "steps": [
+            { "name": "Free App Analytics", "price": "$0", "items": ["10,000 conversions, 500,000 events a month", "Self-attributing networks, mobile and CTV", "A/B/n testing, consent management"] },
+            { "name": "Foundation", "price": "From $500/mo", "tag": "33K conversions", "items": ["Every integrated partner, plus web", "Cost aggregation, IdentityLink", "Partner-level lookback windows"] },
+            { "name": "Enterprise", "price": "From $2,000/mo", "items": ["200,000 MAU, all connected devices", "Ad revenue, predictive churn, fraud console", "SDK plus S2S, tracker-level settings"] }
+          ]
+        }
+      },
+      {
+        "title": "Getting your data out",
+        "a": {
+          "product": "Singular data access",
+          "steps": [
+            { "name": "Free", "price": "$0", "items": ["Device-level exports", "Reporting API", "GDPR and CCPA API suite"] },
+            { "name": "Growth", "price": "$0.05 / conversion", "items": ["Real-time webhooks", "BI postbacks", "Marketing ETL as an add-on"] },
+            { "name": "Enterprise", "price": "Custom", "items": ["ETL with customizable schemas", "Private Cloud add-on", "Custom retention rules"] }
+          ]
+        },
+        "b": {
+          "product": "Kochava data access",
+          "steps": [
+            { "name": "Free App Analytics", "price": "$0", "items": ["Summary reports", "Postbacks to integrated partners", "30 days of data"] },
+            { "name": "Foundation", "price": "From $500/mo", "items": ["Row-level reporting", "Audience export", "180 days, lifetime install dedup"] },
+            { "name": "Enterprise", "price": "From $2,000/mo", "items": ["Unlimited raw data queries", "Custom ETL and postbacks", "365+ days of data"] }
+          ]
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core starts at $40 a month with a 14-day free trial and no data point limits during the trial.",
+    "airbridgeLink": { "href": "/en/pricing", "text": "Airbridge plans" }
+  },
+  "platforms": {
+    "label": "Platforms",
+    "heading": { "grad": "Singular vs Kochava:", "rest": "PC, console, TV and the SDKs behind them." },
+    "sdks": {
+      "a": ["iOS", "Android", "Web", "React Native (bare and Expo)", "Flutter", "Unity", "Cordova/Ionic", "Unreal Engine", "Server-to-server"],
+      "b": ["iOS", "Android", "tvOS", "Roku", "Windows/Xbox One", "Web", "Unity", "Flutter", "React Native", "Cordova", "Xamarin", "Server-to-server"]
+    },
+    "rows": [
+      {
+        "label": "PC storefronts",
+        "a": { "text": "Steam, Epic Games Store and GOG, through the web SDK, S2S game events and a shared match ID" },
+        "b": { "text": "Windows SDK; desktop listed in the plan matrix" }
+      },
+      {
+        "label": "Consoles",
+        "a": { "text": "Nintendo Switch, PlayStation and Xbox, with no console SDK required" },
+        "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Xbox One SDK; Enterprise adds all connected devices" }
+      },
+      {
+        "label": "Connected TV",
+        "a": { "text": "Household IP match; impression lookback 24 hours by default, 1 to 72 hours" },
+        "b": { "tier": { "label": "Free+", "kind": "all" }, "text": "On every plan, with streaming SDKs for Roku, Fire TV and Apple TV" }
+      },
+      {
+        "label": "Roku",
+        "a": { "text": "Roku Ads Manager campaigns linked to reporting and deduplicated against other channels" },
+        "b": { "text": "Native Roku SDK" }
+      },
+      {
+        "label": "Offline media",
+        "a": { "tier": { "label": "Not listed", "kind": "none" }, "text": "Offline costs can be aggregated; no offline attribution listed" },
+        "b": { "text": "Linear TV, OOH/DOOH and store visits in its channel list" }
+      },
+      {
+        "label": "Kids apps",
+        "a": { "text": "Separate Kids Apps SDKs across six platforms, Unity and Flutter included" },
+        "b": { "tier": { "label": "Not listed", "kind": "none" }, "text": "No dedicated kids SDK found" }
+      },
+      {
+        "label": "Integration method",
+        "a": { "text": "SDK, S2S or hybrid, with Singular stating feature parity" },
+        "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "S2S only on Enterprise" }
+      }
+    ],
+    "note": "SDK lists come from Singular's help center and Kochava's SDK download page. Singular doesn't publish which plan CTV or PC and console measurement needs; ask before you budget."
+  },
+  "deepDives": [
+    {
+      "label": "Cost data",
+      "heading": { "grad": "Cost aggregation:", "rest": "1,200+ connectors vs an unpublished count." },
+      "lede": "<a href=\"/en/glossary/cost-aggregation\">Cost aggregation</a> is on Singular's Free plan; at Kochava it starts on Foundation. The breadth differs as much as the plan gate.",
+      "items": [
+        { "title": "Singular", "text": "Claims 1,200+ cost data connectors and 10,000+ technology and media partners. Cost goes down to creative, audience, bid, publisher, keyword and geo where a network exposes it, and it also takes agency, affiliate, podcast, influencer and offline spend." },
+        { "title": "Kochava", "text": "Uses API integrations and file import for the rest, and ties CPM, CPC, CPI and ROAS to retention and LTV. It gives no total; its help-center cost partner list names 32, including Apple Search Ads, AppLovin, Moloco and Unity Ads." },
+        { "title": "How to check", "text": "Send both your full network list, small and offline sources included, and ask which arrive by API, which by file, and at what level of detail." }
+      ]
+    },
+    {
+      "label": "Ad revenue",
+      "heading": { "grad": "Ad revenue and LTV:", "rest": "a Singular add-on vs a Kochava Enterprise feature." },
+      "lede": "For apps that earn from ads, revenue from the <a href=\"/en/glossary/mediation-platform\">mediation platform</a> has to reach the MMP before ROAS means anything. Neither vendor puts it on the entry plan.",
+      "items": [
+        { "title": "Singular", "text": "Ad monetization analytics pulls revenue from AppLovin MAX, Unity LevelPlay (ironSource), AdMob, Meta Audience Network and Chartboost and reports eCPM, ARPDAU and fill rate. Attribution can use SDK events, user-level API data or Singular's own estimate, with real-time postbacks to networks." },
+        { "title": "Kochava", "text": "Ad revenue measurement is an Enterprise feature. AppLovin MAX and ironSource connections are documented, and user-level ad revenue arrives only where the monetization partner's API provides it. Restated Ad Revenue is one of its turnkey reports." },
+        { "title": "Cost of entry", "text": "At Singular you add the module to Free or Growth. At Kochava you need Enterprise, from $2,000 a month." }
+      ]
+    },
+    {
+      "label": "MMM and incrementality",
+      "heading": { "grad": "MMM and incrementality:", "rest": "two different builds." },
+      "lede": "Both offer marketing mix modeling and lift testing. Only Kochava sells MMM as a priced product with a published process; Singular describes its model on its blog, with no current product page.",
+      "items": [
+        { "title": "Singular's model", "text": "Time-weighted regression plus a proprietary Bayesian model, not open-source Robyn or LightweightMMM, onboarded from history already in Singular. Audience Incrementality splits a segment into test and control (92/8 in its example), shares it with up to two partners, tracks up to 15 events and shows cost per incremental event." },
+        { "title": "Kochava AIM", "text": "Essentials is month-to-month with a first model in one to two weeks. Enterprise opens with a paid 90-day proof of concept, a first model in six to eight weeks and weekly refreshes. Pulse tests switch one campaign off and on for 14 to 90 days." },
+        { "title": "Which to test", "text": "Singular's holdout needs audiences you can split; Kochava's pulse test needs a campaign you can pause. Pick the design your channels allow." }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "Singular or Kochava", "rest": "for your kind of team?" },
+    "items": [
+      {
+        "title": "At 15,000 paid installs a month, which lists lower?",
+        "text": "Kochava, at list: Foundation starts at $500 and covers up to 33,000 conversions. Singular's Growth rate gives $750. If Singular's 15,000 free conversions apply to you, ask whether they reset monthly; Airbridge Core would be $40 for a 30,000-user app on four channels."
+      },
+      {
+        "title": "Which is better for marketing attribution across many networks?",
+        "text": "Singular if cost and ROI by network matter most: cost aggregation is on every plan with 1,200+ claimed connectors. Kochava's free plan credits only self-attributing networks; every integrated partner opens up on Foundation."
+      },
+      {
+        "title": "Which measures a game sold on Steam or consoles?",
+        "text": "Singular documents Steam, Epic, GOG, Switch, PlayStation and Xbox without a console SDK. Kochava has a Windows and Xbox One SDK, and puts all connected devices on Enterprise."
+      },
+      {
+        "title": "Which suits an app that makes money from ads?",
+        "text": "Singular, if you don't want an Enterprise contract: ad monetization is an add-on to any plan. Kochava keeps ad revenue on Enterprise, from $2,000 a month."
+      },
+      {
+        "title": "Which fits a team that wants MMM?",
+        "text": "Kochava, if you want a packaged product: AIM has two tiers, pilots and published timelines. Singular's MMM is described on its blog; ask for scope and pricing."
+      },
+      {
+        "title": "Which is better for web-to-app funnels?",
+        "text": "Kochava includes web on Foundation. Singular sells web attribution as an add-on and bills a web device only once it sends a non-session event within 30 days of the click."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Singular or Kochava cheaper?",
+      "a": "Below 10,000 paid installs a month Kochava's free plan costs nothing, if your paid media is on self-attributing networks. From 10,000 to 33,000, Kochava's $500 starting price is below Singular's $500 to $1,650. At 40,000, Singular's $2,000 equals Kochava's Enterprise starting price."
+    },
+    {
+      "q": "Is Singular's 15,000 free conversions a monthly allowance?",
+      "a": "The pricing page says the Free plan covers up to 15,000 paid conversions without saying per month. Singular's FAQ says that once the allotment is used, account pages lock until you buy more or upgrade, while data collection continues."
+    },
+    {
+      "q": "Does Kochava's free plan attribute paid campaigns?",
+      "a": "Only from <a href=\"/en/glossary/self-attributing-network-san\">self-attributing networks</a> such as Google Ads, Meta, Apple Ads, Snap and TikTok. Owned media is measured through SmartLinks. Every integrated partner is attributed from Foundation."
+    },
+    {
+      "q": "Which has more SKAN conversion models?",
+      "a": "Singular lists seven and recommends a revenue model per app, plus SKAN Cohorts with d7 and d30 estimates and confidence intervals. Kochava offers four models, the Facebook SDK, or manual mapping, and a lock-window setting with Event, Maximum Conversion Value or Off."
+    },
+    {
+      "q": "How do their attribution windows compare?",
+      "a": "Singular defaults to a 7-day click window (30 maximum), a 24-hour probabilistic window (168 hours maximum) and a 24-hour view window, set per partner and per link. Kochava's free plan uses fixed defaults; paid plans allow clicks up to 30 days and views up to 24 hours, each down to a minute. See <a href=\"/en/glossary/lookback-window\">lookback windows</a>."
+    },
+    {
+      "q": "Do Singular and Kochava have MCP servers?",
+      "a": "Yes. Singular's MCP server works with Claude, ChatGPT, Cursor and Gemini CLI, with a get_report tool, and a beta flow lets a coding assistant write the SDK integration. Kochava's MCP server is public on GitHub, with read and write tools for attribution, reporting and trackers."
+    },
+    {
+      "q": "Is there a cheaper alternative to Singular and Kochava?",
+      "a": "For apps buying Meta, Google Ads, Apple Ads and TikTok, Airbridge Core starts at $40 a month with 500,000 data points and a 14-day free trial. At 15,000 paid installs, Singular Growth lists $750 and Kochava Foundation starts at $500, while a typical 30,000-user app stays within Airbridge's $40."
+    }
+  ],
+  "related": [
+    { "label": "Airbridge vs Singular", "href": "/en/compare/airbridge-vs-singular", "desc": "How Airbridge compares with Singular" },
+    { "label": "AppsFlyer vs Singular", "href": "/en/appsflyer-vs-singular", "desc": "Two per-conversion rates" },
+    { "label": "AppsFlyer vs Kochava", "href": "/en/appsflyer-vs-kochava", "desc": "Rate vs plan steps" },
+    { "label": "Adjust vs Kochava", "href": "/en/adjust-vs-kochava", "desc": "Retention and omnichannel" },
+    { "label": "Branch vs Singular", "href": "/en/branch-vs-singular", "desc": "Links vs cost data" },
+    { "label": "Branch vs Kochava", "href": "/en/branch-vs-kochava", "desc": "Plan gates and support targets" },
+    { "label": "MMM vs MTA", "href": "/en/blog/mmm-vs-mta", "desc": "When modeling beats attribution" },
+    { "label": "Cross-platform gaming measurement", "href": "/en/blog/cross-platform-gaming-measurement", "desc": "Mobile, PC and console in one view" }
+  ],
+  "sources": [
+    { "label": "Singular pricing", "url": "https://www.singular.net/pricing/" },
+    { "label": "Singular Free Tier FAQ", "url": "https://support.singular.net/hc/en-us/articles/20605832449307-Singular-s-FREE-Tier-FAQ" },
+    { "label": "Singular Web Attribution FAQ", "url": "https://support.singular.net/hc/en-us/articles/360041876791-Web-Attribution-FAQ" },
+    { "label": "Singular cost aggregation", "url": "https://www.singular.net/cost-aggregation/" },
+    { "label": "Singular mobile attribution", "url": "https://www.singular.net/mobile-attribution/" },
+    { "label": "Singular fraud prevention", "url": "https://www.singular.net/fraud-prevention/" },
+    { "label": "Singular SKAdNetwork", "url": "https://www.singular.net/skadnetwork/" },
+    { "label": "Singular attribution windows", "url": "https://support.singular.net/hc/en-us/articles/115000526963" },
+    { "label": "Singular CTV FAQ", "url": "https://support.singular.net/hc/en-us/articles/13581281810331" },
+    { "label": "Singular and Roku", "url": "https://www.singular.net/blog/singular-and-roku-partner-to-drive-ctv-performance-at-scale/" },
+    { "label": "Singular PC and console", "url": "https://www.singular.net/pc-and-console/" },
+    { "label": "Singular Marketing ETL", "url": "https://www.singular.net/marketing-data/marketing-etl" },
+    { "label": "Singular ad monetization analytics", "url": "https://www.singular.net/marketing-analytics/ad-monetization-analytics/" },
+    { "label": "Singular ad revenue attribution", "url": "https://support.singular.net/hc/en-us/articles/28125633935643" },
+    { "label": "Singular Audiences and incrementality FAQ", "url": "https://support.singular.net/hc/en-us/articles/360025454492" },
+    { "label": "Singular MMM", "url": "https://www.singular.net/blog/mmm-easy-button/" },
+    { "label": "Singular omnichannel measurement", "url": "https://www.singular.net/omnichannel-measurement/" },
+    { "label": "Singular Kids Apps SDKs", "url": "https://support.singular.net/hc/en-us/articles/8662482470555-Kids-Apps-SDKs-FAQ" },
+    { "label": "Singular MCP", "url": "https://support.singular.net/hc/en-us/articles/37923459892507-Singular-MCP" },
+    { "label": "Singular AI SDK integration via MCP", "url": "https://support.singular.net/hc/en-us/articles/58445691719323-AI-SDK-Integration-via-Singular-MCP" },
+    { "label": "Kochava pricing", "url": "https://www.kochava.com/pricing/" },
+    { "label": "Kochava Free App Analytics", "url": "https://www.kochava.com/product/free-app-analytics/" },
+    { "label": "Kochava homepage", "url": "https://www.kochava.com/" },
+    { "label": "Kochava SDK downloads", "url": "https://www.kochava.com/download-the-sdk/" },
+    { "label": "Kochava SKAdNetwork integration", "url": "https://support.kochava.com/articles/integrations/31711-skadnetwork-integration/" },
+    { "label": "Kochava cost data aggregator", "url": "https://www.kochava.com/product/measurement/cost-data-aggregator/" },
+    { "label": "Kochava cost media partner list", "url": "https://support.kochava.com/articles/cost/35893-cost-media-partner-list/" },
+    { "label": "Kochava ad revenue bulletin", "url": "https://www.kochava.com/blog/kochava-product-partnership-updates-bulletin-q2-2024/" },
+    { "label": "Kochava data reporting exports", "url": "https://www.kochava.com/data-reporting-exports/" },
+    { "label": "Kochava AIM marketing mix modeling", "url": "https://www.kochava.com/product/marketing-mix-modeling/" },
+    { "label": "Kochava AIM incrementality tests", "url": "https://support.kochava.com/articles/aim-mmm-incrementality-tests" },
+    { "label": "Kochava product and partnership bulletin (MCP)", "url": "https://www.kochava.com/blog/kochava-product-partnership-updates-bulletin-q3-2026/" },
+    { "label": "Airbridge pricing", "url": "https://www.airbridge.io/en/pricing" },
+    { "label": "Airbridge Help Center: plans, plan limits and payment", "url": "https://help.airbridge.io/en/guides/plans-and-payments" }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "slug": "kochava-vs-tenjin",
+  "locale": "en",
+  "category": "MMP",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "Kochava", "site": "kochava.com" },
+  "b": { "name": "Tenjin", "site": "tenjin.com" },
+  "seo": {
+    "title": "Kochava vs Tenjin: Pricing & Features Comparison",
+    "description": "Kochava vs Tenjin: two published price ladders that cross four times, data kept 30 to 365+ days vs 180 days, cost data, ad revenue, MCP and support."
+  },
+  "author": { "name": "Hyunjong Choi", "role": "GTM Lead, Airbridge", "url": "https://www.linkedin.com/in/hyunjong-choi/" },
+  "disclosure": "Airbridge competes with Kochava and Tenjin as a mobile measurement partner. Every fact about the two vendors comes from their own pricing pages, help centers and docs, listed under Sources.",
+  "hero": {
+    "label": "MMP comparison",
+    "heading": { "grad": "Kochava vs Tenjin:", "rest": "two price ladders that cross." },
+    "lede": "Kochava and Tenjin are two of the few mobile measurement partners that print their prices. Both charge by attributed conversions in flat monthly steps, yet the steps sit at different volumes, so the cheaper vendor changes four times between zero and 100,000 conversions. The plans also differ on how long your data is kept, which ad networks feed cost reports, and who answers support tickets how fast."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> Tenjin is the lower list price from 10,001 to 25,000 conversions a month and above 33,000, and it puts cost, ad revenue and raw exports on every plan. Kochava is free up to 10,000 conversions for self-attributing networks, cheaper from 25,001 to 33,000, and the one to pick for web, CTV, longer retention on Enterprise or a 4-hour support target.",
+    "bullets": [
+      "<b>Kochava</b> lists Free App Analytics at $0 for 10,000 attributed conversions and 500,000 app events a month, Foundation from $500 a month for 33,000, and Enterprise from $2,000 a month with 200,000 MAU.",
+      "<b>Tenjin</b> lists Free at $0 for 2,000 conversions ($0.04 each above), then S $200 for 10,000, M $400 for 25,000, L $700 for 50,000 and XL $1,000 for 100,000. Enterprise is quoted.",
+      "<b>Retention is tied to the plan at Kochava</b>: 30 days on Free, 180 on Foundation, 365+ on Enterprise. Tenjin keeps event-level data up to 180 days and attribution and subscription records up to 24 months on every plan.",
+      "<b>Cost data:</b> Tenjin claims spend reporting for 1000+ ad networks on all plans. Kochava adds cost aggregation from Foundation and publishes no total; its help-center cost list names 32 partners.",
+      "<b>Both MCP servers can write.</b> Kochava's is public on GitHub; Tenjin's previews each change in a dry run first."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/kochava-vs-tenjin for a mobile UA lead. Compare Kochava and Tenjin on their published plan prices at different monthly conversion volumes, what each counts as a billable conversion, data retention, cost and ad revenue coverage, attribution windows, fraud, MCP servers and support response times, and say which team each one suits. Mention the lower-cost alternative on the page."
+  },
+  "priceStrip": {
+    "a": { "big": "$500/mo", "small": "Foundation, from; 33,000 conversions" },
+    "b": { "big": "$400/mo", "small": "M tier; 25,000 conversions" }
+  },
+  "estimator": {
+    "heading": { "grad": "Kochava vs Tenjin cost calculator:", "rest": "which step are you on?" },
+    "lede": "Set your monthly attributed conversions. Each vendor's figure is the published price of the smallest plan that covers that volume. Airbridge Core is priced on data points with the airbridge.io formula.",
+    "a": {
+      "kind": "tiers",
+      "unit": "paidInstalls",
+      "tiers": [
+        { "upTo": 10000, "monthly": 0, "name": "Free App Analytics" },
+        { "upTo": 33000, "monthly": 500, "name": "Foundation" },
+        { "upTo": null, "monthly": null, "name": "Enterprise, from $2,000/mo" }
+      ]
+    },
+    "b": {
+      "kind": "tiers",
+      "unit": "paidInstalls",
+      "tiers": [
+        { "upTo": 2000, "monthly": 0, "name": "Free" },
+        { "upTo": 10000, "monthly": 200, "name": "S" },
+        { "upTo": 25000, "monthly": 400, "name": "M" },
+        { "upTo": 50000, "monthly": 700, "name": "L" },
+        { "upTo": 100000, "monthly": 1000, "name": "XL" },
+        { "upTo": null, "monthly": null, "name": "Enterprise" }
+      ]
+    },
+    "airbridge": "compare",
+    "defaults": { "paidInstalls": 15000, "mau": 30000, "eventsPerDay": 6, "revenue": 0 },
+    "footnote": "List prices. Kochava's Foundation and Enterprise prices are starting prices, and its overage rates are not published. Kochava's $0 tier attributes paid media from self-attributing networks only. Tenjin's paid tiers can be cheaper with overage: $0.04 per conversion above Free's 2,000, up to $0.03 above a paid tier. Airbridge: monthly active users × events per day × 2.4 data points."
+  },
+  "costCurve": {
+    "label": "Cost by volume",
+    "heading": { "grad": "Where Kochava and Tenjin trade places", "rest": "between 1,000 and 100,000 conversions." },
+    "lede": "Both lines are staircases. Kochava is flat at $0 to 10,000, then $500 to 33,000, then an Enterprise quote that starts at $2,000. Tenjin steps up at 2,000, 10,000, 25,000 and 50,000. Kochava leads below 10,000 and again from 25,001 to 33,000; Tenjin leads from 10,001 to 25,000 and from 33,001 to 100,000.",
+    "xUnit": "paidInstalls",
+    "maxX": 100000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0,
+    "eventsPerDay": 6,
+    "volumes": [5000, 10000, 20000, 30000, 50000, 100000],
+    "assumption": "The Airbridge line assumes 2 monthly active users for every monthly attributed conversion, each sending 6 events a day. Change both in the calculator above.",
+    "footnote": "Kochava: Free App Analytics to 10,000 conversions (self-attributing networks only), Foundation from $500 to 33,000, Enterprise from $2,000 with 200,000 MAU and the final price quoted. Tenjin: Free to 2,000, S to 10,000, M to 25,000, L to 50,000, XL to 100,000. Annual Tenjin plans cost ten times the monthly price."
+  },
+  "pricing": {
+    "heading": { "grad": "Kochava vs Tenjin pricing:", "rest": "three steps or six." },
+    "lede": "Kochava prints three plans with a starting price on each paid one. Tenjin prints five self-serve prices and quotes the sixth. Divide price by allowance and the cost per conversion at the top of each step runs from about $0.015 on Kochava Foundation to $0.01 on Tenjin XL.",
+    "cards": [
+      {
+        "co": "Kochava Foundation",
+        "big": "$500",
+        "small": "a month and up, for 33,000 conversions",
+        "rows": [
+          ["Free plan", "10,000 conversions and 500,000 app events a month; SAN paid media only"],
+          ["Enterprise", "Starts at $2,000 monthly, 200,000 MAU included; conversion or MAU billing"],
+          ["Retention", "30 days Free, 180 days Foundation, 365+ days Enterprise"],
+          ["Payment", "Monthly or annual prepayment; ACH or wire preferred; trials on paid plans"],
+          ["Sold separately", "AIM marketing mix modeling, Search Ads Maven, Foundry lift studies"]
+        ]
+      },
+      {
+        "co": "Tenjin All-Inclusive",
+        "big": "$400",
+        "small": "a month for 25,000 conversions (M)",
+        "rows": [
+          ["Free plan", "2,000 conversions a month, then $0.04 each; no credit card"],
+          ["Other tiers", "S $200 for 10,000, L $700 for 50,000, XL $1,000 for 100,000"],
+          ["Over a paid tier", "Up to $0.03 per extra conversion"],
+          ["Contract", "Month to month; annual is ten times the monthly price"],
+          ["Sold separately", "Nothing: every plan includes every Tenjin product"]
+        ]
+      }
+    ],
+    "footnote": "Tenjin Enterprise is quoted and adds its lowest per-conversion price, dedicated IM support and UA consulting. Kochava says support contacts Free accounts that pass either allotment about upgrading."
+  },
+  "fit": {
+    "heading": { "grad": "Kochava or Tenjin:", "rest": "which fits your app?" },
+    "aPoints": [
+      "Spend sits on Meta, Google Ads, Apple Ads, Snap and TikTok, under 10,000 conversions a month",
+      "Need web, CTV, linear TV or out-of-home measurement next to mobile",
+      "Want 365+ days of data, custom fraud rules and a 4-hour support target on Enterprise",
+      "Plan to add marketing mix modeling or incrementality tests later"
+    ],
+    "bPoints": [
+      "Buy from many networks and want spend pulled from 1000+ of them on every plan",
+      "Earn ad revenue and need mediation data and ad revenue LTV without an Enterprise contract",
+      "Want user-level exports and hourly Parquet files from the free plan up",
+      "Run 10,001 to 25,000 or 33,001 to 100,000 conversions a month"
+    ],
+    "both": ["Published prices", "SKAN", "Deferred deep links", "Re-engagement", "Fraud prevention", "MCP read and write", "SOC 2 and ISO 27001"],
+    "neither": "If your paid media is only Meta, Google Ads, Apple Ads and TikTok, neither ladder may be the cheapest way to measure it.",
+    "airbridgeLink": { "href": "/en/pricing", "text": "See Airbridge pricing" }
+  },
+  "table": {
+    "heading": { "grad": "Kochava vs Tenjin features,", "rest": "with the plan each one needs." },
+    "rows": [
+      { "label": "Entry paid price", "a": { "tier": { "label": "Foundation", "kind": "paid" }, "text": "From $500 a month for 33,000 conversions" }, "b": { "tier": { "label": "S", "kind": "paid" }, "text": "$200 a month for 10,000 conversions" } },
+      { "label": "Free plan", "a": { "tier": { "label": "Free App Analytics", "kind": "all" }, "text": "10,000 conversions and 500,000 events a month; SAN paid media only" }, "b": { "tier": { "label": "Free", "kind": "all" }, "text": "2,000 conversions a month with every product" } },
+      { "label": "Over the allowance", "a": { "text": "Rates not published; support contacts you about upgrading" }, "b": { "text": "$0.04 each on Free, up to $0.03 each on paid tiers" } },
+      { "label": "Data retention", "a": { "tier": { "label": "By plan", "kind": "paid" }, "text": "30 days Free, 180 Foundation, 365+ Enterprise" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Event-level up to 180 days; attribution and subscription records up to 24 months" } },
+      { "label": "Ad spend coverage", "a": { "tier": { "label": "Foundation+", "kind": "paid" }, "text": "API plus file import; no total published (help list names 32)" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "1000+ ad networks; new ones added weekly" } },
+      { "label": "Ad revenue", "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Ad revenue measurement; AppLovin MAX and ironSource documented" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Aggregate and impression-level, seven mediation platforms documented" } },
+      { "label": "Attribution windows", "a": { "tier": { "label": "Foundation+", "kind": "paid" }, "text": "Click 1 minute to 30 days, view 1 minute to 24 hours; Free uses fixed defaults" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "7-day click and 24-hour view by default, overridable per channel" } },
+      { "label": "Re-engagement", "a": { "text": "Per-event window from 24 hours up to 365 days" }, "b": { "text": "Inactivity threshold of 7 days by default, settable from 1 to 30" } },
+      { "label": "Raw data", "a": { "tier": { "label": "Foundation+", "kind": "paid" }, "text": "Row-level reports; unlimited SQL queries and custom ETL on Enterprise" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "User-level CSV, up to 30 days per dataset; hourly Parquet to S3 or GCS in open beta" } },
+      { "label": "Fraud", "a": { "tier": { "label": "Free+", "kind": "all" }, "text": "AI fraud prevention on Free; fraud console and custom rules on Enterprise" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Clicks blocked by mean time to install; fraudulent purchases flagged" } },
+      { "label": "Beyond mobile", "a": { "tier": { "label": "Free+", "kind": "all" }, "text": "CTV on Free, web from Foundation, all connected devices on Enterprise" }, "b": { "text": "Not documented; docs cover iOS, Android and third-party Android stores" } },
+      { "label": "Deep links", "a": { "tier": { "label": "Free+", "kind": "all" }, "text": "SmartLinks and QR codes on Free; Universal Links and App Links from Foundation" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Deferred deep links via a deeplink_url parameter; hosted Universal Links not documented" } },
+      { "label": "SKAN and AdAttributionKit", "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Both, with four conversion value models" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "SKAN free with schema upload; AdAttributionKit not documented" } },
+      { "label": "MCP server", "a": { "text": "Read and write, public on GitHub; can sign up for Free App Analytics" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Read and write with a dry-run preview; OAuth sign-in" } },
+      { "label": "Support response", "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "24-hour ticket response; 4 hours with a dedicated team on Enterprise" }, "b": { "text": "Help center, email and IM; no response time published; dedicated IM on Enterprise" } }
+    ],
+    "sourcesNote": "Kochava plan gates come from kochava.com/pricing and support.kochava.com. Tenjin facts come from tenjin.com/pricing, its docs and its privacy policy. Each source is listed at the bottom."
+  },
+  "ladders": {
+    "label": "Plan ladders by volume",
+    "heading": { "grad": "Kochava and Tenjin plans,", "rest": "rung by rung." },
+    "lede": "Kochava's three rungs change what you can measure and how long data stays. Tenjin's six rungs change only how many conversions you can attribute; the product list is the same on each.",
+    "pairs": [
+      {
+        "title": "Measurement plans",
+        "a": {
+          "product": "Kochava",
+          "steps": [
+            { "name": "Free App Analytics", "price": "$0", "tag": "10,000 conversions", "items": ["Self-attributing networks only", "30-day retention, fixed windows", "SmartLinks, QR codes, SKAN and AdAttributionKit"] },
+            { "name": "Foundation", "price": "From $500/mo", "tag": "33,000 conversions", "items": ["Every integrated partner", "Cost aggregation, web measurement", "180-day retention"] },
+            { "name": "Enterprise", "price": "From $2,000/mo", "tag": "200,000 MAU", "items": ["Ad revenue, S2S, custom ETL", "365+ day retention", "4-hour support"] }
+          ]
+        },
+        "b": {
+          "product": "Tenjin",
+          "steps": [
+            { "name": "Free", "price": "$0", "tag": "2,000 conversions", "items": ["Every product", "$0.04 per extra conversion"] },
+            { "name": "S", "price": "$200/mo", "tag": "10,000", "items": ["Month to month", "$2,000 a year if annual"] },
+            { "name": "M", "price": "$400/mo", "tag": "25,000", "items": ["$4,000 a year if annual"] },
+            { "name": "L", "price": "$700/mo", "tag": "50,000", "items": ["$7,000 a year if annual"] },
+            { "name": "XL", "price": "$1,000/mo", "tag": "100,000", "items": ["$10,000 a year if annual"] },
+            { "name": "Enterprise", "price": "Quote", "items": ["Lowest per-conversion price", "Dedicated IM support, UA consulting"] }
+          ]
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core is one plan from $40 a month with 500,000 data points included and unlimited attribution.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/plans-and-payments", "text": "Airbridge plans and limits" }
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": { "grad": "What Kochava and Tenjin", "rest": "count toward your plan." },
+    "lede": "Both meters run on attributed conversions, but Kochava's definition includes re-engagements and its free plan also caps app events. Tenjin's counts unpaid campaigns too.",
+    "rows": [
+      { "label": "Paid installs", "a": { "tier": { "label": "Counted", "kind": "top" }, "text": "Acquisitions attributed to a paid media source" }, "b": { "tier": { "label": "Counted", "kind": "top" }, "text": "Installs attributed to a paid campaign" } },
+      { "label": "Owned or unpaid media", "a": { "tier": { "label": "Counted", "kind": "top" }, "text": "Owned media sources count when attributed" }, "b": { "tier": { "label": "Counted", "kind": "top" }, "text": "Influencer links, QR codes, cross-promotion and email count" } },
+      { "label": "Re-engagements", "a": { "tier": { "label": "Counted", "kind": "top" }, "text": "A post-install event attributed to a media source is a conversion" }, "b": { "tier": { "label": "Not stated", "kind": "none" }, "text": "Re-engagement is measured; billing for it isn't stated" } },
+      { "label": "Organic installs", "a": { "tier": { "label": "Not stated", "kind": "none" }, "text": "The definition names only attributed conversions" }, "b": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Not counted or charged" } },
+      { "label": "App events", "a": { "tier": { "label": "Free cap", "kind": "paid" }, "text": "500,000 a month on Free App Analytics" }, "b": { "tier": { "label": "Not metered", "kind": "all" }, "text": "No event allowance on the pricing page" } },
+      { "label": "Alternative meter", "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Monthly active users instead of conversions" }, "b": { "text": "Conversions on every plan" } }
+    ],
+    "airbridgeNote": "Airbridge Core meters data points instead: 500,000 a month for $40, then $0.0001 each.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/plans-and-payments", "text": "How Airbridge counts usage" }
+  },
+  "platforms": {
+    "label": "SDKs and platforms",
+    "heading": { "grad": "Kochava vs Tenjin SDKs:", "rest": "TV and desktop, or game engines." },
+    "sdks": {
+      "a": ["iOS", "Android", "tvOS", "Roku", "Windows and Xbox One", "Web", "Unity", "Flutter", "React Native", "Cordova", "Xamarin"],
+      "b": ["iOS", "Android", "Unity", "React Native", "Ionic Capacitor", "Flutter", "Unreal", "Godot"]
+    },
+    "rows": [
+      { "label": "Connected TV", "a": { "tier": { "label": "Free+", "kind": "all" }, "text": "Mobile and CTV on Free; Roku, Fire TV and Apple TV SDKs" }, "b": { "text": "Not documented" } },
+      { "label": "Web", "a": { "tier": { "label": "Foundation+", "kind": "paid" }, "text": "Mobile and desktop web measurement" }, "b": { "text": "Web-to-app tracking links that redirect to a landing page" } },
+      { "label": "Server-to-server", "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "SDK and S2S; Free and Foundation are SDK-only" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "No-SDK S2S tracking guide" } },
+      { "label": "Android stores", "a": { "text": "Huawei listed among mobile platforms" }, "b": { "text": "Third-party Android stores documented" } },
+      { "label": "Setup help", "a": { "text": "SDK library page per platform" }, "b": { "text": "Tenjin CLI sets up and checks React Native, Flutter, Capacitor and Unity projects" } }
+    ],
+    "note": "SDK lists come from kochava.com/download-the-sdk and Tenjin's plugin docs. Tenjin also lists unofficial plugins for Game Maker Studio, Corona, Cordova and Cocos."
+  },
+  "deepDives": [
+    {
+      "label": "Data retention",
+      "heading": { "grad": "How long Kochava and Tenjin", "rest": "keep your data." },
+      "lede": "Retention is where the two ladders differ most. Kochava raises it with each plan. Tenjin sets one ceiling for everyone and calls the figures maximums.",
+      "items": [
+        { "title": "Kochava", "text": "30 days on Free, 180 days on Foundation, 365+ days on Enterprise. Paid plans add lifetime install deduplication, so a returning device isn't counted as new." },
+        { "title": "Tenjin", "text": "Event-level data up to 180 days; attribution records and subscription data up to 24 months. Its data processing addendum says aggregate campaign and cohort reports stay while the account exists." },
+        { "title": "What it means", "text": "On Kochava's free plan, a month-over-month cohort comparison runs out of history quickly. On Tenjin, export user-level rows within 180 days if you need them longer." }
+      ]
+    },
+    {
+      "label": "Cost and ad revenue",
+      "heading": { "grad": "Spend and ad revenue:", "rest": "1000+ networks or a plan gate." },
+      "lede": "ROAS needs <a href=\"/en/glossary/cost-aggregation\">cost aggregation</a> on one side and revenue on the other. Tenjin gives both to every plan. Kochava starts cost on Foundation and ad revenue on Enterprise.",
+      "items": [
+        { "title": "Network count", "text": "Tenjin claims spend reporting for 1000+ ad networks, broken down by campaign, country, source ID and creative. Kochava publishes no total; the cost partner list in its help center names 32, including Apple Search Ads, AppLovin, Moloco and Unity Ads." },
+        { "title": "Missing networks", "text": "Kochava imports cost files for partners without an API. Tenjin says new integrations ship weekly and custom channels cover the rest." },
+        { "title": "Ad revenue", "text": "Tenjin documents AppLovin MAX, CAS, CloudX, AdMob, TopOn, TradPlus and Unity LevelPlay, and refreshes spend and ad revenue every 2 to 3 hours. Kochava documents AppLovin MAX and ironSource on Enterprise." }
+      ],
+      "airbridgeNote": "Airbridge Core covers Meta, Google Ads, Apple Ads and TikTok; the Growth plan, priced on request, adds 330+ ad networks.",
+      "airbridgeLink": { "href": "/en/solutions/gaming", "text": "Airbridge for games" }
+    },
+    {
+      "label": "Agents and MCP",
+      "heading": { "grad": "Two MCP servers", "rest": "that can change your setup." },
+      "lede": "Most MMP MCP servers only read. Kochava and Tenjin both document write tools, so an AI client can edit tracking setup as well as pull reports.",
+      "items": [
+        { "title": "Kochava", "text": "The Kochava for Advertisers server is public on GitHub, with tools for attribution, reports, and campaign and tracker management. StationOne, its AI hub, asks for confirmation before Meta campaign changes." },
+        { "title": "Tenjin", "text": "Reads attribution, spend, ROI, ROAS, LTV and retention; creates, updates or deletes campaigns, apps, callbacks and Site ID filters after a dry run. Works with Claude, Codex and Cursor." },
+        { "title": "Guardrail", "text": "Give write access to a named person's OAuth login, not a shared key, so each change traces back to someone." }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "Kochava or Tenjin", "rest": "for your situation?" },
+    "items": [
+      { "title": "Which is cheaper at 15,000 conversions a month?", "text": "Tenjin's M tier at $400 a month against Kochava Foundation from $500. At 30,000 it flips: Kochava's $500 starting price against Tenjin L at $700." },
+      { "title": "Can a small app run for free on either?", "text": "Kochava's free plan goes to 10,000 conversions if your paid media is self-attributing networks, with 30-day retention. Tenjin's covers 2,000 with every product; past 7,000 the S tier at $200 costs less than paying $0.04 per extra conversion." },
+      { "title": "Which keeps more history?", "text": "Kochava Enterprise, at 365+ days plus lifetime deduplication. Below Enterprise, Tenjin's 24 months of attribution records beat Kochava's 30 or 180 days." },
+      { "title": "Which suits an ad-monetized game?", "text": "Tenjin: ad revenue LTV, impression-level revenue and seven mediation setups on every plan, plus Unreal and Godot plugins. Kochava reserves ad revenue for Enterprise." },
+      { "title": "Which handles TV and web campaigns?", "text": "Kochava measures CTV from its free plan, web from Foundation, and linear TV, out-of-home and store visits as well. Tenjin's docs don't cover CTV." },
+      { "title": "What happens above 33,000 conversions?", "text": "Kochava moves to Enterprise, from $2,000 a month. Tenjin's L and XL tiers cost $700 and $1,000 up to 100,000." }
+    ]
+  },
+  "faq": [
+    { "q": "Is Tenjin cheaper than Kochava?", "a": "It depends on the band. Kochava is $0 to 10,000 conversions (self-attributing networks only) and from $500 to 33,000. Tenjin is $200 to 10,000, $400 to 25,000, $700 to 50,000 and $1,000 to 100,000. Tenjin is lower from 10,001 to 25,000 and above 33,000; Kochava is lower otherwise." },
+    { "q": "What counts as a conversion on each?", "a": "Kochava counts acquisitions and re-engagements attributed to paid or owned media, and caps app events at 500,000 a month on Free. Tenjin counts installs attributed to any campaign, paid or unpaid, and does not charge for organic installs." },
+    { "q": "How long do Kochava and Tenjin keep data?", "a": "Kochava: 30 days on Free App Analytics, 180 days on Foundation and 365+ days on Enterprise. Tenjin: event-level data up to 180 days and attribution and subscription records up to 24 months on every plan." },
+    { "q": "Which has more ad network cost integrations?", "a": "Tenjin claims spend reporting for 1000+ ad networks on every plan. Kochava does not publish a total; its help-center cost list names 32 partners, and file import covers the others from Foundation." },
+    { "q": "Do both offer an MCP server that can write?", "a": "Yes. Kochava's server manages campaigns and trackers and is public on GitHub. Tenjin's edits campaigns, apps, callbacks and Site ID filters, with a dry-run preview." },
+    { "q": "What support response times are published?", "a": "Kochava lists a 24-hour ticket response on Free and Foundation, and a dedicated Client Success Team with a 4-hour response on Enterprise. Tenjin lists help center, email and IM support, with dedicated IM on Enterprise, and publishes no response time." },
+    { "q": "Is there a cheaper alternative to Kochava and Tenjin?", "a": "Airbridge Core costs from $40 a month with 500,000 data points included and a 14-day free trial, for Meta, Google Ads, Apple Ads and TikTok. At 15,000 conversions, Tenjin lists $400 and Kochava from $500; an app with 30,000 monthly users at 6 events a day fits inside Core's $40." }
+  ],
+  "related": [
+    { "label": "AppsFlyer vs Kochava", "href": "/en/appsflyer-vs-kochava", "desc": "Per-conversion rate against Kochava's plans" },
+    { "label": "AppsFlyer vs Tenjin", "href": "/en/appsflyer-vs-tenjin", "desc": "Metered rate against flat tiers" },
+    { "label": "Singular vs Tenjin", "href": "/en/singular-vs-tenjin", "desc": "$0.05 per conversion against Tenjin's tiers" },
+    { "label": "Singular vs Kochava", "href": "/en/singular-vs-kochava", "desc": "Two published price models" },
+    { "label": "Adjust vs Kochava", "href": "/en/adjust-vs-kochava", "desc": "Quotes against starting prices" },
+    { "label": "MMP pricing compared", "href": "/en/blog/mmp-pricing-comparison-2027", "desc": "What attribution costs across vendors" },
+    { "label": "MMPs for mobile games", "href": "/en/blog/mmp-for-mobile-gaming-apps", "desc": "What game studios need from an MMP" },
+    { "label": "MCP for mobile attribution", "href": "/en/blog/ai-agent-mcp-mobile-attribution", "desc": "AI agents working with MMP data" }
+  ],
+  "sources": [
+    { "label": "Kochava pricing and plan matrix", "url": "https://www.kochava.com/pricing/" },
+    { "label": "Kochava Free App Analytics", "url": "https://www.kochava.com/product/free-app-analytics/" },
+    { "label": "Kochava homepage", "url": "https://www.kochava.com/" },
+    { "label": "Kochava product and partnership bulletin (MCP, deep linking)", "url": "https://www.kochava.com/blog/kochava-product-partnership-updates-bulletin-q3-2026/" },
+    { "label": "Kochava ad fraud prevention", "url": "https://www.kochava.com/product/ad-fraud-prevention/" },
+    { "label": "Kochava SDK downloads", "url": "https://www.kochava.com/download-the-sdk/" },
+    { "label": "Kochava data retention", "url": "https://www.kochava.com/product/data-and-analytics/data-retention/" },
+    { "label": "Kochava cost data aggregator", "url": "https://www.kochava.com/product/measurement/cost-data-aggregator/" },
+    { "label": "Kochava help: cost media partner list", "url": "https://support.kochava.com/articles/cost/35893-cost-media-partner-list/" },
+    { "label": "Kochava bulletin: ad revenue connections", "url": "https://www.kochava.com/blog/kochava-product-partnership-updates-bulletin-q2-2024/" },
+    { "label": "Kochava help: post-install event configuration", "url": "https://support.kochava.com/campaign-management/post-install-event-creation-and-configuration/" },
+    { "label": "Kochava help: SKAdNetwork integration", "url": "https://support.kochava.com/articles/integrations/31711-skadnetwork-integration/" },
+    { "label": "Kochava Query", "url": "https://www.kochava.com/query/" },
+    { "label": "Kochava AIM marketing mix modeling", "url": "https://www.kochava.com/product/marketing-mix-modeling/" },
+    { "label": "Tenjin pricing", "url": "https://tenjin.com/pricing/" },
+    { "label": "Tenjin privacy policy (retention)", "url": "https://tenjin.com/privacy/" },
+    { "label": "Tenjin data processing addendum", "url": "https://tenjin.com/tenjin-inc-data-processing-addendum/" },
+    { "label": "Tenjin cost aggregation", "url": "https://tenjin.com/cost-aggregation/" },
+    { "label": "Tenjin Ad Monetization Suite", "url": "https://tenjin.com/ad-monetization-suite/" },
+    { "label": "Tenjin: automation APIs", "url": "https://tenjin.com/docs/automation-apis/" },
+    { "label": "Tenjin: attribution window setup", "url": "https://tenjin.com/docs/attribution-window-setup/" },
+    { "label": "Tenjin: user attribution overview", "url": "https://tenjin.com/docs/user-attribution-overview/" },
+    { "label": "Tenjin: re-engagement setup", "url": "https://tenjin.com/docs/how-to-setup-re-engagement-measurement/" },
+    { "label": "Tenjin: Raw Data Exporter", "url": "https://tenjin.com/docs/raw-data-exporter/" },
+    { "label": "Tenjin: Cloud Data Exporter", "url": "https://tenjin.com/docs/cloud-data-exporter/" },
+    { "label": "Tenjin: fraud", "url": "https://tenjin.com/docs/fraud/" },
+    { "label": "Tenjin: deferred deep linking", "url": "https://tenjin.com/docs/deferred-deep-linking/" },
+    { "label": "Tenjin: web to app overview", "url": "https://tenjin.com/docs/web-to-app-overview/" },
+    { "label": "Tenjin: SDKs and plugins", "url": "https://tenjin.com/docs/other-plugins/" },
+    { "label": "Tenjin MCP server", "url": "https://tenjin.com/mcp-server/" },
+    { "label": "Airbridge pricing", "url": "https://www.airbridge.io/en/pricing" },
+    { "label": "Airbridge Help Center: plans and payments", "url": "https://help.airbridge.io/en/guides/plans-and-payments" }
+  ]
+}

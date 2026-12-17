@@ -67,7 +67,8 @@
       "pct": 0.8,
       "freeUpToMonthlyRevenue": 7000,
       "over": "all",
-      "plan": "Pro"
+      "plan": "Pro",
+      "freeInclusive": true
     },
     "airbridge": "addon",
     "defaults": {
