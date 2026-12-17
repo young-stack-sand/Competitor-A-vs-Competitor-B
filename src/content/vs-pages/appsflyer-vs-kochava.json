@@ -1,0 +1,1314 @@
+{
+  "slug": "appsflyer-vs-kochava",
+  "locale": "en",
+  "category": "MMP",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "AppsFlyer",
+    "site": "appsflyer.com"
+  },
+  "b": {
+    "name": "Kochava",
+    "site": "kochava.com"
+  },
+  "seo": {
+    "title": "AppsFlyer vs Kochava: Pricing & Features Comparison",
+    "description": "AppsFlyer vs Kochava: published prices, the two free plans side by side, what each counts as a billable conversion, and how cost grows with paid installs."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge competes with both AppsFlyer and Kochava; every vendor fact on this page is taken from their own pricing pages, help centers and product docs, linked under Sources.",
+  "hero": {
+    "label": "MMP comparison",
+    "heading": {
+      "grad": "AppsFlyer vs Kochava:",
+      "rest": "pricing and features compared."
+    },
+    "lede": "Unusually for mobile measurement, both of these vendors put numbers on their pricing pages. AppsFlyer lists a rate per conversion; Kochava lists flat plan steps. Here's how the two free plans differ, and where each price model comes out ahead as your paid installs grow."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> both publish prices, but they scale differently. AppsFlyer charges $0.07 for every paid conversion after its Welcome Package, while Kochava sells flat steps: $0 up to 10,000 attributed conversions a month, then Foundation from $500 a month up to 33,000. Pick AppsFlyer for its deeper Enterprise grid and 1,000+ integrations; pick Kochava if you want a free plan that still attributes self-attributing networks, or a flat monthly bill in the mid range.",
+    "bullets": [
+      "<b>AppsFlyer Growth</b> lists $0.07 per conversion. The Welcome Package covers the first 12,000 conversions (or 12 months, whichever ends first).",
+      "<b>Kochava</b> lists Free App Analytics at $0 up to 10,000 attributed conversions a month, Foundation from $500 a month for 33,000, and Enterprise from $2,000 a month.",
+      "<b>The free plans do different jobs.</b> AppsFlyer Zero measures owned media and doesn't attribute paid campaigns. Kochava's free plan attributes paid media, but only from self-attributing networks such as Meta, Google Ads, Apple Ads, Snap and TikTok.",
+      "<b>Neither publishes everything.</b> AppsFlyer Enterprise is custom-priced. Kochava doesn't publish overage rates or how it defines a monthly active user for Enterprise billing.",
+      "<b>Only running Meta, Google, TikTok and Apple Ads?</b> At 15,000 paid installs a month, Kochava Foundation starts at $500 and AppsFlyer lists $1,050; Airbridge Core is $40 a month for a typical 30,000-user app."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/appsflyer-vs-kochava for a mobile growth marketer. Compare AppsFlyer and Kochava on published pricing, free plans, what counts as a billable conversion, how cost grows with paid installs, deep linking, fraud, raw data and AI tools, and say which kind of team each one fits. Include the cheaper alternative the page mentions."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "$0.07",
+      "small": "per conversion, after 12,000 free"
+    },
+    "b": {
+      "big": "$0 → $500",
+      "small": "free to 10K a month, then Foundation from $500/mo"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "AppsFlyer vs Kochava cost calculator:",
+      "rest": "your monthly bill at list price."
+    },
+    "lede": "Enter your monthly paid installs. AppsFlyer multiplies them by its rate; Kochava drops them into a plan step. Airbridge's figure uses data points, the same estimate as on its pricing page.",
+    "a": {
+      "kind": "perUnit",
+      "unit": "paidInstalls",
+      "rate": 0.07,
+      "freeAnnualFirstYear": 12000,
+      "plan": "Growth"
+    },
+    "b": {
+      "kind": "tiers",
+      "unit": "paidInstalls",
+      "tiers": [
+        {
+          "upTo": 10000,
+          "monthly": 0,
+          "name": "Free App Analytics"
+        },
+        {
+          "upTo": 33000,
+          "monthly": 500,
+          "name": "Foundation"
+        },
+        {
+          "upTo": null,
+          "monthly": null,
+          "name": "Enterprise, from $2,000/mo"
+        }
+      ]
+    },
+    "airbridge": "compare",
+    "defaults": {
+      "paidInstalls": 15000,
+      "mau": 30000,
+      "eventsPerDay": 6,
+      "revenue": 0
+    },
+    "footnote": "Paid installs stand in for each vendor's billing unit. AppsFlyer also bills re-engagements, re-attributions and owned-media activity; Kochava counts installs and re-engagements attributed to paid or owned media, so both real figures can run higher. Kochava prices are starting prices, and it publishes no overage rate. Kochava Free only attributes self-attributing networks. Airbridge uses monthly active users × events per day × 2.4, and Core covers Meta, Google Ads, Apple Ads and TikTok."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "AppsFlyer vs Kochava pricing:",
+      "rest": "a rate per conversion or a plan step."
+    },
+    "lede": "AppsFlyer's bill moves with every conversion. Kochava's stays flat inside a plan and jumps when you cross a limit.",
+    "cards": [
+      {
+        "co": "AppsFlyer Zero → Growth",
+        "big": "$0.07",
+        "small": "per conversion on Growth",
+        "rows": [
+          [
+            "Free plan",
+            "Zero: owned media, links and QR codes, no paid attribution"
+          ],
+          [
+            "Free start",
+            "Welcome Package: 12,000 conversions or 12 months"
+          ],
+          [
+            "Billed on",
+            "Paid installs, re-engagements, re-attributions; organics are free"
+          ],
+          [
+            "Top plan",
+            "Enterprise, custom-priced"
+          ]
+        ]
+      },
+      {
+        "co": "Kochava Free → Foundation → Enterprise",
+        "big": "$500",
+        "small": "a month to start Foundation",
+        "rows": [
+          [
+            "Free plan",
+            "Free App Analytics: 10,000 conversions and 500,000 app events a month"
+          ],
+          [
+            "Billed on",
+            "Attributed conversions: installs plus re-engagements from paid or owned media"
+          ],
+          [
+            "Enterprise",
+            "From $2,000 a month with 200,000 MAU; billed on conversions or MAU"
+          ],
+          [
+            "Not published",
+            "Overage rates and the MAU definition"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Kochava's figures are \"starting at\" prices from kochava.com/pricing. It offers monthly or annual prepayment and free trials of Foundation and Enterprise. If a free account exceeds either allotment, Kochava says support will contact you about upgrading."
+  },
+  "fit": {
+    "heading": {
+      "grad": "AppsFlyer or Kochava:",
+      "rest": "which one fits your app?"
+    },
+    "aPoints": [
+      "Want a per-conversion rate, so a slow month costs less",
+      "Need a long Enterprise checklist: Protect360, Data Locker, audiences, incrementality",
+      "Need SKAN LTV modeling without signing an Enterprise contract",
+      "Use smaller ad networks and want the largest partner list you can get"
+    ],
+    "bPoints": [
+      "Want a free plan that still attributes Meta, Google Ads, Apple Ads, Snap and TikTok",
+      "Land between roughly 7,150 and 33,000 paid conversions a month and prefer a flat bill",
+      "Want deferred deep links and QR codes without paying",
+      "Care about TV, outdoor or marketing mix modeling from the same vendor"
+    ],
+    "both": [
+      "Published entry prices",
+      "SKAN support",
+      "Deep links and QR codes",
+      "Fraud prevention",
+      "MCP server for AI agents"
+    ],
+    "neither": "If almost all of your spend goes to Meta, Google Ads, TikTok and Apple Ads, a flat data-point plan may cost less than either price model.",
+    "airbridgeLink": {
+      "href": "/en/pricing",
+      "text": "See Airbridge pricing"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "AppsFlyer vs Kochava features,",
+      "rest": "and the plan each one needs."
+    },
+    "rows": [
+      {
+        "label": "Free plan",
+        "a": {
+          "text": "Zero: owned media only, no paid attribution",
+          "tier": {
+            "label": "Zero",
+            "kind": "all"
+          }
+        },
+        "b": {
+          "text": "Free App Analytics, up to 10,000 conversions a month",
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          }
+        }
+      },
+      {
+        "label": "Paid media attribution",
+        "a": {
+          "text": "All partners, from the first paid plan",
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          }
+        },
+        "b": {
+          "text": "SANs only on Free; every integrated partner from Foundation",
+          "tier": {
+            "label": "Foundation+",
+            "kind": "paid"
+          }
+        }
+      },
+      {
+        "label": "Entry paid price",
+        "a": {
+          "text": "$0.07 per conversion after the Welcome Package",
+          "tier": {
+            "label": "Growth",
+            "kind": "paid"
+          }
+        },
+        "b": {
+          "text": "From $500 a month, 33,000 conversions included",
+          "tier": {
+            "label": "Foundation",
+            "kind": "paid"
+          }
+        }
+      },
+      {
+        "label": "Data retention",
+        "a": {
+          "text": "Not stated in the Compare plans grid"
+        },
+        "b": {
+          "text": "30 days on Free, 180 on Foundation, 365+ on Enterprise",
+          "tier": {
+            "label": "By plan",
+            "kind": "paid"
+          }
+        }
+      },
+      {
+        "label": "Deep links and QR codes",
+        "a": {
+          "text": "Short links, deep links and QR codes on Zero",
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          }
+        },
+        "b": {
+          "text": "SmartLinks with QR codes on Free App Analytics",
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          }
+        }
+      },
+      {
+        "label": "Deferred deep linking",
+        "a": {
+          "text": "Starts on Growth",
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          }
+        },
+        "b": {
+          "text": "Part of SmartLinks on the free plan",
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          }
+        }
+      },
+      {
+        "label": "Universal Links and App Links",
+        "a": {
+          "text": "Smart Banners and branded links from Growth",
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          }
+        },
+        "b": {
+          "text": "Enhanced multi-platform deep linking from Foundation",
+          "tier": {
+            "label": "Foundation+",
+            "kind": "paid"
+          }
+        }
+      },
+      {
+        "label": "SKAN",
+        "a": {
+          "text": "SKAN Conversion Studio on Zero; LTV modeling on Growth",
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          }
+        },
+        "b": {
+          "text": "SKAdNetwork and AdAttributionKit on every plan",
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          }
+        }
+      },
+      {
+        "label": "Fraud prevention",
+        "a": {
+          "text": "Basic on Growth; Protect360 on Enterprise",
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          }
+        },
+        "b": {
+          "text": "AI fraud prevention on Free; fraud console on Enterprise",
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          }
+        }
+      },
+      {
+        "label": "Row-level data",
+        "a": {
+          "text": "Push API, Pull API and Data Locker",
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          }
+        },
+        "b": {
+          "text": "Row-level reports from Foundation; unlimited raw queries on Enterprise",
+          "tier": {
+            "label": "Foundation+",
+            "kind": "paid"
+          }
+        }
+      },
+      {
+        "label": "Ad spend",
+        "a": {
+          "text": "Basic reporting on Growth; cost API integrations on Enterprise",
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          }
+        },
+        "b": {
+          "text": "Media cost aggregation",
+          "tier": {
+            "label": "Foundation+",
+            "kind": "paid"
+          }
+        }
+      },
+      {
+        "label": "Web measurement",
+        "a": {
+          "text": "Cross-device and web attribution",
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          }
+        },
+        "b": {
+          "text": "Mobile, CTV and web from Foundation",
+          "tier": {
+            "label": "Foundation+",
+            "kind": "paid"
+          }
+        }
+      },
+      {
+        "label": "Server-to-server",
+        "a": {
+          "text": "SDK-less S2S API",
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          }
+        },
+        "b": {
+          "text": "SDK-only below Enterprise",
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          }
+        }
+      },
+      {
+        "label": "AI and agents",
+        "a": {
+          "text": "AI Assistant, MCP (beta), AI Agent Hub"
+        },
+        "b": {
+          "text": "Public MCP server on GitHub, StationOne AI hub"
+        }
+      },
+      {
+        "label": "Support",
+        "a": {
+          "text": "Help center and email; CSM on Enterprise",
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          }
+        },
+        "b": {
+          "text": "Tickets, 24-hour reply; 4-hour on Enterprise",
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          }
+        }
+      }
+    ],
+    "sourcesNote": "Each AppsFlyer cell traces to its published plan grid and help center; each Kochava cell to kochava.com/pricing and its product pages. Links are under Sources."
+  },
+  "coverage": {
+    "label": "Feature depth",
+    "heading": {
+      "grad": "AppsFlyer plans in four areas:",
+      "rest": "what Zero, Growth and Enterprise include."
+    },
+    "lede": "Kochava hands its free users deferred deep links, fraud prevention and SAN attribution. To see what AppsFlyer gives at each step in the same areas, here are four groups from its published Compare plans grid: deep linking, fraud, raw data, and cost and revenue.",
+    "plans": [
+      "Zero",
+      "Growth",
+      "Enterprise"
+    ],
+    "legend": [
+      "On every plan",
+      "Added in Growth",
+      "Enterprise only"
+    ],
+    "groups": [
+      {
+        "name": "Deep linking",
+        "rows": [
+          {
+            "f": "Shortlinks, deep links and QR code creation",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Create links and customize QR codes that route customers to your app, the app stores, or the web (fallback)"
+          },
+          {
+            "f": "Link Management",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Manage, edit, and delete links from a single place efficiently, with full visibility and control over your active links"
+          },
+          {
+            "f": "AI Link Generator",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Coming soon: Describe your campaign needs in plain language and instantly get correctly structured, validated links, ready for your review and approval"
+          },
+          {
+            "f": "Click reporting",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "View click counts by campaign and media source to optimize your links"
+          },
+          {
+            "f": "Social-to-app landing pages",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Route customers from social media into the right in-app experience using customizable landing pages, solving social media routing limitations"
+          },
+          {
+            "f": "Deferred Deep Linking",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Advanced Analytics",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Optimize links placement and creative by viewing advanced analytics and performance data across channels and campaigns"
+          },
+          {
+            "f": "Smart Banners and Smart Script",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Branded Links",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Use a custom branded domain or a custom short link ID of your choice for links in your campaigns (i.e. click.yourbrand.com), replacing the generic default domain"
+          },
+          {
+            "f": "Referrals & user invites",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Create shareable and uniquely measurable links that let existing users invite others into a relevant in-app experience"
+          },
+          {
+            "f": "Bulk Links",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Create and manage large volumes of links at scale efficiently, without manual setup"
+          },
+          {
+            "f": "Email Service Provider (ESP) Integration",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Integrate deep links with your Email Service Provider to ensure reliable routing and accurate click measurement, providing full-funnel visibility from click to action."
+          },
+          {
+            "f": "OneLink API",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Programmatically create and manage links and QR codes from your existing tech stack"
+          }
+        ]
+      },
+      {
+        "name": "Fraud protection",
+        "rows": [
+          {
+            "f": "Basic fraud protection",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Advanced fraud protection (Protect360)",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Advanced behavioral biometrics",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes device measurements such as battery status, gyroscope (device orientation and rotation), accelerometer (tilt sensing), IP, location, and more"
+          },
+          {
+            "f": "Post-attribution protection",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Advanced anomaly detection",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "In-app event and CPA fraud protection",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes detecting and blocking of fake purchases, levels achieved by fraudulent actions, and more"
+          },
+          {
+            "f": "Fraud validation rules",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes click-to-install-time (CTIT), app version, customer User ID (CUID), and more"
+          },
+          {
+            "f": "Professional fraud analysis",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Raw data access",
+        "rows": [
+          {
+            "f": "Push API",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Pull API",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Data Locker",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Storage of every single data point sent to AppsFlyer including organic data, full attribution and engagement data, session data, click data, and more"
+          },
+          {
+            "f": "Data report exports",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cost & revenue (ROI)",
+        "rows": [
+          {
+            "f": "Basic ad spend reporting",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Real-time ad spend aggregation and reporting",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "CSV uploads",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Data corrections",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Agency fee cost calculation",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Retargeting cost data",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Cost ETL",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Cost API integrations",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes Facebook, Google, Snap, Tiktok Ads, and more"
+          },
+          {
+            "f": "Store Receipt-Validated In-App Purchases measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Real-time impression level ad-revenue measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "In-App Subscription revenue measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "Grid rows reproduced from AppsFlyer's own pricing page. Zero has no paid attribution; Growth is $0.07 per conversion; Enterprise is custom-priced. Kochava's own plan contents are in the tier ladders below."
+  },
+  "ladders": {
+    "label": "Tier ladders",
+    "heading": {
+      "grad": "Free to Enterprise:",
+      "rest": "AppsFlyer and Kochava plans, step by step."
+    },
+    "lede": "Both vendors run a three-step ladder. The first rungs look alike on price and differ on what they measure; the deep-linking products climb in their own way.",
+    "pairs": [
+      {
+        "title": "Measurement plans",
+        "a": {
+          "product": "AppsFlyer",
+          "steps": [
+            {
+              "name": "Zero",
+              "price": "Free",
+              "items": [
+                "Owned media clicks and impressions",
+                "No paid campaign attribution",
+                "SKAN Conversion Studio"
+              ]
+            },
+            {
+              "name": "Growth",
+              "price": "$0.07 / conversion",
+              "tag": "Self-serve",
+              "items": [
+                "Paid attribution, every partner",
+                "Basic fraud protection",
+                "Report exports, SKAN LTV modeling"
+              ]
+            },
+            {
+              "name": "Enterprise",
+              "price": "Custom",
+              "items": [
+                "Protect360, Data Locker, Push and Pull API",
+                "Audiences and incrementality",
+                "S2S, web and CTV attribution"
+              ]
+            }
+          ]
+        },
+        "b": {
+          "product": "Kochava",
+          "steps": [
+            {
+              "name": "Free App Analytics",
+              "price": "$0",
+              "items": [
+                "10,000 conversions, 500,000 events a month",
+                "Paid attribution for SANs only",
+                "30-day retention, SDK-only"
+              ]
+            },
+            {
+              "name": "Foundation",
+              "price": "From $500/mo",
+              "tag": "33K conversions",
+              "items": [
+                "Every integrated partner",
+                "Web measurement, row-level reports",
+                "180-day retention, IdentityLink"
+              ]
+            },
+            {
+              "name": "Enterprise",
+              "price": "From $2,000/mo",
+              "items": [
+                "200,000 MAU included",
+                "365+ day retention, raw data queries",
+                "S2S, fraud console, 4-hour support"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Deep linking",
+        "a": {
+          "product": "AppsFlyer Deep Linking Suite",
+          "steps": [
+            {
+              "name": "Zero",
+              "price": "Free",
+              "items": [
+                "Short links, QR codes",
+                "Social-to-app landing pages"
+              ]
+            },
+            {
+              "name": "Standard",
+              "price": "Custom",
+              "items": [
+                "Deferred deep links",
+                "Referral links"
+              ]
+            },
+            {
+              "name": "Advanced",
+              "price": "Custom",
+              "items": [
+                "Smart banners, bulk links",
+                "Your branded domain"
+              ]
+            },
+            {
+              "name": "Premium",
+              "price": "Custom",
+              "items": [
+                "ESP and CRM integrations",
+                "OneLink API at high volume"
+              ]
+            }
+          ]
+        },
+        "b": {
+          "product": "Kochava SmartLinks",
+          "steps": [
+            {
+              "name": "Free App Analytics",
+              "price": "$0",
+              "items": [
+                "Deep links including deferred",
+                "QR codes",
+                "Owned media attribution"
+              ]
+            },
+            {
+              "name": "Foundation",
+              "price": "From $500/mo",
+              "items": [
+                "Enhanced multi-platform deep linking",
+                "Universal Links and App Links"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core includes deferred deep links, short links and QR codes alongside attribution for Meta, Google Ads, Apple Ads and TikTok, from $40 a month.",
+    "airbridgeLink": {
+      "href": "/en/product/deep-linking",
+      "text": "Airbridge deep linking"
+    }
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": {
+      "grad": "What AppsFlyer and Kochava",
+      "rest": "count as a billable conversion."
+    },
+    "lede": "A published price is only half the answer: what gets counted decides the bill. Here is each vendor's unit, as each one defines it.",
+    "rows": [
+      {
+        "label": "Paid installs",
+        "a": {
+          "text": "Non-organic installs are plan units",
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          }
+        },
+        "b": {
+          "text": "An acquisition attributed to a paid source",
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          }
+        }
+      },
+      {
+        "label": "Re-engagements",
+        "a": {
+          "text": "Re-engagements and re-attributions both count",
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          }
+        },
+        "b": {
+          "text": "A post-install re-engagement attributed to a source counts",
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          }
+        }
+      },
+      {
+        "label": "Owned media",
+        "a": {
+          "text": "Owned-media activity is billable",
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          }
+        },
+        "b": {
+          "text": "Owned sources count the same as paid ones",
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          }
+        }
+      },
+      {
+        "label": "Organic installs",
+        "a": {
+          "text": "Listed as free",
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          }
+        },
+        "b": {
+          "text": "Not addressed on the pricing page",
+          "tier": {
+            "label": "Not stated",
+            "kind": "none"
+          }
+        }
+      },
+      {
+        "label": "Free allowance",
+        "a": {
+          "text": "12,000 conversions once, within 12 months",
+          "tier": {
+            "label": "One-off",
+            "kind": "paid"
+          }
+        },
+        "b": {
+          "text": "10,000 conversions and 500,000 app events every month",
+          "tier": {
+            "label": "Monthly",
+            "kind": "all"
+          }
+        }
+      },
+      {
+        "label": "Above the limit",
+        "a": {
+          "text": "$0.07 for each extra conversion",
+          "tier": {
+            "label": "Published",
+            "kind": "paid"
+          }
+        },
+        "b": {
+          "text": "Overage rate not published; support contacts free accounts",
+          "tier": {
+            "label": "Not published",
+            "kind": "none"
+          }
+        }
+      },
+      {
+        "label": "Other units",
+        "a": {
+          "text": "ROI360 billed per $1 of cost or revenue recorded",
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          }
+        },
+        "b": {
+          "text": "Enterprise can bill on MAU instead; MAU definition not published",
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          }
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core doesn't count conversions at all: it bills data points, with 500,000 included for $40 a month and unlimited attribution.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/plans-and-payments",
+      "text": "How Airbridge counts usage"
+    }
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": {
+      "grad": "AppsFlyer vs Kochava cost",
+      "rest": "as paid installs grow."
+    },
+    "lede": "AppsFlyer's price is a straight line: $0.07 for each paid install. Kochava's is a staircase: free to 10,000, a $500 starting price to 33,000, then an Enterprise quote. The line passes $500 at about 7,150 installs a month and keeps climbing until Kochava's Foundation limit.",
+    "xUnit": "paidInstalls",
+    "maxX": 60000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0,
+    "eventsPerDay": 6,
+    "volumes": [
+      5000,
+      10000,
+      20000,
+      33000,
+      60000
+    ],
+    "assumption": "The Airbridge line assumes 2 monthly active users per monthly paid install and 6 events per user per day. Adjust both in the calculator to match your app.",
+    "footnote": "AppsFlyer: $0.07 × paid installs, after the Welcome Package's 12,000 free conversions. Kochava: Free App Analytics to 10,000 attributed conversions, Foundation from $500 to 33,000, Enterprise from $2,000 with the exact price quoted. Below 10,000, Kochava's $0 only applies if your paid media comes from self-attributing networks."
+  },
+  "deepDives": [
+    {
+      "label": "Free plans",
+      "heading": {
+        "grad": "AppsFlyer Zero vs Kochava Free App Analytics:",
+        "rest": "what $0 buys."
+      },
+      "lede": "Both free plans cost nothing, but only one of them attributes paid campaigns. AppsFlyer's help center says Zero measures clicks and impressions and doesn't measure attribution. Kochava's Free App Analytics attributes paid media from <a href=\"/en/glossary/self-attributing-network-san\">self-attributing networks</a> and measures owned media through SmartLinks.",
+      "items": [
+        {
+          "title": "AppsFlyer Zero",
+          "text": "Good for links and QR codes on owned channels. You move to Growth, and start paying per conversion, the moment you need paid attribution."
+        },
+        {
+          "title": "Kochava Free",
+          "text": "Covers Meta, Google Ads, Apple Ads, Snap and TikTok up to 10,000 conversions a month, with 30-day retention and default lookback windows."
+        },
+        {
+          "title": "Where Kochava Free stops",
+          "text": "Any ad network that isn't self-attributing, configurable lookback windows and web measurement all need Foundation."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core starts with a 14-day free trial with no data point limits, then costs from $40 a month.",
+      "airbridgeLink": {
+        "href": "/en/pricing",
+        "text": "Airbridge pricing"
+      }
+    },
+    {
+      "label": "AI and automation",
+      "heading": {
+        "grad": "AI and automation:",
+        "rest": "how AppsFlyer and Kochava compare."
+      },
+      "lede": "Both vendors let AI agents work with measurement data. AppsFlyer offers an AI Assistant, an MCP server in beta and an AI Agent Hub. Kochava has published its Kochava for Advertisers MCP server on GitHub and runs StationOne, an AI hub with OpenAI, Anthropic and Ollama models.",
+      "items": [
+        {
+          "title": "Read and write",
+          "text": "Kochava's MCP server has read and write tools for attribution, reporting, and campaign and tracker management, and can sign up for Free App Analytics."
+        },
+        {
+          "title": "Media buying",
+          "text": "StationOne includes a Media Buying Workspace for Meta that asks a person to confirm before it changes a campaign."
+        },
+        {
+          "title": "Try it on your data",
+          "text": "MCP access is new at both vendors. Test it on a real reporting question before it decides the choice."
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "AppsFlyer or Kochava",
+      "rest": "for your situation?"
+    },
+    "items": [
+      {
+        "title": "Which is better for mobile measurement on a small budget?",
+        "text": "If your paid installs come from Meta, Google Ads, Apple Ads, Snap and TikTok and stay under 10,000 a month, Kochava's free plan attributes them. AppsFlyer's free Zero plan doesn't attribute paid media, so its cost starts at Growth."
+      },
+      {
+        "title": "Which costs less at 15,000 paid installs a month?",
+        "text": "At list price, Kochava Foundation starts at $500 a month and covers up to 33,000 conversions. AppsFlyer's rate gives $1,050 once the Welcome Package is used."
+      },
+      {
+        "title": "Which is better for deep linking?",
+        "text": "Kochava puts deferred deep links and QR codes in its free plan and adds Universal Links and App Links on Foundation. AppsFlyer puts links and QR codes on Zero and deferred deep linking on Growth, with branded domains and banners higher up its Deep Linking Suite."
+      },
+      {
+        "title": "Which is better for cross-platform tracking?",
+        "text": "Kochava adds web on Foundation and lists SDKs for tvOS, Roku and Windows and Xbox One. AppsFlyer puts cross-device, web and CTV attribution on Enterprise."
+      },
+      {
+        "title": "Which is better for a large team that needs raw data?",
+        "text": "AppsFlyer Enterprise brings Push API, Pull API and Data Locker. Kochava Enterprise brings unlimited raw data queries, custom ETL and postbacks. Both are priced on request at that level."
+      },
+      {
+        "title": "How do AppsFlyer and Kochava compare on AI and automation?",
+        "text": "Each ships an MCP server. AppsFlyer adds an AI Assistant and Agent Hub; Kochava adds StationOne, predictive churn on Enterprise and Search Ads Maven for Apple Ads."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is AppsFlyer or Kochava cheaper?",
+      "a": "It depends on volume. Under 10,000 attributed conversions a month, from self-attributing networks only, Kochava is free. Between about 7,150 and 33,000 paid installs a month, Kochava Foundation's $500 starting price is below AppsFlyer's $0.07 rate. Above 33,000, both top plans are quoted, so ask each for a price at your expected volume."
+    },
+    {
+      "q": "What does Kochava count as an attributed conversion?",
+      "a": "Kochava defines it as a user acquisition, such as an app install, or a re-engagement, such as a post-install event, attributed to a paid or owned media source. Free App Analytics also caps app events at 500,000 a month."
+    },
+    {
+      "q": "What happens if I go over a Kochava plan limit?",
+      "a": "Kochava doesn't publish overage rates. For the free plan, it says support will contact you about upgrade options when either allotment is exceeded."
+    },
+    {
+      "q": "How does Kochava Enterprise bill on MAU?",
+      "a": "Kochava says Enterprise can be billed on attributed conversions or on monthly active users, with 200,000 MAU a month in the starting package. It doesn't publish how it defines an active user, so get that in writing."
+    },
+    {
+      "q": "Does AppsFlyer have a free plan with attribution?",
+      "a": "No. Zero is free but doesn't measure paid attribution. The Welcome Package on Growth gives 12,000 free conversions, then $0.07 each."
+    },
+    {
+      "q": "Is fraud protection included?",
+      "a": "Kochava includes AI-powered ad fraud prevention on every plan, with the fraud console on Enterprise. AppsFlyer includes basic fraud protection on Growth and Protect360 on Enterprise."
+    },
+    {
+      "q": "Kochava vs Adjust vs AppsFlyer pricing: which ones publish prices?",
+      "a": "AppsFlyer and Kochava publish entry prices. Adjust publishes a free tier and its volume bands, but its paid packages are priced on request."
+    },
+    {
+      "q": "Is there a cheaper alternative to AppsFlyer and Kochava?",
+      "a": "For apps that buy mainly on Meta, Google Ads, Apple Ads and TikTok, Airbridge Core starts at $40 a month with 500,000 data points included. A 30,000-user app at 6 events a day stays inside that allowance."
+    }
+  ],
+  "related": [
+    {
+      "label": "Airbridge vs AppsFlyer",
+      "href": "/en/compare/airbridge-vs-appsflyer",
+      "desc": "How Airbridge compares with AppsFlyer"
+    },
+    {
+      "label": "Adjust vs Kochava",
+      "href": "/en/adjust-vs-kochava",
+      "desc": "Quote-only packages vs published tiers"
+    },
+    {
+      "label": "AppsFlyer vs Adjust",
+      "href": "/en/appsflyer-vs-adjust",
+      "desc": "Per-conversion rate vs quote"
+    },
+    {
+      "label": "AppsFlyer vs Singular",
+      "href": "/en/appsflyer-vs-singular",
+      "desc": "Attribution and cost data"
+    },
+    {
+      "label": "Branch vs AppsFlyer",
+      "href": "/en/branch-vs-appsflyer",
+      "desc": "Deep linking and attribution"
+    },
+    {
+      "label": "AppsFlyer pricing for small apps",
+      "href": "/en/blog/appsflyer-pricing-small-apps",
+      "desc": "What the per-conversion rate adds up to"
+    },
+    {
+      "label": "AppsFlyer alternatives for subscription apps",
+      "href": "/en/blog/appsflyer-alternatives-subscription-apps",
+      "desc": "Options if the rate doesn't fit"
+    },
+    {
+      "label": "MMP free trials",
+      "href": "/en/blog/mmp-free-trial",
+      "desc": "What free plans and trials include"
+    }
+  ],
+  "sources": [
+    {
+      "label": "AppsFlyer pricing and Compare plans grid",
+      "url": "https://www.appsflyer.com/pricing/"
+    },
+    {
+      "label": "AppsFlyer Deep Linking pricing",
+      "url": "https://www.appsflyer.com/pricing/deep-linking/"
+    },
+    {
+      "label": "AppsFlyer Help Center: plans, Welcome Package, billable conversions",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/115000136303"
+    },
+    {
+      "label": "AppsFlyer Help Center: ROI360",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/10515748254609"
+    },
+    {
+      "label": "AppsFlyer AI Assistant",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-assistant/"
+    },
+    {
+      "label": "AppsFlyer MCP",
+      "url": "https://www.appsflyer.com/products/agentic-ai/mcp/"
+    },
+    {
+      "label": "AppsFlyer AI Agent Hub",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-agents-hub/"
+    },
+    {
+      "label": "AppsFlyer developer docs: SDKs",
+      "url": "https://dev.appsflyer.com/hc/docs/getting-started"
+    },
+    {
+      "label": "AppsFlyer incrementality",
+      "url": "https://www.appsflyer.com/products/measurement/incrementality/"
+    },
+    {
+      "label": "Kochava pricing",
+      "url": "https://www.kochava.com/pricing/"
+    },
+    {
+      "label": "Kochava Free App Analytics",
+      "url": "https://www.kochava.com/product/free-app-analytics/"
+    },
+    {
+      "label": "Kochava homepage",
+      "url": "https://www.kochava.com/"
+    },
+    {
+      "label": "Kochava ad fraud prevention",
+      "url": "https://www.kochava.com/product/ad-fraud-prevention/"
+    },
+    {
+      "label": "Kochava SDK downloads",
+      "url": "https://www.kochava.com/download-the-sdk/"
+    },
+    {
+      "label": "Kochava product and partnership updates (MCP, StationOne)",
+      "url": "https://www.kochava.com/blog/kochava-product-partnership-updates-bulletin-q3-2026/"
+    },
+    {
+      "label": "Adjust pricing",
+      "url": "https://www.adjust.com/pricing/"
+    },
+    {
+      "label": "Airbridge pricing",
+      "url": "https://www.airbridge.io/en/pricing"
+    },
+    {
+      "label": "Airbridge Help Center: plans, plan limits and payment",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ]
+}

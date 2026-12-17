@@ -1,0 +1,890 @@
+{
+  "slug": "adjust-vs-kochava",
+  "locale": "en",
+  "category": "MMP",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "Adjust",
+    "site": "adjust.com"
+  },
+  "b": {
+    "name": "Kochava",
+    "site": "kochava.com"
+  },
+  "seo": {
+    "title": "Adjust vs Kochava: Pricing & Features Comparison",
+    "description": "Adjust vs Kochava: quote-only packages vs published plan prices, data retention and raw data access, and TV, CTV and outdoor measurement."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge competes with Adjust and Kochava. Facts about both come from their own pricing pages, help centers and developer docs, cited at the end of the page.",
+  "hero": {
+    "label": "MMP comparison",
+    "heading": {
+      "grad": "Adjust vs Kochava:",
+      "rest": "pricing and features compared."
+    },
+    "lede": "Adjust asks you to talk to sales for any paid package; Kochava prints a starting price on each of its plans. The two also differ on how long your data stays available and how far measurement reaches beyond the phone, into living-room TV, billboards and PC games."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> Adjust prices every paid package by quote and sells extras such as fraud, CTV and PC and console as add-ons; Kochava publishes starting prices ($0, from $500 and from $2,000 a month) and ties data retention to the plan (30, 180 or 365+ days). Choose Adjust for PC and console games, regional data residency or a negotiated contract; choose Kochava if you buy linear TV, outdoor or CTV media and want marketing mix modeling from the same vendor.",
+    "bullets": [
+      "<b>Adjust</b> is free for up to 1,500 conversions a month in the first year. Core and Enterprise have published volume bands but no published price.",
+      "<b>Kochava</b> starts free up to 10,000 attributed conversions a month, then Foundation from $500 a month and Enterprise from $2,000 a month. Its overage rates and its MAU definition aren't published.",
+      "<b>Data retention</b> is a plan feature at Kochava: 30 days free, 180 on Foundation, 365+ on Enterprise. Adjust says it doesn't store raw data and delivers it through callbacks or cloud uploads instead.",
+      "<b>Beyond mobile</b>, Adjust sells CTV AdVision and PC and Console as add-ons. Kochava measures CTV, linear TV and outdoor or DOOH, and sells AIM marketing mix modeling separately.",
+      "<b>Running only Meta, Google, TikTok and Apple Ads?</b> Airbridge Core costs $40 a month for an app with 30,000 monthly users, where Kochava Foundation would start at $500 for 15,000 paid installs."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/adjust-vs-kochava for a mobile growth marketer. Compare Adjust and Kochava on which prices are published, free tiers, data retention and raw data access, CTV, linear TV and outdoor measurement, marketing mix modeling and AI tools, and say which kind of team each fits. Include the cheaper alternative the page mentions."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "Quote",
+      "small": "free to 1,500 a month for the first year"
+    },
+    "b": {
+      "big": "From $500",
+      "small": "a month on Foundation; free plan to 10K"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "Adjust vs Kochava cost calculator:",
+      "rest": "which prices can you actually see?"
+    },
+    "lede": "Set your monthly paid installs. Kochava's published starting price for that volume appears; Adjust shows a price only inside its free tier. Airbridge is estimated from data points, as on its pricing page.",
+    "a": {
+      "kind": "tiers",
+      "unit": "paidInstalls",
+      "tiers": [
+        {
+          "upTo": 1500,
+          "monthly": 0,
+          "name": "Base, free in year one"
+        },
+        {
+          "upTo": 20833,
+          "monthly": null,
+          "name": "Core"
+        },
+        {
+          "upTo": 208333,
+          "monthly": null,
+          "name": "No published tier"
+        },
+        {
+          "upTo": null,
+          "monthly": null,
+          "name": "Enterprise"
+        }
+      ]
+    },
+    "b": {
+      "kind": "tiers",
+      "unit": "paidInstalls",
+      "tiers": [
+        {
+          "upTo": 10000,
+          "monthly": 0,
+          "name": "Free App Analytics"
+        },
+        {
+          "upTo": 33000,
+          "monthly": 500,
+          "name": "Foundation"
+        },
+        {
+          "upTo": null,
+          "monthly": null,
+          "name": "Enterprise, from $2,000/mo"
+        }
+      ]
+    },
+    "airbridge": "compare",
+    "defaults": {
+      "paidInstalls": 15000,
+      "mau": 30000,
+      "eventsPerDay": 6,
+      "revenue": 0
+    },
+    "footnote": "Starting list prices only. Adjust's free Base tier lasts for the first year, and its Core and Enterprise prices come from sales. Kochava counts installs and re-engagements attributed to paid or owned media, its free plan only attributes self-attributing networks, and its Enterprise price is quoted above the $2,000 start. Airbridge's figure is monthly active users × events per day × 2.4 data points; Core covers Meta, Google Ads, Apple Ads and TikTok."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "Adjust vs Kochava pricing:",
+      "rest": "sales quotes or printed starting prices."
+    },
+    "lede": "Adjust tells you the volume each package is built for and leaves the price to sales. Kochava prints a starting price per plan and leaves the overage to sales.",
+    "cards": [
+      {
+        "co": "Adjust Base → Core → Enterprise",
+        "big": "Quote",
+        "small": "after a free first year on Base",
+        "rows": [
+          [
+            "Base",
+            "Free, up to 1,500 conversions a month in year one"
+          ],
+          [
+            "Core",
+            "Up to 250,000 conversions a year, priced by sales"
+          ],
+          [
+            "Enterprise",
+            "2.5 million+ conversions a year, priced by sales"
+          ],
+          [
+            "Counted",
+            "Attributions and reattributions, or SKAN conversions if higher"
+          ]
+        ]
+      },
+      {
+        "co": "Kochava Free → Foundation → Enterprise",
+        "big": "$0 / $500 / $2,000",
+        "small": "starting monthly prices",
+        "rows": [
+          [
+            "Free App Analytics",
+            "10,000 attributed conversions and 500,000 app events a month"
+          ],
+          [
+            "Foundation",
+            "From $500 a month for 33,000 conversions"
+          ],
+          [
+            "Enterprise",
+            "From $2,000 a month, 200,000 MAU; conversion or MAU billing"
+          ],
+          [
+            "Counted",
+            "Installs and re-engagements from paid or owned media"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Adjust's package volumes are from its pricing page as listed in search, because the page blocks automated reading. Kochava doesn't publish overage rates or define MAU for Enterprise billing; ask for both in writing. Kochava offers monthly or annual prepayment."
+  },
+  "packages": {
+    "label": "Kochava plans",
+    "heading": {
+      "grad": "Kochava pricing plans:",
+      "rest": "Free App Analytics, Foundation, Enterprise and add-ons."
+    },
+    "lede": "Kochava's pricing page lists what each measurement plan includes. Modeling, Apple Ads automation and publisher tools are sold on their own terms.",
+    "plans": [
+      "Free App Analytics",
+      "Foundation",
+      "Enterprise"
+    ],
+    "rows": [
+      {
+        "label": "Starting price",
+        "cells": [
+          "$0 a month",
+          "$500 a month",
+          "$2,000 a month"
+        ]
+      },
+      {
+        "label": "Included volume",
+        "cells": [
+          "10,000 attributed conversions and 500,000 app events a month",
+          "33,000 conversions a month",
+          "200,000 MAU a month"
+        ]
+      },
+      {
+        "label": "Data retention",
+        "cells": [
+          "30 days",
+          "180 days, lifetime install deduplication",
+          "365+ days, lifetime install deduplication"
+        ]
+      },
+      {
+        "label": "Paid attribution",
+        "cells": [
+          "Self-attributing networks only",
+          "Every integrated partner",
+          "Every integrated partner"
+        ]
+      },
+      {
+        "label": "Channels",
+        "cells": [
+          "Mobile and CTV",
+          "Mobile, CTV and web",
+          "All connected devices"
+        ]
+      },
+      {
+        "label": "Data access",
+        "cells": [
+          "Summary reports; postbacks to integrated partners",
+          "Row-level reporting, audience export",
+          "Unlimited raw data queries, custom ETL and postbacks"
+        ]
+      },
+      {
+        "label": "Integration",
+        "cells": [
+          "SDK only",
+          "SDK only",
+          "SDK and server-to-server"
+        ]
+      },
+      {
+        "label": "Support",
+        "cells": [
+          "Tickets, 24-hour response",
+          "Tickets, 24-hour response",
+          "Dedicated Client Success Team, 4-hour response"
+        ]
+      }
+    ],
+    "addonsHeading": "Priced separately",
+    "addons": [
+      {
+        "name": "AIM (marketing mix modeling)",
+        "text": "Priced on the ad spend analyzed and the number of models, each a unique geo, product or brand and platform combination. Updates run daily and weekly; proof-of-concept pilots are offered."
+      },
+      {
+        "name": "Search Ads Maven",
+        "text": "AI-powered Apple Ads automation, priced on Apple Ads spend, with free trials."
+      },
+      {
+        "name": "Atlas Performance",
+        "text": "A supply performance system for publishers, billed on a CPM basis by impressions and clicks."
+      }
+    ],
+    "note": "All from kochava.com/pricing. Monthly and annual prepayment are offered, as are free trials of Foundation and Enterprise. Partner integrations are typically free for ad networks, DSPs and media partners, with possible exceptions for some adtech vendors."
+  },
+  "fit": {
+    "heading": {
+      "grad": "Adjust or Kochava:",
+      "rest": "which one fits your app?"
+    },
+    "aPoints": [
+      "Ship games on Steam, Epic, PlayStation, Nintendo or Xbox",
+      "Need user-level data kept in the US, EEA, Turkey or Saudi Arabia",
+      "Prefer to negotiate one contract and add products one by one",
+      "Want raw data streamed to your own servers or cloud bucket"
+    ],
+    "bPoints": [
+      "Want to see a price before a sales call",
+      "Buy linear TV, outdoor or DOOH alongside app campaigns",
+      "Want marketing mix modeling from your attribution vendor",
+      "Want a set retention window on the plan you pay for"
+    ],
+    "both": [
+      "Free entry tier",
+      "CTV measurement",
+      "Deep links and QR codes",
+      "SKAN",
+      "MCP server"
+    ],
+    "neither": "If your media plan is Meta, Google Ads, TikTok and Apple Ads and nothing else, you may not need TV measurement or a quote at all.",
+    "airbridgeLink": {
+      "href": "/en/pricing",
+      "text": "See Airbridge pricing"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "Adjust vs Kochava features,",
+      "rest": "plan by plan."
+    },
+    "rows": [
+      {
+        "label": "Published paid price",
+        "a": {
+          "text": "Core and Enterprise priced by sales",
+          "tier": {
+            "label": "Quote",
+            "kind": "none"
+          }
+        },
+        "b": {
+          "text": "$500 and $2,000 starting prices",
+          "tier": {
+            "label": "Published",
+            "kind": "all"
+          }
+        }
+      },
+      {
+        "label": "Free tier",
+        "a": {
+          "text": "1,500 conversions a month, first year only",
+          "tier": {
+            "label": "Base",
+            "kind": "all"
+          }
+        },
+        "b": {
+          "text": "10,000 conversions a month, no time limit stated",
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          }
+        }
+      },
+      {
+        "label": "Raw data storage",
+        "a": {
+          "text": "Not stored by Adjust; sent to you by callbacks or cloud upload"
+        },
+        "b": {
+          "text": "30, 180 or 365+ days, depending on plan",
+          "tier": {
+            "label": "By plan",
+            "kind": "paid"
+          }
+        }
+      },
+      {
+        "label": "Row-level access",
+        "a": {
+          "text": "Server callbacks; hourly CSV uploads to S3, GCS, Azure or SFTP"
+        },
+        "b": {
+          "text": "Row-level reports on Foundation; unlimited raw queries on Enterprise",
+          "tier": {
+            "label": "Foundation+",
+            "kind": "paid"
+          }
+        }
+      },
+      {
+        "label": "Data residency",
+        "a": {
+          "text": "US, EEA, Turkey or Saudi Arabia",
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          }
+        },
+        "b": {
+          "text": "Not listed on the pricing page",
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          }
+        }
+      },
+      {
+        "label": "Connected TV",
+        "a": {
+          "text": "CTV AdVision: CTV-to-mobile and CTV-to-CTV",
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          }
+        },
+        "b": {
+          "text": "Mobile and CTV measurement on the free plan",
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          }
+        }
+      },
+      {
+        "label": "Linear TV and outdoor",
+        "a": {
+          "text": "Not found in Adjust's help center",
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          }
+        },
+        "b": {
+          "text": "Linear TV and OOH/DOOH in its omnichannel measurement"
+        }
+      },
+      {
+        "label": "PC and console",
+        "a": {
+          "text": "Steam, Epic, Microsoft PC, PlayStation, Nintendo, Xbox",
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          }
+        },
+        "b": {
+          "text": "Windows and Xbox One SDK"
+        }
+      },
+      {
+        "label": "Web",
+        "a": {
+          "text": "Click-based Web Attribution",
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          }
+        },
+        "b": {
+          "text": "Web measurement from Foundation",
+          "tier": {
+            "label": "Foundation+",
+            "kind": "paid"
+          }
+        }
+      },
+      {
+        "label": "Marketing mix modeling",
+        "a": {
+          "text": "InSight incrementality instead, via synthetic control groups",
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          }
+        },
+        "b": {
+          "text": "AIM, priced on ad spend and models",
+          "tier": {
+            "label": "Separate",
+            "kind": "addon"
+          }
+        }
+      },
+      {
+        "label": "Fraud",
+        "a": {
+          "text": "Fraud Prevention Suite",
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          }
+        },
+        "b": {
+          "text": "AI fraud prevention free; fraud console on Enterprise",
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          }
+        }
+      },
+      {
+        "label": "Server-to-server",
+        "a": {
+          "text": "S2S events supported"
+        },
+        "b": {
+          "text": "SDK-only until Enterprise",
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          }
+        }
+      },
+      {
+        "label": "AI tools",
+        "a": {
+          "text": "Growth Copilot (early access), Adjust MCP"
+        },
+        "b": {
+          "text": "StationOne hub, MCP server, predictive churn on Enterprise"
+        }
+      },
+      {
+        "label": "Support",
+        "a": {
+          "text": "Email on Base; included on Core and Enterprise",
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          }
+        },
+        "b": {
+          "text": "24-hour tickets; 4-hour Client Success Team on Enterprise",
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          }
+        }
+      }
+    ],
+    "sourcesNote": "Adjust cells are drawn from help.adjust.com, dev.adjust.com and its pricing page; Kochava cells from kochava.com/pricing and product pages. Every link is under Sources."
+  },
+  "platforms": {
+    "label": "Platforms",
+    "heading": {
+      "grad": "Adjust vs Kochava SDKs",
+      "rest": "and the screens each one measures."
+    },
+    "sdks": {
+      "a": [
+        "Android",
+        "iOS",
+        "Unity",
+        "Flutter",
+        "React Native",
+        "Cordova",
+        "Cocos2d-x",
+        ".NET MAUI",
+        "Corona",
+        "Web",
+        "Windows",
+        "Steamworks",
+        "Adobe"
+      ],
+      "b": [
+        "iOS",
+        "Android",
+        "tvOS",
+        "Roku",
+        "Windows/Xbox One",
+        "Web",
+        "Unity",
+        "Flutter",
+        "React Native",
+        "Cordova",
+        "Xamarin"
+      ]
+    },
+    "rows": [
+      {
+        "label": "Connected TV",
+        "a": {
+          "text": "CTV AdVision on Roku, Fire TV, Apple TV, Android TV, Tizen, webOS and Vizio",
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          }
+        },
+        "b": {
+          "text": "Roku, Fire TV and Apple TV among its streaming SDKs",
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          }
+        }
+      },
+      {
+        "label": "Linear TV",
+        "a": {
+          "text": "Not listed",
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          }
+        },
+        "b": {
+          "text": "Part of its omnichannel measurement"
+        }
+      },
+      {
+        "label": "Outdoor and DOOH",
+        "a": {
+          "text": "Not listed",
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          }
+        },
+        "b": {
+          "text": "Part of its omnichannel measurement"
+        }
+      },
+      {
+        "label": "Store visits",
+        "a": {
+          "text": "Not listed",
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          }
+        },
+        "b": {
+          "text": "Listed among measured channels"
+        }
+      },
+      {
+        "label": "PC and console",
+        "a": {
+          "text": "PC and Console Growth Solution",
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          }
+        },
+        "b": {
+          "text": "Windows and Xbox One SDK"
+        }
+      },
+      {
+        "label": "Unlisted platforms",
+        "a": {
+          "text": "S2S events supported"
+        },
+        "b": {
+          "text": "Server-to-server, on Enterprise",
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          }
+        }
+      }
+    ],
+    "note": "SDK lists come from each vendor's developer or download pages. Kochava's linear TV, OOH/DOOH and store-visit coverage is from its homepage; plan placement for those isn't published."
+  },
+  "deepDives": [
+    {
+      "label": "Retention and data access",
+      "heading": {
+        "grad": "Data retention and raw data:",
+        "rest": "Adjust vs Kochava."
+      },
+      "lede": "The two take opposite approaches. Kochava keeps your data for a period set by your plan and lets you query it. Adjust's partner FAQ says it doesn't store raw data in its system, so row-level records reach you through server callbacks or scheduled cloud uploads and stay wherever you put them.",
+      "items": [
+        {
+          "title": "Kochava",
+          "text": "30 days of history on the free plan is short for cohort work. Foundation keeps 180 days and Enterprise 365 or more, with lifetime install deduplication on both."
+        },
+        {
+          "title": "Adjust",
+          "text": "Cloud storage uploads land as CSV files in your S3, GCS or Azure bucket, or over SFTP, every hour. You choose how long to keep them."
+        },
+        {
+          "title": "Without a data team",
+          "text": "Adjust's model assumes someone owns the bucket or the callback endpoint. Kochava's dashboards hold the history for you, up to the plan limit."
+        }
+      ],
+      "airbridgeNote": "Raw data export is part of Airbridge's Growth plan; Core includes revenue and funnel reports from $40 a month.",
+      "airbridgeLink": {
+        "href": "/en/product/data-export",
+        "text": "Airbridge data export"
+      }
+    },
+    {
+      "label": "TV and omnichannel",
+      "heading": {
+        "grad": "CTV, linear TV and outdoor:",
+        "rest": "how far each one measures."
+      },
+      "lede": "Both reach past the phone, in different directions. Adjust sells <a href=\"/en/glossary/connected-tv-ctv\">CTV</a> AdVision and a PC and Console product as Growth Solutions. Kochava includes CTV on its free plan and lists linear TV, outdoor and DOOH, and store visits among the channels it measures.",
+      "items": [
+        {
+          "title": "Living-room TV",
+          "text": "Adjust covers CTV-to-mobile and CTV-to-CTV on seven TV platforms. Kochava claims the largest SDK library for streaming apps."
+        },
+        {
+          "title": "Broadcast and billboards",
+          "text": "Only Kochava lists linear TV and OOH/DOOH. Ask how it ties those exposures to app installs before you rely on it."
+        },
+        {
+          "title": "Modeling the mix",
+          "text": "Kochava's AIM runs marketing mix models with daily and weekly updates. Adjust's closest add-on is InSight, which measures incrementality."
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "Adjust or Kochava",
+      "rest": "for your kind of team?"
+    },
+    "items": [
+      {
+        "title": "Which is less work to run without a data team?",
+        "text": "Kochava keeps history in its own dashboards for 30 to 365+ days by plan, and SDK-only setup applies below Enterprise. Adjust doesn't store raw data, so row-level analysis needs your own bucket or server. Airbridge Core is the narrowest option: four ad channels, reports included, $40 a month."
+      },
+      {
+        "title": "Which is better if I need a price before talking to sales?",
+        "text": "Kochava. Its pricing page shows $0, $500 and $2,000 starting points. Adjust shows its free tier and package volumes, and quotes the rest."
+      },
+      {
+        "title": "Which is better for TV advertisers?",
+        "text": "Kochava, if your plan includes linear TV, outdoor or DOOH as well as streaming. For streaming TV alone, both measure CTV: Adjust with an add-on, Kochava from the free plan."
+      },
+      {
+        "title": "Which is better for a PC or console game?",
+        "text": "Adjust's PC and Console add-on covers Steam, Epic, Microsoft PC, PlayStation, Nintendo and Xbox. Kochava lists a Windows and Xbox One SDK."
+      },
+      {
+        "title": "Which is better for QR codes and cross-channel routing?",
+        "text": "Kochava's SmartLinks put deep links, deferred deep links and QR codes on its free plan. Adjust's TrueLink adds link and QR code APIs and web routing from Core Starter."
+      },
+      {
+        "title": "Which is better for a regulated app with residency rules?",
+        "text": "Adjust sells Data Residency for the US, the EEA, Turkey and Saudi Arabia. Kochava's pricing page lists GDPR and CCPA consent management and its site cites SOC 2 Type II; residency isn't listed."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Adjust or Kochava cheaper?",
+      "a": "Only Kochava's side can be priced without a call. Its free plan covers 10,000 attributed conversions a month from self-attributing networks, and Foundation starts at $500 for 33,000. Adjust's Base is free to 1,500 a month in the first year; for anything larger, request a quote and compare it with Kochava's starting price at the same volume."
+    },
+    {
+      "q": "How long does Kochava keep my data?",
+      "a": "30 days on Free App Analytics, 180 days on Foundation and 365 days or more on Enterprise. Paid plans also deduplicate installs for the app's lifetime."
+    },
+    {
+      "q": "Does Adjust store raw data?",
+      "a": "Adjust's FAQ for network partners says it doesn't store raw data in its system, citing privacy compliance. Its dashboard shows aggregated data, and raw data comes to you through server callbacks or cloud storage uploads."
+    },
+    {
+      "q": "What is a Kochava attributed conversion?",
+      "a": "An install or a re-engagement credited to a paid or owned media source. Enterprise can be billed on monthly active users instead, but Kochava doesn't publish its MAU definition or its overage rates."
+    },
+    {
+      "q": "Does Kochava include marketing mix modeling?",
+      "a": "Not in the measurement plans. AIM is priced separately, on the ad spend analyzed and the number of models, and pilots are available."
+    },
+    {
+      "q": "Do Adjust and Kochava have MCP servers?",
+      "a": "Yes. Adjust documents Adjust MCP and has Growth Copilot in early access. Kochava's MCP server for advertisers is public on GitHub, and its StationOne hub supports OpenAI, Anthropic and Ollama models."
+    },
+    {
+      "q": "Is there a simpler alternative to Adjust and Kochava?",
+      "a": "Airbridge Core costs from $40 a month with a 14-day free trial and 500,000 data points included. It measures Meta, Google Ads, Apple Ads and TikTok, with deep links and SKAN 4 reporting; 330+ ad networks, fraud protection and raw data export are on the custom-priced Growth plan."
+    }
+  ],
+  "related": [
+    {
+      "label": "Airbridge vs Adjust",
+      "href": "/en/compare/airbridge-vs-adjust",
+      "desc": "How Airbridge compares with Adjust"
+    },
+    {
+      "label": "AppsFlyer vs Kochava",
+      "href": "/en/appsflyer-vs-kochava",
+      "desc": "Two published price models"
+    },
+    {
+      "label": "AppsFlyer vs Adjust",
+      "href": "/en/appsflyer-vs-adjust",
+      "desc": "Per-conversion rate vs quote"
+    },
+    {
+      "label": "Adjust vs Branch",
+      "href": "/en/adjust-vs-branch",
+      "desc": "Cross-platform measurement and links"
+    },
+    {
+      "label": "Adjust vs Firebase",
+      "href": "/en/adjust-vs-firebase",
+      "desc": "Paid attribution vs free analytics"
+    },
+    {
+      "label": "Adjust alternatives",
+      "href": "/en/blog/adjust-alternatives-2027",
+      "desc": "Other attribution tools to consider"
+    },
+    {
+      "label": "Marketing mix modeling vs attribution",
+      "href": "/en/blog/marketing-mix-modeling-vs-attribution",
+      "desc": "When each method answers the question"
+    },
+    {
+      "label": "Attribution vendors for small apps",
+      "href": "/en/blog/attribution-vendors-small-apps",
+      "desc": "What a small team actually needs"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Adjust pricing (Base, Core, Enterprise)",
+      "url": "https://www.adjust.com/pricing/"
+    },
+    {
+      "label": "Adjust Help Center: billable conversions",
+      "url": "https://help.adjust.com/en/article/manage-invoices"
+    },
+    {
+      "label": "Adjust TrueLink",
+      "url": "https://help.adjust.com/en/article/truelink-adjusts-deep-linking-solution"
+    },
+    {
+      "label": "Adjust Fraud Prevention Suite",
+      "url": "https://help.adjust.com/en/article/fraud-prevention-features"
+    },
+    {
+      "label": "Adjust Cloud Storage Uploads",
+      "url": "https://help.adjust.com/en/article/cloud-storage-uploads-setup"
+    },
+    {
+      "label": "Adjust InSight",
+      "url": "https://help.adjust.com/en/article/insight"
+    },
+    {
+      "label": "Adjust PC and console measurement",
+      "url": "https://help.adjust.com/en/article/measurement-for-pc-and-console-games"
+    },
+    {
+      "label": "Adjust CTV AdVision",
+      "url": "https://help.adjust.com/en/article/ctv-advision"
+    },
+    {
+      "label": "Adjust Data Residency",
+      "url": "https://help.adjust.com/en/article/data-residency"
+    },
+    {
+      "label": "Adjust Web Attribution",
+      "url": "https://help.adjust.com/en/article/web-attribution"
+    },
+    {
+      "label": "Adjust Growth Copilot",
+      "url": "https://help.adjust.com/en/article/growth-copilot"
+    },
+    {
+      "label": "Adjust MCP",
+      "url": "https://help.adjust.com/en/article/adjust-mcp"
+    },
+    {
+      "label": "Adjust developer docs: SDKs",
+      "url": "https://dev.adjust.com/en/sdk/"
+    },
+    {
+      "label": "Adjust raw data exports",
+      "url": "https://help.adjust.com/en/article/raw-data-exports"
+    },
+    {
+      "label": "Adjust cloud storage uploads (hourly CSV)",
+      "url": "https://help.adjust.com/en/article/csv-uploads"
+    },
+    {
+      "label": "Adjust FAQs for network partners (raw data storage)",
+      "url": "https://help.adjust.com/en/article/network-faqs"
+    },
+    {
+      "label": "Kochava pricing",
+      "url": "https://www.kochava.com/pricing/"
+    },
+    {
+      "label": "Kochava Free App Analytics",
+      "url": "https://www.kochava.com/product/free-app-analytics/"
+    },
+    {
+      "label": "Kochava homepage (omnichannel, StationOne, SOC 2)",
+      "url": "https://www.kochava.com/"
+    },
+    {
+      "label": "Kochava ad fraud prevention",
+      "url": "https://www.kochava.com/product/ad-fraud-prevention/"
+    },
+    {
+      "label": "Kochava SDK downloads",
+      "url": "https://www.kochava.com/download-the-sdk/"
+    },
+    {
+      "label": "Kochava product and partnership updates (MCP server)",
+      "url": "https://www.kochava.com/blog/kochava-product-partnership-updates-bulletin-q3-2026/"
+    },
+    {
+      "label": "Airbridge pricing",
+      "url": "https://www.airbridge.io/en/pricing"
+    },
+    {
+      "label": "Airbridge Help Center: plans, plan limits and payment",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ]
+}
