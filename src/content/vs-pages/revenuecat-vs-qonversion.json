@@ -1,0 +1,889 @@
+{
+  "slug": "revenuecat-vs-qonversion",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "RevenueCat",
+    "site": "revenuecat.com"
+  },
+  "b": {
+    "name": "Qonversion",
+    "site": "qonversion.io"
+  },
+  "seo": {
+    "title": "RevenueCat vs Qonversion: Pricing & Features Comparison",
+    "description": "RevenueCat vs Qonversion: 1% from $2.5K vs 0.8% from $7K, one all-features plan, refunds sent to integrations, and what a switch involves."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge measures ad campaigns and works next to subscription platforms like RevenueCat and Qonversion instead of replacing them; everything said about the two comes from their own pricing pages and documentation.",
+  "hero": {
+    "label": "Subscription infrastructure comparison",
+    "heading": {
+      "grad": "RevenueCat vs Qonversion:",
+      "rest": "1% from $2.5K or 0.8% from $7K."
+    },
+    "lede": "Both validate purchases, manage entitlements, build paywalls and run price experiments, and both bill a share of monthly tracked revenue. Qonversion's rate is lower and starts later, and it sells everything in one plan. RevenueCat supports more stores and has a documented Airbridge integration."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> Qonversion's list price is the same or lower at every revenue level and puts every feature in one plan, including Refund Keeper and raw data export. RevenueCat fits better if you sell on Amazon or Roku, want its web billing engine, or send subscription events to Airbridge. Watch Qonversion's $7K line: one dollar over it makes the whole month billable.",
+    "bullets": [
+      "<b>RevenueCat</b> charges nothing in a month under $2.5K of monthly tracked revenue (MTR), then 1% of all of it. Experiments, Targeting and Customer Center are documented as Pro and Enterprise features.",
+      "<b>Qonversion</b> charges nothing in a month at or under $7K MTR, then 0.8% of the whole month's revenue, not just the part above $7K. $8K costs $64; $50K costs $400.",
+      "<b>One plan.</b> Qonversion says \"If it's in the product, it's in Pro\", with no seat or per-app fees. Its Enterprise plan adds services, not features.",
+      "<b>Refunds in ad data:</b> Qonversion sends refunds to every integration as negative values. RevenueCat sends negative revenue to some providers but not to Airbridge, Adjust or Branch."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/revenuecat-vs-qonversion for a subscription app team comparing RevenueCat and Qonversion or looking for a RevenueCat alternative. Cover pricing (1% from $2.5K vs 0.8% of all revenue from $7K), Qonversion's single all-features plan, refunds sent to integrations, gross vs net revenue, stores and SDKs, web funnels, and what switching involves."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "1%",
+      "small": "of MTR, free under $2.5K a month"
+    },
+    "b": {
+      "big": "0.8%",
+      "small": "of all MTR, free at or under $7K"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "RevenueCat vs Qonversion cost calculator:",
+      "rest": "what would this month cost?"
+    },
+    "lede": "Both bill on revenue tracked in a calendar month, so a single slider sets both. Drag it across $7K to see Qonversion's threshold, and check what Airbridge Core would add for ad attribution.",
+    "a": {
+      "kind": "revShare",
+      "pct": 1,
+      "freeUpToMonthlyRevenue": 2500,
+      "over": "all",
+      "plan": "Pro"
+    },
+    "b": {
+      "kind": "revShare",
+      "pct": 0.8,
+      "freeUpToMonthlyRevenue": 7000,
+      "over": "all",
+      "plan": "Pro"
+    },
+    "airbridge": "addon",
+    "defaults": {
+      "paidInstalls": 5000,
+      "mau": 30000,
+      "eventsPerDay": 6,
+      "revenue": 20000
+    },
+    "footnote": "List prices for the self-serve plans; Enterprise on either side is negotiated. RevenueCat counts revenue before the store cut. Qonversion counts all revenue processed through its SDK in the month, including renewals and one-time purchases. Airbridge Core is estimated from active users and events per day, at 2.4 data points each."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": {
+      "grad": "RevenueCat vs Qonversion cost",
+      "rest": "from $0 to $50K a month."
+    },
+    "lede": "RevenueCat starts billing earlier and at a higher rate, so its line sits above Qonversion's everywhere. The gap is widest between $2.5K and $7K, where Qonversion is still free, and narrows to 0.2% of revenue after that.",
+    "xUnit": "revenue",
+    "maxX": 50000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0.6,
+    "eventsPerDay": 6,
+    "volumes": [
+      2500,
+      7000,
+      8000,
+      20000,
+      50000
+    ],
+    "assumption": "The x axis is monthly tracked revenue. A revenue per active user of $0.60 is assumed only so the calculator can estimate Airbridge; neither vendor's price depends on it.",
+    "footnote": "RevenueCat line: 1% of all MTR once it reaches $2.5K ($25 at $2.5K, per its pricing page). Qonversion line: 0.8% of all MTR once it exceeds $7K ($64 at $8K and $400 at $50K, per its pricing page)."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "RevenueCat vs Qonversion pricing:",
+      "rest": "rates, thresholds and what's included."
+    },
+    "lede": "Both are free while you're small and charge a share of all revenue after that. The differences are where the free line sits and how much of the product each self-serve plan includes.",
+    "cards": [
+      {
+        "co": "RevenueCat Pro",
+        "big": "1%",
+        "small": "of monthly tracked revenue",
+        "rows": [
+          [
+            "Free",
+            "Months under $2.5K MTR, with the full feature suite"
+          ],
+          [
+            "Plan gates",
+            "Experiments, Targeting and Customer Center listed for Pro and Enterprise"
+          ],
+          [
+            "Growth Tools",
+            "Paywalls, web-to-app funnels and A/B/n testing shown with \"Talk to us\""
+          ],
+          [
+            "Enterprise",
+            "Negotiated, with MTR-based discounts"
+          ]
+        ]
+      },
+      {
+        "co": "Qonversion Pro",
+        "big": "0.8%",
+        "small": "of all tracked revenue above $7K",
+        "rows": [
+          [
+            "Free",
+            "Any calendar month at or under $7K MTR, no credit card"
+          ],
+          [
+            "Included",
+            "Analytics, A/B tests, No-Code Builder, Refund Keeper, all integrations, raw data export"
+          ],
+          [
+            "No extra fees",
+            "Unlimited apps and seats, no feature tiers"
+          ],
+          [
+            "Enterprise",
+            "Adds an uptime SLA, success manager and onboarding engineer"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Qonversion emails you as you approach $7K and shows a bill forecast in its dashboard. RevenueCat's pricing page gives $25 at $2.5K MTR as its example."
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": {
+      "grad": "What RevenueCat and Qonversion",
+      "rest": "count as billable revenue."
+    },
+    "lede": "The rate is only half of it. Check what goes into each month's total and when a month becomes billable.",
+    "rows": [
+      {
+        "label": "Subscriptions and renewals",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Counted before the App Store or Google Play cut"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Everything processed through the SDK in the month"
+        }
+      },
+      {
+        "label": "One-time purchases",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Included in MTR"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Included in MTR"
+        }
+      },
+      {
+        "label": "Web purchases",
+        "a": {
+          "tier": {
+            "label": "No extra fee",
+            "kind": "all"
+          },
+          "text": "No RevenueCat fee beyond the plan; Stripe charges its own"
+        },
+        "b": {
+          "tier": {
+            "label": "Not specified",
+            "kind": "none"
+          },
+          "text": "Pricing page doesn't separate web revenue"
+        }
+      },
+      {
+        "label": "Seats and apps",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "No seat or app pricing on the pricing page"
+        },
+        "b": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "Unlimited apps and seats"
+        }
+      },
+      {
+        "label": "Threshold rule",
+        "a": {
+          "tier": {
+            "label": "Per month",
+            "kind": "paid"
+          },
+          "text": "1% applies from $2.5K, on the full amount"
+        },
+        "b": {
+          "tier": {
+            "label": "Per month",
+            "kind": "paid"
+          },
+          "text": "Over $7K, 0.8% applies to the full amount; a later month under $7K is free again"
+        }
+      }
+    ],
+    "example": {
+      "title": "Qonversion's own examples",
+      "text": "Qonversion's pricing page shows the threshold at work. Once a month passes $7K, the 0.8% covers every dollar:",
+      "cols": [
+        "Monthly tracked revenue",
+        "Qonversion bill"
+      ],
+      "rows": [
+        [
+          "$7,000",
+          "$0"
+        ],
+        [
+          "$8,000",
+          "$64"
+        ],
+        [
+          "$50,000",
+          "$400"
+        ]
+      ],
+      "total": "Same months on RevenueCat: $70, $80 and $500"
+    },
+    "airbridgeNote": "Airbridge Core is priced on data points, not revenue: $40 a month with 500,000 included and a 14-day trial.",
+    "airbridgeLink": {
+      "href": "/en/pricing",
+      "text": "Airbridge pricing"
+    }
+  },
+  "platforms": {
+    "label": "Platforms",
+    "heading": {
+      "grad": "RevenueCat vs Qonversion SDKs",
+      "rest": "and where they sell."
+    },
+    "sdks": {
+      "a": [
+        "iOS and Apple platforms",
+        "Android",
+        "React Native",
+        "Expo",
+        "Flutter",
+        "Kotlin Multiplatform",
+        "Cordova",
+        "Capacitor",
+        "Unity",
+        "Web",
+        "Roku",
+        "Vega"
+      ],
+      "b": [
+        "iOS",
+        "Android",
+        "React Native",
+        "Flutter",
+        "Unity",
+        "Cordova",
+        "Capacitor",
+        "macOS / Catalyst",
+        "watchOS / visionOS",
+        "Web"
+      ]
+    },
+    "rows": [
+      {
+        "label": "Amazon Appstore",
+        "a": {
+          "tier": {
+            "label": "Supported",
+            "kind": "all"
+          },
+          "text": "Separate SDK module on Android"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not in the docs reviewed"
+        }
+      },
+      {
+        "label": "Roku",
+        "a": {
+          "tier": {
+            "label": "Supported",
+            "kind": "all"
+          },
+          "text": "Roku store and SDK"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not in the docs reviewed"
+        }
+      },
+      {
+        "label": "watchOS and visionOS",
+        "a": {
+          "text": "SDK covers Apple platforms; Paywalls don't support watchOS, tvOS or visionOS"
+        },
+        "b": {
+          "text": "SDK documented for watchOS and visionOS"
+        }
+      },
+      {
+        "label": "Web checkout",
+        "a": {
+          "text": "RevenueCat Billing (Stripe gateway), Stripe Billing or Paddle"
+        },
+        "b": {
+          "text": "Stripe and Paddle integrations; Web Funnels on Stripe only"
+        }
+      }
+    ],
+    "note": "SDK lists are from each vendor's installation docs. RevenueCat's Paywalls also don't support its Cordova plugin."
+  },
+  "fit": {
+    "heading": {
+      "grad": "RevenueCat or Qonversion:",
+      "rest": "which fits your app?"
+    },
+    "aPoints": [
+      "Sell through Amazon Appstore or Roku",
+      "Want web billing on RevenueCat's own engine, with Web Purchase Links and Web Funnels",
+      "Send subscription events to Airbridge",
+      "Want 40+ charts, including ad monetization metrics"
+    ],
+    "bPoints": [
+      "Earn between $2.5K and $7K a month and want to pay nothing",
+      "Want every feature, raw data export and refund defense in the self-serve plan",
+      "Need refunds to reach your MMP or analytics tools as negative revenue",
+      "Build for watchOS or visionOS too"
+    ],
+    "both": [
+      "Receipt validation and entitlements",
+      "No-code paywalls and onboarding",
+      "A/B tests on offers",
+      "Stripe and Paddle",
+      "MCP server",
+      "AppsFlyer, Adjust, Branch, Singular"
+    ],
+    "neither": "Neither attributes installs to campaigns. They forward revenue to whichever attribution tool you run.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/revenuecat",
+      "text": "Connect RevenueCat to Airbridge"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "RevenueCat vs Qonversion features,",
+      "rest": "compared."
+    },
+    "rows": [
+      {
+        "label": "Self-serve plans",
+        "a": {
+          "text": "Free months under $2.5K, then Pro"
+        },
+        "b": {
+          "text": "One Pro plan with every feature"
+        }
+      },
+      {
+        "label": "Rate after the free level",
+        "a": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "1% of all MTR"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "0.8% of all MTR"
+        }
+      },
+      {
+        "label": "Paywall builder",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Templates or scratch, multi-step flows, AI Editor"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "No-Code Builder for paywalls, onboarding and promo screens; AI localization"
+        }
+      },
+      {
+        "label": "Experiments",
+        "a": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "Prices, trials, intro offers, product mix, visuals"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Remote Configs + A/B: products, content, flags; not store price points"
+        }
+      },
+      {
+        "label": "Audience targeting",
+        "a": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "Targeting rules with scheduled start and end"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Remote Configs target offers and settings by audience"
+        }
+      },
+      {
+        "label": "Refund defense",
+        "a": {
+          "text": "Refund control product"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Refund Keeper: App Store refund requests and Play chargebacks"
+        }
+      },
+      {
+        "label": "Refunds sent to integrations",
+        "a": {
+          "text": "Negative revenue to AppsFlyer, Kochava, Singular and some others; not Airbridge, Adjust or Branch"
+        },
+        "b": {
+          "tier": {
+            "label": "All integrations",
+            "kind": "all"
+          },
+          "text": "Refunds sent as negative values"
+        }
+      },
+      {
+        "label": "Gross or net revenue",
+        "a": {
+          "text": "Sales Reporting mode per integration"
+        },
+        "b": {
+          "text": "Net by default; gross per integration or per event"
+        }
+      },
+      {
+        "label": "Attribution integrations",
+        "a": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "13, incl. Airbridge, AppsFlyer, Adjust, Branch, Singular, Kochava"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Adjust, AppsFlyer, Branch, Kochava, Singular, Tenjin, plus ad networks"
+        }
+      },
+      {
+        "label": "Airbridge integration",
+        "a": {
+          "tier": {
+            "label": "Documented",
+            "kind": "all"
+          },
+          "text": "Matched on Airbridge device ID, IDFA, GAID, IDFV and IP"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not among its 25 integrations"
+        }
+      },
+      {
+        "label": "Raw data export",
+        "a": {
+          "text": "CSV export from Charts"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "all"
+          },
+          "text": "Raw data export, Amazon S3 and Google Cloud Storage"
+        }
+      },
+      {
+        "label": "Analytics",
+        "a": {
+          "text": "40+ charts, real-time on most, ad revenue and eCPM"
+        },
+        "b": {
+          "text": "MRR, ARR, LTV, cohorts, funnels, ML LTV forecasts"
+        }
+      },
+      {
+        "label": "Apple Ads",
+        "a": {
+          "text": "Apple Search Ads attribution integration"
+        },
+        "b": {
+          "text": "Tracks Apple Ads from campaign down to keyword and compares ROAS at day 7 and day 30"
+        }
+      },
+      {
+        "label": "Web funnels",
+        "a": {
+          "text": "Multi-step Web Funnels in a component editor"
+        },
+        "b": {
+          "text": "Stripe only; buyers redeem with an emailed link valid 30 days"
+        }
+      },
+      {
+        "label": "AI",
+        "a": {
+          "text": "Rico advisor, hosted MCP server, AI Toolkit"
+        },
+        "b": {
+          "text": "MCP over REST API v4, incl. Apple Ads bid and budget changes"
+        }
+      }
+    ],
+    "sourcesNote": "From RevenueCat's pricing page and docs and Qonversion's pricing page, homepage and documentation. Every Qonversion feature is in its single Pro plan."
+  },
+  "deepDives": [
+    {
+      "label": "Refunds",
+      "heading": {
+        "grad": "Refunds in your ad reports:",
+        "rest": "who sends negative revenue."
+      },
+      "lede": "If refunds never reach your attribution tool, ROAS looks better than it is. The two platforms handle this differently, and RevenueCat varies by provider.",
+      "items": [
+        {
+          "title": "Qonversion",
+          "text": "Integrations receive up to 17 events across trials, subscriptions and in-app purchases. Refunds are sent as negative values; downgrades aren't sent."
+        },
+        {
+          "title": "RevenueCat",
+          "text": "Negative revenue goes to AppsFlyer, Appstack, Asapty, Kochava, Singular and SolarEngine. Adjust, Airbridge and Branch don't receive it."
+        },
+        {
+          "title": "Refund defense",
+          "text": "Qonversion's Refund Keeper is included in Pro and answers App Store refund requests and Google Play chargebacks, but not regular Play refunds. RevenueCat lists Refund control as a product."
+        }
+      ],
+      "airbridgeNote": "Airbridge's documented subscription sources are RevenueCat, Adapty and Superwall. With RevenueCat, compare refund rates in RevenueCat itself, because Airbridge won't receive them as negative revenue.",
+      "airbridgeLink": {
+        "href": "/en/blog/subscription-events-mmp-never-shows-billing-failures-refunds-renewals",
+        "text": "Subscription events your MMP misses"
+      }
+    },
+    {
+      "label": "One plan",
+      "heading": {
+        "grad": "One plan vs plan gates:",
+        "rest": "what you unlock when."
+      },
+      "lede": "Qonversion has no feature tiers at all. RevenueCat's pricing page says the full suite is free in small months, while its docs mark a few tools as Pro and Enterprise.",
+      "items": [
+        {
+          "title": "Qonversion Pro",
+          "text": "Analytics, LTV and cohorts, A/B experiments, No-Code Builder, Refund Keeper, every integration and webhook, raw data export and priority support."
+        },
+        {
+          "title": "RevenueCat Pro",
+          "text": "Experiments, Targeting and Customer Center are documented for Pro and Enterprise. Growth Tools carry a \"Talk to us\" link with no separate price."
+        },
+        {
+          "title": "Enterprise",
+          "text": "Qonversion's adds an uptime SLA, a success manager and an onboarding engineer. RevenueCat's is negotiated on term, MTR, features and implementation help."
+        }
+      ]
+    },
+    {
+      "label": "Switching",
+      "heading": {
+        "grad": "Switching from RevenueCat to Qonversion,",
+        "rest": "or the other way."
+      },
+      "lede": "Neither pricing page describes an import tool for the other's subscribers, so ask both vendors before you plan dates. These documented details shape the move.",
+      "items": [
+        {
+          "title": "Analytics Mode first",
+          "text": "Qonversion can run in Analytics Mode instead of Subscription Management Mode, and experiments work in both, which lets it observe before it takes over purchases."
+        },
+        {
+          "title": "Revenue starts flowing",
+          "text": "Qonversion validates receipts with the stores and records revenue even when a user doesn't open the app, so renewals don't wait on users updating to the new build."
+        },
+        {
+          "title": "Attribution",
+          "text": "RevenueCat warns against sending the same purchase from two sources without deduplication. Switch attribution forwarding off in one tool before turning it on in the other."
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "RevenueCat or Qonversion",
+      "rest": "for your app?"
+    },
+    "items": [
+      {
+        "title": "What's the cheapest RevenueCat alternative between $2.5K and $7K?",
+        "text": "Qonversion charges nothing up to $7K, where RevenueCat would charge between $25 and $70. At $7,001, Qonversion jumps to about $56."
+      },
+      {
+        "title": "Which is cheaper at $30K a month?",
+        "text": "Qonversion: $240 against RevenueCat's $300. The difference is always 0.2% of revenue once both are billing."
+      },
+      {
+        "title": "We sell on Amazon and Roku.",
+        "text": "RevenueCat supports both. Qonversion's docs list SDKs for Apple platforms, Android, cross-platform frameworks and web, but not those stores."
+      },
+      {
+        "title": "Our attribution tool is Airbridge.",
+        "text": "RevenueCat has a documented integration; Qonversion doesn't. Note that RevenueCat sends Airbridge no negative revenue for refunds."
+      },
+      {
+        "title": "We want refunds deducted in AppsFlyer or Adjust.",
+        "text": "Qonversion sends refunds to all its integrations as negative values. RevenueCat sends them to AppsFlyer but not to Adjust."
+      },
+      {
+        "title": "We buy Apple Ads and want an agent to manage bids.",
+        "text": "Qonversion's MCP server can read Apple Ads reports and, once support enables campaign management, pause campaigns and change bids and budgets."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Qonversion cheaper than RevenueCat?",
+      "a": "On list price, yes. Qonversion is free up to $7K a month and then 0.8% of all tracked revenue. RevenueCat is free under $2.5K and then 1%. At $20K a month that's $160 against $200."
+    },
+    {
+      "q": "Does Qonversion charge 0.8% on all revenue or only above $7K?",
+      "a": "All of it. Qonversion's pricing page says the 0.8% applies to total tracked revenue once a month exceeds $7K, so $8K costs $64."
+    },
+    {
+      "q": "Does RevenueCat charge on revenue before Apple's cut?",
+      "a": "Yes. Monthly tracked revenue is measured before the store cut, so lower store fees or moving subscribers to Stripe don't raise the RevenueCat bill."
+    },
+    {
+      "q": "Does Qonversion have feature tiers?",
+      "a": "No. Every feature is in Pro, with unlimited apps and seats. Enterprise adds an uptime SLA, a Customer Success Manager and an onboarding engineer."
+    },
+    {
+      "q": "Which one sends refunds to attribution tools?",
+      "a": "Qonversion sends refunds as negative values to its integrations. RevenueCat sends negative revenue to some providers, such as AppsFlyer and Singular, but not to Adjust, Airbridge or Branch."
+    },
+    {
+      "q": "Does Qonversion integrate with Airbridge?",
+      "a": "No integration is documented. Its 25 listed integrations include Adjust, AppsFlyer, Branch, Kochava, Singular and Tenjin. RevenueCat does document one for Airbridge."
+    },
+    {
+      "q": "Can I switch from RevenueCat to Qonversion without losing data?",
+      "a": "Neither pricing page describes a direct import. Qonversion's Analytics Mode can run before it manages purchases, so ask Qonversion how existing subscribers are brought over."
+    }
+  ],
+  "related": [
+    {
+      "label": "RevenueCat vs Apphud",
+      "href": "/en/revenuecat-vs-apphud",
+      "desc": "$2.5K vs $10K thresholds and minimums"
+    },
+    {
+      "label": "Purchasely vs Qonversion",
+      "href": "/en/purchasely-vs-qonversion",
+      "desc": "Paywall platform against Qonversion"
+    },
+    {
+      "label": "Adapty vs RevenueCat",
+      "href": "/en/adapty-vs-revenuecat",
+      "desc": "Revenue share and paywall tools"
+    },
+    {
+      "label": "RevenueCat vs Stripe",
+      "href": "/en/revenuecat-vs-stripe",
+      "desc": "Web billing and subscriptions"
+    },
+    {
+      "label": "Do I need an MMP with RevenueCat?",
+      "href": "/en/blog/do-i-need-an-mmp-with-revenuecat",
+      "desc": "What RevenueCat leaves to attribution"
+    },
+    {
+      "label": "RevenueCat attribution data mismatch",
+      "href": "/en/blog/revenuecat-attribution-data-mismatch",
+      "desc": "Why numbers differ between tools"
+    },
+    {
+      "label": "Connect RevenueCat revenue to ads",
+      "href": "/en/blog/connect-revenuecat-revenue-to-ads",
+      "desc": "Subscription revenue by campaign"
+    }
+  ],
+  "sources": [
+    {
+      "label": "RevenueCat pricing",
+      "url": "https://www.revenuecat.com/pricing/"
+    },
+    {
+      "label": "RevenueCat attribution integrations",
+      "url": "https://www.revenuecat.com/docs/integrations/attribution"
+    },
+    {
+      "label": "RevenueCat attribution provider comparison",
+      "url": "https://www.revenuecat.com/docs/integrations/attribution/provider-comparison"
+    },
+    {
+      "label": "RevenueCat Airbridge integration",
+      "url": "https://www.revenuecat.com/docs/integrations/attribution/airbridge"
+    },
+    {
+      "label": "RevenueCat Paywalls",
+      "url": "https://www.revenuecat.com/docs/tools/paywalls"
+    },
+    {
+      "label": "RevenueCat Experiments",
+      "url": "https://www.revenuecat.com/docs/tools/experiments-v1"
+    },
+    {
+      "label": "RevenueCat Targeting",
+      "url": "https://www.revenuecat.com/docs/tools/targeting"
+    },
+    {
+      "label": "RevenueCat Customer Center",
+      "url": "https://www.revenuecat.com/docs/tools/customer-center"
+    },
+    {
+      "label": "RevenueCat Charts",
+      "url": "https://www.revenuecat.com/docs/dashboard-and-metrics/charts"
+    },
+    {
+      "label": "RevenueCat web overview",
+      "url": "https://www.revenuecat.com/docs/web/overview"
+    },
+    {
+      "label": "RevenueCat SDK installation",
+      "url": "https://www.revenuecat.com/docs/getting-started/installation"
+    },
+    {
+      "label": "RevenueCat: connect a store",
+      "url": "https://www.revenuecat.com/docs/projects/connect-a-store"
+    },
+    {
+      "label": "RevenueCat homepage",
+      "url": "https://www.revenuecat.com/"
+    },
+    {
+      "label": "RevenueCat Rico",
+      "url": "https://www.revenuecat.com/docs/tools/rico"
+    },
+    {
+      "label": "Qonversion pricing",
+      "url": "https://qonversion.io/pricing"
+    },
+    {
+      "label": "Qonversion homepage",
+      "url": "https://qonversion.io/"
+    },
+    {
+      "label": "Qonversion docs: integrations overview",
+      "url": "https://documentation.qonversion.io/docs/integrations-overview.md"
+    },
+    {
+      "label": "Qonversion docs: experiments",
+      "url": "https://documentation.qonversion.io/docs/experiments.md"
+    },
+    {
+      "label": "Qonversion docs: remote config",
+      "url": "https://documentation.qonversion.io/docs/remote-config.md"
+    },
+    {
+      "label": "Qonversion docs: No-Codes",
+      "url": "https://documentation.qonversion.io/docs/no-codes.md"
+    },
+    {
+      "label": "Qonversion docs: AI localization",
+      "url": "https://documentation.qonversion.io/docs/ai-localization.md"
+    },
+    {
+      "label": "Qonversion docs: Refund Keeper",
+      "url": "https://documentation.qonversion.io/docs/refund-keeper.md"
+    },
+    {
+      "label": "Qonversion docs: Web Funnel",
+      "url": "https://documentation.qonversion.io/docs/web-funnel.md"
+    },
+    {
+      "label": "Qonversion docs: Stripe integration",
+      "url": "https://documentation.qonversion.io/docs/stripe-integration.md"
+    },
+    {
+      "label": "Qonversion docs: MCP server",
+      "url": "https://documentation.qonversion.io/docs/mcp-server.md"
+    },
+    {
+      "label": "Qonversion docs: SDK installation",
+      "url": "https://documentation.qonversion.io/docs/install-sdk.md"
+    },
+    {
+      "label": "Airbridge Help Center: RevenueCat",
+      "url": "https://help.airbridge.io/en/guides/revenuecat"
+    }
+  ]
+}

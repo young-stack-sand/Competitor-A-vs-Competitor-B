@@ -1,0 +1,807 @@
+{
+  "slug": "revenuecat-vs-apphud",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "RevenueCat",
+    "site": "revenuecat.com"
+  },
+  "b": {
+    "name": "Apphud",
+    "site": "apphud.com"
+  },
+  "seo": {
+    "title": "RevenueCat vs Apphud: Pricing & Features Comparison",
+    "description": "RevenueCat vs Apphud: free up to $2.5K or $10K, 1% vs 0.99% or 1.19%, plan minimums, what locks when you pass the limit, and attribution."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge is an attribution tool that works next to subscription platforms such as RevenueCat and Apphud, not a rival to them; facts about both come from their own pricing pages and docs.",
+  "hero": {
+    "label": "Subscription platform comparison",
+    "heading": {
+      "grad": "RevenueCat vs Apphud:",
+      "rest": "thresholds, minimums and plan gates."
+    },
+    "lede": "Both take a cut of gross monthly tracked revenue. RevenueCat starts charging at $2.5K and keeps one paid plan. Apphud stays free until $10K, then splits features across Pro and Expert plans with monthly minimums. Here's where each one is cheaper, and what changes when you cross a limit."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> Apphud is cheaper below $10K a month if its Free plan's features are enough, and roughly level with RevenueCat on Pro above that. RevenueCat is the safer pick if you need Amazon or Roku, a documented Airbridge integration or one plan without feature tiers. Apphud stands out for two-way attribution integrations and LTV predictions on its Expert plan.",
+    "bullets": [
+      "<b>RevenueCat</b> is free in any month under $2.5K of monthly tracked revenue (MTR), then 1% of all MTR. Enterprise pricing is negotiated.",
+      "<b>Apphud</b> is free up to $10K MTR on one seat. Pro is 0.99% of MTR with a $49 monthly minimum; Expert is 1.19% with a $59 minimum. Paid plans cost nothing in a month under $1K.",
+      "<b>Crossing the line works differently.</b> RevenueCat locks parts of the product until a card is on file. Apphud gives a 14-day grace period, then locks the dashboard while purchases keep validating.",
+      "<b>Attribution:</b> Apphud's 11 attribution integrations are two-way. RevenueCat's 13 send events out only, and include Airbridge; Apphud's list doesn't."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/revenuecat-vs-apphud for a subscription app founder choosing between RevenueCat and Apphud or looking for a RevenueCat alternative. Compare free thresholds ($2.5K vs $10K), rates and minimums, what gets locked when you pass the free limit, plan gates for A/B tests and integrations, attribution integrations, LTV predictions, web payments and switching costs."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "1%",
+      "small": "of all MTR once past $2.5K a month"
+    },
+    "b": {
+      "big": "0.99%",
+      "small": "of MTR on Pro, $49 minimum; free to $10K"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "RevenueCat vs Apphud cost calculator:",
+      "rest": "what's your monthly bill?"
+    },
+    "lede": "Both bill on gross revenue before store fees, so one slider drives both numbers. Apphud is shown on Free up to $10K and on Pro above it. Airbridge Core shows what ad attribution would add.",
+    "a": {
+      "kind": "revShare",
+      "pct": 1,
+      "freeUpToMonthlyRevenue": 2500,
+      "over": "all",
+      "plan": "Pro"
+    },
+    "b": {
+      "kind": "revShare",
+      "pct": 0.99,
+      "freeUpToMonthlyRevenue": 10000,
+      "over": "all",
+      "plan": "Pro (min $49/mo)"
+    },
+    "airbridge": "addon",
+    "defaults": {
+      "paidInstalls": 5000,
+      "mau": 30000,
+      "eventsPerDay": 6,
+      "revenue": 20000
+    },
+    "footnote": "List prices. Apphud's $0 below $10K assumes you stay on Free, which has no A/B tests, integrations or Rules; on Pro you'd pay at least $49 in any month above $1K. Expert (1.19%, $59 minimum) costs more than shown. Apphud counts MTR across all your apps and excludes sandbox data. The Airbridge estimate counts 2.4 data points per active user per daily event, as on airbridge.io/pricing."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": {
+      "grad": "How RevenueCat and Apphud costs grow",
+      "rest": "with monthly tracked revenue."
+    },
+    "lede": "RevenueCat's line starts at $25 when MTR reaches $2.5K. Apphud's Free plan holds at zero until $10K, then jumps to about $99 on Pro. Past that point the two lines run almost on top of each other.",
+    "xUnit": "revenue",
+    "maxX": 30000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0.6,
+    "eventsPerDay": 6,
+    "volumes": [
+      2500,
+      5000,
+      10000,
+      15000,
+      30000
+    ],
+    "assumption": "Revenue is monthly tracked revenue before store fees. The $0.60 revenue per active user only feeds the Airbridge figure in the calculator; it doesn't change either vendor's price.",
+    "footnote": "RevenueCat line: 1% of all MTR from $2.5K. Apphud line: Free plan to $10K, then Pro at 0.99% of all MTR. On Pro below $10K the minimum is $49 a month (nothing under $1K); on Expert it is 1.19% with a $59 minimum."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "RevenueCat vs Apphud pricing:",
+      "rest": "two revenue shares, different fine print."
+    },
+    "lede": "The rates are close. The thresholds, minimums and what each plan unlocks are not.",
+    "cards": [
+      {
+        "co": "RevenueCat Pro",
+        "big": "1%",
+        "small": "of monthly tracked revenue",
+        "rows": [
+          [
+            "Free",
+            "Any month under $2.5K MTR, with the full feature suite"
+          ],
+          [
+            "Example",
+            "$25 a month at $2.5K MTR"
+          ],
+          [
+            "Billed on",
+            "Revenue before the store cut: subscriptions, renewals, one-time purchases"
+          ],
+          [
+            "Enterprise",
+            "Negotiated on term, MTR, features and implementation help"
+          ]
+        ]
+      },
+      {
+        "co": "Apphud Pro / Expert",
+        "big": "0.99%",
+        "small": "Pro, or 1.19% on Expert",
+        "rows": [
+          [
+            "Free",
+            "Up to $10K MTR, 1 seat, no credit card"
+          ],
+          [
+            "Minimums",
+            "$49 a month on Pro, $59 on Expert; $0 in a month under $1K"
+          ],
+          [
+            "Billed on",
+            "Gross revenue across all apps, before store fees or VAT"
+          ],
+          [
+            "Enterprise",
+            "Custom, for apps over $100K a month"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Apphud's Pro and Expert plans have no free trial; Enterprise trials can be arranged. RevenueCat migrated legacy Pro customers from 1.2% to the current 1%."
+  },
+  "ladders": {
+    "label": "Plan ladders",
+    "heading": {
+      "grad": "RevenueCat and Apphud plans",
+      "rest": "step by step."
+    },
+    "lede": "RevenueCat has one self-serve paid plan. Apphud has three self-serve steps, and several features people compare on, such as integrations, A/B tests and LTV predictions, sit on a specific one.",
+    "pairs": [
+      {
+        "title": "Plans",
+        "a": {
+          "product": "RevenueCat",
+          "steps": [
+            {
+              "name": "Free",
+              "price": "Under $2.5K MTR",
+              "items": [
+                "Full feature suite",
+                "Credit card optional"
+              ]
+            },
+            {
+              "name": "Pro",
+              "price": "1% of MTR",
+              "tag": "Self-serve",
+              "items": [
+                "Experiments, Targeting, Customer Center",
+                "Attribution data collection",
+                "Paywalls and Charts"
+              ]
+            },
+            {
+              "name": "Enterprise",
+              "price": "Contact sales",
+              "items": [
+                "Everything in Pro",
+                "Discounts based on MTR"
+              ]
+            }
+          ]
+        },
+        "b": {
+          "product": "Apphud",
+          "steps": [
+            {
+              "name": "Free",
+              "price": "Up to $10K MTR",
+              "items": [
+                "No-code paywall builder",
+                "Audience targeting",
+                "Stripe and Paddle",
+                "1 seat"
+              ]
+            },
+            {
+              "name": "Pro",
+              "price": "0.99%, min $49",
+              "items": [
+                "A/B tests, Rules, cohorts",
+                "Integrations, Apple Search Ads attribution",
+                "5 seats"
+              ]
+            },
+            {
+              "name": "Expert",
+              "price": "1.19%, min $59",
+              "items": [
+                "LTV predictions, deferred deep links",
+                "ETL exports, webhooks, public MCP",
+                "10 seats, 99.99% API SLA"
+              ]
+            },
+            {
+              "name": "Enterprise",
+              "price": "Custom",
+              "items": [
+                "Over $100K a month",
+                "Dedicated manager and channel"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core reads RevenueCat's subscription events and adds Meta, Google Ads, Apple Ads and TikTok attribution from $40 a month.",
+    "airbridgeLink": {
+      "href": "/en/product/integrations/revenuecat",
+      "text": "Airbridge + RevenueCat"
+    }
+  },
+  "fit": {
+    "heading": {
+      "grad": "RevenueCat or Apphud:",
+      "rest": "which one suits your app?"
+    },
+    "aPoints": [
+      "Sell on Amazon Appstore or Roku as well as Apple and Google",
+      "Want one paid plan instead of choosing between feature tiers",
+      "Use Airbridge, or another provider only RevenueCat lists",
+      "Want web billing on its own engine, Stripe Billing or Paddle"
+    ],
+    "bPoints": [
+      "Earn under $10K a month and can live without integrations and A/B tests",
+      "Want attribution data flowing into the tool as well as events flowing out",
+      "Need LTV predictions and ETL exports to S3 or Google Cloud Storage",
+      "Ship on Mi Store, or design paywalls in Figma"
+    ],
+    "both": [
+      "iOS and Android",
+      "Flutter, React Native, Unity",
+      "Stripe and Paddle on the web",
+      "No-code paywalls",
+      "MCP server",
+      "Billing on gross revenue"
+    ],
+    "neither": "Neither one is an attribution tool, so they can't tell you which campaign paid for a subscriber on their own.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/revenuecat",
+      "text": "Airbridge + RevenueCat setup guide"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "RevenueCat vs Apphud features,",
+      "rest": "and the plan each needs."
+    },
+    "rows": [
+      {
+        "label": "Free threshold",
+        "a": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "Under $2.5K MTR in a month"
+        },
+        "b": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "Up to $10K MTR, one seat"
+        }
+      },
+      {
+        "label": "Paid rate",
+        "a": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "1% of all MTR, no minimum"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro / Expert",
+            "kind": "paid"
+          },
+          "text": "0.99% (min $49) or 1.19% (min $59)"
+        }
+      },
+      {
+        "label": "Past the free limit",
+        "a": {
+          "text": "Without a card on file, parts of the product become unavailable"
+        },
+        "b": {
+          "text": "14-day grace, then dashboard locked; purchases still validated"
+        }
+      },
+      {
+        "label": "Seats",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "No seat limits on the pricing page"
+        },
+        "b": {
+          "tier": {
+            "label": "By plan",
+            "kind": "paid"
+          },
+          "text": "1, 5, 10, then unlimited on Enterprise"
+        }
+      },
+      {
+        "label": "Paywall builder",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Templates or blank canvas, multi-step flows, AI Editor"
+        },
+        "b": {
+          "tier": {
+            "label": "Free+",
+            "kind": "all"
+          },
+          "text": "Figma templates published as HTML, rendered natively; not on Unity"
+        }
+      },
+      {
+        "label": "A/B tests",
+        "a": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "Prices, offers, product mix, visuals, retention messages"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro+",
+            "kind": "paid"
+          },
+          "text": "Up to 5 variants plus control; significant at p ≤ 0.05"
+        }
+      },
+      {
+        "label": "Audience targeting",
+        "a": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "Country, platform, version, attributes, attribution, scheduled rules"
+        },
+        "b": {
+          "tier": {
+            "label": "Free+",
+            "kind": "all"
+          },
+          "text": "Custom audiences; offers by behavior, device, geo or source"
+        }
+      },
+      {
+        "label": "Analytics",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "40+ charts incl. cohorts, Paywall LTV and ad monetization"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro+",
+            "kind": "paid"
+          },
+          "text": "Advanced analytics and cohorts; real-time revenue on Free"
+        }
+      },
+      {
+        "label": "LTV predictions",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "No prediction model in the docs reviewed"
+        },
+        "b": {
+          "tier": {
+            "label": "Expert+",
+            "kind": "top"
+          },
+          "text": "sBG model, refreshed daily, renewals only"
+        }
+      },
+      {
+        "label": "Attribution integrations",
+        "a": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "13 providers; events sent out server-side"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro+",
+            "kind": "paid"
+          },
+          "text": "11 providers; campaign data in, events out"
+        }
+      },
+      {
+        "label": "Refunds to attribution",
+        "a": {
+          "text": "Negative revenue to AppsFlyer, Kochava, Singular and others; not Adjust, Airbridge or Branch"
+        },
+        "b": {
+          "text": "Refund events forwarded to the provider"
+        }
+      },
+      {
+        "label": "Airbridge integration",
+        "a": {
+          "tier": {
+            "label": "Documented",
+            "kind": "all"
+          },
+          "text": "Trials, renewals, cancellations, optional extra events"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not among Apphud's attribution integrations"
+        }
+      },
+      {
+        "label": "Raw data and webhooks",
+        "a": {
+          "text": "CSV export from Charts; 16 non-attribution integrations"
+        },
+        "b": {
+          "tier": {
+            "label": "Expert+",
+            "kind": "top"
+          },
+          "text": "Daily ETL to S3 or GCS, server webhooks, Analytics API"
+        }
+      },
+      {
+        "label": "Web purchases",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "RevenueCat Billing, Stripe Billing or Paddle; Web Funnels"
+        },
+        "b": {
+          "tier": {
+            "label": "Free+",
+            "kind": "all"
+          },
+          "text": "Stripe and Paddle; Flows web funnels on request"
+        }
+      },
+      {
+        "label": "Refund defense",
+        "a": {
+          "text": "Refund control product"
+        },
+        "b": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Refund Shield: 7% of the value won back, Pro or above"
+        }
+      },
+      {
+        "label": "AI",
+        "a": {
+          "text": "Rico advisor, hosted MCP server, AI Toolkit"
+        },
+        "b": {
+          "tier": {
+            "label": "Expert+",
+            "kind": "top"
+          },
+          "text": "Public MCP with about 200 tools; Apphud AI in its iPhone app"
+        }
+      }
+    ],
+    "sourcesNote": "From RevenueCat's pricing page and docs and Apphud's pricing page, homepage and docs. \"Not listed\" means the vendor's pages we checked don't mention it; ask before you rule it out."
+  },
+  "deepDives": [
+    {
+      "label": "Free limits",
+      "heading": {
+        "grad": "Passing the free limit:",
+        "rest": "feature lock vs dashboard lock."
+      },
+      "lede": "Both keep your app selling when you outgrow the free tier. What they hold back until you pay is different.",
+      "items": [
+        {
+          "title": "RevenueCat",
+          "text": "A card is optional at sign-up. Without one, parts of the product become unavailable once MTR reaches $2.5K, until you add it."
+        },
+        {
+          "title": "Apphud",
+          "text": "When a Free account passes $10K MTR, a 14-day grace period starts. After it, the dashboard locks, while receipt validation and purchase processing carry on."
+        },
+        {
+          "title": "Month to month",
+          "text": "RevenueCat calculates per calendar month. Apphud's paid plans charge nothing in a month under $1K, which helps seasonal apps."
+        }
+      ]
+    },
+    {
+      "label": "Attribution",
+      "heading": {
+        "grad": "Attribution data:",
+        "rest": "one-way out vs two-way."
+      },
+      "lede": "RevenueCat says it is not an attribution network: it forwards subscription events to providers, who match them to campaigns. Apphud's integrations also pull campaign data in, so you can filter its charts by source.",
+      "items": [
+        {
+          "title": "RevenueCat",
+          "text": "Campaign fields are write-once, so send final values. Each integration can report gross revenue or revenue after store commission and estimated tax."
+        },
+        {
+          "title": "Apphud",
+          "text": "Receives network, campaign, ad set, ad and click ID, then sends trials, subscriptions, renewals, refunds and purchases back. Cohorts, Proceeds, LTV and ARPU charts filter by that data."
+        },
+        {
+          "title": "Who gets events",
+          "text": "Apphud forwards events for every user with a provider's device signals, not just users that provider acquired. RevenueCat warns against sending a purchase from both its servers and an MMP's SDK without deduplication."
+        }
+      ],
+      "airbridgeNote": "With RevenueCat, Airbridge receives trial conversions, renewals and cancellations; refunds don't arrive as negative revenue. Apphud has no Airbridge integration.",
+      "airbridgeLink": {
+        "href": "https://help.airbridge.io/en/guides/revenuecat",
+        "text": "RevenueCat in the Airbridge Help Center"
+      }
+    },
+    {
+      "label": "Switching",
+      "heading": {
+        "grad": "Moving between RevenueCat and Apphud:",
+        "rest": "what to plan for."
+      },
+      "lede": "Neither vendor's pricing page publishes a one-click import from the other. Plan the switch around these documented details.",
+      "items": [
+        {
+          "title": "Observer mode",
+          "text": "Apphud can run in observer mode alongside an existing purchase backend, so it can start collecting data before you hand over purchase handling."
+        },
+        {
+          "title": "Billing overlap",
+          "text": "Both bill on gross revenue they track. Running both on the same purchases for a while can mean paying twice for that revenue once each passes its free level."
+        },
+        {
+          "title": "Attribution events",
+          "text": "Turn on attribution forwarding in only one tool at a time, or your MMP may count the same renewal twice."
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "RevenueCat or Apphud",
+      "rest": "for your stage?"
+    },
+    "items": [
+      {
+        "title": "Is Apphud a good RevenueCat alternative?",
+        "text": "For iOS and Android apps, yes on features: purchases, paywalls, A/B tests, analytics and attribution integrations. It lacks Amazon Appstore and Roku, and Airbridge isn't among its documented attribution partners."
+      },
+      {
+        "title": "Which is cheaper at $5K a month?",
+        "text": "Apphud Free costs $0 and RevenueCat costs $50. If you need Apphud's A/B tests or integrations, Pro costs $49.50, almost the same as RevenueCat."
+      },
+      {
+        "title": "Which is cheaper at $50K a month?",
+        "text": "RevenueCat is $500, Apphud Pro $495 and Apphud Expert $595. Apphud reserves Enterprise for apps over $100K a month; RevenueCat negotiates Enterprise with discounts based on MTR."
+      },
+      {
+        "title": "We need revenue forecasts.",
+        "text": "Apphud's LTV predictions, including predicted columns in A/B test results at one, three, six and twelve months, need Expert. RevenueCat's docs show cohort and LTV charts but no forecasting model."
+      },
+      {
+        "title": "We want subscription data in our warehouse.",
+        "text": "Apphud Expert exports daily to Amazon S3 and Google Cloud Storage and adds an Analytics API. RevenueCat offers CSV export from Charts and integrations such as Segment and mParticle."
+      },
+      {
+        "title": "We run ads on Meta, Google, TikTok and Apple.",
+        "text": "Neither attributes installs itself. RevenueCat connects to Airbridge, which measures those four channels on its Core plan, and Apphud connects to MMPs including AppsFlyer, Adjust, Branch, Singular and Tenjin."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is RevenueCat or Apphud cheaper?",
+      "a": "Below $10K of monthly tracked revenue, Apphud's Free plan costs nothing while RevenueCat charges 1% from $2.5K. Above $10K, Apphud Pro at 0.99% is a few dollars cheaper than RevenueCat's 1%, and Apphud Expert at 1.19% is more expensive."
+    },
+    {
+      "q": "What is Apphud's minimum fee?",
+      "a": "Pro has a $49 monthly minimum and Expert a $59 minimum. Neither charges anything in a month when MTR is under $1K."
+    },
+    {
+      "q": "What happens if I go over Apphud's free limit?",
+      "a": "A 14-day grace period starts. If you don't upgrade, the dashboard is locked, but receipt validation and purchase processing keep working, so purchases in your app still go through."
+    },
+    {
+      "q": "What happens at RevenueCat's $2.5K threshold?",
+      "a": "Pro billing begins at 1% of that month's MTR. If you never added a credit card, parts of the product become unavailable until you do."
+    },
+    {
+      "q": "Which one integrates with Airbridge?",
+      "a": "RevenueCat documents an Airbridge integration that sends trial conversions, renewals, cancellations and optional events, matched on the Airbridge device ID. Apphud's attribution integrations don't include Airbridge."
+    },
+    {
+      "q": "Do they count revenue the same way?",
+      "a": "Both count gross revenue before store fees, including subscriptions, renewals and one-time purchases. Apphud adds that it's before VAT, excludes sandbox data and sums all your apps."
+    },
+    {
+      "q": "Which supports more stores?",
+      "a": "RevenueCat lists the App Store, Google Play, Amazon Appstore and Roku, plus Stripe and Paddle on the web. Apphud covers the App Store, Google Play and Mi Store, plus Stripe and Paddle."
+    }
+  ],
+  "related": [
+    {
+      "label": "RevenueCat vs Qonversion",
+      "href": "/en/revenuecat-vs-qonversion",
+      "desc": "One plan, a $7K threshold and 0.8%"
+    },
+    {
+      "label": "Purchasely vs Apphud",
+      "href": "/en/purchasely-vs-apphud",
+      "desc": "Paywall platform against Apphud"
+    },
+    {
+      "label": "Adapty vs RevenueCat",
+      "href": "/en/adapty-vs-revenuecat",
+      "desc": "Two revenue-share platforms"
+    },
+    {
+      "label": "Superwall vs RevenueCat",
+      "href": "/en/superwall-vs-revenuecat",
+      "desc": "Paywall-only billing against MTR"
+    },
+    {
+      "label": "Does RevenueCat do attribution?",
+      "href": "/en/blog/does-revenuecat-do-attribution",
+      "desc": "What it measures and what it doesn't"
+    },
+    {
+      "label": "RevenueCat attribution integrations",
+      "href": "/en/blog/revenuecat-attribution-integrations",
+      "desc": "How events reach your MMP"
+    },
+    {
+      "label": "Refunds and renewals your MMP misses",
+      "href": "/en/blog/subscription-events-mmp-never-shows-billing-failures-refunds-renewals",
+      "desc": "Subscription events in ad reports"
+    }
+  ],
+  "sources": [
+    {
+      "label": "RevenueCat pricing",
+      "url": "https://www.revenuecat.com/pricing/"
+    },
+    {
+      "label": "RevenueCat homepage",
+      "url": "https://www.revenuecat.com/"
+    },
+    {
+      "label": "RevenueCat attribution integrations",
+      "url": "https://www.revenuecat.com/docs/integrations/attribution"
+    },
+    {
+      "label": "RevenueCat attribution provider comparison",
+      "url": "https://www.revenuecat.com/docs/integrations/attribution/provider-comparison"
+    },
+    {
+      "label": "RevenueCat Airbridge integration",
+      "url": "https://www.revenuecat.com/docs/integrations/attribution/airbridge"
+    },
+    {
+      "label": "RevenueCat third-party integrations",
+      "url": "https://www.revenuecat.com/docs/integrations/third-party-integrations"
+    },
+    {
+      "label": "RevenueCat Paywalls",
+      "url": "https://www.revenuecat.com/docs/tools/paywalls"
+    },
+    {
+      "label": "RevenueCat Experiments",
+      "url": "https://www.revenuecat.com/docs/tools/experiments-v1"
+    },
+    {
+      "label": "RevenueCat Targeting",
+      "url": "https://www.revenuecat.com/docs/tools/targeting"
+    },
+    {
+      "label": "RevenueCat Charts",
+      "url": "https://www.revenuecat.com/docs/dashboard-and-metrics/charts"
+    },
+    {
+      "label": "RevenueCat web overview",
+      "url": "https://www.revenuecat.com/docs/web/overview"
+    },
+    {
+      "label": "RevenueCat Rico",
+      "url": "https://www.revenuecat.com/docs/tools/rico"
+    },
+    {
+      "label": "RevenueCat MCP server",
+      "url": "https://www.revenuecat.com/docs/tools/mcp"
+    },
+    {
+      "label": "RevenueCat: connect a store",
+      "url": "https://www.revenuecat.com/docs/projects/connect-a-store"
+    },
+    {
+      "label": "Apphud pricing",
+      "url": "https://apphud.com/pricing"
+    },
+    {
+      "label": "Apphud homepage",
+      "url": "https://apphud.com/"
+    },
+    {
+      "label": "Apphud docs: attribution",
+      "url": "https://docs.apphud.com/docs/attribution.md"
+    },
+    {
+      "label": "Apphud docs: paywall screens",
+      "url": "https://docs.apphud.com/docs/paywall-screens.md"
+    },
+    {
+      "label": "Apphud docs: A/B tests",
+      "url": "https://docs.apphud.com/docs/experiments.md"
+    },
+    {
+      "label": "Apphud docs: predictions",
+      "url": "https://docs.apphud.com/docs/predictions.md"
+    },
+    {
+      "label": "Apphud docs: Win Back Refunds add-on",
+      "url": "https://docs.apphud.com/docs/win-back-refunds-add-on.md"
+    },
+    {
+      "label": "Apphud docs: Flows",
+      "url": "https://docs.apphud.com/docs/flow-introduction.md"
+    },
+    {
+      "label": "Apphud docs: MCP",
+      "url": "https://docs.apphud.com/docs/mcp.md"
+    },
+    {
+      "label": "Apphud docs: Mi Store credentials",
+      "url": "https://docs.apphud.com/docs/mi-store-credentials.md"
+    },
+    {
+      "label": "Airbridge Help Center: RevenueCat",
+      "url": "https://help.airbridge.io/en/guides/revenuecat"
+    }
+  ]
+}

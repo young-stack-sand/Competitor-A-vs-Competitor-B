@@ -1,0 +1,414 @@
+{
+  "slug": "appsflyer-vs-ga4",
+  "locale": "en",
+  "category": "Cross-category",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "AppsFlyer", "site": "appsflyer.com" },
+  "b": { "name": "GA4", "site": "marketingplatform.google.com/about/analytics" },
+  "seo": {
+    "title": "AppsFlyer vs GA4: Pricing & Features Comparison",
+    "description": "AppsFlyer vs Google Analytics 4 for mobile apps: paid attribution vs free product and web analytics, iOS SKAN limits, ad networks and what each costs."
+  },
+  "author": { "name": "Hyunjong Choi", "role": "GTM Lead, Airbridge", "url": "https://www.linkedin.com/in/hyunjong-choi/" },
+  "disclosure": "Airbridge competes with AppsFlyer as an attribution tool and integrates with GA4. Every fact about AppsFlyer and Google Analytics on this page comes from their own pricing pages, help centers and developer docs, linked at the bottom.",
+  "hero": {
+    "label": "Attribution vs analytics",
+    "heading": { "grad": "AppsFlyer vs GA4:", "rest": "attribution or analytics?" },
+    "lede": "AppsFlyer is a mobile measurement partner that credits installs to the ad network that drove them. Google Analytics 4 is free event analytics for your website and app. They answer different questions, and Google itself positions GA4 next to an attribution partner, not in place of one."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> pick AppsFlyer when you buy installs on many ad networks and need iOS SKAN handled end to end. Pick GA4 for free product and web analytics, especially if most of your paid traffic is Google Ads. Many app teams run both, because Google recommends GA4 as a complement to an approved attribution partner.",
+    "bullets": [
+      "<b>AppsFlyer</b> bills $0.07 per paid conversion on its Growth plan once a free Welcome Package of 12,000 conversions runs out. Its free Zero plan has no attribution.",
+      "<b>GA4</b> standard is free with no event fee. Analytics 360, the enterprise edition, is sold by contract: a base fee that covers the first 25M events a month plus a tiered per-event fee, with no published amounts.",
+      "<b>On iOS</b>, GA4 can't receive SKAdNetwork postbacks itself. An attribution partner or your own server has to collect them and forward them within four days.",
+      "<b>Ad networks:</b> AppsFlyer cites 1,000+ integrations. GA4 measures non-Google networks through campaign URLs from its Network settings page, and Google doesn't publish the supported list in that article.",
+      "<b>Buying mostly Meta, Google, TikTok and Apple Ads?</b> AppsFlyer's list rate makes 15,000 paid installs a month cost $1,050. Airbridge Core starts at $40 a month and covers those four channels."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/appsflyer-vs-ga4 for an app marketer deciding between an MMP and Google Analytics 4. Explain what AppsFlyer does that GA4 doesn't (and the reverse), how each is priced, how iOS SKAdNetwork works in each, how many ad networks each covers, and whether you should use them together. Mention the lower-cost attribution option the page lists."
+  },
+  "priceStrip": {
+    "a": { "big": "$0.07", "small": "each paid conversion on Growth" },
+    "b": { "big": "Free", "small": "standard GA4; Analytics 360 by contract" }
+  },
+  "estimator": {
+    "heading": { "grad": "AppsFlyer vs GA4 cost:", "rest": "what you'd pay at your install volume." },
+    "lede": "AppsFlyer charges for each paid install it attributes. Standard GA4 charges nothing, so the GA4 box below shows the enterprise edition, Analytics 360, which has no public price. Airbridge is priced on data points with the formula from its pricing page.",
+    "a": { "kind": "perUnit", "unit": "paidInstalls", "rate": 0.07, "freeAnnualFirstYear": 12000, "plan": "Growth" },
+    "b": { "kind": "quote", "plan": "Analytics 360" },
+    "airbridge": "compare",
+    "defaults": { "paidInstalls": 15000, "mau": 30000, "eventsPerDay": 6, "revenue": 0 },
+    "footnote": "Standard Google Analytics costs $0 at any volume; the Quote shown is for Analytics 360 only. BigQuery storage and queries are billed separately by Google Cloud. AppsFlyer's figure uses its Growth list rate after the Welcome Package and leaves out re-engagements and re-attributions, which it also bills. Airbridge's number uses monthly active users × events per day × 2.4, and Core measures Meta, Google Ads, Apple Ads and TikTok."
+  },
+  "pricing": {
+    "heading": { "grad": "AppsFlyer vs GA4 pricing:", "rest": "per conversion, or free with an enterprise upgrade." },
+    "lede": "The two price models barely touch. AppsFlyer's bill rises with paid installs. GA4's standard edition is free, and only its enterprise edition is billed, on events.",
+    "cards": [
+      {
+        "co": "AppsFlyer Growth",
+        "big": "$0.07",
+        "small": "per paid conversion",
+        "rows": [
+          ["Free allowance", "A Welcome Package of 12,000 conversions, or 12 months if that ends first"],
+          ["Counted", "Non-organic installs, re-engagements and re-attributions; organic installs aren't billed"],
+          ["Zero plan", "Free, but limited to owned media and with no attribution"],
+          ["Bigger plan", "Enterprise, custom-priced, for raw data, Protect360 and cost API integrations"]
+        ]
+      },
+      {
+        "co": "Google Analytics 4",
+        "big": "Free",
+        "small": "standard edition",
+        "rows": [
+          ["Standard", "No charge and no billable unit"],
+          ["Analytics 360", "Contract only: a base fee covering 25M events a month, then a tiered per-event fee"],
+          ["Not billed on 360", "User engagement, spam and hidden system events"],
+          ["Paid separately", "BigQuery storage and queries, plus streaming export at $0.05 per GB"]
+        ]
+      }
+    ],
+    "footnote": "Google says the per-event rates shown in a property's usage preview are standard rates, not contract rates, and may vary by market. Ask Google or a reseller for an Analytics 360 quote."
+  },
+  "fit": {
+    "heading": { "grad": "AppsFlyer or GA4:", "rest": "which job do you need done?" },
+    "aPoints": [
+      "Buy installs from several ad networks, DSPs or remarketing partners and need one source of truth for credit",
+      "Run iOS campaigns and want SKAN conversion values set up and decoded for you",
+      "Want deep links, QR codes and deferred deep linking from the same vendor",
+      "Need fraud checks on paid traffic before you pay networks"
+    ],
+    "bPoints": [
+      "Need free event analytics for your app and website in one property",
+      "Spend mostly on Google Ads and want key events to feed Smart Bidding",
+      "Want raw events in BigQuery without a paid plan, within the 1M-a-day daily export limit",
+      "Want predictive audiences such as purchase or churn probability"
+    ],
+    "both": ["iOS and Android apps", "SKAN conversion value schemas", "Google Ads measurement", "Unity and Flutter SDKs", "Server-side event collection"],
+    "neither": "Need attribution for Meta, Google, TikTok and Apple Ads without a per-install bill, and keep GA4 for analytics?",
+    "airbridgeLink": { "href": "/en/compare/airbridge-vs-ga4", "text": "Airbridge vs GA4" }
+  },
+  "table": {
+    "heading": { "grad": "AppsFlyer vs Google Analytics 4,", "rest": "feature by feature." },
+    "rows": [
+      {
+        "label": "What you pay",
+        "a": { "tier": { "label": "Growth", "kind": "paid" }, "text": "$0.07 per paid conversion after the Welcome Package" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Standard is free. Analytics 360 is a contract with unpublished rates" }
+      },
+      {
+        "label": "How an app install is recorded",
+        "a": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Organic and non-organic installs, re-installs and re-engagements in real time" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "A first_open event, because the SDK only runs once the app is opened" }
+      },
+      {
+        "label": "Attribution models",
+        "a": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Multi-touch attribution with configurable click and view-through lookback windows" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Data-driven, paid and organic last click, or Google paid channels last click" }
+      },
+      {
+        "label": "Lookback windows",
+        "a": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Configurable per setup" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "30 or 7 days for first_open; 90, 60 or 30 days for other key events" }
+      },
+      {
+        "label": "Google Ads app conversions",
+        "a": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Google is one of the self-reporting networks it integrates" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Key events become Google Ads conversions; app conversions always use Google paid channels" }
+      },
+      {
+        "label": "Non-Google ad networks",
+        "a": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Ad networks, DSPs, remarketing networks and 1,000+ integrations in total" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Campaign URLs from the app Network settings page; supported list not in the article" }
+      },
+      {
+        "label": "Apple Ads",
+        "a": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Integrated as a self-reporting network" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Logged as a firebase_campaign event once the AdServices framework is added" }
+      },
+      {
+        "label": "iOS SKAdNetwork",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "SKAN Conversion Studio on every plan; LTV modeling from Growth" },
+        "b": { "tier": { "label": "Needs a partner", "kind": "none" }, "text": "Can't be the postback endpoint; postbacks must be forwarded within four days" }
+      },
+      {
+        "label": "Website measurement",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Real-time cross-device and web attribution" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Web data streams in the same property as your apps" }
+      },
+      {
+        "label": "Deep links and QR codes",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Short links, deep links and QR codes; deferred deep linking from Growth" },
+        "b": { "tier": { "label": "Not offered", "kind": "none" }, "text": "No link product in GA4. Google's old option, Firebase Dynamic Links, is being shut down" }
+      },
+      {
+        "label": "Ad cost data",
+        "a": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Basic ad spend reporting; cost API integrations on Enterprise" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Daily cost import; Meta, Pinterest, Reddit, Snap and TikTok connect automatically" }
+      },
+      {
+        "label": "Raw event data",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Push API, Pull API and Data Locker; report exports on Growth" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "BigQuery: 1M events a day standard, up to 20B on 360; streaming has no cap" }
+      },
+      {
+        "label": "Fraud protection",
+        "a": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Basic protection; Protect360 on Enterprise" },
+        "b": { "tier": { "label": "Not listed", "kind": "none" }, "text": "No ad fraud product in the GA4 help center" }
+      },
+      {
+        "label": "Product analytics",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Cohort, retention and LTV reports; pivot reports on Enterprise" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Explorations and funnels; sampling above 10M events a query on standard" }
+      },
+      {
+        "label": "Predictions and AI",
+        "a": { "text": "AI Assistant, an MCP server in beta and AI Agent Hub" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Purchase and churn probability, predicted revenue, once 1,000 returning users qualify" }
+      },
+      {
+        "label": "Support and SLAs",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Help center and email for all; a dedicated CSM on Enterprise" },
+        "b": { "tier": { "label": "360 only", "kind": "top" }, "text": "SLAs and enterprise-level support come with Analytics 360" }
+      }
+    ],
+    "sourcesNote": "AppsFlyer cells are taken from its own plan grid and help center. GA4 rows come from support.google.com and marketingplatform.google.com. Links are at the bottom of the page."
+  },
+  "coverage": {
+    "label": "AppsFlyer plans",
+    "heading": { "grad": "What each AppsFlyer plan adds", "rest": "for teams coming from GA4." },
+    "lede": "GA4 gives every property the same attribution, ad network and BigQuery features, and only raises limits on Analytics 360. AppsFlyer works the other way: the plan decides what you get. These three groups from its plan grid cover the areas where an MMP and GA4 overlap most.",
+    "plans": ["Zero", "Growth", "Enterprise"],
+    "legend": ["Included in Zero", "Starts on Growth", "Enterprise only"],
+    "groups": [
+      {
+        "name": "Attribution & SKAN",
+        "rows": [
+          { "f": "Real-time mobile measurement and reporting", "p": [0, 1, 1] },
+          { "f": "Multi-touch attribution", "p": [0, 1, 1] },
+          { "f": "Configurable lookback windows", "p": [0, 1, 1] },
+          { "f": "Customizable targeting validation rules", "p": [0, 0, 1] },
+          { "f": "SKAN Conversion Studio", "p": [1, 1, 1] },
+          { "f": "SKAN Null CV modeling", "p": [1, 1, 1] },
+          { "f": "SKAN CV recommendations", "p": [0, 1, 1] },
+          { "f": "SKAN LTV Modeling", "p": [0, 1, 1], "note": "includes SKAN d7 revenue" },
+          { "f": "Real-time cross-device and web attribution", "p": [0, 0, 1] },
+          { "f": "Conversion path visualization", "p": [0, 0, 1] }
+        ]
+      },
+      {
+        "name": "Partner integrations",
+        "rows": [
+          { "f": "Direct publishers & SRNs", "p": [0, 1, 1], "note": "Includes Facebook, Google, Apple Search Ads, Twitter, Snap, TikTok Ads, and more" },
+          { "f": "Ad networks", "p": [0, 1, 1], "note": "Includes ironSource, Applovin, Unity, Vungle, Digital Turbine, and more" },
+          { "f": "DSPs (Demand-side platforms)", "p": [0, 1, 1] },
+          { "f": "Remarketing networks", "p": [0, 1, 1] },
+          { "f": "Product analytics platforms", "p": [0, 1, 1], "note": "Includes Mixpanel, Amplitude, Google Analytics, Localytics, Adobe Analytics, and more" },
+          { "f": "Partner marketplace", "p": [1, 1, 1] }
+        ]
+      },
+      {
+        "name": "Raw data access",
+        "rows": [
+          { "f": "Push API", "p": [0, 0, 1] },
+          { "f": "Pull API", "p": [0, 0, 1] },
+          { "f": "Data Locker", "p": [0, 0, 1] },
+          { "f": "Data report exports", "p": [0, 1, 1] }
+        ]
+      }
+    ],
+    "note": "Rows copied from the Compare plans grid on appsflyer.com/pricing. AppsFlyer lists Google Analytics among its product analytics partners from Growth up, so the two can share data."
+  },
+  "packages": {
+    "label": "GA4 editions",
+    "heading": { "grad": "GA4 pricing plans:", "rest": "standard vs Analytics 360." },
+    "lede": "Google sells one upgrade. Analytics 360 keeps every GA4 feature and raises the limits that busy apps hit first: BigQuery export, data retention, audiences and sampling. It also adds SLAs.",
+    "plans": ["Google Analytics (standard)", "Analytics 360"],
+    "rows": [
+      { "label": "Price", "cells": ["Free", "Contract; amounts not published"] },
+      { "label": "What's billed", "cells": ["Nothing", "Events, except user engagement, spam and hidden system events"] },
+      { "label": "BigQuery daily export", "cells": ["1M events a day", "Up to 20B events a day"] },
+      { "label": "Event data retention", "cells": ["2 or 14 months", "2, 14, 26, 38 or 50 months"] },
+      { "label": "Key events", "cells": ["30 per property", "50 per property"] },
+      { "label": "Audiences", "cells": ["100", "400"] },
+      { "label": "Distinct app event names", "cells": ["500 per app user", "2,000 per app user"] },
+      { "label": "Explorations", "cells": ["Sampled above 10M events a query", "Sampled above 1B; unsampled explorations available"] },
+      { "label": "Data API quota", "cells": ["200,000 tokens a day", "2M tokens a day"] },
+      { "label": "SLAs", "cells": ["None listed", "Collection, processing, reporting and daily export"] }
+    ],
+    "addonsHeading": "Charged on top, or 360 only",
+    "addons": [
+      { "name": "BigQuery streaming export", "text": "No volume cap on either edition, best-effort, at $0.05 per GB (about 600,000 events)." },
+      { "name": "BigQuery storage and queries", "text": "Billed by Google Cloud, not by Google Analytics." },
+      { "name": "Subproperties and roll-ups", "text": "Analytics 360 only. Events sent to them are processed again at half the original rate." },
+      { "name": "Fresh Daily export", "text": "Analytics 360 properties in the Normal and Large categories; data usually lands by 5am." }
+    ],
+    "note": "Limits are from Google's GA4 vs Analytics 360 comparison and its 360 billing article. SLA credits are capped at 25% of the monthly 360 fee."
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": { "grad": "What AppsFlyer and GA4", "rest": "count toward your bill." },
+    "lede": "An MMP and an analytics suite meter different things. AppsFlyer counts attributed conversions. GA4 counts nothing on standard and events on Analytics 360.",
+    "rows": [
+      {
+        "label": "Paid installs",
+        "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "Each non-organic install is a plan unit" },
+        "b": { "tier": { "label": "Not billed", "kind": "all" }, "text": "first_open is an event like any other" }
+      },
+      {
+        "label": "Organic installs",
+        "a": { "tier": { "label": "Not billed", "kind": "all" }, "text": "AppsFlyer lists them as free" },
+        "b": { "tier": { "label": "Not billed", "kind": "all" }, "text": "No charge on standard" }
+      },
+      {
+        "label": "Retargeting",
+        "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "Re-engagements and re-attributions count" },
+        "b": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Not a pricing unit" }
+      },
+      {
+        "label": "In-app events",
+        "a": { "tier": { "label": "Not listed", "kind": "none" }, "text": "Not named as a billing unit" },
+        "b": { "tier": { "label": "360 only", "kind": "paid" }, "text": "Billable events on Analytics 360, in volume tiers" }
+      },
+      {
+        "label": "Owned media",
+        "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "Owned-media activity is billable" },
+        "b": { "tier": { "label": "Not billed", "kind": "all" }, "text": "No separate charge" }
+      },
+      {
+        "label": "Raw data export",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Data Locker and the Push and Pull APIs" },
+        "b": { "tier": { "label": "Per GB", "kind": "addon" }, "text": "Streaming export at $0.05 per GB; daily export included" }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core counts data points rather than installs, with unlimited attribution and 500,000 data points included each month.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/plans-and-payments", "text": "How Airbridge meters usage" }
+  },
+  "platforms": {
+    "label": "Cross-platform",
+    "heading": { "grad": "AppsFlyer vs GA4", "rest": "for cross-platform measurement." },
+    "sdks": {
+      "a": ["Android", "iOS", "React Native", "Unity", "Flutter", "NativeScript", "Cordova", "Xamarin", "Capacitor", "Unreal", "Cocos2d"],
+      "b": ["iOS (Google Analytics for Firebase)", "Android (Google Analytics for Firebase)", "Flutter", "Unity", "C++", "Web (Google tag, Google Tag Manager)", "Measurement Protocol"]
+    },
+    "rows": [
+      {
+        "label": "Web plus app",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Cross-device and web attribution" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Web, iOS and Android streams in one property" }
+      },
+      {
+        "label": "Server-side events",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "SDK-less S2S API" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Measurement Protocol" }
+      },
+      {
+        "label": "Connected TV",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "CTV/OTT attribution and measurement" },
+        "b": { "tier": { "label": "Not listed", "kind": "none" }, "text": "Not one of GA4's three stream types" }
+      },
+      {
+        "label": "PC and console",
+        "a": { "tier": { "label": "Billed per install", "kind": "paid" }, "text": "Extended platforms at the same unit cost" },
+        "b": { "tier": { "label": "Not listed", "kind": "none" }, "text": "Not one of GA4's three stream types" }
+      }
+    ],
+    "note": "AppsFlyer SDKs from dev.appsflyer.com, beta SDKs left out. GA4 collects through three stream types (Web, iOS app, Android app); app streams use the Google Analytics for Firebase SDK."
+  },
+  "deepDives": [
+    {
+      "label": "iOS and SKAN",
+      "heading": { "grad": "GA4 vs AppsFlyer on iOS:", "rest": "who receives the SKAN postbacks?" },
+      "lede": "Apple sends <a href=\"/en/glossary/skadnetwork-skan\">SKAdNetwork</a> postbacks to an endpoint you choose, and Google Analytics can't be that endpoint. The Firebase SDK registers postbacks and supports conversion value schemas, but you still need an attribution partner or your own server to collect them.",
+      "items": [
+        { "title": "Forwarding to GA4", "text": "Postbacks go to GA4 as a campaign_details event through the Measurement Protocol, and only count if they arrive within four days." },
+        { "title": "What GA4 does with them", "text": "It folds SKAN first_open postbacks into user paths through conversion modeling. Google Ads auto-tagging doesn't cover iOS app installs." },
+        { "title": "What AppsFlyer adds", "text": "SKAN Conversion Studio and null conversion value modeling on every plan, plus value recommendations and LTV modeling from Growth." }
+      ],
+      "airbridgeNote": "Airbridge Core includes SKAN 4 reporting and conversion value setup.",
+      "airbridgeLink": { "href": "/en/product/ios-skan", "text": "Airbridge for iOS and SKAN" }
+    },
+    {
+      "label": "Ad networks",
+      "heading": { "grad": "Ad network coverage:", "rest": "AppsFlyer's integrations vs GA4's network settings." },
+      "lede": "This is where the two differ most for paid user acquisition. AppsFlyer integrates networks directly from its Growth plan. GA4 is built around Google Ads and handles other networks through tagged links and postbacks you configure.",
+      "items": [
+        { "title": "GA4 network settings", "text": "Pick a network from a menu and GA4 generates CLICK and DEEP LINK URLs, then can post first_open and other key events back to it." },
+        { "title": "GA4 cost data", "text": "Campaign data import joins daily cost, clicks and impressions on exact utm_source, utm_medium and date." },
+        { "title": "AppsFlyer", "text": "Self-reporting networks, ad networks, DSPs and remarketing partners from Growth, 1,000+ integrations in all." }
+      ],
+      "airbridgeNote": "Airbridge Core measures Meta, Google Ads, Apple Ads and TikTok; the Growth plan covers 330+ ad networks.",
+      "airbridgeLink": { "href": "/en/integrations", "text": "Airbridge integrations" }
+    },
+    {
+      "label": "Using both",
+      "heading": { "grad": "Running AppsFlyer and GA4 together:", "rest": "what Google recommends." },
+      "lede": "Google Ads Help says that if you already work with an approved App Attribution Partner, GA4 should complement it for App campaigns rather than replace it. Airbridge documents the same setup in its <a href=\"https://help.airbridge.io/en/guides/google-analytics-4\">GA4 integration guide</a>.",
+      "items": [
+        { "title": "Expect different numbers", "text": "GA4 credits Google paid channels for app conversions and leaves direct visits out of credit. An MMP credits every network it integrates." },
+        { "title": "Split the jobs", "text": "Let the MMP own install credit and network postbacks. Use GA4 for funnels, audiences and BigQuery." },
+        { "title": "Connect them", "text": "AppsFlyer lists Google Analytics among its product analytics partners from Growth up." }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "AppsFlyer or Google Analytics", "rest": "for your situation?" },
+    "items": [
+      { "title": "Do I need AppsFlyer if I already have GA4?", "text": "If nearly all paid installs come from Google Ads, GA4 may be enough. Once you add Meta, TikTok, ad networks or DSPs, you need a partner that integrates them and receives SKAN postbacks." },
+      { "title": "Which is better for mobile app tracking on iOS?", "text": "AppsFlyer. GA4 depends on someone else receiving SKAN postbacks, and Google Ads auto-tagging doesn't cover iOS app installs." },
+      { "title": "Which handles cross-platform measurement better?", "text": "For web plus app analytics, GA4: web, iOS and Android streams share one property for free. AppsFlyer's web, cross-device and CTV attribution are on Enterprise." },
+      { "title": "Which is cheaper for a small team?", "text": "GA4 standard is free. AppsFlyer is free for 12,000 conversions, then $0.07 each, so 5,000 paid installs a month runs to $350 after that allowance." },
+      { "title": "Which is better for raw data in a warehouse?", "text": "GA4 exports raw events to BigQuery on the free edition, up to 1M a day in the daily export. AppsFlyer's Data Locker and APIs need Enterprise." },
+      { "title": "Which one should my growth team look at daily?", "text": "Use the MMP for channel spend decisions and GA4 for what people do after the install. Expect the two to disagree on credit." }
+    ]
+  },
+  "faq": [
+    { "q": "Is Google Analytics 4 free?", "a": "The standard edition is free, with no event fee. Analytics 360 is the paid edition: a contract with a base fee covering the first 25M events a month and a tiered per-event fee after that. Google doesn't publish the amounts." },
+    { "q": "Can GA4 replace AppsFlyer?", "a": "Google doesn't position it that way. Its Ads help center recommends GA4 as a complement to an approved App Attribution Partner. GA4 also can't receive SKAdNetwork postbacks, and it doesn't list a fraud tool or a deep linking product." },
+    { "q": "Does AppsFlyer integrate with Google Analytics?", "a": "Yes. AppsFlyer's plan grid lists Google Analytics among the product analytics platforms it integrates with, on Growth and Enterprise." },
+    { "q": "Why does GA4 show different install numbers than AppsFlyer?", "a": "GA4 records an install as a first_open event when the app is first opened, uses its own attribution models and credits Google paid channels for app conversions. AppsFlyer applies its own lookback windows across every network it integrates." },
+    { "q": "How does GA4 attribute Apple Ads installs?", "a": "When the AdServices framework is added to the Xcode project, GA4 logs Apple Ads installs as a firebase_campaign event with source Apple and medium search." },
+    { "q": "What does AppsFlyer cost compared with GA4?", "a": "AppsFlyer Growth is $0.07 per paid conversion after 12,000 free ones, so 15,000 paid installs a month is $1,050 at list price. Standard GA4 costs nothing." },
+    { "q": "Is there a lower-cost attribution option to pair with GA4?", "a": "Airbridge Core starts at $40 a month with 500,000 data points included and a 14-day free trial. It measures Meta, Google Ads, Apple Ads and TikTok, and Airbridge documents a <a href=\"https://help.airbridge.io/en/guides/google-analytics-4\">GA4 integration</a>." }
+  ],
+  "related": [
+    { "label": "Airbridge vs GA4", "href": "/en/compare/airbridge-vs-ga4", "desc": "An MMP next to Google Analytics" },
+    { "label": "Airbridge vs AppsFlyer", "href": "/en/compare/airbridge-vs-appsflyer", "desc": "Attribution pricing and plans" },
+    { "label": "GA4 and an MMP together", "href": "/en/blog/ga4-and-mmp-together-mobile-app", "desc": "How to split the work between them" },
+    { "label": "MMP vs GA4 for fitness apps", "href": "/en/blog/mmp-vs-ga4-fitness-app", "desc": "A category-specific take" },
+    { "label": "AppsFlyer vs Firebase", "href": "/en/appsflyer-vs-firebase", "desc": "Free vs paid, and Dynamic Links" },
+    { "label": "Amplitude vs AppsFlyer", "href": "/en/amplitude-vs-appsflyer", "desc": "Another analytics vs MMP pairing" },
+    { "label": "Best AppsFlyer alternatives", "href": "/en/blog/4-best-appsflyer-alternatives-for-2026-a-deep-dive-into-costs-attribution-accuracy", "desc": "Costs and attribution accuracy" },
+    { "label": "AppsFlyer vs Adjust", "href": "/en/appsflyer-vs-adjust", "desc": "Two MMPs compared" }
+  ],
+  "sources": [
+    { "label": "AppsFlyer pricing and Compare plans grid", "url": "https://www.appsflyer.com/pricing/" },
+    { "label": "AppsFlyer Help Center: plans, Welcome Package, billable conversions", "url": "https://support.appsflyer.com/hc/en-us/articles/115000136303" },
+    { "label": "AppsFlyer AI Assistant", "url": "https://www.appsflyer.com/products/agentic-ai/ai-assistant/" },
+    { "label": "AppsFlyer MCP", "url": "https://www.appsflyer.com/products/agentic-ai/mcp/" },
+    { "label": "AppsFlyer AI Agent Hub", "url": "https://www.appsflyer.com/products/agentic-ai/ai-agents-hub/" },
+    { "label": "AppsFlyer developer docs: SDKs", "url": "https://dev.appsflyer.com/hc/docs/getting-started" },
+    { "label": "Google Analytics product page", "url": "https://marketingplatform.google.com/about/analytics/" },
+    { "label": "Analytics 360 product page", "url": "https://marketingplatform.google.com/about/analytics-360/" },
+    { "label": "Analytics 360 billing and usage", "url": "https://support.google.com/marketingplatform/answer/9013858?hl=en" },
+    { "label": "GA4 vs Analytics 360 limits", "url": "https://support.google.com/analytics/answer/11202874" },
+    { "label": "Analytics 360 SLAs", "url": "https://marketingplatform.google.com/about/analytics_products/sla/" },
+    { "label": "GA4 attribution models", "url": "https://support.google.com/analytics/answer/10596866" },
+    { "label": "GA4 attribution settings", "url": "https://support.google.com/analytics/answer/10597962" },
+    { "label": "How app key events are attributed", "url": "https://support.google.com/analytics/answer/10311900?hl=en" },
+    { "label": "GA4 network settings for apps", "url": "https://support.google.com/analytics/answer/12949019?hl=en" },
+    { "label": "Send SKAdNetwork postbacks to Google Analytics", "url": "https://support.google.com/analytics/answer/13167628?hl=en" },
+    { "label": "SKAdNetwork in GA4", "url": "https://support.google.com/analytics/answer/13168376?hl=en" },
+    { "label": "GA4 BigQuery Export", "url": "https://support.google.com/analytics/answer/9358801" },
+    { "label": "GA4 data retention", "url": "https://support.google.com/analytics/answer/7667196" },
+    { "label": "GA4 event collection limits", "url": "https://support.google.com/analytics/answer/9267744?hl=en" },
+    { "label": "GA4 data streams", "url": "https://support.google.com/analytics/answer/9304153" },
+    { "label": "GA4 key events and Google Ads conversions", "url": "https://support.google.com/analytics/answer/12844695" },
+    { "label": "GA4 campaign data import", "url": "https://support.google.com/analytics/answer/10071305?hl=en" },
+    { "label": "GA4 predictive metrics", "url": "https://support.google.com/analytics/answer/9846734" },
+    { "label": "Google Ads Help: GA4 for App campaigns", "url": "https://support.google.com/google-ads/answer/13812987?hl=en" },
+    { "label": "Firebase Dynamic Links FAQ", "url": "https://firebase.google.com/support/dynamic-links-faq" },
+    { "label": "Airbridge pricing", "url": "https://www.airbridge.io/en/pricing" },
+    { "label": "Airbridge Help Center: plans and payments", "url": "https://help.airbridge.io/en/guides/plans-and-payments" },
+    { "label": "Airbridge Help Center: Google Analytics 4 integration", "url": "https://help.airbridge.io/en/guides/google-analytics-4" }
+  ]
+}

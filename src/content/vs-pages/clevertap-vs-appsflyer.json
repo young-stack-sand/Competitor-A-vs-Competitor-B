@@ -1,0 +1,1304 @@
+{
+  "slug": "clevertap-vs-appsflyer",
+  "locale": "en",
+  "category": "Engagement vs MMP",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "CleverTap",
+    "site": "clevertap.com"
+  },
+  "b": {
+    "name": "AppsFlyer",
+    "site": "appsflyer.com"
+  },
+  "seo": {
+    "title": "CleverTap vs AppsFlyer: Engagement vs Attribution",
+    "description": "CleverTap vs AppsFlyer: an engagement platform and an MMP compared from their own docs. Pricing, what each measures, and how data flows between them."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge competes with AppsFlyer and works alongside CleverTap, which lists Airbridge as one of its attribution partners. Facts come from each vendor's own pricing pages and docs, listed under Sources.",
+  "hero": {
+    "label": "Engagement vs attribution",
+    "heading": {
+      "grad": "CleverTap vs AppsFlyer:",
+      "rest": "different jobs, often one stack."
+    },
+    "lede": "AppsFlyer tells you which ad brought a user in. CleverTap decides what to send that user next. CleverTap doesn't attribute paid installs itself; it takes them from a partner MMP such as AppsFlyer. Below: what each does, what each bills on, and how data moves between them."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> they aren't substitutes. Use AppsFlyer, or another MMP, to attribute installs to ad campaigns; use CleverTap to segment users and message them by push, in-app, email, SMS or WhatsApp. Most apps that run both paid UA and lifecycle messaging use one of each, with the MMP feeding install source into CleverTap.",
+    "bullets": [
+      "<b>CleverTap</b> bills on monthly active users. Its startups page puts Core at $85 a month for 5,000 MAU; higher Core tiers, Pro and Ultimate are priced through sales.",
+      "<b>AppsFlyer</b> bills on conversions: $0.07 each on Growth once 12,000 free ones are used. Organic installs aren't billed.",
+      "<b>CleverTap relies on partner MMPs</b> for paid install attribution. Its docs list Adjust, Airbridge, AppsFlyer, Branch, Singular and AppTrove by Trackier.",
+      "<b>Running both?</b> Your bill is CleverTap's MAU tier plus your MMP. Airbridge Core, one of CleverTap's listed partners, starts at $40 a month for Meta, Google Ads, Apple Ads and TikTok."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/clevertap-vs-appsflyer for a mobile growth lead. Explain that CleverTap is a customer engagement platform and AppsFlyer is an MMP, how they work together and pass data, what each one bills on, and when you need one, the other or both. Mention the attribution partner alternative the page lists."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "$85/mo",
+      "small": "Core at 5,000 MAU; higher tiers by quote"
+    },
+    "b": {
+      "big": "$0.07",
+      "small": "per conversion after 12,000 free"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "CleverTap plus attribution:",
+      "rest": "what the stack costs a month."
+    },
+    "lede": "CleverTap meters monthly active users and AppsFlyer meters paid conversions, so there are two sliders. The third box shows Airbridge Core as the attribution partner in AppsFlyer's place.",
+    "a": {
+      "kind": "tiers",
+      "unit": "mau",
+      "tiers": [
+        {
+          "upTo": 5000,
+          "monthly": 85,
+          "name": "Core, 5K MAU"
+        },
+        {
+          "upTo": 100000,
+          "monthly": null,
+          "name": "Core, 20K to 100K MAU (price not published)"
+        },
+        {
+          "upTo": null,
+          "monthly": null,
+          "name": "Pro or Ultimate (quote)"
+        }
+      ]
+    },
+    "b": {
+      "kind": "perUnit",
+      "unit": "paidInstalls",
+      "rate": 0.07,
+      "freeAnnualFirstYear": 12000,
+      "plan": "Growth"
+    },
+    "airbridge": "addon",
+    "defaults": {
+      "paidInstalls": 15000,
+      "mau": 30000,
+      "eventsPerDay": 6,
+      "revenue": 0
+    },
+    "footnote": "List prices only. The only dollar figure CleverTap publishes in page text is $85 a month for Core at 5,000 MAU, on its startups page; its pricing page shows local currency, its other Core tiers (to 20K, 40K, 60K, 80K and 100K MAU) aren't priced here, and Pro and Ultimate are quoted. Taxes and add-ons are extra, and usage above your tier is charged as overage. AppsFlyer's number assumes the Welcome Package is used up. Airbridge's number uses MAU × events per user per day × 2.4."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "CleverTap vs AppsFlyer pricing:",
+      "rest": "a user meter and an install meter."
+    },
+    "lede": "You'd rarely pick one instead of the other on price, but you will pay both. CleverTap grows with active users, AppsFlyer with attributed conversions.",
+    "cards": [
+      {
+        "co": "CleverTap Core",
+        "big": "$85",
+        "small": "a month at 5,000 MAU",
+        "rows": [
+          [
+            "Trial",
+            "30 days free, then monthly billing, cancel anytime"
+          ],
+          [
+            "Billed on",
+            "Monthly billable users: your MAU tier or actual MAU, whichever is higher"
+          ],
+          [
+            "Core tiers",
+            "5K, 20K, 40K, 60K, 80K and 100K MAU; above that, talk to sales"
+          ],
+          [
+            "Pro, Ultimate",
+            "Quoted"
+          ],
+          [
+            "Add-ons",
+            "Priced as a share of the base plan, mostly 10%"
+          ]
+        ]
+      },
+      {
+        "co": "AppsFlyer Growth",
+        "big": "$0.07",
+        "small": "per conversion",
+        "rows": [
+          [
+            "Free start",
+            "Welcome Package of 12,000 conversions or 12 months"
+          ],
+          [
+            "Billed on",
+            "Non-organic installs, re-engagements, re-attributions"
+          ],
+          [
+            "Free plan",
+            "Zero, without attribution"
+          ],
+          [
+            "Extras",
+            "Protect360, ROI360, Audiences, Data Locker"
+          ]
+        ]
+      }
+    ],
+    "footnote": "CleverTap's $85 figure is the base Core price from its startups page; promotions and the Leap startup program can lower it. Essentials, CleverTap's earlier plan name, is now Core."
+  },
+  "fit": {
+    "heading": {
+      "grad": "CleverTap, AppsFlyer, or both:",
+      "rest": "which do you need?"
+    },
+    "aPoints": [
+      "Want to message users across push, in-app, app inbox, email, SMS and WhatsApp",
+      "Need behavioral analytics: funnels, cohorts, trends and uninstall tracking",
+      "Want journeys and message A/B tests in one tool",
+      "Grow mostly through retention and owned channels rather than paid ads"
+    ],
+    "bPoints": [
+      "Spend on paid UA and need to know which campaign drove each install",
+      "Need SKAN reporting for iOS campaigns",
+      "Need deferred deep links from ads into the right screen",
+      "Want fraud protection on paid installs"
+    ],
+    "both": [
+      "iOS, Android, React Native, Flutter, Unity",
+      "Cohort reports",
+      "Data export APIs",
+      "SSO and 2FA",
+      "MCP server"
+    ],
+    "neither": "Running paid campaigns alongside CleverTap but finding AppsFlyer heavy for the job? CleverTap lists Airbridge as an attribution partner.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/clevertap",
+      "text": "Airbridge + CleverTap setup"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "CleverTap vs AppsFlyer,",
+      "rest": "job by job and plan by plan."
+    },
+    "rows": [
+      {
+        "label": "Main job",
+        "a": {
+          "text": "Customer engagement: analytics, segmentation, messaging"
+        },
+        "b": {
+          "text": "Mobile measurement: attributing installs to campaigns"
+        }
+      },
+      {
+        "label": "Paid install attribution",
+        "a": {
+          "tier": {
+            "label": "Via partner",
+            "kind": "none"
+          },
+          "text": "Not done in-house; received from partner MMPs"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Growth and Enterprise; Zero has none"
+        }
+      },
+      {
+        "label": "Billing unit",
+        "a": {
+          "text": "Monthly billable users (MAU)"
+        },
+        "b": {
+          "text": "Conversions: paid installs, re-engagements, re-attributions"
+        }
+      },
+      {
+        "label": "Entry price",
+        "a": {
+          "text": "$85/mo Core at 5K MAU; 30-day trial"
+        },
+        "b": {
+          "text": "$0.07 per conversion; 12,000 free"
+        }
+      },
+      {
+        "label": "Push and in-app",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Push, in-app, app inbox, web push and web inbox"
+        },
+        "b": {
+          "tier": {
+            "label": "Not offered",
+            "kind": "none"
+          },
+          "text": "Not a messaging tool"
+        }
+      },
+      {
+        "label": "Email, SMS, WhatsApp",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Email and SMS through your own provider; WhatsApp as add-ons"
+        },
+        "b": {
+          "tier": {
+            "label": "Not offered",
+            "kind": "none"
+          },
+          "text": "No sending; ESP link integration on Enterprise"
+        }
+      },
+      {
+        "label": "Segments and audiences",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Behavioral segmentation"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Audiences synced to 90+ partners"
+        }
+      },
+      {
+        "label": "Analytics",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Funnels, cohorts, trends, sessions, uninstalls; Advanced Analytics is a 10% add-on"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Cohort, retention and LTV reports"
+        }
+      },
+      {
+        "label": "Deep linking",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not listed in CleverTap's plans"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Deep links and QR codes; deferred from Growth"
+        }
+      },
+      {
+        "label": "SKAN",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not listed"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "SKAN Conversion Studio"
+        }
+      },
+      {
+        "label": "Fraud",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not listed"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Basic protection; Protect360 on Enterprise"
+        }
+      },
+      {
+        "label": "Raw data export",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "APIs and CSV on Core; Cloud Export to S3, GCP, Azure, Segment and more"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Push API, Pull API, Data Locker"
+        }
+      },
+      {
+        "label": "AI and MCP",
+        "a": {
+          "text": "CleverAI by plan; MCP server for Claude, ChatGPT and Cursor"
+        },
+        "b": {
+          "text": "MCP (beta) plus an AI Assistant and AI Agent Hub"
+        }
+      },
+      {
+        "label": "Support",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Self-serve on Core; dedicated CSM from Pro"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Help center and email; CSM on Enterprise"
+        }
+      },
+      {
+        "label": "Security",
+        "a": {
+          "text": "ISO 27001 and 27017, SOC 2 Type II, CSA STAR Level 2"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "SOC 2, ISO 27001, CSA STAR"
+        }
+      },
+      {
+        "label": "Partners",
+        "a": {
+          "text": "300+ in the Converge ecosystem"
+        },
+        "b": {
+          "text": "1,000+ integrations, per AppsFlyer"
+        }
+      }
+    ],
+    "sourcesNote": "CleverTap facts come from clevertap.com/pricing, its startups page and docs.clevertap.com. AppsFlyer plan gates come from appsflyer.com/pricing. Every source is listed at the bottom."
+  },
+  "coverage": {
+    "label": "Feature depth",
+    "heading": {
+      "grad": "AppsFlyer plan gates",
+      "rest": "where it touches engagement."
+    },
+    "lede": "CleverTap overlaps AppsFlyer in only a few places. Three groups from AppsFlyer's grid matter here: Audiences, which is Enterprise-only and comes closest to CleverTap's segmentation; Partner integrations, where engagement platforms connect from Growth; and Deep linking, which routes message clicks into the app.",
+    "plans": [
+      "Zero",
+      "Growth",
+      "Enterprise"
+    ],
+    "legend": [
+      "On every plan",
+      "Added in Growth",
+      "Enterprise only"
+    ],
+    "groups": [
+      {
+        "name": "Audiences",
+        "rows": [
+          {
+            "f": "Custom audiences",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes full customization of audiences from other systems, like BI and CRM, your own data, partners and more"
+          },
+          {
+            "f": "Exclusion lists",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "A/B split testing",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Audience campaign analytics",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Audience size and overlap visualization",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Dynamic sync with 90+ API partners",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes Adobe Audience Manager, AppLovin, Facebook, Snapchat, TikTok Ads, and more"
+          },
+          {
+            "f": "Audience ingestion through CSV/API",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Audience enrichment with 1st party data",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Owned media segmentation",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Built in consent management",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Partner integrations",
+        "rows": [
+          {
+            "f": "Direct publishers & SRNs",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Facebook, Google, Apple Search Ads, Twitter, Snap, TikTok Ads, Verizon Media, Weibo Ads, MyTarget, and more"
+          },
+          {
+            "f": "Ad networks",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes ironSource, Applovin, Unity, Vungle, Digital Turbine, and more"
+          },
+          {
+            "f": "Domestic China ad networks",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Tencent AMS, Ocean Engine, Kwai Ads, Baidu , Ali UC, and more"
+          },
+          {
+            "f": "Marketing partners",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Kenshoo, Bidalgo, Amobee, Smartly, Appier, and more"
+          },
+          {
+            "f": "DSPs (Demand-side platforms)",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes The Trade Desk, MediaMath, Appreciate, Liftoff, and more"
+          },
+          {
+            "f": "Remarketing networks",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Criteo, Remerge, Jampp, Adikteev, and more"
+          },
+          {
+            "f": "ESPs (Email service providers)",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Includes Adobe Campaign , Salesforce Marketing Cloud (Exact Target), Oracle Responsys, Braze, SendGrid, and more"
+          },
+          {
+            "f": "Customer data platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Segment, mParticle, Tealium, SimonData, Adobe Experience Platform Launch, and more"
+          },
+          {
+            "f": "Campaign management platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Partnerize, Impact, MetricWorks, Sprinklr (Nanigans), Appsumer, and more"
+          },
+          {
+            "f": "Customer engagement platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Braze, Leanplum, Airship, Iterable, and more"
+          },
+          {
+            "f": "Marketing cloud platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Adobe Experience Cloud, Oracle Marketing Cloud, Salesforce Marketing Cloud, IBM Marketing Cloud, and more"
+          },
+          {
+            "f": "Product analytics platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Mixpanel, Amplitude, Google Analytics, Localytics, Adobe Analytics, and more"
+          },
+          {
+            "f": "Affiliate marketing and platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Tune, Everflow, Button, Impact, and more"
+          },
+          {
+            "f": "TV & OTT attribution platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes TVSquared, Tatari, Admo.TV, Havas EdgeTV, iSpot, and more"
+          },
+          {
+            "f": "AppsFlyer solutions partners",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes 3,000+ agencies such as GroupM, Omnicom, Publicis, Dentsu, Havas, IPG, M&C Saatchi, MightyHive, and more"
+          },
+          {
+            "f": "Partner marketplace",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Deep linking",
+        "rows": [
+          {
+            "f": "Shortlinks, deep links and QR code creation",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Create links and customize QR codes that route customers to your app, the app stores, or the web (fallback)"
+          },
+          {
+            "f": "Link Management",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Manage, edit, and delete links from a single place efficiently, with full visibility and control over your active links"
+          },
+          {
+            "f": "AI Link Generator",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Coming soon: Describe your campaign needs in plain language and instantly get correctly structured, validated links, ready for your review and approval"
+          },
+          {
+            "f": "Click reporting",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "View click counts by campaign and media source to optimize your links"
+          },
+          {
+            "f": "Social-to-app landing pages",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Route customers from social media into the right in-app experience using customizable landing pages, solving social media routing limitations"
+          },
+          {
+            "f": "Deferred Deep Linking",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Advanced Analytics",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Optimize links placement and creative by viewing advanced analytics and performance data across channels and campaigns"
+          },
+          {
+            "f": "Smart Banners and Smart Script",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Branded Links",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Use a custom branded domain or a custom short link ID of your choice for links in your campaigns (i.e. click.yourbrand.com), replacing the generic default domain"
+          },
+          {
+            "f": "Referrals & user invites",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Create shareable and uniquely measurable links that let existing users invite others into a relevant in-app experience"
+          },
+          {
+            "f": "Bulk Links",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Create and manage large volumes of links at scale efficiently, without manual setup"
+          },
+          {
+            "f": "Email Service Provider (ESP) Integration",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Integrate deep links with your Email Service Provider to ensure reliable routing and accurate click measurement, providing full-funnel visibility from click to action."
+          },
+          {
+            "f": "OneLink API",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Programmatically create and manage links and QR codes from your existing tech stack"
+          }
+        ]
+      }
+    ],
+    "note": "Taken from the plan grid on appsflyer.com/pricing. CleverTap's own plans and add-ons are listed in the next section.",
+    "vendor": "b"
+  },
+  "packages": {
+    "label": "CleverTap plans",
+    "heading": {
+      "grad": "CleverTap pricing plans:",
+      "rest": "Core, Pro, Ultimate and add-ons."
+    },
+    "lede": "CleverTap sells three plans on a monthly-active-user meter. Core is self-serve; Pro and Ultimate go through sales. Many capabilities are add-ons priced as a percentage of your base plan.",
+    "plans": [
+      "Core",
+      "Pro",
+      "Ultimate"
+    ],
+    "rows": [
+      {
+        "label": "Price",
+        "cells": [
+          "From $85/mo at 5K MAU",
+          "Quote",
+          "Quote"
+        ]
+      },
+      {
+        "label": "MAU tiers",
+        "cells": [
+          "5K to 100K",
+          "Not published",
+          "Not published"
+        ]
+      },
+      {
+        "label": "Data retention",
+        "cells": [
+          "3 years",
+          "3 years",
+          "Up to 10 years"
+        ]
+      },
+      {
+        "label": "CleverAI",
+        "cells": [
+          "Assisted orchestration, 600+ promotional tokens",
+          "Optimized orchestration, 3,000+ tokens",
+          "Agentic orchestration, 6,000+ tokens"
+        ]
+      },
+      {
+        "label": "Channels",
+        "cells": [
+          "Push, in-app, app inbox, web, email, SMS",
+          "Adds RCS, product experiences, reminders",
+          "Everything in Pro"
+        ]
+      },
+      {
+        "label": "Predictions",
+        "cells": [
+          "Not included",
+          "Not included",
+          "Predictions and Recommendations; decisioning agents as an add-on"
+        ]
+      },
+      {
+        "label": "Support",
+        "cells": [
+          "Self-serve with an AI assistant",
+          "Dedicated CSM, onboarding, TAM",
+          "Strategic support"
+        ]
+      }
+    ],
+    "addonsHeading": "Add-ons (priced as a share of the base plan)",
+    "addons": [
+      {
+        "name": "Advanced Analytics (10%)",
+        "text": "Pivots, flows, custom formulas, composite events and advanced cohorts."
+      },
+      {
+        "name": "Cloud Export (10%)",
+        "text": "Sends data to GCP, AWS S3, AWS EventBridge, Azure, Mixpanel, Amplitude, mParticle and Segment."
+      },
+      {
+        "name": "Premium Channels (10%)",
+        "text": "Facebook Audiences and Google Ads remarketing, plus native display banners."
+      },
+      {
+        "name": "Promotions (20%)",
+        "text": "Promo campaigns, coupons, loyalty wallets, partner vouchers and custom rewards."
+      },
+      {
+        "name": "WhatsApp Direct and Custom List Segments (20%)",
+        "text": "Each priced at 20% of the base plan."
+      },
+      {
+        "name": "CleverTap Email ($50 + 10%)",
+        "text": "Send email without an external email provider."
+      }
+    ],
+    "note": "From CleverTap's pricing page, startups page and Features and Add-ons doc. Startups that qualify may get discounts through the Leap program.",
+    "vendor": "a"
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": {
+      "grad": "Two meters:",
+      "rest": "what CleverTap and AppsFlyer charge for."
+    },
+    "lede": "Running both means two meters that move for different reasons: CleverTap's rises with active users, AppsFlyer's with attributed conversions.",
+    "rows": [
+      {
+        "label": "Active users",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Higher of your MAU tier or actual MAU; once per project"
+        },
+        "b": {
+          "tier": {
+            "label": "Not the unit",
+            "kind": "none"
+          },
+          "text": "Bills conversions, not users"
+        }
+      },
+      {
+        "label": "Anonymous web users",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Count as one-third of a user"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Web attribution is an Enterprise feature"
+        }
+      },
+      {
+        "label": "Events",
+        "a": {
+          "tier": {
+            "label": "Included",
+            "kind": "all"
+          },
+          "text": "10,000 data points included per MAU; each event or property update is one"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not named in AppsFlyer's billing rules"
+        }
+      },
+      {
+        "label": "Paid installs",
+        "a": {
+          "tier": {
+            "label": "Not the unit",
+            "kind": "none"
+          },
+          "text": "Not billed; installs arrive from your MMP"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Non-organic installs"
+        }
+      },
+      {
+        "label": "Re-engagement",
+        "a": {
+          "tier": {
+            "label": "Not the unit",
+            "kind": "none"
+          },
+          "text": "Not a unit"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Re-engagements and re-attributions"
+        }
+      },
+      {
+        "label": "Messages sent",
+        "a": {
+          "tier": {
+            "label": "Your provider",
+            "kind": "none"
+          },
+          "text": "No CleverTap charge for email, SMS or WhatsApp on your own provider; the provider bills you"
+        },
+        "b": {
+          "tier": {
+            "label": "Not offered",
+            "kind": "none"
+          },
+          "text": "Not a messaging tool"
+        }
+      },
+      {
+        "label": "Add-ons",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Mostly 10% of base; some 20%"
+        },
+        "b": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "ROI360 per $1 recorded; Protect360, Audiences, Data Locker extra"
+        }
+      },
+      {
+        "label": "Over the limit",
+        "a": {
+          "tier": {
+            "label": "Overage",
+            "kind": "paid"
+          },
+          "text": "Usage above your tier is charged as overage"
+        },
+        "b": {
+          "tier": {
+            "label": "Per unit",
+            "kind": "paid"
+          },
+          "text": "Each conversion past the Welcome Package at $0.07"
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge documents its CleverTap integration and bills data points: 500,000 included in Core for $40 a month.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/clevertap",
+      "text": "Airbridge + CleverTap guide"
+    }
+  },
+  "deepDives": [
+    {
+      "label": "Data flow",
+      "heading": {
+        "grad": "How data flows",
+        "rest": "between an MMP and CleverTap."
+      },
+      "lede": "CleverTap's attribution docs list six partners: Adjust, Airbridge, AppsFlyer, Branch, Singular and AppTrove by Trackier. From them it can receive non-organic installs, organic installs and custom events, so each user's acquisition source sits on their CleverTap profile.",
+      "items": [
+        {
+          "title": "Into CleverTap",
+          "text": "Install source and campaign arrive from the MMP, ready to use in segments, for example users from one network who haven't purchased yet."
+        },
+        {
+          "title": "The Branch caveat",
+          "text": "CleverTap notes that Branch doesn't pass organic installs; the other partners can."
+        },
+        {
+          "title": "Out of CleverTap",
+          "text": "Cloud Export, a 10% add-on, sends CleverTap data to S3, GCP, Azure, Segment, mParticle, Mixpanel or Amplitude. AppsFlyer's customer engagement platform integrations start on Growth."
+        }
+      ],
+      "airbridgeNote": "CleverTap lists Airbridge as a partner MMP, and Airbridge documents the setup step by step.",
+      "airbridgeLink": {
+        "href": "https://help.airbridge.io/en/guides/clevertap",
+        "text": "Connect Airbridge to CleverTap"
+      }
+    },
+    {
+      "label": "Audiences and retargeting",
+      "heading": {
+        "grad": "Audiences and retargeting:",
+        "rest": "where the two tools meet."
+      },
+      "lede": "This is the one area they overlap. CleverTap's Premium Channels add-on (10%) pushes segments to Facebook Audiences and Google Ads remarketing. AppsFlyer Audiences, an Enterprise feature, syncs custom audiences to 90+ partners.",
+      "items": [
+        {
+          "title": "Owned channels",
+          "text": "Push, in-app and email re-engagement is CleverTap's core job. AppsFlyer's email provider integration for deep links is an Enterprise feature."
+        },
+        {
+          "title": "Paid retargeting",
+          "text": "AppsFlyer attributes re-engagements and bills them as conversions; CleverTap can supply the segment."
+        },
+        {
+          "title": "One owner per audience",
+          "text": "Decide which tool owns each audience, so the same users aren't targeted or counted twice."
+        }
+      ]
+    },
+    {
+      "label": "AI and MCP",
+      "heading": {
+        "grad": "AI assistants:",
+        "rest": "CleverTap and AppsFlyer MCP servers."
+      },
+      "lede": "Both offer an MCP server. CleverTap's works with Claude, ChatGPT and Cursor to analyze performance and draft campaigns, journeys and templates, which are published only from the dashboard. AppsFlyer's MCP is in beta, alongside its AI Assistant and AI Agent Hub.",
+      "items": [
+        {
+          "title": "CleverAI by plan",
+          "text": "Core gets assisted orchestration, Pro optimized orchestration (segmentation, send time, channel) and Ultimate agentic orchestration."
+        },
+        {
+          "title": "Predictions",
+          "text": "Predictions and Recommendations come with Ultimate; Lifecycle, Campaign and Variant decisioning agents are Ultimate add-ons."
+        },
+        {
+          "title": "Guardrails",
+          "text": "CleverTap's MCP drafts but doesn't publish. Check what each tool lets an agent change before connecting it."
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "CleverTap or AppsFlyer",
+      "rest": "for your situation?"
+    },
+    "items": [
+      {
+        "title": "Do I need AppsFlyer if I already use CleverTap?",
+        "text": "If you buy installs from ad networks, you need AppsFlyer or another MMP: CleverTap doesn't attribute paid installs itself. If growth is mostly organic, CleverTap's own analytics may be enough."
+      },
+      {
+        "title": "Do I need CleverTap if I already use AppsFlyer?",
+        "text": "Only if you want to message users. AppsFlyer measures where users came from and offers audiences on Enterprise, but it doesn't send push, in-app, email or SMS."
+      },
+      {
+        "title": "Which handles engagement attribution?",
+        "text": "Each covers a half. CleverTap's Core analytics include Real Impact, alongside its own campaign reporting; AppsFlyer attributes re-engagements from paid retargeting and bills them."
+      },
+      {
+        "title": "Which is better for mobile engagement tracking?",
+        "text": "CleverTap: funnels, cohorts, sessions and uninstall tracking are on Core. AppsFlyer reports cohorts and retention too, but by acquisition source rather than for messaging."
+      },
+      {
+        "title": "AppsFlyer vs CleverTap vs another tool?",
+        "text": "This page covers AppsFlyer and CleverTap from their own docs. Sort any third tool the same way: does it attribute paid installs, or does it message users? Most stacks need one of each."
+      },
+      {
+        "title": "What does a small team pay for both?",
+        "text": "CleverTap Core starts at $85 a month at 5,000 MAU. At 15,000 paid installs, AppsFlyer lists $1,050 a month; Airbridge Core, another CleverTap partner, starts at $40."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is CleverTap an MMP?",
+      "a": "No. CleverTap is a customer engagement platform. Its attribution docs say it relies on partner MMPs for install attribution, including AppsFlyer, Adjust, Branch, Singular, AppTrove and Airbridge."
+    },
+    {
+      "q": "Does CleverTap integrate with AppsFlyer?",
+      "a": "Yes. AppsFlyer is on CleverTap's partner list, and CleverTap can receive non-organic installs, organic installs and custom events from it. On AppsFlyer's side, engagement platform integrations start on Growth."
+    },
+    {
+      "q": "How much does CleverTap cost?",
+      "a": "Core is $85 a month at 5,000 MAU on CleverTap's startups page, with a 30-day trial. Higher Core tiers go up to 100,000 MAU; Pro and Ultimate are quoted. Add-ons are priced as a percentage of the base plan."
+    },
+    {
+      "q": "How much does AppsFlyer cost?",
+      "a": "AppsFlyer Growth is $0.07 per conversion after a Welcome Package of 12,000 free conversions. The free Zero plan doesn't attribute, and Enterprise is quoted."
+    },
+    {
+      "q": "Can I replace AppsFlyer with CleverTap to save money?",
+      "a": "Only if you don't need paid attribution. Without an MMP, CleverTap won't know which ad campaign brought a user. You can swap to a lower-cost partner MMP instead."
+    },
+    {
+      "q": "Which MMPs work with CleverTap?",
+      "a": "CleverTap lists Adjust, Airbridge, AppsFlyer, Branch, Singular and AppTrove by Trackier. Airbridge documents the connection in its <a href=\"https://help.airbridge.io/en/guides/clevertap\">CleverTap guide</a>."
+    },
+    {
+      "q": "Is there a lower-cost attribution partner for CleverTap?",
+      "a": "Airbridge Core starts at $40 a month with 500,000 data points and a 14-day trial, covering Meta, Google Ads, Apple Ads and TikTok, and is one of CleverTap's listed partners. An app with 30,000 monthly users at 6 events a day stays inside the $40 plan."
+    }
+  ],
+  "related": [
+    {
+      "label": "Airbridge and CleverTap partnership",
+      "href": "/en/blog/airbridge-clevertap-partner",
+      "desc": "How the integration works"
+    },
+    {
+      "label": "Braze vs AppsFlyer",
+      "href": "/en/braze-vs-appsflyer",
+      "desc": "Another engagement platform and MMP pair"
+    },
+    {
+      "label": "Amplitude vs AppsFlyer",
+      "href": "/en/amplitude-vs-appsflyer",
+      "desc": "Product analytics and attribution"
+    },
+    {
+      "label": "AppsFlyer vs GA4",
+      "href": "/en/appsflyer-vs-ga4",
+      "desc": "MMP vs analytics"
+    },
+    {
+      "label": "Airbridge vs AppsFlyer",
+      "href": "/en/compare/airbridge-vs-appsflyer",
+      "desc": "How Airbridge compares with AppsFlyer"
+    },
+    {
+      "label": "What is an MMP?",
+      "href": "/en/blog/what-is-mmp",
+      "desc": "What a mobile measurement partner does"
+    },
+    {
+      "label": "MMP postbacks",
+      "href": "/en/blog/mmp-postback",
+      "desc": "How attribution data reaches other tools"
+    }
+  ],
+  "sources": [
+    {
+      "label": "CleverTap pricing",
+      "url": "https://clevertap.com/pricing/"
+    },
+    {
+      "label": "CleverTap for Startups",
+      "url": "https://clevertap.com/clevertap-for-startups-features/"
+    },
+    {
+      "label": "CleverTap docs: plans and programs",
+      "url": "https://docs.clevertap.com/docs/plans-and-programs"
+    },
+    {
+      "label": "CleverTap docs: billing",
+      "url": "https://docs.clevertap.com/docs/billing"
+    },
+    {
+      "label": "CleverTap docs: features and add-ons",
+      "url": "https://docs.clevertap.com/docs/features-and-add-ons"
+    },
+    {
+      "label": "CleverTap docs: attribution partners",
+      "url": "https://docs.clevertap.com/docs/attribution"
+    },
+    {
+      "label": "CleverTap SDKs",
+      "url": "https://developer.clevertap.com/docs/clevertap-sdks"
+    },
+    {
+      "label": "CleverTap MCP server",
+      "url": "https://clevertap.com/ai/clevertap-mcp-server/"
+    },
+    {
+      "label": "CleverTap partners",
+      "url": "https://clevertap.com/partners/"
+    },
+    {
+      "label": "AppsFlyer pricing and Compare plans grid",
+      "url": "https://www.appsflyer.com/pricing/"
+    },
+    {
+      "label": "AppsFlyer Deep Linking pricing",
+      "url": "https://www.appsflyer.com/pricing/deep-linking/"
+    },
+    {
+      "label": "AppsFlyer Help Center: plans, Welcome Package, billable conversions",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/115000136303"
+    },
+    {
+      "label": "AppsFlyer Help Center: ROI360",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/10515748254609"
+    },
+    {
+      "label": "AppsFlyer AI Assistant",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-assistant/"
+    },
+    {
+      "label": "AppsFlyer MCP",
+      "url": "https://www.appsflyer.com/products/agentic-ai/mcp/"
+    },
+    {
+      "label": "AppsFlyer AI Agent Hub",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-agents-hub/"
+    },
+    {
+      "label": "AppsFlyer developer docs: SDKs",
+      "url": "https://dev.appsflyer.com/hc/docs/getting-started"
+    },
+    {
+      "label": "Airbridge Help Center: CleverTap integration",
+      "url": "https://help.airbridge.io/en/guides/clevertap"
+    },
+    {
+      "label": "Airbridge pricing",
+      "url": "https://www.airbridge.io/en/pricing"
+    },
+    {
+      "label": "Airbridge Help Center: plans, plan limits and payment",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ]
+}

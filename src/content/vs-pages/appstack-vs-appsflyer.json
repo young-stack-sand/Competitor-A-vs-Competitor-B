@@ -1,0 +1,1258 @@
+{
+  "slug": "appstack-vs-appsflyer",
+  "locale": "en",
+  "category": "MMP",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "Appstack",
+    "site": "appstack.tech"
+  },
+  "b": {
+    "name": "AppsFlyer",
+    "site": "appsflyer.com"
+  },
+  "seo": {
+    "title": "Appstack vs AppsFlyer: Pricing & Features Comparison",
+    "description": "Appstack vs AppsFlyer from their own docs: invite-only access, enhanced app campaigns, probabilistic matching, and $299/mo Growth vs $0.07 a conversion."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge competes with both Appstack and AppsFlyer in mobile attribution. Facts about each come from its own pricing page and documentation, listed under Sources.",
+  "hero": {
+    "label": "Attribution comparison",
+    "heading": {
+      "grad": "Appstack vs AppsFlyer:",
+      "rest": "a newer attribution model or the established MMP?"
+    },
+    "lede": "Appstack is an invite-only service that sends web ad clicks straight to the app store and matches installs to clicks probabilistically. AppsFlyer is a full MMP with SKAN tools, deep linking and a very large partner network. Both meter paid installs, but the bills are shaped differently."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> Appstack suits an app team running Google, TikTok or Meta campaigns that wants web-to-store 'enhanced app campaigns' and real-time signals on a small stack, and is comfortable with an invite-only vendor and probabilistic matching. AppsFlyer suits teams that need SKAN tooling, broad network coverage, deep linking and Enterprise options like Protect360, at a published $0.07 per conversion.",
+    "bullets": [
+      "<b>Appstack Starter</b> is free for 10,000 paid installs in total, once, not every month. When they're used up, the platform is blocked until you upgrade.",
+      "<b>Appstack Growth</b> is $299 a month plus a per-install fee that Appstack's own pricing page publishes as both $0.02 (plan table) and $0.05 (FAQ example). Get the rate in writing before you budget.",
+      "<b>AppsFlyer Growth</b> charges $0.07 per conversion after 12,000 free, with fraud tools, raw data and audiences on Enterprise or sold as add-ons.",
+      "<b>Matching works differently.</b> Appstack's docs describe probabilistic matching of ad link clicks to SDK installs and claim 90–95% accuracy (90–97% in another doc). Those are Appstack's own figures."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/appstack-vs-appsflyer for an app marketer. Compare Appstack and AppsFlyer on pricing (including Appstack's two published per-install fees), access, enhanced app campaigns, probabilistic matching, SKAN, raw data and integrations, and say which team each one fits. Include the lower-cost alternative the page mentions."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "$299/mo",
+      "small": "plus a per-install fee ($0.02 or $0.05)"
+    },
+    "b": {
+      "big": "$0.07",
+      "small": "per conversion, after 12,000 free"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "Appstack vs AppsFlyer cost calculator:",
+      "rest": "why one box says Quote."
+    },
+    "lede": "AppsFlyer's rate is unambiguous, so the calculator works it out. Appstack's Growth plan has a $299 platform fee and a per-install fee its pricing page states two ways, so the calculator doesn't pick one for you.",
+    "a": {
+      "kind": "quote",
+      "plan": "Growth: $299/mo + $0.02 or $0.05 per paid install"
+    },
+    "b": {
+      "kind": "perUnit",
+      "unit": "paidInstalls",
+      "rate": 0.07,
+      "freeAnnualFirstYear": 12000,
+      "plan": "Growth"
+    },
+    "airbridge": "compare",
+    "defaults": {
+      "paidInstalls": 15000,
+      "mau": 30000,
+      "eventsPerDay": 6,
+      "revenue": 0
+    },
+    "footnote": "Appstack's per-install fee is $0.02 in its plan table and $0.05 in its FAQ example, so no single figure is shown. At 15,000 paid installs that works out to $599 or $1,049 a month including the $299 fee. The AppsFlyer box assumes the 12,000-conversion Welcome Package is spent and counts no re-engagements. Airbridge's estimate follows the airbridge.io formula: MAU × daily events per user × 2.4."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "Appstack vs AppsFlyer pricing:",
+      "rest": "platform fee plus installs, or installs only."
+    },
+    "lede": "Both meter paid installs. Appstack adds a monthly platform fee on Growth; AppsFlyer has no platform fee on Growth but sells more of its features separately.",
+    "cards": [
+      {
+        "co": "Appstack Growth",
+        "big": "$299",
+        "small": "a month + per paid install",
+        "rows": [
+          [
+            "Per-install fee",
+            "$0.02 in the plan table; $0.05 in the FAQ example"
+          ],
+          [
+            "Free start",
+            "Starter: 10,000 paid installs, one time, no credit card"
+          ],
+          [
+            "Billed on",
+            "Non-organic installs, engagements and non-direct web conversions from Appstack links"
+          ],
+          [
+            "Access",
+            "Invite-only: you book a demo first"
+          ],
+          [
+            "Enterprise",
+            "Custom, yearly commitment, dedicated Slack channel, custom attribution model"
+          ]
+        ]
+      },
+      {
+        "co": "AppsFlyer Growth",
+        "big": "$0.07",
+        "small": "per conversion",
+        "rows": [
+          [
+            "Free start",
+            "12,000 conversions or 12 months, whichever runs out first"
+          ],
+          [
+            "Billed on",
+            "Non-organic installs plus re-engagements and re-attributions"
+          ],
+          [
+            "Free plan",
+            "Zero: owned media only, no attribution"
+          ],
+          [
+            "Sold separately",
+            "Protect360, ROI360, Audiences and Data Locker"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Appstack's own FAQ prices a month of 20,000 paid installs at $1,299: $0.05 per install plus the $299 fee. At the $0.02 table rate the same month would be $699. Ask Appstack to confirm which rate applies to you."
+  },
+  "fit": {
+    "heading": {
+      "grad": "Appstack or AppsFlyer:",
+      "rest": "which fits your acquisition plan?"
+    },
+    "aPoints": [
+      "Run Google, TikTok or YouTube campaigns that send web clicks straight to the store",
+      "Want enriched in-app events sent back to ad networks in real time",
+      "Want onboarding or paywalls to change by the ad that drove the install",
+      "Track creator links and pay creators a share of the revenue they bring"
+    ],
+    "bPoints": [
+      "Need SKAN reporting and conversion value tools on iOS",
+      "Buy from many networks beyond Meta, Google, TikTok and Apple Ads",
+      "Expect to need fraud protection, audiences or incrementality as you scale",
+      "Need a vendor you can sign up with today, without an invitation"
+    ],
+    "both": [
+      "Meta, Google Ads, TikTok, Apple Ads",
+      "iOS and Android SDKs",
+      "React Native, Flutter, Unity",
+      "RevenueCat",
+      "MCP server"
+    ],
+    "neither": "Only need your four main ad channels measured, with SKAN in the box? A flat plan may fit better than either meter.",
+    "airbridgeLink": {
+      "href": "/en/pricing",
+      "text": "See Airbridge pricing"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "Appstack vs AppsFlyer features,",
+      "rest": "plan by plan where it's published."
+    },
+    "rows": [
+      {
+        "label": "Access",
+        "a": {
+          "text": "Invite-only; book a demo, then add apps"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Self-serve Growth; Enterprise through sales"
+        }
+      },
+      {
+        "label": "Pricing",
+        "a": {
+          "text": "$299/mo + a per-install fee ($0.02 or $0.05) on Growth"
+        },
+        "b": {
+          "text": "$0.07 per conversion on Growth"
+        }
+      },
+      {
+        "label": "Free allowance",
+        "a": {
+          "tier": {
+            "label": "Starter",
+            "kind": "all"
+          },
+          "text": "10,000 paid installs, one time"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth",
+            "kind": "paid"
+          },
+          "text": "12,000 conversions or 12 months"
+        }
+      },
+      {
+        "label": "Attribution method",
+        "a": {
+          "text": "Probabilistic matching of link clicks to SDK installs, at device and ad level"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Real-time measurement, multi-touch attribution, configurable lookback windows"
+        }
+      },
+      {
+        "label": "Web-to-store campaigns",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Enhanced app campaigns"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Cross-device and web attribution"
+        }
+      },
+      {
+        "label": "SKAN",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Enhanced app campaigns run outside SKAN; no SKAN product listed"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "SKAN Conversion Studio; SKAN LTV modeling from Growth"
+        }
+      },
+      {
+        "label": "Links",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Appstack Links: one URL that detects iOS or Android; creator links"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Deep links, short links and QR codes; deferred from Growth"
+        }
+      },
+      {
+        "label": "Deferred deep linking",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not described in Appstack's docs"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Not on Zero"
+        }
+      },
+      {
+        "label": "Signals to ad networks",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Enriched in-app events forwarded in real time"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Ad network and SRN integrations from Growth"
+        }
+      },
+      {
+        "label": "Paywall personalization",
+        "a": {
+          "text": "Onboarding and paywalls vary by ad; works with RevenueCat and Superwall"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not part of AppsFlyer's plan grid"
+        }
+      },
+      {
+        "label": "Subscription revenue",
+        "a": {
+          "text": "Events from RevenueCat, Superwall, Qonversion and Stripe appear in exports"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Plus the ROI360 add-on for automated reports"
+        }
+      },
+      {
+        "label": "Raw data",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Export API in JSON, CSV, Parquet and more, 10,000 events a page"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Push API, Pull API and Data Locker"
+        }
+      },
+      {
+        "label": "Fraud",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not listed"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Basic protection; Protect360 on Enterprise"
+        }
+      },
+      {
+        "label": "Integrations",
+        "a": {
+          "text": "Meta, Google, TikTok and Apple Ads certified; Snapchat, Reddit documented"
+        },
+        "b": {
+          "text": "1,000+ integrations, per AppsFlyer"
+        }
+      },
+      {
+        "label": "AI and MCP",
+        "a": {
+          "text": "MCP server reads data and manages standard links; AI dashboards"
+        },
+        "b": {
+          "text": "AI Assistant, MCP in beta, AI Agent Hub"
+        }
+      },
+      {
+        "label": "Security",
+        "a": {
+          "text": "Encryption and access controls; no certifications listed"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "SOC 2, ISO 27001 and CSA STAR on every plan"
+        }
+      }
+    ],
+    "sourcesNote": "Appstack facts come from appstack.tech and docs.appstack.tech; Appstack doesn't publish a plan-by-plan feature grid. AppsFlyer plan gates come from appsflyer.com/pricing. Every source is listed at the bottom."
+  },
+  "coverage": {
+    "label": "Feature depth",
+    "heading": {
+      "grad": "What AppsFlyer gates by plan",
+      "rest": "in the areas Appstack competes on."
+    },
+    "lede": "Appstack has three plans and lists its features for all of them, apart from a custom attribution model on Enterprise. These four AppsFlyer groups line up with Appstack's pitch: attribution, links, raw exports and ad network reach.",
+    "plans": [
+      "Zero",
+      "Growth",
+      "Enterprise"
+    ],
+    "legend": [
+      "On every plan",
+      "Added in Growth",
+      "Enterprise only"
+    ],
+    "groups": [
+      {
+        "name": "Attribution & SKAN",
+        "rows": [
+          {
+            "f": "Real-time mobile measurement and reporting",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Including clicks, impressions, organic and non-organic installs, re-installs, re-engagements, sessions, uninstalls, and more"
+          },
+          {
+            "f": "Multi-touch attribution",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Configurable, rich in-app events",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Measurement of configurable post-install events and attribution to their respective media sources"
+          },
+          {
+            "f": "Configurable lookback windows",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Including configuration of click and view-through lookback windows"
+          },
+          {
+            "f": "Customizable targeting validation rules",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes customization by campaign name, device type, Geo, OS version, and more"
+          },
+          {
+            "f": "SKAN Conversion Studio",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Smart SKadNetwork conversion value manager"
+          },
+          {
+            "f": "Single Source of Truth 1.0",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SKAN Null CV modeling",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SKAN CV recommendations",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SKAN LTV Modeling",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "includes SKAN d7 revenue"
+          },
+          {
+            "f": "Partner API & data management",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Support for domestic China",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Including exclusive in-country support, data storage on relay servers, and deep integrations with domestic media partners, such as Tencent Social Ads"
+          },
+          {
+            "f": "Real-time cross-device and web attribution",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Conversion path visualization",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "CTV/OTT attribution and measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Deep linking",
+        "rows": [
+          {
+            "f": "Shortlinks, deep links and QR code creation",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Create links and customize QR codes that route customers to your app, the app stores, or the web (fallback)"
+          },
+          {
+            "f": "Link Management",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Manage, edit, and delete links from a single place efficiently, with full visibility and control over your active links"
+          },
+          {
+            "f": "AI Link Generator",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Coming soon: Describe your campaign needs in plain language and instantly get correctly structured, validated links, ready for your review and approval"
+          },
+          {
+            "f": "Click reporting",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "View click counts by campaign and media source to optimize your links"
+          },
+          {
+            "f": "Social-to-app landing pages",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Route customers from social media into the right in-app experience using customizable landing pages, solving social media routing limitations"
+          },
+          {
+            "f": "Deferred Deep Linking",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Advanced Analytics",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Optimize links placement and creative by viewing advanced analytics and performance data across channels and campaigns"
+          },
+          {
+            "f": "Smart Banners and Smart Script",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Branded Links",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Use a custom branded domain or a custom short link ID of your choice for links in your campaigns (i.e. click.yourbrand.com), replacing the generic default domain"
+          },
+          {
+            "f": "Referrals & user invites",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Create shareable and uniquely measurable links that let existing users invite others into a relevant in-app experience"
+          },
+          {
+            "f": "Bulk Links",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Create and manage large volumes of links at scale efficiently, without manual setup"
+          },
+          {
+            "f": "Email Service Provider (ESP) Integration",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Integrate deep links with your Email Service Provider to ensure reliable routing and accurate click measurement, providing full-funnel visibility from click to action."
+          },
+          {
+            "f": "OneLink API",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Programmatically create and manage links and QR codes from your existing tech stack"
+          }
+        ]
+      },
+      {
+        "name": "Raw data access",
+        "rows": [
+          {
+            "f": "Push API",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Pull API",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Data Locker",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Storage of every single data point sent to AppsFlyer including organic data, full attribution and engagement data, session data, click data, and more"
+          },
+          {
+            "f": "Data report exports",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Partner integrations",
+        "rows": [
+          {
+            "f": "Direct publishers & SRNs",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Facebook, Google, Apple Search Ads, Twitter, Snap, TikTok Ads, Verizon Media, Weibo Ads, MyTarget, and more"
+          },
+          {
+            "f": "Ad networks",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes ironSource, Applovin, Unity, Vungle, Digital Turbine, and more"
+          },
+          {
+            "f": "Domestic China ad networks",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Tencent AMS, Ocean Engine, Kwai Ads, Baidu , Ali UC, and more"
+          },
+          {
+            "f": "Marketing partners",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Kenshoo, Bidalgo, Amobee, Smartly, Appier, and more"
+          },
+          {
+            "f": "DSPs (Demand-side platforms)",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes The Trade Desk, MediaMath, Appreciate, Liftoff, and more"
+          },
+          {
+            "f": "Remarketing networks",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Criteo, Remerge, Jampp, Adikteev, and more"
+          },
+          {
+            "f": "ESPs (Email service providers)",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Includes Adobe Campaign , Salesforce Marketing Cloud (Exact Target), Oracle Responsys, Braze, SendGrid, and more"
+          },
+          {
+            "f": "Customer data platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Segment, mParticle, Tealium, SimonData, Adobe Experience Platform Launch, and more"
+          },
+          {
+            "f": "Campaign management platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Partnerize, Impact, MetricWorks, Sprinklr (Nanigans), Appsumer, and more"
+          },
+          {
+            "f": "Customer engagement platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Braze, Leanplum, Airship, Iterable, and more"
+          },
+          {
+            "f": "Marketing cloud platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Adobe Experience Cloud, Oracle Marketing Cloud, Salesforce Marketing Cloud, IBM Marketing Cloud, and more"
+          },
+          {
+            "f": "Product analytics platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Mixpanel, Amplitude, Google Analytics, Localytics, Adobe Analytics, and more"
+          },
+          {
+            "f": "Affiliate marketing and platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Tune, Everflow, Button, Impact, and more"
+          },
+          {
+            "f": "TV & OTT attribution platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes TVSquared, Tatari, Admo.TV, Havas EdgeTV, iSpot, and more"
+          },
+          {
+            "f": "AppsFlyer solutions partners",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes 3,000+ agencies such as GroupM, Omnicom, Publicis, Dentsu, Havas, IPG, M&C Saatchi, MightyHive, and more"
+          },
+          {
+            "f": "Partner marketplace",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "Rows from AppsFlyer's Compare plans grid on appsflyer.com/pricing. Partner integrations unlock on Growth, while raw data access is Enterprise-only.",
+    "vendor": "b"
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": {
+      "grad": "What Appstack and AppsFlyer",
+      "rest": "put on the invoice."
+    },
+    "lede": "Both call their unit a paid install and leave organics free, but Appstack adds a fixed fee and counts web conversions, and its free allowance never refills.",
+    "rows": [
+      {
+        "label": "Paid installs",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Non-organic installs attributed through Appstack links"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Non-organic installs"
+        }
+      },
+      {
+        "label": "Engagements",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Engagements count as paid installs"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Re-engagements and re-attributions"
+        }
+      },
+      {
+        "label": "Web conversions",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Non-direct web conversion events count"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Web attribution is an Enterprise feature"
+        }
+      },
+      {
+        "label": "Organic installs",
+        "a": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "Not billed"
+        },
+        "b": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "Not billed"
+        }
+      },
+      {
+        "label": "Free allowance",
+        "a": {
+          "tier": {
+            "label": "One time",
+            "kind": "none"
+          },
+          "text": "10,000 once; then upgrade or the platform is blocked"
+        },
+        "b": {
+          "tier": {
+            "label": "Welcome Package",
+            "kind": "paid"
+          },
+          "text": "12,000 conversions or 12 months"
+        }
+      },
+      {
+        "label": "Fixed fee",
+        "a": {
+          "tier": {
+            "label": "Monthly",
+            "kind": "paid"
+          },
+          "text": "$299 a month on Growth"
+        },
+        "b": {
+          "tier": {
+            "label": "None",
+            "kind": "all"
+          },
+          "text": "None on Growth"
+        }
+      }
+    ],
+    "example": {
+      "title": "Appstack's own pricing example, at both published rates",
+      "text": "Appstack's FAQ prices a 20,000-install month using $0.05 per install. Its plan table says $0.02. The same month at each rate:",
+      "cols": [
+        "",
+        "FAQ rate ($0.05)",
+        "Table rate ($0.02)"
+      ],
+      "rows": [
+        [
+          "Platform fee",
+          "$299",
+          "$299"
+        ],
+        [
+          "20,000 paid installs",
+          "$1,000",
+          "$400"
+        ]
+      ],
+      "total": "Month total: $1,299 in Appstack's example, or $699 at the table rate"
+    },
+    "airbridgeNote": "Airbridge Core has no per-install meter: it bills data points, with 500,000 included for $40 a month and unlimited attribution.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/plans-and-payments",
+      "text": "How Airbridge counts usage"
+    }
+  },
+  "deepDives": [
+    {
+      "label": "Enhanced app campaigns",
+      "heading": {
+        "grad": "Enhanced app campaigns:",
+        "rest": "what Appstack means by them."
+      },
+      "lede": "Appstack's docs describe enhanced app campaigns as web campaigns that skip the landing page and send users straight to the app store, mixing a standard app campaign with a <a href=\"/en/blog/web-to-app-funnels-explained\">web-to-app</a> one.",
+      "items": [
+        {
+          "title": "Where they run",
+          "text": "Appstack lists Google Ads search-to-app and display, TikTok Ads search-to-app and YouTube Shorts as use cases."
+        },
+        {
+          "title": "What you install",
+          "text": "The Appstack SDK, plus the Appstack ad link on every network. Appstack says separate Meta or Firebase SDKs aren't needed."
+        },
+        {
+          "title": "On iOS",
+          "text": "Appstack says these campaigns don't use SKAdNetwork or require ATT, and run in parallel with SKAN."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core includes deferred deep links, short links and QR codes for Meta, Google Ads, Apple Ads and TikTok campaigns.",
+      "airbridgeLink": {
+        "href": "/en/product/web-app-attribution",
+        "text": "Airbridge web-to-app attribution"
+      }
+    },
+    {
+      "label": "Matching and accuracy",
+      "heading": {
+        "grad": "Probabilistic matching:",
+        "rest": "what Appstack claims, and how to check it."
+      },
+      "lede": "Appstack's attribution combines ad link click data with SDK data to match installs to clicks, a <a href=\"/en/glossary/probabilistic-modeling\">probabilistic</a> method. Its pricing page claims 90–95% accuracy and its enhanced app campaigns doc says 90–97%. Both are vendor claims, not independent measurements.",
+      "items": [
+        {
+          "title": "Confidence per row",
+          "text": "Appstack's Export API returns a matching type and confidence score with each attributed event, so low-confidence matches can be audited."
+        },
+        {
+          "title": "Self-attributing networks",
+          "text": "AppsFlyer connects to direct publishers such as Meta, Google, Apple Ads and TikTok from Growth."
+        },
+        {
+          "title": "Test before switching",
+          "text": "Run both on one campaign for two weeks and compare installs per campaign against the ad platform's own count."
+        }
+      ]
+    },
+    {
+      "label": "Access and maturity",
+      "heading": {
+        "grad": "Invite-only vs self-serve:",
+        "rest": "getting started with each."
+      },
+      "lede": "Appstack is invite-only: you book a demo, then create an organization and add apps. AppsFlyer's Growth plan is self-serve with a published rate, and Enterprise goes through sales.",
+      "items": [
+        {
+          "title": "Network reach",
+          "text": "Appstack certifies Meta Ads, Google Ads, TikTok Ads and Apple Ads and documents Snapchat, Reddit, RevenueCat, Superwall and Stripe. AppsFlyer cites 1,000+ integrations."
+        },
+        {
+          "title": "Security paperwork",
+          "text": "Appstack's security page describes encryption and access controls but lists no certifications. AppsFlyer lists SOC 2, ISO 27001 and others on every plan."
+        },
+        {
+          "title": "Support",
+          "text": "Appstack Growth adds priority support and Enterprise a dedicated Slack channel. AppsFlyer assigns a dedicated CSM on Enterprise."
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "Appstack or AppsFlyer",
+      "rest": "for your kind of app?"
+    },
+    "items": [
+      {
+        "title": "Is Appstack a real alternative to AppsFlyer?",
+        "text": "For a narrower job, yes. Appstack covers attribution, links and signal engineering for the big four ad platforms. It doesn't list SKAN tooling, fraud protection or a broad partner network, which AppsFlyer does."
+      },
+      {
+        "title": "Which is cheaper at 15,000 paid installs a month?",
+        "text": "AppsFlyer's list price is $1,050. Appstack Growth is $599 or $1,049, depending on which of its two published per-install fees applies, once Starter's one-time 10,000 installs are gone."
+      },
+      {
+        "title": "Which is better for a subscription app on RevenueCat or Superwall?",
+        "text": "Appstack pulls events from RevenueCat, Superwall, Qonversion and Stripe and can vary paywalls by ad. AppsFlyer integrates with RevenueCat, but its own subscription revenue measurement is an Enterprise feature."
+      },
+      {
+        "title": "Which is better for iOS campaigns?",
+        "text": "If you depend on SKAN, AppsFlyer: Conversion Studio is on every plan and LTV modeling on Growth. Appstack's enhanced app campaigns sidestep SKAN and ATT, so their iOS numbers rest on its probabilistic matching."
+      },
+      {
+        "title": "Which is better for search-to-app campaigns?",
+        "text": "Appstack is built for them: Google Ads and TikTok Ads search-to-app are its named use cases. AppsFlyer measures those networks too, with web attribution on Enterprise."
+      },
+      {
+        "title": "Which is better for a team managing many apps?",
+        "text": "Appstack includes unlimited users and apps from Starter, but the 10,000 free installs are shared and one-time. AppsFlyer meters every app's conversions at the same rate."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "How much does Appstack cost?",
+      "a": "Starter is free for 10,000 paid installs, once. Growth is $299 a month plus a per-install fee that Appstack publishes as both $0.02 and $0.05. Enterprise is custom with a yearly commitment."
+    },
+    {
+      "q": "Why does Appstack show two per-install prices?",
+      "a": "Its plan table lists $0.02 per paid install, but its FAQ example works out a 20,000-install month at $0.05 each ($1,299 with the $299 fee). The page contradicts itself, so ask Appstack which rate is in your contract."
+    },
+    {
+      "q": "Is Appstack's free plan monthly?",
+      "a": "No. Starter's 10,000 paid installs are a one-time allowance. Once they're used, Appstack blocks the platform until you move to Growth or Enterprise."
+    },
+    {
+      "q": "How accurate is Appstack's attribution?",
+      "a": "Appstack claims 90–95% on its pricing page and 90–97% in its enhanced app campaigns doc. These are the vendor's own claims about its probabilistic matching; its export includes a confidence score per event that you can check yourself."
+    },
+    {
+      "q": "Does Appstack support SKAdNetwork?",
+      "a": "Appstack says its enhanced app campaigns don't use SKAdNetwork or require ATT and run in parallel with SKAN. It doesn't describe a SKAN reporting product. AppsFlyer includes SKAN Conversion Studio on every plan."
+    },
+    {
+      "q": "Can I sign up for Appstack today?",
+      "a": "Not directly. Appstack is invite-only: you request access by booking a demo. AppsFlyer's Growth plan can be started without a sales call."
+    },
+    {
+      "q": "Is there a cheaper alternative to Appstack and AppsFlyer?",
+      "a": "Airbridge Core starts at $40 a month with 500,000 data points included and a 14-day trial, covering Meta, Google Ads, Apple Ads and TikTok with SKAN 4 and deferred deep links. At 15,000 paid installs, an app with 30,000 monthly users at 6 events a day stays inside the $40 plan."
+    }
+  ],
+  "related": [
+    {
+      "label": "Airbridge vs AppsFlyer",
+      "href": "/en/compare/airbridge-vs-appsflyer",
+      "desc": "How Airbridge compares with AppsFlyer"
+    },
+    {
+      "label": "AppsFlyer vs Tenjin",
+      "href": "/en/appsflyer-vs-tenjin",
+      "desc": "Per-conversion rate vs flat tiers"
+    },
+    {
+      "label": "AppsFlyer vs Adjust",
+      "href": "/en/appsflyer-vs-adjust",
+      "desc": "Two established MMPs"
+    },
+    {
+      "label": "AppsFlyer vs RevenueCat",
+      "href": "/en/appsflyer-vs-revenuecat",
+      "desc": "Attribution and subscription data"
+    },
+    {
+      "label": "Web-to-app funnels explained",
+      "href": "/en/blog/web-to-app-funnels-explained",
+      "desc": "How web clicks become app installs"
+    },
+    {
+      "label": "Best MMPs for subscription apps",
+      "href": "/en/blog/best-mmp-subscription-apps-2027",
+      "desc": "Attribution options for subscription teams"
+    },
+    {
+      "label": "AppsFlyer pricing for small apps",
+      "href": "/en/blog/appsflyer-pricing-small-apps",
+      "desc": "What a small app pays AppsFlyer"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Appstack pricing",
+      "url": "https://www.appstack.tech/pricing"
+    },
+    {
+      "label": "Appstack homepage",
+      "url": "https://www.appstack.tech/"
+    },
+    {
+      "label": "Appstack docs",
+      "url": "https://docs.appstack.tech/"
+    },
+    {
+      "label": "Appstack docs: introduction",
+      "url": "https://docs.appstack.tech/introduction.md"
+    },
+    {
+      "label": "Appstack docs: enhanced app campaigns",
+      "url": "https://docs.appstack.tech/enhanced-app-campaigns.md"
+    },
+    {
+      "label": "Appstack docs: links",
+      "url": "https://docs.appstack.tech/links.md"
+    },
+    {
+      "label": "Appstack docs: Export API",
+      "url": "https://docs.appstack.tech/api/export.md"
+    },
+    {
+      "label": "Appstack docs: MCP",
+      "url": "https://docs.appstack.tech/products/mcp.md"
+    },
+    {
+      "label": "Appstack security",
+      "url": "https://www.appstack.tech/security"
+    },
+    {
+      "label": "AppsFlyer pricing and Compare plans grid",
+      "url": "https://www.appsflyer.com/pricing/"
+    },
+    {
+      "label": "AppsFlyer Deep Linking pricing",
+      "url": "https://www.appsflyer.com/pricing/deep-linking/"
+    },
+    {
+      "label": "AppsFlyer Help Center: plans, Welcome Package, billable conversions",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/115000136303"
+    },
+    {
+      "label": "AppsFlyer Help Center: ROI360",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/10515748254609"
+    },
+    {
+      "label": "AppsFlyer AI Assistant",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-assistant/"
+    },
+    {
+      "label": "AppsFlyer MCP",
+      "url": "https://www.appsflyer.com/products/agentic-ai/mcp/"
+    },
+    {
+      "label": "AppsFlyer AI Agent Hub",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-agents-hub/"
+    },
+    {
+      "label": "AppsFlyer developer docs: SDKs",
+      "url": "https://dev.appsflyer.com/hc/docs/getting-started"
+    },
+    {
+      "label": "RevenueCat: AppsFlyer integration",
+      "url": "https://www.revenuecat.com/docs/integrations/attribution/appsflyer"
+    },
+    {
+      "label": "Airbridge pricing",
+      "url": "https://www.airbridge.io/en/pricing"
+    },
+    {
+      "label": "Airbridge Help Center: plans, plan limits and payment",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ]
+}

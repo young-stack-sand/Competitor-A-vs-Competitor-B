@@ -1,0 +1,1277 @@
+{
+  "slug": "appsflyer-vs-singular",
+  "locale": "en",
+  "category": "MMP",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "AppsFlyer",
+    "site": "appsflyer.com"
+  },
+  "b": {
+    "name": "Singular",
+    "site": "singular.net"
+  },
+  "seo": {
+    "title": "AppsFlyer vs Singular: Pricing & Features Comparison",
+    "description": "AppsFlyer vs Singular: $0.07 vs $0.05 per conversion, what each counts as billable, cost aggregation, deep linking, data exports and plan gates."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge is a competitor to both AppsFlyer and Singular. Vendor facts on this page come from AppsFlyer's and Singular's own pricing pages and help centers, cited at the end.",
+  "hero": {
+    "label": "Attribution and cost data",
+    "heading": {
+      "grad": "AppsFlyer vs Singular:",
+      "rest": "rates, cost data and exports."
+    },
+    "lede": "These are the two MMPs that print a per-conversion rate: $0.07 at AppsFlyer, $0.05 at Singular. The rate is only half the bill. What each one counts as a conversion, and which plan holds cost data and raw exports, decides the rest."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> Singular has the lower published rate ($0.05 vs $0.07 per conversion) and puts cost aggregation, fraud prevention and deep linking on its Free plan. AppsFlyer is the pick if you want its larger partner and audience ecosystem, but cost APIs, raw data and Protect360 sit on Enterprise.",
+    "bullets": [
+      "<b>AppsFlyer</b> Growth costs $0.07 per conversion after a Welcome Package of 12,000 free conversions.",
+      "<b>Singular</b> Growth costs $0.05 per conversion. Its Free plan covers up to 15,000 paid conversions with no credit card.",
+      "<b>Billable units differ:</b> on iOS, Singular counts attributed installs or SKAN installs, whichever is higher. AppsFlyer also bills re-engagements and re-attributions.",
+      "<b>Cost data:</b> Singular includes cost aggregation from Free. At AppsFlyer, cost API integrations and ETL are Enterprise features.",
+      "<b>Four channels and revenue?</b> Airbridge Core covers Meta, Google Ads, Apple Ads and TikTok with revenue reports from $40 a month."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/appsflyer-vs-singular for a UA manager. Compare AppsFlyer and Singular on per-conversion price, what each counts as billable (including SKAN on iOS), cost aggregation, deep linking, raw data and BI exports, fraud, SKAN modeling and AI, and say which team each one suits. Include the four-channel alternative the page mentions."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "$0.07",
+      "small": "per conversion, 12,000 free to start"
+    },
+    "b": {
+      "big": "$0.05",
+      "small": "per conversion on Growth"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "AppsFlyer vs Singular cost calculator:",
+      "rest": "your monthly bill at list price."
+    },
+    "lede": "Both bill per paid conversion, so enter your monthly paid installs. Airbridge bills data points instead, estimated from monthly users and daily events with the Airbridge pricing page formula.",
+    "a": {
+      "kind": "perUnit",
+      "unit": "paidInstalls",
+      "rate": 0.07,
+      "freeAnnualFirstYear": 12000,
+      "plan": "Growth"
+    },
+    "b": {
+      "kind": "perUnit",
+      "unit": "paidInstalls",
+      "rate": 0.05,
+      "plan": "Growth"
+    },
+    "airbridge": "compare",
+    "defaults": {
+      "paidInstalls": 15000,
+      "mau": 30000,
+      "eventsPerDay": 6,
+      "revenue": 0
+    },
+    "footnote": "List prices only, on paid installs. AppsFlyer's monthly figure assumes the 12,000-conversion Welcome Package is used up; it also bills re-engagements and re-attributions. Singular's Growth figure charges every conversion at $0.05 and doesn't subtract the Free plan's 15,000 paid conversions, because Singular doesn't say how that allowance carries over to Growth. On iOS Singular bills the higher of attributed and SKAN installs. Airbridge: monthly active users × events per day × 2.4 data points; Core covers Meta, Google Ads, Apple Ads and TikTok."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "AppsFlyer vs Singular pricing:",
+      "rest": "two published rates, two free starts."
+    },
+    "lede": "Both list a rate and a custom Enterprise tier. They differ in how the free start works and in what the free and Growth plans include.",
+    "cards": [
+      {
+        "co": "AppsFlyer Growth",
+        "big": "$0.07",
+        "small": "per conversion",
+        "rows": [
+          [
+            "Free start",
+            "The Welcome Package gives 12,000 free conversions, valid for up to a year"
+          ],
+          [
+            "Counts",
+            "Paid installs, re-engagements, re-attributions; organic installs free"
+          ],
+          [
+            "Free plan",
+            "Zero: links and owned media, no attribution"
+          ],
+          [
+            "Enterprise only",
+            "Cost API integrations, Push/Pull API, Data Locker, Protect360"
+          ]
+        ]
+      },
+      {
+        "co": "Singular Growth",
+        "big": "$0.05",
+        "small": "per conversion",
+        "rows": [
+          [
+            "Free start",
+            "Free plan: up to 15,000 paid conversions, no credit card; Growth trial of 14 days"
+          ],
+          [
+            "Counts",
+            "Attributed installs and Android re-engagements; iOS uses the higher of attributed or SKAN installs"
+          ],
+          [
+            "Free plan",
+            "Attribution, cost aggregation, ROI analytics, fraud prevention, deep linking"
+          ],
+          [
+            "Enterprise",
+            "Custom price, paid by ad spend or by conversions"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Singular's billable-unit rules and what happens when the Free plan's allowance runs out come from its Free Tier FAQ as shown in search results, because the help page blocks automated reading. Confirm both with Singular."
+  },
+  "fit": {
+    "heading": {
+      "grad": "AppsFlyer or Singular:",
+      "rest": "which fits your team?"
+    },
+    "aPoints": [
+      "You want 12,000 free conversions before the meter starts",
+      "You plan to use AppsFlyer Audiences, incrementality or its 90+ audience partners",
+      "You run a large free link program: short links and QR codes on Zero",
+      "You want SKAN LTV modeling with d7 revenue on the self-serve plan"
+    ],
+    "bPoints": [
+      "You want the lower list rate: $0.05 per paid conversion",
+      "Cost aggregation and ROI by campaign and creative matter from day one",
+      "You want fraud prevention without a separate fraud SKU",
+      "You'd like to pay on ad spend instead of conversions at Enterprise"
+    ],
+    "both": [
+      "Per-conversion pricing",
+      "Organic installs free",
+      "Deferred deep linking",
+      "SKAN 4",
+      "MCP server for AI clients",
+      "Custom Enterprise tier"
+    ],
+    "neither": "If four channels carry your budget and you mainly need revenue attribution, a per-conversion meter may be the wrong shape.",
+    "airbridgeLink": {
+      "href": "/en/product/roas-measurement",
+      "text": "Airbridge ROAS measurement"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "AppsFlyer vs Singular features,",
+      "rest": "and the plan behind each."
+    },
+    "rows": [
+      {
+        "label": "Paid rate",
+        "a": {
+          "tier": {
+            "label": "Growth",
+            "kind": "paid"
+          },
+          "text": "$0.07 per conversion"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth",
+            "kind": "paid"
+          },
+          "text": "$0.05 per conversion"
+        }
+      },
+      {
+        "label": "Free plan",
+        "a": {
+          "tier": {
+            "label": "Zero",
+            "kind": "all"
+          },
+          "text": "No install attribution"
+        },
+        "b": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "Attribution up to 15,000 paid conversions"
+        }
+      },
+      {
+        "label": "Cost aggregation",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Basic ad spend on Growth; cost APIs and ETL on Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "1,200+ cost connectors, per Singular"
+        }
+      },
+      {
+        "label": "Creative-level ROI",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "ROI360, billed per $1 recorded"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Creative reporting; Creative IQ analysis"
+        }
+      },
+      {
+        "label": "Deep links and deferred deep links",
+        "a": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Links on Zero; deferred from Growth"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Both on the Free plan"
+        }
+      },
+      {
+        "label": "Link API and web-to-app banners",
+        "a": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Smart Banners on Growth; OneLink API on Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Tracking link manager API and banners"
+        }
+      },
+      {
+        "label": "Fraud prevention",
+        "a": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Basic; Protect360 on Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "50+ methods; custom rules on Enterprise"
+        }
+      },
+      {
+        "label": "SKAN",
+        "a": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "SKAN LTV modeling with d7 revenue"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "SKAN Cohorts: d7 and d30 estimates with confidence intervals"
+        }
+      },
+      {
+        "label": "Device-level data",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Push API, Pull API, Data Locker"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Device-level exports and Reporting API"
+        }
+      },
+      {
+        "label": "Warehouse ETL",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Data Locker to your storage"
+        },
+        "b": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Marketing ETL; included on Enterprise"
+        }
+      },
+      {
+        "label": "Cross-device attribution",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "With web attribution"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Web attribution is a separate add-on"
+        }
+      },
+      {
+        "label": "Long cohorts",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Cohort, retention and LTV reports"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Up to 365-day cohorts"
+        }
+      },
+      {
+        "label": "Audiences",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Dynamic sync with 90+ partners"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Audience builder with hourly syncs"
+        }
+      },
+      {
+        "label": "SSO",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Single sign-on on every plan"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "With advanced permissions"
+        }
+      },
+      {
+        "label": "AI and MCP",
+        "a": {
+          "text": "AI Assistant, MCP (beta), AI Agent Hub"
+        },
+        "b": {
+          "text": "Singular MCP; AI-assisted SDK setup in beta"
+        }
+      }
+    ],
+    "sourcesNote": "AppsFlyer rows reflect its published plan comparison and help articles. Singular from singular.net/pricing, its product pages and support.singular.net. Full list at the bottom."
+  },
+  "deepDives": [
+    {
+      "label": "Cost aggregation",
+      "heading": {
+        "grad": "Cost aggregation at scale:",
+        "rest": "is AppsFlyer comparable to Singular?"
+      },
+      "lede": "<a href=\"/en/glossary/cost-aggregation\">Cost aggregation</a> is where these two differ most. Singular built its product around joining spend to attribution and includes it from the Free plan. AppsFlyer's Growth plan has basic ad spend reporting, and the rest is Enterprise or ROI360.",
+      "items": [
+        {
+          "title": "Singular",
+          "text": "Normalizes campaign names, creatives and currencies across networks, and goes down to creative, keyword, publisher and geo where a network exposes it. Also takes agency, affiliate, influencer and offline costs."
+        },
+        {
+          "title": "AppsFlyer",
+          "text": "Cost API integrations, CSV uploads, agency fees, retargeting cost and cost ETL are all on Enterprise. ROI360 is billed on each dollar of cost or revenue it records."
+        },
+        {
+          "title": "Check your networks",
+          "text": "Singular cites 1,200+ cost connectors; AppsFlyer cites 1,000+ integrations overall. Send both your network list and ask which return creative-level cost."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core includes revenue and funnel reports for Meta, Google Ads, Apple Ads and TikTok.",
+      "airbridgeLink": {
+        "href": "/en/product/marketing-analytics",
+        "text": "Airbridge marketing analytics"
+      }
+    },
+    {
+      "label": "Deep linking",
+      "heading": {
+        "grad": "AppsFlyer vs Singular for deep linking:",
+        "rest": "which plan has what."
+      },
+      "lede": "Both create deep links, <a href=\"/en/glossary/deferred-deep-linking\">deferred deep links</a>, QR codes and branded short links. The gap is the free tier and the programmatic extras.",
+      "items": [
+        {
+          "title": "AppsFlyer OneLink",
+          "text": "Short links, QR codes and social-to-app landing pages on Zero. Deferred deep linking, branded links and referrals from Growth; Bulk Links and the OneLink API on Enterprise."
+        },
+        {
+          "title": "Singular Links",
+          "text": "Universal links, deferred deep links, QR codes, custom domains and short links, with deep and deferred linking on the Free plan. The link manager API and web-to-app banners are Enterprise."
+        },
+        {
+          "title": "Linking-only programs",
+          "text": "AppsFlyer Zero charges nothing for links without attribution, which suits owned-channel campaigns. Singular's link features come with its attribution plans."
+        }
+      ],
+      "airbridgeNote": "Deferred deep links, short links and QR codes are included in Airbridge Core.",
+      "airbridgeLink": {
+        "href": "/en/product/deep-linking",
+        "text": "Airbridge deep linking"
+      }
+    },
+    {
+      "label": "BI exports",
+      "heading": {
+        "grad": "Raw data and BI:",
+        "rest": "which plays nicer with your warehouse?"
+      },
+      "lede": "If your analysts join MMP data to product or revenue data, compare what each sends to the warehouse and on which plan.",
+      "items": [
+        {
+          "title": "Singular",
+          "text": "Device-level exports and the Reporting API on every tier. Webhooks and BI postbacks from Growth. Marketing ETL to Snowflake, BigQuery, Redshift, Databricks, S3 or SFTP is an add-on, with customizable schemas on Enterprise."
+        },
+        {
+          "title": "AppsFlyer",
+          "text": "Growth gets report exports and the aggregated data API. Device-level Push API, Pull API and Data Locker require Enterprise."
+        },
+        {
+          "title": "Join keys",
+          "text": "Neither publishes its export schema on the pricing page. Ask for a sample file and confirm which user and device IDs you can join on."
+        }
+      ],
+      "airbridgeNote": "Raw data export is on Airbridge's Growth plan.",
+      "airbridgeLink": {
+        "href": "/en/product/data-export",
+        "text": "Airbridge data export"
+      }
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "AppsFlyer or Singular",
+      "rest": "for your use case?"
+    },
+    "items": [
+      {
+        "title": "We run four channels and need revenue attribution. Which fits?",
+        "text": "Singular brings cost and ROI on its Free plan; AppsFlyer needs Enterprise or ROI360 for automated cost and subscription revenue. If those four are Meta, Google Ads, Apple Ads and TikTok, Airbridge Core covers them with revenue reports from $40 a month."
+      },
+      {
+        "title": "Which is better for mobile attribution?",
+        "text": "Both reject fraud before attribution and support multi-touch. Singular lets you set lookback windows and priority per partner, link or platform. AppsFlyer has configurable windows from Growth and custom validation rules on Enterprise."
+      },
+      {
+        "title": "Which is more accurate?",
+        "text": "Neither publishes an accuracy figure. Singular validates Android installs through Play Referrer signals and iOS installs through Apple receipts. Run both on the same campaigns and compare against your ad platforms."
+      },
+      {
+        "title": "For cohort and LTV tracking on subscriptions, does AppsFlyer beat Singular?",
+        "text": "AppsFlyer lists LTV analytics on every plan but subscription revenue on Enterprise. Singular offers 365-day cohorts on Enterprise and SKAN d30 estimates. Subscription apps often send RevenueCat events to whichever MMP they pick."
+      },
+      {
+        "title": "Which has better AI and automation?",
+        "text": "AppsFlyer has an AI Assistant, an AI Agent Hub and an MCP server in beta. Singular's MCP lets Claude, ChatGPT, Cursor or Gemini CLI run reports from plain-language questions, and a beta flow writes the SDK integration."
+      },
+      {
+        "title": "Which integrates with Apple Ads?",
+        "text": "AppsFlyer lists Apple Search Ads among its direct publishers from Growth. Singular's facts we checked don't name Apple Ads specifically; ask it to confirm cost and attribution for it."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is AppsFlyer or Singular cheaper?",
+      "a": "At list price Singular is lower: $0.05 against $0.07 per conversion. At 15,000 paid installs a month that's $750 vs $1,050. Check what each counts, though: Singular bills the higher of SKAN or attributed installs on iOS, and AppsFlyer adds re-engagements and re-attributions."
+    },
+    {
+      "q": "Is Singular's free plan really free?",
+      "a": "Singular's Free plan is $0 per conversion for up to 15,000 paid conversions, with no credit card. Its FAQ says that once the allowance is used, account pages are blocked until you buy more or upgrade, while data keeps flowing. Organic installs never count."
+    },
+    {
+      "q": "What counts as a billable conversion at Singular?",
+      "a": "Attributed installs and Android re-engagements. On iOS, Singular counts attributed installs or SKAN installs, whichever is higher. A web conversion is billable only if the device sends a non-session event within 30 days of the ad click."
+    },
+    {
+      "q": "Which is better for deep linking?",
+      "a": "For links alone, AppsFlyer: its Zero plan is free and has no attribution meter. For deferred deep links tied to attribution, Singular includes them on Free, while AppsFlyer starts them on Growth."
+    },
+    {
+      "q": "Can I pay Singular on ad spend?",
+      "a": "On Enterprise, yes. Singular says Enterprise customers can pay by ad spend or by conversions. AppsFlyer's published plans bill conversions."
+    },
+    {
+      "q": "What does Singular Enterprise add?",
+      "a": "A dedicated customer success manager and SLA, cross-device attribution, 365-day cohorts, audience management, custom fraud rules, SSO with advanced permissions, and Private Cloud as an optional add-on."
+    },
+    {
+      "q": "Is there a cheaper alternative to both?",
+      "a": "Airbridge Core starts at $40 a month with 500,000 data points, then $0.0001 each, and a 14-day trial. It covers Meta, Google Ads, Apple Ads and TikTok, and a typical 30,000-user app at 6 events a day stays inside the included data points."
+    }
+  ],
+  "related": [
+    {
+      "label": "AppsFlyer vs Adjust",
+      "href": "/en/appsflyer-vs-adjust",
+      "desc": "A published rate against a quote"
+    },
+    {
+      "label": "Branch vs AppsFlyer",
+      "href": "/en/branch-vs-appsflyer",
+      "desc": "Deep linking and partner limits"
+    },
+    {
+      "label": "AppsFlyer vs Kochava",
+      "href": "/en/appsflyer-vs-kochava",
+      "desc": "Another AppsFlyer comparison"
+    },
+    {
+      "label": "Airbridge vs Singular",
+      "href": "/en/compare/airbridge-vs-singular",
+      "desc": "How Airbridge compares with Singular"
+    },
+    {
+      "label": "Airbridge vs AppsFlyer",
+      "href": "/en/compare/airbridge-vs-appsflyer",
+      "desc": "How Airbridge compares with AppsFlyer"
+    },
+    {
+      "label": "Singular alternatives",
+      "href": "/en/blog/best-singular-alternatives-in-2026-key-features-to-evaluate-before-you-switch",
+      "desc": "What to evaluate before you switch"
+    },
+    {
+      "label": "MMP pricing compared",
+      "href": "/en/blog/mmp-pricing-comparison-2027",
+      "desc": "Rates and units across MMPs"
+    },
+    {
+      "label": "AppsFlyer vs Airbridge data export",
+      "href": "/en/blog/appsflyer-vs-airbridge-data-export",
+      "desc": "Raw data and warehouse delivery"
+    }
+  ],
+  "sources": [
+    {
+      "label": "AppsFlyer pricing and Compare plans grid",
+      "url": "https://www.appsflyer.com/pricing/"
+    },
+    {
+      "label": "AppsFlyer Deep Linking pricing",
+      "url": "https://www.appsflyer.com/pricing/deep-linking/"
+    },
+    {
+      "label": "AppsFlyer Help Center: plans, Welcome Package, billable conversions",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/115000136303"
+    },
+    {
+      "label": "AppsFlyer Help Center: ROI360",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/10515748254609"
+    },
+    {
+      "label": "AppsFlyer AI Assistant",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-assistant/"
+    },
+    {
+      "label": "AppsFlyer MCP",
+      "url": "https://www.appsflyer.com/products/agentic-ai/mcp/"
+    },
+    {
+      "label": "AppsFlyer AI Agent Hub",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-agents-hub/"
+    },
+    {
+      "label": "Singular pricing (Free, Growth, Enterprise)",
+      "url": "https://www.singular.net/pricing/"
+    },
+    {
+      "label": "Singular Help: Free Tier FAQ",
+      "url": "https://support.singular.net/hc/en-us/articles/20605832449307-Singular-s-FREE-Tier-FAQ"
+    },
+    {
+      "label": "Singular Help: Web Attribution FAQ",
+      "url": "https://support.singular.net/hc/en-us/articles/360041876791-Web-Attribution-FAQ"
+    },
+    {
+      "label": "Singular cost aggregation",
+      "url": "https://www.singular.net/cost-aggregation/"
+    },
+    {
+      "label": "Singular mobile attribution",
+      "url": "https://www.singular.net/mobile-attribution/"
+    },
+    {
+      "label": "Singular fraud prevention",
+      "url": "https://www.singular.net/fraud-prevention/"
+    },
+    {
+      "label": "Singular SKAdNetwork",
+      "url": "https://www.singular.net/skadnetwork/"
+    },
+    {
+      "label": "Singular Help: Singular MCP",
+      "url": "https://support.singular.net/hc/en-us/articles/37923459892507-Singular-MCP"
+    },
+    {
+      "label": "Singular Help: AI SDK integration via MCP",
+      "url": "https://support.singular.net/hc/en-us/articles/58445691719323-AI-SDK-Integration-via-Singular-MCP"
+    },
+    {
+      "label": "Singular homepage",
+      "url": "https://www.singular.net/"
+    },
+    {
+      "label": "Airbridge pricing",
+      "url": "https://www.airbridge.io/en/pricing"
+    },
+    {
+      "label": "Airbridge Help Center: plans, plan limits and payment",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ],
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": {
+      "grad": "AppsFlyer vs Singular cost",
+      "rest": "as paid installs grow."
+    },
+    "lede": "With two published rates, both vendors draw a straight line, and the gap widens by $0.02 for every paid conversion. Airbridge Core tracks users and events rather than installs, so its line depends on the assumption below.",
+    "xUnit": "paidInstalls",
+    "maxX": 100000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0,
+    "eventsPerDay": 6,
+    "volumes": [
+      1000,
+      5000,
+      15000,
+      50000,
+      100000
+    ],
+    "assumption": "For Airbridge, the line uses two active users for each paid install and six daily events per user. Set your own numbers in the calculator above.",
+    "footnote": "AppsFlyer: $0.07 × paid installs, after the 12,000 Welcome Package conversions are used. Singular: $0.05 × paid installs on Growth, with no free allowance subtracted. Neither line includes re-engagements, AppsFlyer re-attributions or iOS SKAN installs above the attributed count, so real bills can run higher."
+  },
+  "coverage": {
+    "label": "Feature depth",
+    "heading": {
+      "grad": "AppsFlyer plans by feature:",
+      "rest": "cost, data, links and APIs."
+    },
+    "lede": "Singular's pitch is cost data, exports and links on cheaper tiers, so these are the four AppsFlyer groups worth checking plan by plan. Most cost and raw-data rows sit in Enterprise; most link and dashboard rows do not.",
+    "plans": [
+      "Zero",
+      "Growth",
+      "Enterprise"
+    ],
+    "legend": [
+      "On every plan",
+      "Added in Growth",
+      "Enterprise only"
+    ],
+    "groups": [
+      {
+        "name": "Cost & revenue (ROI)",
+        "rows": [
+          {
+            "f": "Basic ad spend reporting",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Real-time ad spend aggregation and reporting",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "CSV uploads",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Data corrections",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Agency fee cost calculation",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Retargeting cost data",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Cost ETL",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Cost API integrations",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes Facebook, Google, Snap, Tiktok Ads, and more"
+          },
+          {
+            "f": "Store Receipt-Validated In-App Purchases measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Real-time impression level ad-revenue measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "In-App Subscription revenue measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Raw data access",
+        "rows": [
+          {
+            "f": "Push API",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Pull API",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Data Locker",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Storage of every single data point sent to AppsFlyer including organic data, full attribution and engagement data, session data, click data, and more"
+          },
+          {
+            "f": "Data report exports",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Deep linking",
+        "rows": [
+          {
+            "f": "Shortlinks, deep links and QR code creation",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Create links and customize QR codes that route customers to your app, the app stores, or the web (fallback)"
+          },
+          {
+            "f": "Link Management",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Manage, edit, and delete links from a single place efficiently, with full visibility and control over your active links"
+          },
+          {
+            "f": "AI Link Generator",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Coming soon: Describe your campaign needs in plain language and instantly get correctly structured, validated links, ready for your review and approval"
+          },
+          {
+            "f": "Click reporting",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "View click counts by campaign and media source to optimize your links"
+          },
+          {
+            "f": "Social-to-app landing pages",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Route customers from social media into the right in-app experience using customizable landing pages, solving social media routing limitations"
+          },
+          {
+            "f": "Deferred Deep Linking",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Advanced Analytics",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Optimize links placement and creative by viewing advanced analytics and performance data across channels and campaigns"
+          },
+          {
+            "f": "Smart Banners and Smart Script",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Branded Links",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Use a custom branded domain or a custom short link ID of your choice for links in your campaigns (i.e. click.yourbrand.com), replacing the generic default domain"
+          },
+          {
+            "f": "Referrals & user invites",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Create shareable and uniquely measurable links that let existing users invite others into a relevant in-app experience"
+          },
+          {
+            "f": "Bulk Links",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Create and manage large volumes of links at scale efficiently, without manual setup"
+          },
+          {
+            "f": "Email Service Provider (ESP) Integration",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Integrate deep links with your Email Service Provider to ensure reliable routing and accurate click measurement, providing full-funnel visibility from click to action."
+          },
+          {
+            "f": "OneLink API",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Programmatically create and manage links and QR codes from your existing tech stack"
+          }
+        ]
+      },
+      {
+        "name": "SDKs, dashboards & APIs",
+        "rows": [
+          {
+            "f": "Support for all major platforms and plugins",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SDK-less (S2S API integration)",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Cohort and retention reports",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Customizable dashboards",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Activity dashboard",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "LTV analytics",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Pivot reports",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "AppsFlyer mobile app",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Programmatic cohort analytics API",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Aggregated data API",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Aggregated Data report export",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "Feature rows are AppsFlyer's own, from its published plan comparison. Zero is free and has no attribution; Growth is $0.07 per conversion; Enterprise is custom. Singular's own plans are below."
+  },
+  "packages": {
+    "label": "Singular plans",
+    "heading": {
+      "grad": "Singular pricing plans:",
+      "rest": "Free, Growth, Enterprise and add-ons."
+    },
+    "lede": "Singular publishes two of its three prices. The Free and Growth plans share one feature set; Growth adds support, and Enterprise adds controls and scale.",
+    "plans": [
+      "Free",
+      "Growth",
+      "Enterprise"
+    ],
+    "rows": [
+      {
+        "label": "Price",
+        "cells": [
+          "$0 per conversion",
+          "$0.05 per conversion",
+          "Custom; by ad spend or conversions"
+        ]
+      },
+      {
+        "label": "Volume",
+        "cells": [
+          "Up to 15,000 paid conversions; no card",
+          "No published limit; 14-day trial",
+          "No published limit"
+        ]
+      },
+      {
+        "label": "Measurement",
+        "cells": [
+          "Attribution, cost aggregation, ROI, fraud, SKAN cohort prediction",
+          "Everything in Free",
+          "Adds cross-device, 365-day cohorts, flexible attribution settings"
+        ]
+      },
+      {
+        "label": "Data out",
+        "cells": [
+          "Device-level exports, Reporting API",
+          "Adds webhooks and BI postbacks",
+          "Adds ETL with customizable schemas, downstream events API"
+        ]
+      },
+      {
+        "label": "Links",
+        "cells": [
+          "Deep links and deferred deep links",
+          "Same as Free",
+          "Adds link manager API and web-to-app banners"
+        ]
+      },
+      {
+        "label": "Support",
+        "cells": [
+          "Not listed",
+          "Technical support, 1-on-1 solutions-engineer onboarding",
+          "Dedicated CSM, enterprise SLA"
+        ]
+      }
+    ],
+    "addonsHeading": "Sold as add-ons",
+    "addons": [
+      {
+        "name": "Web attribution",
+        "text": "URL builder, web SDK and cross-subdomain attribution."
+      },
+      {
+        "name": "Ad monetization",
+        "text": "Ad monetization analytics and ad revenue attribution."
+      },
+      {
+        "name": "Marketing ETL",
+        "text": "Data to Snowflake, BigQuery, Redshift, Databricks, S3, SFTP, Tableau or Looker; included on Enterprise."
+      },
+      {
+        "name": "Private Cloud",
+        "text": "A dedicated environment, for Enterprise customers."
+      }
+    ],
+    "note": "From singular.net/pricing. The 15,000-conversion Free allowance is quoted as Singular states it; the pricing page doesn't say it resets monthly."
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": {
+      "grad": "What AppsFlyer and Singular",
+      "rest": "count as a conversion."
+    },
+    "lede": "Two rates two cents apart can produce bills further apart than that, depending on what lands in the count.",
+    "rows": [
+      {
+        "label": "Paid installs",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Every non-organic install"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Every attributed install"
+        }
+      },
+      {
+        "label": "Organic installs",
+        "a": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "Not billed"
+        },
+        "b": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "Never counted"
+        }
+      },
+      {
+        "label": "Retargeting",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Re-engagements and re-attributions"
+        },
+        "b": {
+          "tier": {
+            "label": "Android",
+            "kind": "paid"
+          },
+          "text": "Android re-engagements are billable"
+        }
+      },
+      {
+        "label": "iOS SKAN",
+        "a": {
+          "tier": {
+            "label": "Separate rules",
+            "kind": "none"
+          },
+          "text": "Set out in AppsFlyer's iOS billing article"
+        },
+        "b": {
+          "tier": {
+            "label": "Higher of",
+            "kind": "paid"
+          },
+          "text": "Attributed installs or SKAN installs, whichever is greater"
+        }
+      },
+      {
+        "label": "Web",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Web attribution on Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "Conditional",
+            "kind": "paid"
+          },
+          "text": "Only if the device sends a non-session event within 30 days of the click"
+        }
+      },
+      {
+        "label": "Alternative basis",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Conversions on published plans"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Ad spend instead of conversions"
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core counts data points, not conversions, and attribution is unlimited. 500,000 are included each month.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/plans-and-payments",
+      "text": "How Airbridge bills"
+    }
+  }
+}

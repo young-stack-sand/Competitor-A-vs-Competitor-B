@@ -49,7 +49,7 @@ export function priceAt(m: PriceModel, x: Inputs): Price {
     case "revShare": {
       const r = x.revenue;
       const free = m.freeUpToMonthlyRevenue ?? 0;
-      if (r <= free) return { monthly: m.flatMonthly ?? 0, tier: m.plan, detail: `Free up to ${usd(free)} of monthly revenue.` };
+      if (r < free) return { monthly: m.flatMonthly ?? 0, tier: m.plan, detail: `Free up to ${usd(free)} of monthly revenue.` };
       const base = m.over === "excess" ? r - free : r;
       return {
         monthly: (base * m.pct) / 100 + (m.flatMonthly ?? 0),

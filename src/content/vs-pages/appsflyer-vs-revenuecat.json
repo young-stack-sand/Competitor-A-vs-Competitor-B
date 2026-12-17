@@ -1,0 +1,1120 @@
+{
+  "slug": "appsflyer-vs-revenuecat",
+  "locale": "en",
+  "category": "Cross-category",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "AppsFlyer",
+    "site": "appsflyer.com"
+  },
+  "b": {
+    "name": "RevenueCat",
+    "site": "revenuecat.com"
+  },
+  "seo": {
+    "title": "AppsFlyer vs RevenueCat: Pricing & Features Comparison",
+    "description": "AppsFlyer vs RevenueCat: attribution vs subscription infrastructure. Per-conversion vs 1% of revenue pricing, and what RevenueCat sends AppsFlyer."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge competes with AppsFlyer as an attribution tool and integrates with RevenueCat. All facts about AppsFlyer and RevenueCat come from their own pricing pages and docs, listed at the bottom.",
+  "hero": {
+    "label": "Attribution vs subscriptions",
+    "heading": {
+      "grad": "AppsFlyer vs RevenueCat:",
+      "rest": "who knows the ad, who knows the revenue."
+    },
+    "lede": "RevenueCat runs your in-app purchases: receipts, entitlements, paywalls and renewals. AppsFlyer works out which campaign brought each paying user in. RevenueCat says plainly that it isn't an attribution network, so subscription apps that buy installs usually run both, with RevenueCat forwarding revenue events to the MMP."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> you don't choose between them. RevenueCat handles purchases and reports revenue; AppsFlyer (or another MMP) attributes installs to ads. Connected, RevenueCat sends trials, renewals and refunds to AppsFlyer server-side, so ROAS includes revenue earned after the first session. The real choice is which MMP sits next to RevenueCat.",
+    "bullets": [
+      "<b>RevenueCat</b> is free in any month under $2,500 of tracked revenue. From $2,500 the Pro plan is 1% of all monthly tracked revenue, measured before the store's cut ($25 at $2,500).",
+      "<b>AppsFlyer</b> charges $0.07 per conversion on Growth after 12,000 free. Its plan grid lists in-app subscription revenue measurement on Enterprise.",
+      "<b>Break-even, at list prices:</b> AppsFlyer's bill is the bigger one whenever monthly revenue is under $7 per paid install bought that month.",
+      "<b>Refunds reach AppsFlyer:</b> RevenueCat sends negative revenue to AppsFlyer, but not to Adjust, Branch or Airbridge. Its Airbridge integration also skips transfer events.",
+      "<b>Want a cheaper MMP next to RevenueCat?</b> Airbridge Core is $40 a month for a 25,000-user app at 6 events a day and includes the RevenueCat integration. AppsFlyer's list price at 5,000 paid installs is $350."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/appsflyer-vs-revenuecat for a subscription app founder. Explain that RevenueCat is subscription infrastructure and AppsFlyer is attribution, compare their pricing (per conversion vs 1% of monthly tracked revenue), what RevenueCat sends to attribution partners, the refund and transfer limits by partner, and the alternative MMP the page mentions."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "$0.07",
+      "small": "per conversion; 12,000 free at the start"
+    },
+    "b": {
+      "big": "1%",
+      "small": "of monthly tracked revenue, free under $2.5K"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "AppsFlyer vs RevenueCat cost calculator:",
+      "rest": "the two bills side by side."
+    },
+    "lede": "These are two lines on the same budget, not alternatives. AppsFlyer bills paid installs; RevenueCat bills tracked revenue. The third box shows Airbridge Core as the attribution tool you could run with RevenueCat instead of AppsFlyer.",
+    "a": {
+      "kind": "perUnit",
+      "unit": "paidInstalls",
+      "rate": 0.07,
+      "freeAnnualFirstYear": 12000,
+      "plan": "Growth"
+    },
+    "b": {
+      "kind": "revShare",
+      "pct": 1,
+      "freeUpToMonthlyRevenue": 2500,
+      "over": "all",
+      "plan": "Pro"
+    },
+    "airbridge": "addon",
+    "defaults": {
+      "paidInstalls": 5000,
+      "mau": 25000,
+      "eventsPerDay": 6,
+      "revenue": 20000
+    },
+    "footnote": "List prices only. RevenueCat's 1% applies to all monthly tracked revenue (gross, before the App Store or Google Play cut) in any month at or above $2,500; Enterprise is negotiated. AppsFlyer's figure is after its 12,000-conversion Welcome Package and leaves out re-engagements and Enterprise features. Airbridge uses its pricing-page formula (monthly active users × events per user per day × 2.4), measures Meta, Google Ads, Apple Ads and TikTok on Core, and includes the RevenueCat integration."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "AppsFlyer vs RevenueCat pricing:",
+      "rest": "per install vs share of revenue."
+    },
+    "lede": "One bill follows how much you spend on acquisition. The other follows how much you earn.",
+    "cards": [
+      {
+        "co": "AppsFlyer Growth",
+        "big": "$0.07",
+        "small": "per conversion",
+        "rows": [
+          [
+            "Welcome Package",
+            "The first 12,000 conversions are free, within 12 months"
+          ],
+          [
+            "What counts",
+            "Non-organic installs, re-engagements and re-attributions"
+          ],
+          [
+            "Subscription revenue",
+            "In-app subscription revenue measurement is listed on Enterprise"
+          ],
+          [
+            "Add-on",
+            "ROI360, billed per $1 of cost or revenue it records"
+          ]
+        ]
+      },
+      {
+        "co": "RevenueCat Pro",
+        "big": "1%",
+        "small": "of monthly tracked revenue",
+        "rows": [
+          [
+            "Free",
+            "Any month under $2,500 of tracked revenue, with the full feature suite"
+          ],
+          [
+            "What counts",
+            "Subscriptions, renewals and one-time purchases, before the store's cut"
+          ],
+          [
+            "Web purchases",
+            "No extra RevenueCat fee; Stripe and Paddle charge their own"
+          ],
+          [
+            "Enterprise",
+            "Negotiated on term, revenue, features and implementation help"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Because RevenueCat measures revenue before the store's cut, a lower App Store commission or moving subscribers to web billing doesn't raise its fee. AppsFlyer's rate and Welcome Package are from appsflyer.com/pricing and its billing article."
+  },
+  "fit": {
+    "heading": {
+      "grad": "AppsFlyer, RevenueCat,",
+      "rest": "or the pair?"
+    },
+    "aPoints": [
+      "Buy installs on Meta, Google, TikTok, Apple Ads or other networks",
+      "Need SKAN conversion values and modeled revenue for iOS campaigns",
+      "Want fraud filtering on paid installs",
+      "Want ROAS by campaign, ad set and creative"
+    ],
+    "bPoints": [
+      "Sell subscriptions or in-app purchases on iOS, Android, web or Roku",
+      "Want receipt validation and entitlements without your own backend",
+      "Want remote paywalls, price experiments and targeting",
+      "Want MRR, churn, refund and LTV charts from store data"
+    ],
+    "both": [
+      "iOS and Android",
+      "React Native, Flutter, Unity",
+      "Cordova and Capacitor",
+      "SOC 2",
+      "MCP servers for AI tools"
+    ],
+    "neither": "Most subscription apps keep RevenueCat and pick an MMP. That MMP doesn't have to bill per conversion.",
+    "airbridgeLink": {
+      "href": "/en/product/integrations/revenuecat",
+      "text": "Airbridge + RevenueCat"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "AppsFlyer vs RevenueCat,",
+      "rest": "what each one covers."
+    },
+    "rows": [
+      {
+        "label": "Main job",
+        "a": {
+          "text": "Attributing installs and in-app events to ad campaigns"
+        },
+        "b": {
+          "text": "Purchases, receipt validation, entitlements and subscription data"
+        }
+      },
+      {
+        "label": "Pricing",
+        "a": {
+          "tier": {
+            "label": "Growth",
+            "kind": "paid"
+          },
+          "text": "$0.07 per conversion after 12,000 free"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "1% of tracked revenue from $2,500 a month"
+        }
+      },
+      {
+        "label": "Free tier",
+        "a": {
+          "tier": {
+            "label": "Zero",
+            "kind": "all"
+          },
+          "text": "Zero: owned media only, no attribution"
+        },
+        "b": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "Full feature suite in months under $2,500"
+        }
+      },
+      {
+        "label": "Ad attribution",
+        "a": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Multi-touch attribution, configurable lookback windows"
+        },
+        "b": {
+          "tier": {
+            "label": "Not offered",
+            "kind": "none"
+          },
+          "text": "States it isn't an attribution network"
+        }
+      },
+      {
+        "label": "Subscription events",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "In-app subscription revenue measurement"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Trials, conversions, renewals, cancellations, billing issues"
+        }
+      },
+      {
+        "label": "Receipt validation",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Store receipt-validated in-app purchase measurement"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Core of the product: validates App Store and Google Play purchases"
+        }
+      },
+      {
+        "label": "Refunds",
+        "a": {
+          "text": "Receives negative revenue from RevenueCat"
+        },
+        "b": {
+          "text": "Refund charts; sends refunds to AppsFlyer, not to Adjust, Branch or Airbridge"
+        }
+      },
+      {
+        "label": "SKAN",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Conversion Studio on Zero; LTV modeling and CV recommendations on Growth"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not covered in RevenueCat's docs"
+        }
+      },
+      {
+        "label": "Paywalls",
+        "a": {
+          "tier": {
+            "label": "Not offered",
+            "kind": "none"
+          },
+          "text": "Not offered"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Remote paywalls from templates or scratch, plus an AI Editor"
+        }
+      },
+      {
+        "label": "Pricing experiments",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Ad incrementality tests, not price tests"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro+",
+            "kind": "paid"
+          },
+          "text": "Price, trial, offer and paywall A/B tests"
+        }
+      },
+      {
+        "label": "Targeting by attribution",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Audiences built from attribution data"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro+",
+            "kind": "paid"
+          },
+          "text": "Targeting can use attribution data to pick an Offering"
+        }
+      },
+      {
+        "label": "Fraud",
+        "a": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Basic on Growth; Protect360 on Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not covered in RevenueCat's docs"
+        }
+      },
+      {
+        "label": "Revenue reporting",
+        "a": {
+          "text": "LTV analytics on every plan; cost API integrations on Enterprise"
+        },
+        "b": {
+          "text": "40+ charts: MRR, ARR, conversion, cohorts, paywalls, ad revenue"
+        }
+      },
+      {
+        "label": "Web purchases",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Web attribution listed on Enterprise"
+        },
+        "b": {
+          "text": "RevenueCat Billing, Stripe Billing or Paddle; Web Purchase Links and Funnels"
+        }
+      },
+      {
+        "label": "AI",
+        "a": {
+          "text": "AI Assistant, beta MCP server and AI Agent Hub"
+        },
+        "b": {
+          "text": "Rico growth advisor, a hosted MCP server and an AI Toolkit"
+        }
+      }
+    ],
+    "sourcesNote": "AppsFlyer rows come from the plan grid on its pricing page. RevenueCat rows come from revenuecat.com/pricing and the RevenueCat docs. Sources are listed at the bottom."
+  },
+  "coverage": {
+    "label": "Feature depth",
+    "heading": {
+      "grad": "Where AppsFlyer keeps revenue features:",
+      "rest": "Zero, Growth or Enterprise."
+    },
+    "lede": "For a RevenueCat app, the AppsFlyer rows that matter are revenue and cost, SKAN, and fraud on purchase events. Store-validated purchases, subscription revenue and in-app event fraud protection all sit on Enterprise, so check which of these RevenueCat's event feed already gives you.",
+    "plans": [
+      "Zero",
+      "Growth",
+      "Enterprise"
+    ],
+    "legend": [
+      "On Zero and up",
+      "New in Growth",
+      "Enterprise-only"
+    ],
+    "groups": [
+      {
+        "name": "Cost & revenue (ROI)",
+        "rows": [
+          {
+            "f": "Basic ad spend reporting",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Real-time ad spend aggregation and reporting",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "CSV uploads",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Data corrections",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Agency fee cost calculation",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Retargeting cost data",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Cost ETL",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Cost API integrations",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes Facebook, Google, Snap, Tiktok Ads, and more"
+          },
+          {
+            "f": "Store Receipt-Validated In-App Purchases measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Real-time impression level ad-revenue measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "In-App Subscription revenue measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Attribution & SKAN",
+        "rows": [
+          {
+            "f": "Real-time mobile measurement and reporting",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Including clicks, impressions, organic and non-organic installs, re-installs, re-engagements, sessions, uninstalls, and more"
+          },
+          {
+            "f": "Multi-touch attribution",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Configurable, rich in-app events",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Measurement of configurable post-install events and attribution to their respective media sources"
+          },
+          {
+            "f": "Configurable lookback windows",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Including configuration of click and view-through lookback windows"
+          },
+          {
+            "f": "Customizable targeting validation rules",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes customization by campaign name, device type, Geo, OS version, and more"
+          },
+          {
+            "f": "SKAN Conversion Studio",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Smart SKadNetwork conversion value manager"
+          },
+          {
+            "f": "Single Source of Truth 1.0",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SKAN Null CV modeling",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SKAN CV recommendations",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SKAN LTV Modeling",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "includes SKAN d7 revenue"
+          },
+          {
+            "f": "Partner API & data management",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Support for domestic China",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Including exclusive in-country support, data storage on relay servers, and deep integrations with domestic media partners, such as Tencent Social Ads"
+          },
+          {
+            "f": "Real-time cross-device and web attribution",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Conversion path visualization",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "CTV/OTT attribution and measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fraud protection",
+        "rows": [
+          {
+            "f": "Basic fraud protection",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Advanced fraud protection (Protect360)",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Advanced behavioral biometrics",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes device measurements such as battery status, gyroscope (device orientation and rotation), accelerometer (tilt sensing), IP, location, and more"
+          },
+          {
+            "f": "Post-attribution protection",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Advanced anomaly detection",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "In-app event and CPA fraud protection",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes detecting and blocking of fake purchases, levels achieved by fraudulent actions, and more"
+          },
+          {
+            "f": "Fraud validation rules",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes click-to-install-time (CTIT), app version, customer User ID (CUID), and more"
+          },
+          {
+            "f": "Professional fraud analysis",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "From AppsFlyer's Compare plans grid on appsflyer.com/pricing. RevenueCat isn't graded here: its features are mostly available on every plan, with Experiments, Targeting and Customer Center on Pro and Enterprise."
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": {
+      "grad": "Installs vs tracked revenue:",
+      "rest": "what AppsFlyer and RevenueCat count."
+    },
+    "lede": "A growing subscription app sees both bills rise, but for different reasons. Here's what moves each one.",
+    "rows": [
+      {
+        "label": "Paid installs",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Each is a billable conversion"
+        },
+        "b": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "Not a billing unit"
+        }
+      },
+      {
+        "label": "Organic installs",
+        "a": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "Not billed"
+        },
+        "b": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "Not a billing unit; their purchases count as revenue"
+        }
+      },
+      {
+        "label": "Renewals",
+        "a": {
+          "text": "Not a conversion unit"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Count toward monthly tracked revenue"
+        }
+      },
+      {
+        "label": "Store commission",
+        "a": {
+          "text": "Not relevant to billing"
+        },
+        "b": {
+          "tier": {
+            "label": "Gross",
+            "kind": "paid"
+          },
+          "text": "Revenue is counted before the cut, so a lower commission doesn't change the fee"
+        }
+      },
+      {
+        "label": "Retargeting",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Re-engagements and re-attributions are billed"
+        },
+        "b": {
+          "text": "Not a billing unit"
+        }
+      },
+      {
+        "label": "Web purchases",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Web attribution is an Enterprise feature"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Count as tracked revenue; no extra RevenueCat fee"
+        }
+      },
+      {
+        "label": "Low months",
+        "a": {
+          "text": "Billing continues per conversion once the Welcome Package is used"
+        },
+        "b": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "$0 in any month under $2,500 of tracked revenue"
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core bills neither installs nor revenue: it counts data points, with 500,000 included for $40 a month and $0.0001 each after that.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/plans-and-payments",
+      "text": "How Airbridge counts usage"
+    }
+  },
+  "deepDives": [
+    {
+      "label": "Data flow",
+      "heading": {
+        "grad": "What RevenueCat sends AppsFlyer,",
+        "rest": "and what it doesn't."
+      },
+      "lede": "RevenueCat forwards subscription lifecycle and revenue events server-side, including renewals, without the app being in the foreground. The MMP matches them to its users and campaigns. RevenueCat lists 13 attribution integrations; AppsFlyer is one of them.",
+      "items": [
+        {
+          "title": "Gross or net",
+          "text": "Each integration has a Sales Reporting mode: send gross revenue, or revenue after store commission and estimated taxes. Pick the one your ROAS targets assume."
+        },
+        {
+          "title": "No double counting",
+          "text": "Don't log the same purchase from RevenueCat and from the AppsFlyer SDK unless you deduplicate."
+        },
+        {
+          "title": "Plan needed",
+          "text": "Attribution data collection works on current pricing, legacy Pro and Enterprise. Legacy Free or Starter users must migrate first."
+        }
+      ],
+      "airbridgeNote": "Airbridge's RevenueCat integration maps trials, purchases, renewals and cancellations to Airbridge events and is included in Core, one of up to two third-party integrations.",
+      "airbridgeLink": {
+        "href": "https://help.airbridge.io/en/guides/revenuecat",
+        "text": "Airbridge + RevenueCat guide"
+      }
+    },
+    {
+      "label": "Refunds",
+      "heading": {
+        "grad": "Refunds and transfers:",
+        "rest": "a real difference between MMPs."
+      },
+      "lede": "RevenueCat's provider comparison shows that negative revenue (refunds) goes to AppsFlyer, Appstack, Asapty, Kochava, Singular and SolarEngine, and not to Adjust, Airbridge or Branch. If net ROAS after refunds is a must-have, that favours AppsFlyer.",
+      "items": [
+        {
+          "title": "Airbridge",
+          "text": "RevenueCat's Airbridge doc says the integration supports neither negative revenue nor transfer events. Airbridge's own guide does list REFUND and TRANSFER in its event mapping, so test a refund before you rely on it."
+        },
+        {
+          "title": "Workaround",
+          "text": "RevenueCat's Charts report refunds, so you can at least see the total refunded and adjust ROAS targets."
+        },
+        {
+          "title": "How much it matters",
+          "text": "It depends on your refund rate. Check RevenueCat's refund charts before treating it as a deal-breaker."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core includes RevenueCat revenue, deep links and SKAN 4 from $40 a month.",
+      "airbridgeLink": {
+        "href": "/en/revenuecat-airbridge",
+        "text": "RevenueCat + Airbridge"
+      }
+    },
+    {
+      "label": "Campaign data in RevenueCat",
+      "heading": {
+        "grad": "Using attribution inside RevenueCat:",
+        "rest": "targeting and campaign fields."
+      },
+      "lede": "Data also flows the other way. RevenueCat stores campaign fields on each customer and can use attribution data to decide which paywall offer someone sees.",
+      "items": [
+        {
+          "title": "Write-once fields",
+          "text": "Media source, campaign, ad group, ad, keyword and creative are reserved attributes you can set once, so send final values only."
+        },
+        {
+          "title": "Who fills them",
+          "text": "Most providers rely on the app setting them; Apple Search Ads, Asapty and Appstack fill them through the SDK."
+        },
+        {
+          "title": "Targeting",
+          "text": "On Pro and Enterprise, Targeting can serve a different Offering by attribution data, country, platform or purchase history."
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "AppsFlyer and RevenueCat:",
+      "rest": "questions subscription teams ask."
+    },
+    "items": [
+      {
+        "title": "Do I need an MMP if I use RevenueCat?",
+        "text": "If you buy installs, yes. RevenueCat knows what each user paid but not which ad brought them; it gets that context from an attribution provider."
+      },
+      {
+        "title": "Can AppsFlyer replace RevenueCat?",
+        "text": "No. AppsFlyer measures purchase revenue (store-validated purchases are an Enterprise row), but it doesn't manage entitlements, render paywalls or run price experiments."
+      },
+      {
+        "title": "Which costs more?",
+        "text": "At list prices, AppsFlyer costs more than RevenueCat whenever your monthly revenue is under $7 for each paid install you buy that month, once its free conversions are used and revenue is over $2,500."
+      },
+      {
+        "title": "Does AppsFlyer see renewals from RevenueCat?",
+        "text": "Yes. RevenueCat sends renewals server-side, so they arrive even if the user never opens the app again. AppsFlyer lists subscription revenue measurement on Enterprise, so ask how forwarded renewals appear on Growth."
+      },
+      {
+        "title": "Which MMP works best with RevenueCat for refunds?",
+        "text": "RevenueCat sends refunds to AppsFlyer, Kochava, Singular and a few others, but not to Adjust, Branch or Airbridge."
+      },
+      {
+        "title": "Can a small subscription app start free on both?",
+        "text": "RevenueCat is free under $2,500 a month in tracked revenue. AppsFlyer's free Zero plan doesn't attribute, so paid attribution starts with the 12,000-conversion Welcome Package."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is RevenueCat an attribution tool?",
+      "a": "No. RevenueCat's docs say it isn't an attribution network and doesn't decide which campaign caused an install. It forwards revenue events to <a href=\"/en/glossary/mobile-measurement-partner-mmp\">MMPs</a> like AppsFlyer."
+    },
+    {
+      "q": "How does RevenueCat pricing compare with AppsFlyer?",
+      "a": "RevenueCat is free under $2,500 of monthly tracked revenue, then 1% of all of it. AppsFlyer is $0.07 per paid conversion after 12,000 free. One scales with revenue, the other with paid installs."
+    },
+    {
+      "q": "What does RevenueCat send to AppsFlyer?",
+      "a": "Subscription lifecycle and revenue events, including trials, renewals and cancellations, plus negative revenue for refunds. You choose gross or net revenue in Sales Reporting."
+    },
+    {
+      "q": "Does RevenueCat send refunds to Airbridge?",
+      "a": "No. RevenueCat's docs say its Airbridge integration doesn't send negative revenue or transfer events. AppsFlyer, Kochava and Singular do receive refunds."
+    },
+    {
+      "q": "Does RevenueCat charge on revenue before or after Apple's cut?",
+      "a": "Before. Monthly tracked revenue is measured before the store's commission and includes renewals and one-time purchases."
+    },
+    {
+      "q": "Which AppsFlyer plan includes subscription revenue?",
+      "a": "AppsFlyer's plan grid lists in-app subscription revenue measurement and store receipt-validated purchases on Enterprise. ROI360 is a separate add-on."
+    },
+    {
+      "q": "What's a lower-cost MMP to pair with RevenueCat?",
+      "a": "Airbridge Core costs from $40 a month with a 14-day free trial, covers Meta, Google Ads, Apple Ads and TikTok, and includes the <a href=\"/en/product/integrations/revenuecat\">RevenueCat integration</a>. Weigh it against the refund gap above."
+    }
+  ],
+  "related": [
+    {
+      "label": "Do I need an MMP with RevenueCat?",
+      "href": "/en/blog/do-i-need-an-mmp-with-revenuecat",
+      "desc": "When RevenueCat alone is enough"
+    },
+    {
+      "label": "Does RevenueCat do attribution?",
+      "href": "/en/blog/does-revenuecat-do-attribution",
+      "desc": "What it tracks and what it doesn't"
+    },
+    {
+      "label": "RevenueCat attribution data mismatch",
+      "href": "/en/blog/revenuecat-attribution-data-mismatch",
+      "desc": "Why numbers differ between tools"
+    },
+    {
+      "label": "AppsFlyer alternatives for RevenueCat apps",
+      "href": "/en/blog/appsflyer-alternatives-revenuecat",
+      "desc": "Other MMPs that take RevenueCat data"
+    },
+    {
+      "label": "Airbridge vs AppsFlyer",
+      "href": "/en/compare/airbridge-vs-appsflyer",
+      "desc": "Two MMPs side by side"
+    },
+    {
+      "label": "Adapty vs RevenueCat",
+      "href": "/en/adapty-vs-revenuecat",
+      "desc": "Two subscription platforms"
+    },
+    {
+      "label": "AppsFlyer vs Adjust",
+      "href": "/en/appsflyer-vs-adjust",
+      "desc": "Pricing and plans of two MMPs"
+    }
+  ],
+  "sources": [
+    {
+      "label": "AppsFlyer pricing and Compare plans grid",
+      "url": "https://www.appsflyer.com/pricing/"
+    },
+    {
+      "label": "AppsFlyer Help Center: plans, Welcome Package, billable conversions",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/115000136303"
+    },
+    {
+      "label": "AppsFlyer Help Center: ROI360",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/10515748254609"
+    },
+    {
+      "label": "AppsFlyer incrementality",
+      "url": "https://www.appsflyer.com/products/measurement/incrementality/"
+    },
+    {
+      "label": "AppsFlyer AI Assistant",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-assistant/"
+    },
+    {
+      "label": "AppsFlyer MCP",
+      "url": "https://www.appsflyer.com/products/agentic-ai/mcp/"
+    },
+    {
+      "label": "AppsFlyer AI Agent Hub",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-agents-hub/"
+    },
+    {
+      "label": "AppsFlyer developer docs: SDKs",
+      "url": "https://dev.appsflyer.com/hc/docs/getting-started"
+    },
+    {
+      "label": "RevenueCat pricing",
+      "url": "https://www.revenuecat.com/pricing/"
+    },
+    {
+      "label": "RevenueCat homepage",
+      "url": "https://www.revenuecat.com/"
+    },
+    {
+      "label": "RevenueCat docs: attribution integrations",
+      "url": "https://www.revenuecat.com/docs/integrations/attribution"
+    },
+    {
+      "label": "RevenueCat docs: attribution provider comparison",
+      "url": "https://www.revenuecat.com/docs/integrations/attribution/provider-comparison"
+    },
+    {
+      "label": "RevenueCat docs: AppsFlyer integration",
+      "url": "https://www.revenuecat.com/docs/integrations/attribution/appsflyer"
+    },
+    {
+      "label": "RevenueCat docs: Airbridge integration",
+      "url": "https://www.revenuecat.com/docs/integrations/attribution/airbridge"
+    },
+    {
+      "label": "RevenueCat docs: third-party integrations",
+      "url": "https://www.revenuecat.com/docs/integrations/third-party-integrations"
+    },
+    {
+      "label": "RevenueCat docs: Paywalls",
+      "url": "https://www.revenuecat.com/docs/tools/paywalls"
+    },
+    {
+      "label": "RevenueCat docs: Experiments",
+      "url": "https://www.revenuecat.com/docs/tools/experiments-v1"
+    },
+    {
+      "label": "RevenueCat docs: Targeting",
+      "url": "https://www.revenuecat.com/docs/tools/targeting"
+    },
+    {
+      "label": "RevenueCat docs: Charts",
+      "url": "https://www.revenuecat.com/docs/dashboard-and-metrics/charts"
+    },
+    {
+      "label": "RevenueCat docs: web overview",
+      "url": "https://www.revenuecat.com/docs/web/overview"
+    },
+    {
+      "label": "RevenueCat docs: Customer Center",
+      "url": "https://www.revenuecat.com/docs/tools/customer-center"
+    },
+    {
+      "label": "RevenueCat docs: Rico",
+      "url": "https://www.revenuecat.com/docs/tools/rico"
+    },
+    {
+      "label": "RevenueCat docs: MCP server",
+      "url": "https://www.revenuecat.com/docs/tools/mcp"
+    },
+    {
+      "label": "RevenueCat docs: SDK installation",
+      "url": "https://www.revenuecat.com/docs/getting-started/installation"
+    },
+    {
+      "label": "Airbridge Help Center: RevenueCat integration",
+      "url": "https://help.airbridge.io/en/guides/revenuecat"
+    },
+    {
+      "label": "Airbridge pricing",
+      "url": "https://www.airbridge.io/en/pricing"
+    },
+    {
+      "label": "Airbridge Help Center: plans, plan limits and payment",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "slug": "revenuecat-vs-stripe",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "RevenueCat", "site": "revenuecat.com" },
+  "b": { "name": "Stripe", "site": "stripe.com" },
+  "seo": {
+    "title": "RevenueCat vs Stripe: Pricing & Features Comparison",
+    "description": "RevenueCat vs Stripe for app subscriptions: store purchases vs web billing, 1% vs 0.7% plus card fees, app-to-web checkout and merchant of record."
+  },
+  "author": { "name": "Hyunjong Choi", "role": "GTM Lead, Airbridge", "url": "https://www.linkedin.com/in/hyunjong-choi/" },
+  "disclosure": "Airbridge sells neither subscriptions nor payments; it integrates with RevenueCat and doesn't integrate with Stripe. Facts about both vendors come from their own pricing pages and documentation, linked at the end.",
+  "hero": {
+    "label": "In-app vs web subscriptions",
+    "heading": { "grad": "RevenueCat vs Stripe:", "rest": "store subscriptions or web billing?" },
+    "lede": "RevenueCat keeps track of who has paid, across the App Store, Google Play and the web. Stripe moves the money when the sale happens on the web. Moving sign-ups to the web usually means using Stripe for the payment, with or without RevenueCat on top."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> use RevenueCat when most subscriptions still go through the App Store and Google Play and you want one entitlement system for app and web. Use Stripe on its own when you sell mainly on the web and can build entitlements from its webhooks. Moving sign-ups to the web rarely means choosing one: RevenueCat's web billing runs on Stripe as the payment gateway.",
+    "bullets": [
+      "<b>RevenueCat</b> is free in any month under $2.5K of tracked revenue, then 1% of all tracked revenue, store and web, measured before the store cut. It adds no fee of its own for web purchases.",
+      "<b>Stripe Billing</b> pay-as-you-go is 0.7% of Billing volume. <b>Card processing is separate:</b> 2.9% + $0.30 per successful domestic card charge, plus 1.5% for international cards and 1% when currency conversion is needed.",
+      "<b>On RevenueCat Billing</b> you pay Stripe's processing fee but not the Stripe Billing fee. Choose Stripe Billing inside RevenueCat and the 0.7% (or $620 a month) applies too.",
+      "<b>Stripe can be merchant of record</b> through Managed Payments: 3.5% per transaction on top of processing, covering sales tax, VAT and GST in 80+ countries, fraud and disputes.",
+      "<b>Stripe documents app-to-web checkout for US iOS apps</b>, returning buyers to the app with Universal Links. Its docs don't describe other storefronts."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/revenuecat-vs-stripe for an app publisher moving subscription sign-ups to the web. Compare RevenueCat (1% of tracked revenue from $2.5K, web billing on RevenueCat Billing, Stripe Billing or Paddle) and Stripe (0.7% Billing fee plus 2.9% + $0.30 card processing, Managed Payments as merchant of record, US iOS app-to-web checkout), and say when to use one, the other or both, and how attribution fits."
+  },
+  "priceStrip": {
+    "a": { "big": "1%", "small": "of tracked revenue, from $2.5K a month" },
+    "b": { "big": "0.7%", "small": "Billing fee, plus 2.9% + $0.30 per card charge" }
+  },
+  "estimator": {
+    "heading": { "grad": "RevenueCat vs Stripe cost calculator:", "rest": "platform fees at your revenue." },
+    "lede": "This compares RevenueCat's fee with Stripe's Billing fee on the same revenue. It leaves out Stripe's card processing, which you pay whenever Stripe takes a payment, with or without RevenueCat. The Airbridge box shows what adding ad attribution would cost.",
+    "a": { "kind": "revShare", "pct": 1, "freeUpToMonthlyRevenue": 2500, "over": "all", "plan": "Pro" },
+    "b": { "kind": "revShare", "pct": 0.7, "plan": "Billing (pay-as-you-go)" },
+    "airbridge": "addon",
+    "defaults": { "paidInstalls": 15000, "mau": 30000, "eventsPerDay": 6, "revenue": 20000 },
+    "footnote": "Not included for Stripe: card processing at 2.9% + $0.30 per domestic charge, +1.5% for international cards, +1% for currency conversion, Stripe Tax and Managed Payments (3.5%). At $20,000 of web volume, the 2.9% part alone is $580 before per-charge fees. Stripe's annual Billing plan ($620 a month up to $100,000 of volume) isn't modeled. RevenueCat counts store revenue too; Stripe bills only what it processes. Airbridge: data points = monthly active users × events per day × 2.4."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": { "grad": "RevenueCat's 1% and Stripe's 0.7%", "rest": "as monthly revenue grows." },
+    "lede": "Stripe's Billing fee starts with the first dollar; RevenueCat's starts at $2.5K. Read the gap with care: the two usually bill different revenue, and on RevenueCat Billing you pay RevenueCat plus Stripe processing, not both platform fees.",
+    "xUnit": "revenue",
+    "maxX": 50000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0.67,
+    "eventsPerDay": 6,
+    "volumes": [1000, 2500, 5000, 10000, 25000, 50000],
+    "assumption": "Both lines use the same monthly revenue figure. For Stripe that means subscription volume Stripe bills on the web; for RevenueCat it means all revenue it tracks, before store fees.",
+    "footnote": "Stripe line: 0.7% of Billing volume on pay-as-you-go, with no free tier, excluding the 2.9% + $0.30 card fee and surcharges. Above about $88,600 a month, the $620 annual plan becomes cheaper than 0.7%. RevenueCat line: 1% of monthly tracked revenue from $2.5K, per calendar month."
+  },
+  "pricing": {
+    "heading": { "grad": "RevenueCat vs Stripe pricing:", "rest": "a revenue share and a payment stack." },
+    "lede": "RevenueCat charges one percentage. Stripe's bill is made of layers: processing on every charge, Billing on subscription volume, then optional tax, fraud and merchant-of-record products.",
+    "cards": [
+      {
+        "co": "RevenueCat Pro",
+        "big": "1%",
+        "small": "of monthly tracked revenue",
+        "rows": [
+          ["Free", "Any calendar month under $2.5K"],
+          ["Counts", "App Store, Google Play and web revenue, before the store cut"],
+          ["Web fee", "None from RevenueCat; Stripe or Paddle fees apply"],
+          ["Enterprise", "Negotiated on term, revenue, features and support"]
+        ]
+      },
+      {
+        "co": "Stripe Billing",
+        "big": "0.7%",
+        "small": "of Billing volume, pay-as-you-go",
+        "rows": [
+          ["Processing", "2.9% + $0.30 per domestic card charge, billed separately"],
+          ["Surcharges", "+1.5% international cards, +1% currency conversion, +0.5% manual entry"],
+          ["Annual plan", "$620 a month for up to $100,000 of volume, 0.67% above"],
+          ["Extras", "Stripe Tax Basic 0.5% per transaction; Radar from $0.05 per screen; Managed Payments 3.5%"]
+        ]
+      }
+    ],
+    "footnote": "Stripe offers custom pricing (IC+, volume discounts) through sales, and custom Billing pricing above $1,000,000 a month. One-off invoices fall under Stripe Invoicing at 0.4% per paid invoice, not the Billing fee."
+  },
+  "billing": {
+    "label": "Who charges what",
+    "heading": { "grad": "Selling a web subscription:", "rest": "which fees apply in each setup." },
+    "lede": "The same web sign-up costs different amounts depending on the engine behind it. RevenueCat's docs list the Stripe fees for each of its web options.",
+    "rows": [
+      { "label": "Stripe card processing", "a": { "tier": { "label": "Applies", "kind": "top" }, "text": "2.9% + 30¢ on RevenueCat Billing and on Stripe Billing" }, "b": { "tier": { "label": "Applies", "kind": "top" }, "text": "2.9% + $0.30 per domestic card charge" } },
+      { "label": "Stripe Billing fee", "a": { "tier": { "label": "Depends", "kind": "paid" }, "text": "Not with RevenueCat Billing; 0.7% or $620 a month with Stripe Billing" }, "b": { "tier": { "label": "Applies", "kind": "top" }, "text": "0.7% of Billing volume, or the annual plan" } },
+      { "label": "RevenueCat fee", "a": { "tier": { "label": "Applies", "kind": "top" }, "text": "Web revenue counts toward the 1%, with no separate web fee" }, "b": { "tier": { "label": "None", "kind": "all" }, "text": "Not involved when you use Stripe alone" } },
+      { "label": "Sales tax and VAT", "a": { "tier": { "label": "Optional", "kind": "addon" }, "text": "Stripe Tax (50¢ per transaction, as RevenueCat lists it), Avalara, or Paddle as merchant of record" }, "b": { "tier": { "label": "Optional", "kind": "addon" }, "text": "Stripe Tax, or Managed Payments at 3.5% as merchant of record" } },
+      { "label": "Store commission", "a": { "tier": { "label": "Store sales", "kind": "paid" }, "text": "Apple and Google take theirs; RevenueCat's 1% is on the pre-cut amount" }, "b": { "tier": { "label": "None", "kind": "all" }, "text": "Web sales don't pass through a store" } }
+    ],
+    "airbridgeNote": "Whichever engine takes the payment, someone still has to tie the sign-up back to the ad. Airbridge Core measures web and app conversions for Meta, Google Ads, Apple Ads and TikTok.",
+    "airbridgeLink": { "href": "/en/product/web-app-attribution", "text": "Airbridge web and app attribution" }
+  },
+  "fit": {
+    "heading": { "grad": "RevenueCat, Stripe, or both:", "rest": "what fits your subscriptions?" },
+    "aPoints": [
+      "Sell most subscriptions through the App Store and Google Play",
+      "Want one entitlement record for a user who buys in the app or on the web",
+      "Want paywalls, price experiments and subscription charts without building them",
+      "Want web checkout without paying Stripe's Billing fee, via RevenueCat Billing"
+    ],
+    "bPoints": [
+      "Sell mainly on the web and can grant access from Stripe webhooks yourself",
+      "Want Stripe to be merchant of record and handle VAT and sales tax",
+      "Need invoices, quotes, usage-based billing or B2B sales",
+      "Run a US iOS app and want Stripe's documented app-to-web checkout"
+    ],
+    "both": ["Web subscriptions", "Hosted checkout or purchase links", "Self-service cancel screens", "Trials", "iOS, Android and React Native SDKs"],
+    "neither": "Neither tells you which ad campaign produced the subscriber. RevenueCat forwards events to attribution tools; Stripe measures checkout conversion, not campaigns.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/revenuecat", "text": "Airbridge + RevenueCat guide" }
+  },
+  "table": {
+    "heading": { "grad": "RevenueCat vs Stripe features,", "rest": "line by line." },
+    "rows": [
+      { "label": "What it is", "a": { "text": "Subscription backend: SDKs, receipt validation, entitlements" }, "b": { "text": "Payments platform; Billing runs recurring subscriptions" } },
+      { "label": "Fee", "a": { "tier": { "label": "Pro", "kind": "paid" }, "text": "1% of tracked revenue from $2.5K a month" }, "b": { "tier": { "label": "Pay-as-you-go", "kind": "paid" }, "text": "0.7% of Billing volume, plus processing" } },
+      { "label": "App Store and Google Play purchases", "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Validated and tracked, plus Amazon Appstore and Roku" }, "b": { "tier": { "label": "Not covered", "kind": "none" }, "text": "Store purchases are processed by Apple and Google, not Stripe" } },
+      { "label": "Web checkout", "a": { "text": "Web Purchase Links, Web SDK and Web Funnels" }, "b": { "text": "Checkout (included with Payments) and Payment Links" } },
+      { "label": "iOS app-to-web", "a": { "text": "Web Purchase Links attach the sale to the same customer" }, "b": { "text": "Documented for US iOS: external Checkout with an app-optimized view" } },
+      { "label": "Android", "a": { "text": "Google Play Billing through the SDK" }, "b": { "text": "In the US, documented as a third-party processor inside the app" } },
+      { "label": "Merchant of record", "a": { "text": "Paddle Billing option; Paddle acts as merchant of record" }, "b": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Managed Payments, 3.5% per transaction on top of processing" } },
+      { "label": "Entitlements", "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Built in, shared across stores and web" }, "b": { "text": "Granted by your server on the checkout.session.completed webhook" } },
+      { "label": "Paywalls and price tests", "a": { "tier": { "label": "Pro", "kind": "paid" }, "text": "Remote paywalls; Experiments on Pro and Enterprise" }, "b": { "tier": { "label": "Not offered", "kind": "none" }, "text": "Checkout studio previews checkout; no paywall builder" } },
+      { "label": "Failed payments", "a": { "text": "Billing issue events can be forwarded to partners" }, "b": { "tier": { "label": "Billing", "kind": "paid" }, "text": "Smart Retries; Stripe cites 55% of failed payments recovered on average" } },
+      { "label": "Customer self-service", "a": { "tier": { "label": "Pro", "kind": "paid" }, "text": "Customer Center inside the app" }, "b": { "text": "Hosted customer portal in 40 locales; can't run in an iframe" } },
+      { "label": "Reporting", "a": { "text": "40+ subscription charts, including paywall LTV" }, "b": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Billing analytics included; Sigma from $15 and Revenue Recognition from $25 a month" } },
+      { "label": "Ad attribution", "a": { "text": "Forwards events to 13 attribution providers" }, "b": { "tier": { "label": "Not offered", "kind": "none" }, "text": "integration_identifier measures checkout conversion per integration" } },
+      { "label": "Limits to know", "a": { "text": "RevenueCat Billing: no customers in India, no B2B" }, "b": { "text": "Managed Payments: subscriptions via Checkout or Payment Links only" } },
+      { "label": "AI for builders", "a": { "text": "Rico advisor, MCP server, AI Toolkit" }, "b": { "text": "Agent skills, plugins and a stripe agent setup CLI" } }
+    ],
+    "sourcesNote": "From RevenueCat's and Stripe's pricing pages and documentation. Stripe's note that Billing volume includes transactions processed off Stripe, and RevenueCat's Amazon Appstore support, were seen only in search listings of their pages."
+  },
+  "platforms": {
+    "label": "Platforms",
+    "heading": { "grad": "RevenueCat vs Stripe SDKs", "rest": "and sales channels." },
+    "sdks": {
+      "a": ["iOS and Apple platforms", "Android", "React Native", "Expo", "Flutter", "Kotlin Multiplatform", "Cordova", "Capacitor", "Unity", "Web SDK", "Roku", "Vega"],
+      "b": ["iOS", "Android", "React Native", "Stripe.js", "React Stripe.js", "Ruby", "Python", "Go", "Java", "Node", "PHP", ".NET"]
+    },
+    "rows": [
+      { "label": "App Store", "a": { "tier": { "label": "Supported", "kind": "all" }, "text": "StoreKit purchases" }, "b": { "text": "External checkout for US iOS apps" } },
+      { "label": "Google Play", "a": { "tier": { "label": "Supported", "kind": "all" }, "text": "Play Billing purchases" }, "b": { "text": "US: in-app as a third-party processor" } },
+      { "label": "Web", "a": { "tier": { "label": "Supported", "kind": "all" }, "text": "RevenueCat Billing, Stripe Billing or Paddle" }, "b": { "tier": { "label": "Supported", "kind": "all" }, "text": "100+ payment methods, 135+ currencies" } },
+      { "label": "Server", "a": { "text": "REST API and webhooks" }, "b": { "text": "Seven official server libraries, Terraform, OpenAPI" } }
+    ],
+    "note": "SDK lists from each vendor's docs. Stripe's server libraries matter if you grant entitlements yourself."
+  },
+  "deepDives": [
+    {
+      "label": "App-to-web",
+      "heading": { "grad": "Moving sign-ups to the web:", "rest": "what Stripe documents for iOS and Android." },
+      "lede": "Stripe's digital goods guide describes sending iOS users in the US from the app to an external Stripe Checkout page, then back to the app. It treats Android in the US differently: Stripe can process the payment inside the app.",
+      "items": [
+        { "title": "Detect the storefront", "text": "Stripe recommends reading StoreKit's Storefront property to know which App Store the app came from, then setting origin_context to mobile_app for an app-optimized Checkout." },
+        { "title": "Return to the app", "text": "A Universal Link is the success_url, with a fallback page if it fails. Access is granted on the server when the checkout.session.completed webhook arrives. Sessions expire after 24 hours." },
+        { "title": "Outside the US", "text": "The documented flow is for the US storefront. If you publish elsewhere, such as the UK, confirm the rules for your storefront before you link out." }
+      ],
+      "airbridgeNote": "Airbridge Core includes deferred deep links and short links, and measures web and app journeys for its four core ad channels.",
+      "airbridgeLink": { "href": "/en/product/deep-linking", "text": "Airbridge deep linking" }
+    },
+    {
+      "label": "Merchant of record",
+      "heading": { "grad": "Stripe Managed Payments or Paddle:", "rest": "who handles tax on web sales?" },
+      "lede": "On the App Store and Google Play, the store sells to the customer. On the web, you do, unless a merchant of record takes that role. Stripe offers it through Managed Payments; RevenueCat offers it through its Paddle Billing option.",
+      "items": [
+        { "title": "Stripe Managed Payments", "text": "3.5% per successful transaction, on top of processing, calculated on the full amount including indirect tax. Covers tax in 80+ countries, fraud, disputes and support. The Billing fee is still charged for subscriptions." },
+        { "title": "Its restrictions", "text": "Subscriptions must be created through Checkout or Payment Links. No Connect and no third-party tax integrations. Stripe documents a Managed Payments version of its app-to-web checkout." },
+        { "title": "Through RevenueCat", "text": "Choose Paddle Billing and Paddle is merchant of record. RevenueCat doesn't list Paddle's fees, and Paddle allows one product per purchase." }
+      ]
+    },
+    {
+      "label": "Attribution",
+      "heading": { "grad": "Attribution for web and app subscriptions:", "rest": "when you still need an MMP." },
+      "lede": "Moving sign-ups to the web makes attribution harder: the ad click, the app install and the payment can happen in three places. RevenueCat passes subscription events to <a href=\"/en/glossary/mobile-measurement-partner-mmp\">MMPs</a>. Stripe reports payments, not campaigns.",
+      "items": [
+        { "title": "From RevenueCat", "text": "Trials, conversions, renewals and cancellations go server-side to Airbridge and 12 other providers. Refunds and transfers are not sent to Airbridge." },
+        { "title": "From Stripe", "text": "Stripe's integration_identifier separates checkout conversion by integration. It doesn't link a payment to the ad that brought the user." },
+        { "title": "When an MMP is needed", "text": "Paid campaigns on several networks, SKAN on iOS, or links that carry a user from ad to web checkout to app. Airbridge doesn't document a Stripe integration, so plan revenue flow through RevenueCat." }
+      ],
+      "airbridgeNote": "Airbridge Core takes RevenueCat subscription events and measures Meta, Google Ads, Apple Ads and TikTok, from $40 a month.",
+      "airbridgeLink": { "href": "/en/product/integrations/revenuecat", "text": "Airbridge + RevenueCat" }
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "RevenueCat or Stripe", "rest": "for your subscriptions?" },
+    "items": [
+      { "title": "Should a UK app publisher use RevenueCat or Stripe to move sign-ups to the web?", "text": "Usually both: Stripe processes the web payment, RevenueCat keeps app and web entitlements in one place. Stripe's documented iOS app-to-web flow is for the US, so check UK storefront rules first. Managed Payments can handle VAT if you want Stripe as merchant of record." },
+      { "title": "Is RevenueCat Web Billing or Stripe Billing cheaper?", "text": "On RevenueCat Billing you pay RevenueCat's 1% plus Stripe processing. On Stripe Billing alone you pay 0.7% plus processing. Inside RevenueCat with Stripe Billing, you pay all three." },
+      { "title": "Which is better for an app sold only in the stores?", "text": "RevenueCat. Stripe doesn't process App Store or Google Play purchases, which is most of what RevenueCat tracks." },
+      { "title": "Which is better for a web-first product?", "text": "Stripe, if you can build entitlements from webhooks and want invoices, quotes or usage billing. Add RevenueCat when a mobile app needs to read the same subscription." },
+      { "title": "Do we need RevenueCat if we already use Stripe?", "text": "Only if you also sell in the app stores or want paywalls, experiments and subscription charts without building them. RevenueCat can run web billing on your Stripe account." },
+      { "title": "Which handles failed payments better?", "text": "For web subscriptions, Stripe's Smart Retries are part of Billing. For store subscriptions, RevenueCat reports billing issues and can forward them to partners." }
+    ]
+  },
+  "faq": [
+    { "q": "Is RevenueCat or Stripe cheaper?", "a": "They charge for different things. RevenueCat takes 1% of all tracked revenue from $2.5K a month. Stripe Billing takes 0.7% of subscription volume, and Stripe's card fee of 2.9% + $0.30 per domestic charge applies to every web payment either way." },
+    { "q": "Does RevenueCat charge extra for web purchases?", "a": "No. RevenueCat's docs say there are no additional RevenueCat fees for web purchases. Web revenue counts toward the same 1%, and Stripe or Paddle charge their own fees." },
+    { "q": "Do I pay Stripe Billing fees if I use RevenueCat?", "a": "Only if you choose Stripe Billing as the engine. With RevenueCat Billing, RevenueCat's docs list Stripe's processing fee and optional Stripe Tax, but not the 0.7% Billing fee." },
+    { "q": "Can Stripe be the merchant of record for my app?", "a": "For digital products on the web, yes, through Managed Payments at 3.5% per transaction on top of processing. It handles sales tax, VAT and GST in more than 80 countries." },
+    { "q": "Can iOS apps link to Stripe checkout?", "a": "Stripe documents it for iOS apps selling digital goods in the US: the app opens an external Checkout page and a Universal Link brings the buyer back. Its docs don't describe other storefronts." },
+    { "q": "Does Stripe track which ad brought a subscriber?", "a": "No. Stripe measures checkout conversion, not ad campaigns. RevenueCat forwards subscription events to attribution tools such as Airbridge; see <a href=\"/en/blog/does-revenuecat-do-attribution\">Does RevenueCat do attribution?</a>" },
+    { "q": "Does Airbridge integrate with Stripe?", "a": "Airbridge doesn't document a Stripe integration. It documents one with RevenueCat, which handles web purchases on Stripe. See the <a href=\"https://help.airbridge.io/en/guides/revenuecat\">RevenueCat guide</a>." }
+  ],
+  "related": [
+    { "label": "Adapty vs RevenueCat", "href": "/en/adapty-vs-revenuecat", "desc": "Two subscription backends" },
+    { "label": "Superwall vs RevenueCat", "href": "/en/superwall-vs-revenuecat", "desc": "Paywall layer vs backend" },
+    { "label": "AppsFlyer vs RevenueCat", "href": "/en/appsflyer-vs-revenuecat", "desc": "Attribution vs subscriptions" },
+    { "label": "Does web-to-app improve profitability?", "href": "/en/blog/does-web-to-app-improve-profitability", "desc": "The economics of web sign-ups" },
+    { "label": "Web-to-app vs app-to-web", "href": "/en/blog/web-to-app-vs-app-to-web", "desc": "Two ways to sell outside the store" },
+    { "label": "Connect Stripe revenue to ad campaigns", "href": "/en/blog/connect-stripe-revenue-ad-campaigns", "desc": "Tying web payments to ads" },
+    { "label": "Web-to-app attribution with web checkout", "href": "/en/blog/web-to-app-attribution-web-checkout", "desc": "Measuring web checkout funnels" },
+    { "label": "App store fee calculator", "href": "/en/app-store-fee-calculator", "desc": "What the stores take" }
+  ],
+  "sources": [
+    { "label": "RevenueCat pricing", "url": "https://www.revenuecat.com/pricing/" },
+    { "label": "RevenueCat web overview (billing engines and fees)", "url": "https://www.revenuecat.com/docs/web/overview" },
+    { "label": "RevenueCat attribution integrations", "url": "https://www.revenuecat.com/docs/integrations/attribution" },
+    { "label": "RevenueCat: Airbridge integration", "url": "https://www.revenuecat.com/docs/integrations/attribution/airbridge" },
+    { "label": "RevenueCat paywalls", "url": "https://www.revenuecat.com/docs/tools/paywalls" },
+    { "label": "RevenueCat experiments", "url": "https://www.revenuecat.com/docs/tools/experiments-v1" },
+    { "label": "RevenueCat Customer Center", "url": "https://www.revenuecat.com/docs/tools/customer-center" },
+    { "label": "RevenueCat charts", "url": "https://www.revenuecat.com/docs/dashboard-and-metrics/charts" },
+    { "label": "RevenueCat SDK installation", "url": "https://www.revenuecat.com/docs/getting-started/installation" },
+    { "label": "RevenueCat: connect a store", "url": "https://www.revenuecat.com/docs/projects/connect-a-store" },
+    { "label": "RevenueCat Rico", "url": "https://www.revenuecat.com/docs/tools/rico" },
+    { "label": "Stripe pricing", "url": "https://stripe.com/pricing" },
+    { "label": "Stripe card surcharges", "url": "https://stripe.com/pricing/local-payment-methods" },
+    { "label": "Stripe Billing pricing", "url": "https://stripe.com/billing/pricing" },
+    { "label": "Stripe Billing", "url": "https://stripe.com/billing" },
+    { "label": "Stripe: accept in-app purchases on iOS and Android", "url": "https://docs.stripe.com/mobile/digital-goods" },
+    { "label": "Stripe: digital goods on iOS with Checkout", "url": "https://docs.stripe.com/mobile/digital-goods/checkout" },
+    { "label": "Stripe customer portal", "url": "https://docs.stripe.com/customer-management" },
+    { "label": "Stripe Managed Payments docs", "url": "https://docs.stripe.com/payments/managed-payments" },
+    { "label": "Stripe Managed Payments", "url": "https://stripe.com/managed-payments" },
+    { "label": "Stripe Managed Payments pricing", "url": "https://support.stripe.com/questions/stripe-managed-payments-pricing-and-payment-methods" },
+    { "label": "Stripe SDKs", "url": "https://docs.stripe.com/sdks" },
+    { "label": "Airbridge Help Center: RevenueCat", "url": "https://help.airbridge.io/en/guides/revenuecat" },
+    { "label": "Airbridge pricing", "url": "https://www.airbridge.io/en/pricing" }
+  ]
+}

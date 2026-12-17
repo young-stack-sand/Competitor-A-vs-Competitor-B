@@ -1,0 +1,383 @@
+{
+  "slug": "purchasely-vs-adapty",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "Purchasely", "site": "purchasely.com" },
+  "b": { "name": "Adapty", "site": "adapty.io" },
+  "seo": {
+    "title": "Purchasely vs Adapty: Pricing & Features Comparison",
+    "description": "Purchasely vs Adapty for no-code paywalls: builders, A/B test statistics, and a quote-only price against Adapty's published 1% of revenue."
+  },
+  "author": { "name": "Hyunjong Choi", "role": "GTM Lead, Airbridge", "url": "https://www.linkedin.com/in/hyunjong-choi/" },
+  "disclosure": "Airbridge doesn't sell paywalls; it adds ad attribution next to tools like Purchasely and Adapty (with a documented Adapty integration), and every fact below comes from the two vendors' own pricing pages and docs.",
+  "hero": {
+    "label": "No-code paywall comparison",
+    "heading": { "grad": "Purchasely vs Adapty:", "rest": "no-code paywalls, A/B tests and pricing." },
+    "lede": "Both let a growth team design paywalls without an app release and test them against each other. The real split is the bill: Adapty prints its rate on the pricing page, while Purchasely sells on a tailored quote with no public price at all."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> pick Adapty if you want a published price (free under $5K a month, then 1% of tracked revenue) and a builder plus purchase backend you can start on today. Pick Purchasely if you want a sales-led contract, deeper experiment controls such as holdouts and pricing tests, and a paywall layer that sits on top of the purchase code you already run.",
+    "bullets": [
+      "<b>Purchasely</b> lists modules (Journeys, Paywalls, Web2App, Pulse AI, Analytics, SDK) on its pricing page but no prices, no billable unit and no free tier. Every deal starts with a demo.",
+      "<b>Adapty</b> Pro costs nothing while trailing 30-day revenue stays under $5K, then 1% of all tracked revenue, gross of store fees, every month after that.",
+      "<b>For no-code paywalls</b>, both have a visual builder with templates and Figma import. Adapty renders flows natively with no web views; Purchasely adds a Flow Composer with quizzes and lets a hand-coded paywall join a test.",
+      "<b>For A/B testing</b>, Purchasely documents pricing tests, a 5% default holdout and a seven-day winner rule. Adapty documents crossplacement tests and a Bayesian model that uses 14-day ARPU to forecast a year."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/purchasely-vs-adapty for a subscription app growth lead. Compare Purchasely and Adapty on no-code paywall building, A/B testing method, pricing (quote vs published revenue share), free options, observer mode and attribution integrations, and say which team each fits."
+  },
+  "priceStrip": {
+    "a": { "big": "Quote", "small": "no public price or free tier" },
+    "b": { "big": "1%", "small": "of tracked revenue, free under $5K/mo" }
+  },
+  "estimator": {
+    "heading": { "grad": "Purchasely vs Adapty cost calculator:", "rest": "what does the published side cost?" },
+    "lede": "Adapty bills a share of the revenue it tracks, so slide your monthly revenue to see its list price. Purchasely has no number to plug in, so it shows as Quote. The third box is what adding ad attribution with Airbridge Core would cost on top.",
+    "a": { "kind": "quote", "plan": "Tailored" },
+    "b": { "kind": "revShare", "pct": 1, "freeUpToMonthlyRevenue": 5000, "over": "all", "plan": "Pro" },
+    "airbridge": "addon",
+    "defaults": { "paidInstalls": 8000, "mau": 30000, "eventsPerDay": 6, "revenue": 20000 },
+    "footnote": "Adapty figure: 1% of the whole month's tracked revenue once the trailing 30 days pass $5K. After that first crossing, Adapty keeps charging 1% even in months that dip below $5K, which this calculator does not model. Add-ons such as Refund Saver or Attribution are extra. Purchasely publishes no price. The Airbridge box applies the data-point math from airbridge.io/pricing: active users times daily events per user times 2.4."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": { "grad": "How Adapty's bill grows", "rest": "next to Purchasely's quote." },
+    "lede": "Adapty's line is flat at zero, steps up when revenue clears $5K, then rises by $1 for every $100 you earn. Purchasely sits under the axis as a single quote band, because there is no published figure to draw. Use the line as a reference point when a Purchasely proposal arrives.",
+    "xUnit": "revenue",
+    "maxX": 100000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0.67,
+    "eventsPerDay": 6,
+    "volumes": [3000, 5000, 10000, 20000, 50000, 100000],
+    "assumption": "Monthly revenue on the x axis is gross tracked revenue, before the App Store or Google Play cut, which is what Adapty bills on.",
+    "footnote": "Adapty line: Pro plan, $0 up to $5K, then 1% of the full month's revenue. Purchasely band: tailored pricing, no published amount at any volume."
+  },
+  "pricing": {
+    "heading": { "grad": "Purchasely vs Adapty pricing:", "rest": "a tailored contract or a printed rate." },
+    "lede": "One vendor tells you the formula up front. The other asks you to talk to sales first.",
+    "cards": [
+      {
+        "co": "Purchasely",
+        "big": "Quote",
+        "small": "tailored, via demo",
+        "rows": [
+          ["Published price", "None. The pricing page leads to a demo request"],
+          ["Billable unit", "Not stated anywhere on the site"],
+          ["Free plan", "Not offered publicly"],
+          ["Sold separately", "Extended Targeting add-on; Web2App Funnels switched on by the account team"]
+        ]
+      },
+      {
+        "co": "Adapty Pro",
+        "big": "1%",
+        "small": "of monthly tracked revenue",
+        "rows": [
+          ["Free start", "$0 while trailing 30-day revenue is under $5K"],
+          ["Billed on", "Gross revenue Adapty tracks: subscriptions, renewals, one-time purchases"],
+          ["Builder only", "1% of flow revenue, for apps keeping their own purchase code"],
+          ["Add-ons", "Refund Saver 0.2% of revenue, Ads Manager 3.5% of ad spend, Attribution custom"]
+        ]
+      }
+    ],
+    "footnote": "Adapty Enterprise is custom-priced and adds a dedicated Slack channel, a success manager and US or EU data residency. If an Adapty payment fails, the SDK keeps processing purchases but dashboard access is restricted until billing is fixed."
+  },
+  "fit": {
+    "heading": { "grad": "Purchasely or Adapty:", "rest": "which paywall tool fits your team?" },
+    "aPoints": [
+      "Prefer a negotiated contract and a demo-led start",
+      "Want to test prices, not only designs, with In-App pricing tests",
+      "Need a holdout group kept out of every campaign to measure total lift",
+      "Already run purchases in-house or on another backend and only want the paywall layer"
+    ],
+    "bPoints": [
+      "Want to know the price before talking to anyone",
+      "Earn under $5K a month and want to start for free",
+      "Want a purchase backend, builder, A/B tests and revenue charts in one SDK",
+      "Ship on Unity, Kotlin Multiplatform or Capacitor"
+    ],
+    "both": [
+      "No-code paywall builder",
+      "Figma import",
+      "Paywall A/B tests",
+      "Observer mode on existing purchase code",
+      "Adjust, AppsFlyer and Branch"
+    ],
+    "neither": "Neither one tells you which ad campaign brought in the subscriber who paid. That is a job for a measurement partner that receives their subscription events.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/adapty", "text": "Airbridge + Adapty setup guide" }
+  },
+  "table": {
+    "heading": { "grad": "Purchasely vs Adapty features,", "rest": "for building and testing paywalls." },
+    "rows": [
+      {
+        "label": "No-code paywall builder",
+        "a": { "tier": { "label": "Core product", "kind": "all" }, "text": "20+ customizable templates, personalized paywalls" },
+        "b": { "tier": { "label": "Pro", "kind": "all" }, "text": "Flow & Paywall Builder; the legacy builder is frozen" }
+      },
+      {
+        "label": "Design import",
+        "a": { "tier": { "label": "Core product", "kind": "all" }, "text": "Figma to paywall" },
+        "b": { "tier": { "label": "Pro", "kind": "all" }, "text": "Import Figma frames, start from a template or a blank canvas" }
+      },
+      {
+        "label": "Multi-screen flows and quizzes",
+        "a": { "tier": { "label": "Core product", "kind": "all" }, "text": "Flow Composer; quiz answers become user insights" },
+        "b": { "tier": { "label": "Pro", "kind": "all" }, "text": "Onboardings with quizzes, variables and conditional navigation" }
+      },
+      {
+        "label": "How screens render",
+        "a": { "text": "Screens are placed by Placements in the app" },
+        "b": { "text": "Native rendering, no web views; needs SDK v4.0+" }
+      },
+      {
+        "label": "Hand-coded paywall in tests",
+        "a": { "tier": { "label": "Core product", "kind": "all" }, "text": "Bring Your Own Paywall can be a test variant" },
+        "b": { "tier": { "label": "Not documented", "kind": "none" }, "text": "Tests compare flows, paywalls and onboardings" }
+      },
+      {
+        "label": "A/B test types",
+        "a": { "tier": { "label": "Core product", "kind": "all" }, "text": "In-App experience tests and In-App pricing tests" },
+        "b": { "tier": { "label": "Pro", "kind": "all" }, "text": "Prices, design, copy, trial length; single or crossplacement" }
+      },
+      {
+        "label": "Test statistics",
+        "a": { "text": "Bayesian for conversion, Welch's test for revenue; winner after 7 days above 95%" },
+        "b": { "text": "Bayesian probability to be best; 14-day ARPU as a one-year proxy" }
+      },
+      {
+        "label": "Global holdout",
+        "a": { "tier": { "label": "Core product", "kind": "all" }, "text": "Default 5% of users kept out of all campaigns" },
+        "b": { "tier": { "label": "Not documented", "kind": "none" }, "text": "No app-wide holdout in the docs" }
+      },
+      {
+        "label": "Custom events as test KPI",
+        "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Part of Extended Targeting" },
+        "b": { "text": "Not listed as a KPI option" }
+      },
+      {
+        "label": "Run on your own purchase code",
+        "a": { "tier": { "label": "Default", "kind": "all" }, "text": "Observer mode is the default since SDK v6" },
+        "b": { "tier": { "label": "Builder only", "kind": "paid" }, "text": "1% of flow revenue, SDK in observer mode" }
+      },
+      {
+        "label": "Web checkout",
+        "a": { "tier": { "label": "On request", "kind": "addon" }, "text": "Web2App Funnels with Stripe only" },
+        "b": { "tier": { "label": "Pro", "kind": "all" }, "text": "Stripe, Paddle, PayPal, Solidgate, FastSpring" }
+      },
+      {
+        "label": "Revenue analytics and LTV",
+        "a": { "text": "Subscription analytics and flow analysis" },
+        "b": { "text": "Revenue charts plus predicted LTV for 3 to 24 months" }
+      },
+      {
+        "label": "Attribution partners",
+        "a": { "text": "Adjust, AppsFlyer, Branch" },
+        "b": { "text": "Nine, including Adjust, AppsFlyer, Branch and Airbridge" }
+      },
+      {
+        "label": "AI tools",
+        "a": { "text": "Pulse test ideas and variant generation; MCP in beta" },
+        "b": { "text": "AI Editor, MCP server, skills, AI Growth Autopilot" }
+      },
+      {
+        "label": "Price",
+        "a": { "tier": { "label": "Quote", "kind": "none" }, "text": "No published figure" },
+        "b": { "tier": { "label": "Published", "kind": "all" }, "text": "Free under $5K, then 1% of revenue" }
+      }
+    ],
+    "sourcesNote": "Purchasely facts come from its product pages and docs; Purchasely doesn't map features to plans publicly, so 'Core product' means documented without an add-on label. Adapty facts come from its pricing page and docs."
+  },
+  "deepDives": [
+    {
+      "label": "No-code paywalls",
+      "heading": { "grad": "Purchasely vs Adapty for no-code paywalls:", "rest": "how the builders differ." },
+      "lede": "This is the question most people search for. Both builders publish screens remotely, start from templates and accept Figma designs. The differences show up in how screens render, how multi-step flows work and what you can test.",
+      "items": [
+        { "title": "Adapty: native flows", "text": "Flows render natively through the SDK without web views, update without a release and can be rolled back from version history. An AI Editor restyles screens from a sentence or a screenshot." },
+        { "title": "Purchasely: screens plus journeys", "text": "The builder ships 20+ templates, and the Flow Composer chains screens with quizzes whose answers tailor later steps. Placements decide which screen appears where." },
+        { "title": "Mixing in code", "text": "Purchasely's Bring Your Own Paywall lets an in-house screen compete in a test. Adapty's docs describe tests between builder-made flows, paywalls and onboardings." }
+      ],
+      "airbridgeNote": "Whichever builder wins, Airbridge Core can tie the resulting subscriptions back to Meta, Google Ads, Apple Ads and TikTok campaigns.",
+      "airbridgeLink": { "href": "/en/glossary/paywall", "text": "What is a paywall?" }
+    },
+    {
+      "label": "A/B testing",
+      "heading": { "grad": "Optimizing paywalls:", "rest": "Purchasely and Adapty test methods." },
+      "lede": "Both use Bayesian statistics, but they decide winners differently. Purchasely waits for at least 7 full days and 100 conversions per variant before showing significance. Adapty forecasts a year of revenue from the first 14 days of ARPU.",
+      "items": [
+        { "title": "What you can test", "text": "Purchasely separates experience tests (different screens or flows) from pricing tests (different offerings on the same screen). Adapty tests prices, design, copy, trial periods and durations." },
+        { "title": "Across placements", "text": "Adapty's crossplacement tests keep a user in the same variant everywhere. Purchasely runs tests from a Campaign and can keep a 5% holdout out of all campaigns." },
+        { "title": "AI help", "text": "Purchasely Pulse suggests tests and drafts variant B. Adapty's AI Growth Autopilot loops from audit to test, with a person approving each change." }
+      ],
+      "airbridgeNote": "A test that lifts trials is only half the story if paid traffic is poor; Airbridge shows which channels those trials came from.",
+      "airbridgeLink": { "href": "/en/glossary/a-b-testing", "text": "A/B testing explained" }
+    },
+    {
+      "label": "Attribution",
+      "heading": { "grad": "Ad attribution:", "rest": "where each tool sends subscription events." },
+      "lede": "Neither tool attributes installs to ad campaigns on its own core plan. Purchasely documents server-side integrations with Adjust, AppsFlyer and Branch. Adapty lists nine partners and sells its own Attribution add-on for web-to-app campaigns.",
+      "items": [
+        { "title": "Purchasely", "text": "Store-generated Server Events reach integrations even when the app is closed. Screen views are not forwarded, so the app must send those itself." },
+        { "title": "Adapty", "text": "Partners such as Adjust, AppsFlyer and Branch can receive synthetic events that signal a trial survived its first days. Only one attribution source should be on at a time." },
+        { "title": "Adapty and Airbridge", "text": "The integration is two-way: Adapty shows Airbridge attribution on user profiles and sends trial, subscription and cancellation events back." }
+      ],
+      "airbridgeNote": "Airbridge Core includes up to two subscription integrations such as Adapty, from $40 a month with a 14-day free trial.",
+      "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/adapty", "text": "Connect Adapty to Airbridge" }
+    }
+  ],
+  "billing": {
+    "label": "What's billed",
+    "heading": { "grad": "What Purchasely and Adapty", "rest": "count toward your bill." },
+    "lede": "Adapty documents exactly which revenue it counts. Purchasely documents none of it, so each row on its side is a question for the sales call.",
+    "rows": [
+      {
+        "label": "Subscription revenue",
+        "a": { "tier": { "label": "Not published", "kind": "none" }, "text": "Ask how the quote is sized" },
+        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "1% of gross tracked revenue above the $5K mark" }
+      },
+      {
+        "label": "Renewals and one-time purchases",
+        "a": { "tier": { "label": "Not published", "kind": "none" }, "text": "No billing rules on the site" },
+        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "Counted in tracked revenue" }
+      },
+      {
+        "label": "Store commission",
+        "a": { "tier": { "label": "Not published", "kind": "none" }, "text": "Not stated" },
+        "b": { "tier": { "label": "Included", "kind": "paid" }, "text": "Revenue is measured before Apple or Google take their cut" }
+      },
+      {
+        "label": "Months below the threshold",
+        "a": { "tier": { "label": "Not published", "kind": "none" }, "text": "No free threshold" },
+        "b": { "tier": { "label": "Still billed", "kind": "paid" }, "text": "Once past $5K, 1% applies even if revenue falls back" }
+      },
+      {
+        "label": "Paywall-only use",
+        "a": { "tier": { "label": "Not published", "kind": "none" }, "text": "Observer mode has the same features as full mode" },
+        "b": { "tier": { "label": "Flow revenue", "kind": "paid" }, "text": "Builder only bills purchases starting on Adapty screens" }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core bills data points, not revenue: 500,000 are included for $40 a month.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/plans-and-payments", "text": "Airbridge plans and payments" }
+  },
+  "platforms": {
+    "label": "Platforms",
+    "heading": { "grad": "Purchasely vs Adapty SDKs", "rest": "and stores." },
+    "sdks": {
+      "a": ["iOS", "Android", "React Native", "Flutter", "Cordova"],
+      "b": ["iOS", "Android", "React Native", "Flutter", "Unity", "Kotlin Multiplatform", "Capacitor", "FlutterFlow"]
+    },
+    "rows": [
+      {
+        "label": "App stores",
+        "a": { "text": "Apple App Store and Google Play" },
+        "b": { "text": "Apple App Store, Google Play and custom other stores" }
+      },
+      {
+        "label": "Web payments",
+        "a": { "text": "Stripe" },
+        "b": { "text": "Stripe and Paddle, plus PayPal, Solidgate and FastSpring for web paywalls" }
+      },
+      {
+        "label": "Scope",
+        "a": { "text": "Built exclusively for mobile apps, per Purchasely" },
+        "b": { "text": "Mobile apps with web paywalls and a server-side API" }
+      }
+    ],
+    "note": "SDK lists come from each vendor's installation docs. Purchasely's iOS SDK covers Swift and Objective-C; Android covers Kotlin and Java."
+  },
+  "scenarios": {
+    "heading": { "grad": "Purchasely or Adapty", "rest": "for your situation?" },
+    "items": [
+      {
+        "title": "Which is better for no-code paywalls?",
+        "text": "Both let non-engineers ship screens without a release. Choose Adapty if native rendering and an AI editor matter most; choose Purchasely if you want quizzes inside flows and the option to test a coded screen against builder screens."
+      },
+      {
+        "title": "Which is better for optimizing mobile app paywalls?",
+        "text": "Purchasely gives you more experiment controls on paper: separate pricing tests, a global holdout and a strict seven-day rule. Adapty gives you faster reads, forecasting a year of revenue from 14 days of data, and keeps a user in one variant across placements."
+      },
+      {
+        "title": "Is there a free option?",
+        "text": "Adapty is free until trailing 30-day revenue tops $5K, with nearly every feature unlocked. Purchasely lists no free plan, so a small app has to go through sales to get a number."
+      },
+      {
+        "title": "Which is easier to budget for?",
+        "text": "Adapty: multiply your gross monthly revenue by 1% and add any add-ons. Purchasely: ask for the quote in writing, along with what unit it scales on and what happens when revenue grows."
+      },
+      {
+        "title": "Can I keep my current purchase backend?",
+        "text": "Yes, with either. Purchasely defaults to observer mode and keeps every no-code feature. Adapty's Builder only plan runs its SDK in observer mode and bills just the revenue that starts on its screens."
+      },
+      {
+        "title": "Which works with my attribution tool?",
+        "text": "Both send subscription events to Adjust, AppsFlyer and Branch. Adapty also documents Airbridge, Singular, Tenjin and others, plus a paid in-house Attribution add-on."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Purchasely or Adapty cheaper?",
+      "a": "Only Adapty can be priced without a call: $0 below $5K of monthly revenue, then 1% of the whole amount, so $20K a month costs $200. Purchasely's price is tailored and unpublished. Ask its team for a figure at your current and expected revenue and compare it with Adapty's line."
+    },
+    {
+      "q": "Does Purchasely have a free plan?",
+      "a": "Not a public one. The pricing page shows product modules and a request for a tailored demo, with no free tier and no stated billable unit."
+    },
+    {
+      "q": "What does Adapty count as revenue?",
+      "a": "Everything it tracks in a billing month: subscriptions, renewals and one-time purchases, in USD and before Apple, Google, Stripe or other platforms take their share. Adapty doesn't process payments itself."
+    },
+    {
+      "q": "Which has better A/B testing for paywalls?",
+      "a": "They take different routes. Purchasely uses a Bayesian test for conversion and Welch's test for revenue metrics, and declares a winner after a variant holds above 95% for seven days. Adapty reports each variant's probability to be best, with prediction intervals, from ARPU after 14 days."
+    },
+    {
+      "q": "Can I use Purchasely or Adapty with Figma?",
+      "a": "Yes. Purchasely lists Figma to paywall as a product module. Adapty's Flow & Paywall Builder can import Figma frames as a starting point."
+    },
+    {
+      "q": "Do Purchasely and Adapty do attribution?",
+      "a": "They forward subscription events to <a href=\"/en/glossary/mobile-measurement-partner-mmp\">mobile measurement partners</a>. Purchasely documents Adjust, AppsFlyer and Branch. Adapty documents nine partners including Airbridge, and sells an Attribution add-on for web-to-app campaigns."
+    },
+    {
+      "q": "Does Airbridge integrate with Purchasely?",
+      "a": "Airbridge doesn't document a Purchasely integration. It documents integrations with Adapty, RevenueCat and Superwall, and Airbridge Core includes up to two of them."
+    }
+  ],
+  "related": [
+    { "label": "Superwall vs Purchasely", "href": "/en/superwall-vs-purchasely", "desc": "Paywall builders and billing models" },
+    { "label": "Purchasely vs RevenueCat", "href": "/en/purchasely-vs-revenuecat", "desc": "Paywall layer on a purchase backend" },
+    { "label": "Adapty vs Superwall", "href": "/en/adapty-vs-superwall", "desc": "Two published revenue shares" },
+    { "label": "Adapty vs RevenueCat", "href": "/en/adapty-vs-revenuecat", "desc": "Subscription backends compared" },
+    { "label": "Top paywall builders for subscription apps", "href": "/en/blog/top-3-paywall-builder-solutions-for-subscription-apps", "desc": "A shortlist of paywall tools" },
+    { "label": "Airbridge and Adapty", "href": "/en/blog/airbridge-adapty-integration", "desc": "How the integration works" },
+    { "label": "Paywall A/B tests: setup and duration", "href": "/en/blog/ab-test-paywall-setup-duration-results", "desc": "How long to run a paywall test" }
+  ],
+  "sources": [
+    { "label": "Purchasely pricing", "url": "https://www.purchasely.com/pricing" },
+    { "label": "Purchasely homepage and product modules", "url": "https://www.purchasely.com/" },
+    { "label": "Purchasely paywall builder", "url": "https://www.purchasely.com/paywall-builder" },
+    { "label": "Purchasely paywall A/B testing", "url": "https://www.purchasely.com/product/paywall-ab-testing" },
+    { "label": "Purchasely docs: A/B tests", "url": "https://docs.purchasely.com/docs/ab-tests.md" },
+    { "label": "Purchasely docs: placements", "url": "https://docs.purchasely.com/docs/displaying-screens-placements.md" },
+    { "label": "Purchasely docs: flows", "url": "https://docs.purchasely.com/docs/flows.md" },
+    { "label": "Purchasely docs: running modes", "url": "https://docs.purchasely.com/docs/running-modes.md" },
+    { "label": "Purchasely docs: Web2App capabilities", "url": "https://docs.purchasely.com/docs/web2app-capabilities-and-limitations.md" },
+    { "label": "Purchasely docs: data stack integrations", "url": "https://docs.purchasely.com/docs/data-stack-integrations.md" },
+    { "label": "Purchasely docs: SDK installation", "url": "https://docs.purchasely.com/docs/sdk-installation.md" },
+    { "label": "Purchasely docs: MCP", "url": "https://docs.purchasely.com/docs/mcp.md" },
+    { "label": "Adapty pricing", "url": "https://adapty.io/pricing/" },
+    { "label": "Adapty homepage", "url": "https://adapty.io/" },
+    { "label": "Adapty docs home", "url": "https://adapty.io/docs/" },
+    { "label": "Adapty Flow & Paywall Builder", "url": "https://adapty.io/docs/adapty-flow-builder" },
+    { "label": "Adapty legacy Paywall Builder", "url": "https://adapty.io/docs/adapty-paywall-builder" },
+    { "label": "Adapty A/B tests", "url": "https://adapty.io/docs/ab-tests" },
+    { "label": "Adapty A/B test maths", "url": "https://adapty.io/docs/maths-behind-it" },
+    { "label": "Adapty predicted LTV", "url": "https://adapty.io/docs/predicted-ltv-and-revenue" },
+    { "label": "Adapty web paywall", "url": "https://adapty.io/docs/web-paywall" },
+    { "label": "Adapty attribution integrations", "url": "https://adapty.io/docs/attribution-integration" },
+    { "label": "Adapty Airbridge integration", "url": "https://adapty.io/docs/airbridge" },
+    { "label": "Adapty Attribution add-on", "url": "https://adapty.io/docs/user-acquisition" },
+    { "label": "Airbridge Help Center: Adapty", "url": "https://help.airbridge.io/en/guides/adapty" },
+    { "label": "Airbridge Help Center: plans and payments", "url": "https://help.airbridge.io/en/guides/plans-and-payments" }
+  ]
+}

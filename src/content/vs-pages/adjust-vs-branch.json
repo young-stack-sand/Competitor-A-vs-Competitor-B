@@ -1,0 +1,894 @@
+{
+  "slug": "adjust-vs-branch",
+  "locale": "en",
+  "category": "MMP",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "Adjust",
+    "site": "adjust.com"
+  },
+  "b": {
+    "name": "Branch",
+    "site": "branch.io"
+  },
+  "seo": {
+    "title": "Adjust vs Branch: Pricing & Features Comparison",
+    "description": "Adjust vs Branch: two quote-priced MMPs compared on fraud prevention, CTV measurement, deep links, plan limits and what you can price before a sales call."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge competes with Adjust and Branch for mobile measurement budgets. What this page says about them is drawn from their own pricing pages, help centers and developer docs, all listed under Sources.",
+  "hero": {
+    "label": "MMP comparison",
+    "heading": {
+      "grad": "Adjust vs Branch:",
+      "rest": "fraud, CTV and quote-only pricing."
+    },
+    "lede": "Neither vendor prints a price for its paid tiers, so the comparison turns on what each one bundles. Adjust sells fraud, CTV and PC measurement as separate Growth Solutions. Branch folds fraud into its middle tier and keeps CTV for Enterprise."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> choose Adjust if you want to start free (up to 1,500 conversions a month in year one) and add fraud, CTV or console measurement one module at a time. Choose Branch if deep links across email, SMS, social and QR are central and you want fraud prevention bundled into Essentials rather than bought separately.",
+    "bullets": [
+      "<b>Adjust</b> has a free Base package for up to 1,500 conversions a month during the first year. Core and Enterprise are priced on request.",
+      "<b>Branch</b> lists Basics, Essentials and Enterprise with no prices, and counts usage in volume credits or monthly active users.",
+      "<b>Fraud:</b> Adjust's Fraud Prevention Suite is a paid add-on. Branch includes fraud protection from Essentials, with AI-generated rules from Ivy.",
+      "<b>CTV:</b> Adjust sells CTV AdVision as an add-on; Branch keeps household-level CTV attribution for Enterprise.",
+      "<b>Running only Meta, Google Ads, Apple Ads and TikTok?</b> Airbridge Core covers those four from $40 a month, with no sales call."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/adjust-vs-branch for a mobile growth lead. Compare Adjust and Branch on how transparent their pricing is, free tiers, plan limits, fraud prevention, CTV and PC/console measurement, deep linking and attribution accuracy, and say which team each one suits. Mention the published-price alternative the page lists."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "Free",
+      "small": "to 1,500 a month in year one, then a quote"
+    },
+    "b": {
+      "big": "Quote",
+      "small": "Basics, Essentials and Enterprise"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "Adjust vs Branch cost calculator:",
+      "rest": "where does a published number exist?"
+    },
+    "lede": "With two quote-based vendors, the calculator mostly tells you when you'll need a sales call. Adjust's free tier has a published ceiling; Branch publishes none. Airbridge Core is estimated from users and events, as on the Airbridge pricing page.",
+    "a": {
+      "kind": "tiers",
+      "unit": "paidInstalls",
+      "tiers": [
+        {
+          "upTo": 1500,
+          "monthly": 0,
+          "name": "Base, free in year one"
+        },
+        {
+          "upTo": 20833,
+          "monthly": null,
+          "name": "Core"
+        },
+        {
+          "upTo": 208333,
+          "monthly": null,
+          "name": "No published tier"
+        },
+        {
+          "upTo": null,
+          "monthly": null,
+          "name": "Enterprise"
+        }
+      ]
+    },
+    "b": {
+      "kind": "quote",
+      "plan": "Basics"
+    },
+    "airbridge": "compare",
+    "defaults": {
+      "paidInstalls": 15000,
+      "mau": 30000,
+      "eventsPerDay": 6,
+      "revenue": 0
+    },
+    "footnote": "Adjust's tier limits are annual on its pricing page (Core up to 250,000 conversions a year, Enterprise from 2.5 million) and are shown here per month. Branch is shown on Basics, which comes with a 30-day trial; no Branch tier has a published price. Airbridge's estimate is monthly active users × events per day × 2.4 data points, and Core measures Meta, Google Ads, Apple Ads and TikTok."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "Adjust vs Branch pricing:",
+      "rest": "two quotes, different meters."
+    },
+    "lede": "You will negotiate with both. What you can pin down beforehand is the unit each one counts and what sits outside the package.",
+    "cards": [
+      {
+        "co": "Adjust Base, Core, Enterprise",
+        "big": "Free",
+        "small": "Base, then priced on request",
+        "rows": [
+          [
+            "Free start",
+            "Base: up to 1,500 conversions a month for the first year"
+          ],
+          [
+            "Meter",
+            "Attributions and reattributions; on iOS, SKAN conversions if that count is higher"
+          ],
+          [
+            "Package sizes",
+            "Core to 250,000 conversions a year; Enterprise above 2.5 million"
+          ],
+          [
+            "Outside the package",
+            "Fraud, CTV, PC and console, web, subscriptions and incrementality are Growth Solutions"
+          ]
+        ]
+      },
+      {
+        "co": "Branch Basics, Essentials, Enterprise",
+        "big": "Quote",
+        "small": "on every tier",
+        "rows": [
+          [
+            "Free start",
+            "30-day self-serve trial of Basics, card needed to sign up"
+          ],
+          [
+            "Meter",
+            "Volume credits for end-user actions, or monthly active users on some contracts"
+          ],
+          [
+            "Package sizes",
+            "Not published; Basics allows 3 ad partners, Essentials removes the cap"
+          ],
+          [
+            "Outside Basics",
+            "Fraud protection and multi-touch need Essentials; CTV/OTT needs Enterprise"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Adjust's package volumes come from its pricing page as it appears in search results, since the page blocks automated reading. Branch's meters come from its billing help articles. Confirm both in writing before you sign."
+  },
+  "fit": {
+    "heading": {
+      "grad": "Adjust or Branch:",
+      "rest": "which matches how you grow?"
+    },
+    "aPoints": [
+      "You're under 1,500 conversions a month and want a free first year",
+      "You ship on Steam, Epic, PlayStation, Nintendo or Xbox as well as mobile",
+      "You'd rather buy fraud, CTV or incrementality as separate line items",
+      "You need data kept in the US, the EEA, Turkey or Saudi Arabia"
+    ],
+    "bPoints": [
+      "Email, SMS, social, referral and QR links bring in a large share of users",
+      "You want fraud prevention included once you reach Essentials",
+      "You want to test fraud rules in Tag mode before switching them to Block",
+      "Roku or other TV apps matter, and you're already talking Enterprise"
+    ],
+    "both": [
+      "Deferred deep linking",
+      "Branded short links",
+      "SKAN 4",
+      "CTV measurement",
+      "AI assistant",
+      "Unity, Flutter, React Native"
+    ],
+    "neither": "If your budget sits on Meta, Google Ads, Apple Ads and TikTok, two enterprise quotes may be more than you need.",
+    "airbridgeLink": {
+      "href": "/en/pricing",
+      "text": "See Airbridge's published pricing"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "Adjust vs Branch features,",
+      "rest": "tier by tier."
+    },
+    "rows": [
+      {
+        "label": "Price on the website",
+        "a": {
+          "tier": {
+            "label": "Base free",
+            "kind": "all"
+          },
+          "text": "Core and Enterprise on request"
+        },
+        "b": {
+          "tier": {
+            "label": "Quote",
+            "kind": "none"
+          },
+          "text": "None of the three tiers shows a price"
+        }
+      },
+      {
+        "label": "Usage meter",
+        "a": {
+          "text": "Conversions: attributions plus reattributions"
+        },
+        "b": {
+          "text": "Volume credits or MAU"
+        }
+      },
+      {
+        "label": "Partner limits",
+        "a": {
+          "text": "No partner cap listed per package"
+        },
+        "b": {
+          "tier": {
+            "label": "Basics",
+            "kind": "paid"
+          },
+          "text": "Three ad partners; unlimited from Essentials"
+        }
+      },
+      {
+        "label": "Fraud prevention",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Fraud Prevention Suite: anonymous-IP and click-injection filters"
+        },
+        "b": {
+          "tier": {
+            "label": "Essentials+",
+            "kind": "paid"
+          },
+          "text": "Pre-attribution blocking with hygiene and custom rules"
+        }
+      },
+      {
+        "label": "AI-generated fraud rules",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "No equivalent in the help center"
+        },
+        "b": {
+          "text": "Ivy Intelligent Protection reviews traffic every three hours"
+        }
+      },
+      {
+        "label": "Rejection reporting",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Rejection reason sent for each blocked install"
+        },
+        "b": {
+          "tier": {
+            "label": "Essentials+",
+            "kind": "paid"
+          },
+          "text": "Fraud reporting, Quality Score and a rule audit log"
+        }
+      },
+      {
+        "label": "CTV measurement",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "CTV AdVision: CTV-to-mobile and CTV-to-CTV"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "TV-to-TV, TV-to-web and web-to-TV by household"
+        }
+      },
+      {
+        "label": "PC and console",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Steam, Epic, PlayStation, Nintendo, Xbox"
+        },
+        "b": {
+          "text": "macOS and Windows SDKs; consoles via connected SDK or S2S"
+        }
+      },
+      {
+        "label": "Deep links",
+        "a": {
+          "tier": {
+            "label": "TrueLink Base",
+            "kind": "all"
+          },
+          "text": "Deep links, deferred deep links, branded short links"
+        },
+        "b": {
+          "text": "Branch's core product, with a Link Validator and bulk CSV creation"
+        }
+      },
+      {
+        "label": "QR codes",
+        "a": {
+          "tier": {
+            "label": "Core",
+            "kind": "paid"
+          },
+          "text": "QR code API in TrueLink Core Starter"
+        },
+        "b": {
+          "text": "Dynamic, brandable codes; API on select Enterprise plans"
+        }
+      },
+      {
+        "label": "SKAN 4",
+        "a": {
+          "text": "Conversion Hub suggests mappings with machine learning"
+        },
+        "b": {
+          "text": "Postbacks checked against Apple's signature; configurable 24-hour timer"
+        }
+      },
+      {
+        "label": "Multi-touch attribution",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not listed in Adjust's package descriptions"
+        },
+        "b": {
+          "tier": {
+            "label": "Essentials+",
+            "kind": "paid"
+          },
+          "text": "Not on Basics"
+        }
+      },
+      {
+        "label": "Incrementality",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "InSight, with synthetic control groups"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "No incrementality product on the pricing page"
+        }
+      },
+      {
+        "label": "Data residency",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "US, EEA, Turkey or Saudi Arabia"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "States ISO 27001 certification and encryption"
+        }
+      },
+      {
+        "label": "AI assistant",
+        "a": {
+          "text": "Growth Copilot (early access) and Adjust MCP"
+        },
+        "b": {
+          "tier": {
+            "label": "Essentials+",
+            "kind": "paid"
+          },
+          "text": "Ivy; core analytics open to every user"
+        }
+      }
+    ],
+    "sourcesNote": "Adjust from adjust.com/pricing and help.adjust.com; Branch from branch.io/pricing, its product pages and help.branch.io. Rows without a badge are features the vendor describes without tying them to a plan."
+  },
+  "deepDives": [
+    {
+      "label": "Fraud prevention",
+      "heading": {
+        "grad": "Fraud prevention:",
+        "rest": "Branch's Ivy vs Adjust's Fraud Prevention Suite."
+      },
+      "lede": "Both block <a href=\"/en/glossary/mobile-ad-fraud\">ad fraud</a> before an install is credited, so a rejected install shouldn't be billed. They differ in how the rules get written and in how you pay for them.",
+      "items": [
+        {
+          "title": "Adjust",
+          "text": "A paid Growth Solution. It filters anonymous IPs on installs and post-install events, filters <a href=\"/en/glossary/click-injection\">click injection</a> on Android, and attaches a rejection reason to every blocked install."
+        },
+        {
+          "title": "Branch",
+          "text": "Bundled from Essentials. Ivy Intelligent Protection studies traffic every three hours, writes rules for new patterns and retires them when the threat fades. Branch says it blocks about 7.5 billion events a day."
+        },
+        {
+          "title": "How to compare",
+          "text": "Run a week of traffic through each in report-only mode (Branch calls it Tag mode) and compare which publishers get flagged, not just how many installs."
+        }
+      ],
+      "airbridgeNote": "Fraud protection is part of Airbridge's Growth plan.",
+      "airbridgeLink": {
+        "href": "/en/product/fraud-protection",
+        "text": "Airbridge fraud protection"
+      }
+    },
+    {
+      "label": "CTV",
+      "heading": {
+        "grad": "CTV and TV apps:",
+        "rest": "add-on vs Enterprise tier."
+      },
+      "lede": "Both measure <a href=\"/en/glossary/connected-tv-ctv\">connected TV</a>, but you buy it differently. At Adjust it's a module you add to a package; at Branch it comes with the top tier.",
+      "items": [
+        {
+          "title": "Adjust CTV AdVision",
+          "text": "Measures CTV-to-mobile and CTV-to-CTV with its own dashboard, across Android TV, Apple TV, Fire TV, Roku, Vizio, Tizen and webOS."
+        },
+        {
+          "title": "Branch CTV",
+          "text": "Household-level attribution with a 1-, 2- or 3-day window. SDKs run on Roku, Fire TV, Android TV and Apple TV; Branch says it was the first measurement partner to offer Roku attribution."
+        },
+        {
+          "title": "Watch the IP",
+          "text": "Branch matches a household on shared IP. In server-to-server setups, campaigns get no attribution unless the viewer's IP is passed."
+        }
+      ]
+    },
+    {
+      "label": "Price transparency",
+      "heading": {
+        "grad": "Quote vs quote:",
+        "rest": "what you can know before the sales call."
+      },
+      "lede": "Neither publishes a paid price, but they disclose different things. Use what is public to shape the questions you bring to each sales call.",
+      "items": [
+        {
+          "title": "Adjust discloses",
+          "text": "Package volume bands, a free first year under 1,500 conversions a month, and a billing rule: per channel, SKAN or attribution count, whichever is higher."
+        },
+        {
+          "title": "Branch discloses",
+          "text": "Plan gates (partner caps, fraud on Essentials, CTV on Enterprise) and its meters, but no volume bands and no list of actions excluded from credits."
+        },
+        {
+          "title": "Ask both",
+          "text": "Quote the same volume, list each add-on as its own line, and state the overage rate if you outgrow the package mid-contract."
+        }
+      ],
+      "airbridgeNote": "Airbridge publishes its entry price: Core is $40 a month with 500,000 data points, then $0.0001 per data point.",
+      "airbridgeLink": {
+        "href": "https://help.airbridge.io/en/guides/plans-and-payments",
+        "text": "Airbridge plans and limits"
+      }
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "Adjust or Branch",
+      "rest": "for your team?"
+    },
+    "items": [
+      {
+        "title": "Which is better for deep linking and cross-platform measurement?",
+        "text": "For links, Branch: routing across email, SMS, social and QR is what it's built around. For measurement beyond phones, Adjust covers PC and console with an add-on, while Branch adds desktop SDKs and CTV on Enterprise."
+      },
+      {
+        "title": "Which is more accurate for mobile attribution?",
+        "text": "Neither publishes an accuracy rate. What changes your numbers is fraud filtering before attribution, how SKAN postbacks are validated and how deferred matches work. Adjust's Optimized Deferred Deep Linking, for one, is off by default."
+      },
+      {
+        "title": "Which should a startup pick?",
+        "text": "Adjust, if you're under 1,500 conversions a month: Base is free for the first year. Branch's Basics trial lasts 30 days and needs a card, and its three-partner cap tends to bite once you add Apple Ads or a network."
+      },
+      {
+        "title": "Which is better for a gaming studio?",
+        "text": "Adjust, if your game also ships on Steam or consoles: its PC and Console module covers Steam, Epic, PlayStation, Nintendo and Xbox. Branch's Unity plugin doesn't yet support SKAN 4, which matters for iOS games."
+      },
+      {
+        "title": "Which suits a fintech app worried about fraud?",
+        "text": "Branch bundles fraud from Essentials and can estimate a rule's impact before it blocks anything. Adjust sells fraud as an add-on and offers data residency in four regions, which compliance teams may ask about."
+      },
+      {
+        "title": "Which fits a streaming or TV app?",
+        "text": "Both measure CTV. Adjust's add-on names Vizio, Tizen and webOS alongside the big four; Branch reaches Samsung and LG sets through a connected SDK or server-to-server, measures by household, and needs an Enterprise contract."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Adjust or Branch cheaper?",
+      "a": "There's no list price to compare above Adjust's free Base package. Adjust is free up to 1,500 conversions a month in the first year; Branch has no free plan, only a 30-day Basics trial. Get both quotes at the same volume, with fraud and CTV priced as separate lines."
+    },
+    {
+      "q": "What are Branch's pricing plans?",
+      "a": "Basics, Essentials and Enterprise. Basics allows three ad partners, three data-partner webhooks and three ad-partner postbacks. Essentials lifts those limits and adds fraud protection, multi-touch attribution and LTV tracking. Enterprise adds CTV/OTT, predictive LTV and advanced SKAN modeling."
+    },
+    {
+      "q": "Does Adjust include fraud prevention?",
+      "a": "Not in the base packages. The Fraud Prevention Suite is one of Adjust's paid Growth Solutions. Branch includes fraud protection from Essentials upward."
+    },
+    {
+      "q": "How do OneLink, Branch and Adjust compare for links?",
+      "a": "OneLink is AppsFlyer's link product. Adjust's equivalent is TrueLink, with deep links, deferred links and branded short links from Base and QR and link APIs from Core. Branch links route by device, install status and channel, with a validator for pre-launch tests. Our Branch vs AppsFlyer page covers OneLink."
+    },
+    {
+      "q": "Which one has a free plan?",
+      "a": "Adjust does: Base is free up to 1,500 conversions a month for the first year. Branch lists no permanent free plan."
+    },
+    {
+      "q": "Do they bill on the same unit?",
+      "a": "No. Adjust counts attributions and reattributions, and on iOS uses SKAN conversions per channel when that count is higher. Branch counts volume credits (end-user actions tracked, attributed and reported) or monthly active users, depending on the contract."
+    },
+    {
+      "q": "Is there an option with a published price?",
+      "a": "Yes. Airbridge Core costs from $40 a month, with 500,000 data points and a 14-day free trial, and measures Meta, Google Ads, Apple Ads and TikTok. Fraud protection and 330+ networks are on its Growth plan."
+    }
+  ],
+  "related": [
+    {
+      "label": "Branch vs AppsFlyer",
+      "href": "/en/branch-vs-appsflyer",
+      "desc": "Deep linking, partner caps and a published rate"
+    },
+    {
+      "label": "AppsFlyer vs Adjust",
+      "href": "/en/appsflyer-vs-adjust",
+      "desc": "Per-conversion pricing and plans"
+    },
+    {
+      "label": "Adjust vs Kochava",
+      "href": "/en/adjust-vs-kochava",
+      "desc": "Another Adjust comparison"
+    },
+    {
+      "label": "Airbridge vs Adjust",
+      "href": "/en/compare/airbridge-vs-adjust",
+      "desc": "How Airbridge compares with Adjust"
+    },
+    {
+      "label": "Airbridge vs Branch",
+      "href": "/en/compare/airbridge-vs-branch",
+      "desc": "How Airbridge compares with Branch"
+    },
+    {
+      "label": "AppsFlyer vs Adjust vs Branch",
+      "href": "/en/blog/appsflyer-vs-adjust-vs-branch-small-subscription-apps",
+      "desc": "Three-way view for small subscription apps"
+    },
+    {
+      "label": "MMP pricing transparency",
+      "href": "/en/blog/mmp-pricing-transparency",
+      "desc": "Why so many MMPs quote instead of list"
+    },
+    {
+      "label": "Ad fraud in mobile",
+      "href": "/en/blog/ad-fraud-in-mobile",
+      "desc": "Common fraud types and how they're caught"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Adjust pricing (Base, Core, Enterprise)",
+      "url": "https://www.adjust.com/pricing/"
+    },
+    {
+      "label": "Adjust Help Center: billable conversions",
+      "url": "https://help.adjust.com/en/article/manage-invoices"
+    },
+    {
+      "label": "Adjust Fraud Prevention Suite",
+      "url": "https://help.adjust.com/en/article/fraud-prevention-features"
+    },
+    {
+      "label": "Adjust CTV AdVision",
+      "url": "https://help.adjust.com/en/article/ctv-advision"
+    },
+    {
+      "label": "Adjust PC and console measurement",
+      "url": "https://help.adjust.com/en/article/measurement-for-pc-and-console-games"
+    },
+    {
+      "label": "Adjust TrueLink",
+      "url": "https://help.adjust.com/en/article/truelink-adjusts-deep-linking-solution"
+    },
+    {
+      "label": "Adjust Optimized Deferred Deep Linking",
+      "url": "https://help.adjust.com/en/article/optimized-deferred-deep-linking-oddl"
+    },
+    {
+      "label": "Adjust SKAN Conversion Hub Smart setup",
+      "url": "https://help.adjust.com/en/article/conversion-hub-smart-setup"
+    },
+    {
+      "label": "Adjust InSight",
+      "url": "https://help.adjust.com/en/article/insight"
+    },
+    {
+      "label": "Adjust Data Residency",
+      "url": "https://help.adjust.com/en/article/data-residency"
+    },
+    {
+      "label": "Adjust Growth Copilot",
+      "url": "https://help.adjust.com/en/article/growth-copilot"
+    },
+    {
+      "label": "Adjust MCP",
+      "url": "https://help.adjust.com/en/article/adjust-mcp"
+    },
+    {
+      "label": "Adjust developer docs: SDKs",
+      "url": "https://dev.adjust.com/en/sdk/"
+    },
+    {
+      "label": "Branch pricing",
+      "url": "https://www.branch.io/pricing/"
+    },
+    {
+      "label": "Branch Help: how billing works",
+      "url": "https://help.branch.io/using-branch/docs/how-billing-works"
+    },
+    {
+      "label": "Branch Help: billing and usage",
+      "url": "https://help.branch.io/account-hub/billing-usage-new"
+    },
+    {
+      "label": "Branch fraud protection and Ivy Intelligent Protection",
+      "url": "https://www.branch.io/products/fraud-protection/"
+    },
+    {
+      "label": "Branch Ivy AI",
+      "url": "https://www.branch.io/products/ivyai/"
+    },
+    {
+      "label": "Branch CTV attribution",
+      "url": "https://www.branch.io/products/ctv-attribution/"
+    },
+    {
+      "label": "Branch Help: household measurement",
+      "url": "https://help.branch.io/marketer-hub/docs/household-measurement"
+    },
+    {
+      "label": "Branch Help: SKAdNetwork",
+      "url": "https://help.branch.io/marketer-hub/skadnetwork"
+    },
+    {
+      "label": "Branch deep linking",
+      "url": "https://www.branch.io/deep-linking/"
+    },
+    {
+      "label": "Branch QR codes",
+      "url": "https://www.branch.io/qr-codes/"
+    },
+    {
+      "label": "Branch Help: native SDKs",
+      "url": "https://help.branch.io/developer-hub/native-sdks-overview"
+    },
+    {
+      "label": "Branch Help: plugins and SDK wrappers",
+      "url": "https://help.branch.io/developer-hub/category/plugins-and-sdk-wrappers"
+    },
+    {
+      "label": "Branch homepage (security, products)",
+      "url": "https://www.branch.io/"
+    },
+    {
+      "label": "Airbridge pricing",
+      "url": "https://www.airbridge.io/en/pricing"
+    },
+    {
+      "label": "Airbridge Help Center: plans, plan limits and payment",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ],
+  "packages": {
+    "label": "Branch plans",
+    "heading": {
+      "grad": "Branch pricing plans:",
+      "rest": "Basics, Essentials and Enterprise."
+    },
+    "lede": "Branch tells you what each tier unlocks but not what it costs. Here is the published gate list, so you can tell which tier your quote should be for.",
+    "plans": [
+      "Basics",
+      "Essentials",
+      "Enterprise"
+    ],
+    "rows": [
+      {
+        "label": "Price",
+        "cells": [
+          "Quote (30-day trial)",
+          "Quote",
+          "Quote"
+        ]
+      },
+      {
+        "label": "Ad partners",
+        "cells": [
+          "3",
+          "Unlimited",
+          "Unlimited"
+        ]
+      },
+      {
+        "label": "Webhooks and postbacks",
+        "cells": [
+          "3 data-partner webhooks, 3 ad-partner postbacks",
+          "Unlimited",
+          "Unlimited"
+        ]
+      },
+      {
+        "label": "Custom ad partners",
+        "cells": [
+          "Not listed",
+          "Up to 25",
+          "Unlimited"
+        ]
+      },
+      {
+        "label": "Measurement",
+        "cells": [
+          "Initial install measurement, real-time insights, dashboards",
+          "Cross-channel ROI, multi-touch, LTV and retention, SKAN navigation",
+          "Predictive LTV, click-to-loyal-customer paths, advanced SKAN modeling"
+        ]
+      },
+      {
+        "label": "Fraud",
+        "cells": [
+          "Not listed",
+          "Fraud protection and fraud reporting",
+          "Included"
+        ]
+      },
+      {
+        "label": "CTV/OTT",
+        "cells": [
+          "No",
+          "No",
+          "Yes"
+        ]
+      },
+      {
+        "label": "Ivy AI",
+        "cells": [
+          "Core analytics",
+          "Personalized insights, dashboard creation",
+          "Included"
+        ]
+      }
+    ],
+    "addonsHeading": "Features Branch labels premium or reserves for select Enterprise plans",
+    "addons": [
+      {
+        "name": "CTV/OTT attribution",
+        "text": "Described on the pricing page as a premium feature, available on Enterprise only."
+      },
+      {
+        "name": "QR Code API",
+        "text": "Programmatic QR images with custom colors, size and logo, on select Enterprise plans."
+      },
+      {
+        "name": "Journeys targeting and A/B tests",
+        "text": "Audience targeting and testing for web-to-app banners, described by Branch as premium."
+      }
+    ],
+    "note": "From branch.io/pricing and Branch help pages. Branch doesn't say whether the premium items are priced separately or included in a tier, so ask which applies to your contract.",
+    "addonsBadge": ""
+  },
+  "platforms": {
+    "label": "Platforms",
+    "heading": {
+      "grad": "Adjust vs Branch SDKs:",
+      "rest": "phones, desktops, consoles and TVs."
+    },
+    "sdks": {
+      "a": [
+        "Android",
+        "iOS",
+        "Unity",
+        "Flutter",
+        "React Native",
+        "Cordova",
+        "Cocos2d-x",
+        ".NET MAUI",
+        "Corona",
+        "Web",
+        "Windows",
+        "Steamworks",
+        "Adobe"
+      ],
+      "b": [
+        "iOS",
+        "Android",
+        "Web",
+        "macOS",
+        "Windows",
+        "tvOS",
+        "Roku",
+        "React Native",
+        "Flutter",
+        "Unity",
+        "Cordova",
+        "Xamarin/MAUI"
+      ]
+    },
+    "rows": [
+      {
+        "label": "TV platforms",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Roku, Fire TV, Apple TV, Android TV, plus Vizio, Tizen and webOS"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "SDK on Roku, Fire TV, Android TV, Apple TV; others via S2S"
+        }
+      },
+      {
+        "label": "PC and console",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Steam, Epic, Microsoft PC, PlayStation, Nintendo, Xbox"
+        },
+        "b": {
+          "text": "macOS and Windows SDKs; Xbox via connected SDK or S2S"
+        }
+      },
+      {
+        "label": "Web",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Web Attribution, click-based only"
+        },
+        "b": {
+          "text": "Web SDK, web and cross-platform attribution"
+        }
+      },
+      {
+        "label": "Source code",
+        "a": {
+          "text": "SDKs documented on dev.adjust.com"
+        },
+        "b": {
+          "text": "All SDKs are open source"
+        }
+      }
+    ],
+    "note": "SDK lists from each vendor's developer docs. Branch's Unity plugin doesn't yet support SKAN 4; its iOS SDK needs v1.45.2 or later for it."
+  }
+}

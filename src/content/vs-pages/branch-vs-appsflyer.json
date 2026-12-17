@@ -1,0 +1,413 @@
+{
+  "slug": "branch-vs-appsflyer",
+  "locale": "en",
+  "category": "MMP",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "Branch", "site": "branch.io" },
+  "b": { "name": "AppsFlyer", "site": "appsflyer.com" },
+  "seo": {
+    "title": "Branch vs AppsFlyer: Pricing & Features Comparison",
+    "description": "Branch vs AppsFlyer on deep linking, attribution and pricing: partner caps, what each bills, web-to-app, fraud and which plan unlocks each feature."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge competes with both Branch and AppsFlyer in deep linking and mobile attribution. Facts about each vendor come from its own pricing page, help center and product docs, linked in the sources below.",
+  "hero": {
+    "label": "Deep linking and attribution",
+    "heading": { "grad": "Branch vs AppsFlyer:", "rest": "deep links, attribution and pricing." },
+    "lede": "Branch leads with deep linking and AppsFlyer leads with attribution, yet each now sells both. The practical differences are in the plan gates: how many ad partners you can connect, which link features need a paid tier, and whether you get a price before you talk to sales."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> pick Branch when links are the product (email, SMS, social, QR and web-to-app journeys) and you are ready to negotiate a quote. Pick AppsFlyer when paid-media attribution comes first and you want a published rate of $0.07 per conversion with every ad network category open from its Growth plan.",
+    "bullets": [
+      "<b>Branch</b> publishes three tiers (Basics, Essentials, Enterprise) but no prices. Usage is counted in volume credits, or MAU on some contracts.",
+      "<b>Branch Basics</b> stops at 3 ad partners, 3 data-partner webhooks and 3 ad-partner postbacks. Essentials removes those caps.",
+      "<b>AppsFlyer</b> charges $0.07 per conversion on Growth after a 12,000-conversion Welcome Package. Its free Zero plan creates links but doesn't attribute installs.",
+      "<b>Only need Meta, Google Ads, Apple Ads and TikTok?</b> Airbridge Core includes deferred deep links, QR codes and attribution for those four from $40 a month."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/branch-vs-appsflyer for a mobile marketer choosing between Branch and AppsFlyer. Cover deep linking, deferred deep links, web-to-app, partner limits on each plan, how each vendor bills (volume credits or MAU vs conversions), fraud, SKAN, CTV and AI, and say which team each one suits. Mention the lower-cost alternative the page lists."
+  },
+  "priceStrip": {
+    "a": { "big": "Quote", "small": "no price on any tier" },
+    "b": { "big": "$0.07", "small": "per conversion on Growth" }
+  },
+  "estimator": {
+    "heading": { "grad": "Branch vs AppsFlyer cost calculator:", "rest": "what can you price today?" },
+    "lede": "AppsFlyer's Growth rate is public, so its figure moves with your paid installs. Branch prices every tier on request, so it shows as a quote. Airbridge Core is estimated from monthly users and events, using the formula on the Airbridge pricing page.",
+    "a": { "kind": "quote", "plan": "Essentials" },
+    "b": { "kind": "perUnit", "unit": "paidInstalls", "rate": 0.07, "freeAnnualFirstYear": 12000, "plan": "Growth" },
+    "airbridge": "compare",
+    "defaults": { "paidInstalls": 15000, "mau": 30000, "eventsPerDay": 6, "revenue": 0 },
+    "footnote": "List prices only. Branch is shown on Essentials, the first tier without partner caps; it publishes no price for Basics, Essentials or Enterprise. AppsFlyer's figure is after its 12,000 free Welcome Package conversions and leaves out re-engagements and re-attributions, which it also bills. Airbridge uses monthly active users × events per day × 2.4 data points; Core measures Meta, Google Ads, Apple Ads and TikTok."
+  },
+  "pricing": {
+    "heading": { "grad": "Branch vs AppsFlyer pricing:", "rest": "credits on request or a rate per conversion." },
+    "lede": "The two bill on different units. Branch meters end-user actions or monthly users under a negotiated contract. AppsFlyer meters paid conversions at a listed rate.",
+    "cards": [
+      {
+        "co": "Branch Basics, Essentials, Enterprise",
+        "big": "Quote",
+        "small": "on all three tiers",
+        "rows": [
+          ["Free start", "30-day self-serve trial on Basics; a credit card is required at sign-up"],
+          ["Billed on", "Volume credits (actions tracked, attributed and reported) or MAU on some contracts"],
+          ["Overage", "Self-serve accounts pay for credits used above the plan's included amount"],
+          ["Plan gates", "Basics: 3 ad partners. Essentials adds fraud protection and multi-touch. Enterprise adds CTV/OTT"]
+        ]
+      },
+      {
+        "co": "AppsFlyer Growth",
+        "big": "$0.07",
+        "small": "per paid conversion",
+        "rows": [
+          ["Free start", "Welcome Package: the first 12,000 conversions, used within 12 months"],
+          ["Billed on", "Non-organic installs, re-engagements and re-attributions; organics are free"],
+          ["Zero plan", "Free links, QR codes and click reports, with no install attribution"],
+          ["Sold on top", "Protect360, ROI360, Audiences, Data Locker and the Deep Linking Suite tiers"]
+        ]
+      }
+    ],
+    "footnote": "Branch's billing details come from its help center articles on billing and usage. Branch does not list which end-user actions are excluded from volume credits, so ask for that in writing."
+  },
+  "fit": {
+    "heading": { "grad": "Branch or AppsFlyer:", "rest": "which one suits your stack?" },
+    "aPoints": [
+      "Links drive most of your growth: email, SMS, social, referrals and QR codes",
+      "You want smart banners that carry web visitors to the matching in-app screen (Journeys)",
+      "You'd rather have fraud rules that refresh themselves every three hours (Ivy Intelligent Protection)",
+      "You plan to measure Roku or other TV apps at household level on an Enterprise contract"
+    ],
+    "bPoints": [
+      "You need a price before a sales call: $0.07 per conversion",
+      "You work with more than three ad partners from the start",
+      "You want SKAN LTV modeling and conversion value recommendations without an Enterprise deal",
+      "You want free short links and QR codes now, and attribution later"
+    ],
+    "both": [
+      "Deferred deep linking",
+      "Branded link domains",
+      "Dynamic QR codes",
+      "SKAN 4",
+      "Multi-touch attribution on paid tiers",
+      "CTV/OTT on Enterprise",
+      "React Native, Flutter, Unity SDKs"
+    ],
+    "neither": "Buying ads mainly on Meta, Google Ads, Apple Ads and TikTok, and need links plus attribution in one place? You may not need an enterprise contract for it.",
+    "airbridgeLink": { "href": "/en/product/deep-linking", "text": "Airbridge deep linking" }
+  },
+  "table": {
+    "heading": { "grad": "Branch vs AppsFlyer features,", "rest": "with the plan each one needs." },
+    "rows": [
+      {
+        "label": "Published price",
+        "a": { "tier": { "label": "Quote", "kind": "none" }, "text": "No price shown for Basics, Essentials or Enterprise" },
+        "b": { "tier": { "label": "Growth", "kind": "paid" }, "text": "$0.07 per conversion; Enterprise is custom" }
+      },
+      {
+        "label": "What you're billed on",
+        "a": { "text": "Volume credits, or monthly active users on some contracts" },
+        "b": { "text": "Paid installs, re-engagements, re-attributions" }
+      },
+      {
+        "label": "Ad partners on the entry plan",
+        "a": { "tier": { "label": "Basics", "kind": "paid" }, "text": "Capped at 3, plus 3 webhooks and 3 postbacks" },
+        "b": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "SRNs, ad networks, DSPs and remarketing networks; none on Zero" }
+      },
+      {
+        "label": "Custom ad partners",
+        "a": { "tier": { "label": "Essentials", "kind": "paid" }, "text": "Up to 25; unlimited on Enterprise" },
+        "b": { "text": "Not listed as a separate limit" }
+      },
+      {
+        "label": "Deep links and short links",
+        "a": { "text": "Routing by device, OS, install status, campaign and channel, with store or web fallbacks" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Included on Zero, with link management and click reports" }
+      },
+      {
+        "label": "Deferred deep linking",
+        "a": { "text": "Keeps the tap's context through install and opens the right screen on first launch" },
+        "b": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Not on Zero" }
+      },
+      {
+        "label": "QR codes",
+        "a": { "text": "Dynamic and brandable. The QR Code API is on select Enterprise plans" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "QR code creation on every plan" }
+      },
+      {
+        "label": "Web-to-app banners",
+        "a": { "text": "Journeys smart banners; targeting and A/B tests are premium" },
+        "b": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Smart Banners and Smart Script" }
+      },
+      {
+        "label": "Bulk links and link API",
+        "a": { "text": "CSV upload, dashboard templates or the Deep Linking API" },
+        "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Bulk Links and OneLink API" }
+      },
+      {
+        "label": "Multi-touch attribution",
+        "a": { "tier": { "label": "Essentials+", "kind": "paid" }, "text": "Not on Basics" },
+        "b": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Not on Zero" }
+      },
+      {
+        "label": "Fraud protection",
+        "a": { "tier": { "label": "Essentials+", "kind": "paid" }, "text": "Blocks fraud before attribution; Ivy writes new rules every three hours" },
+        "b": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Basic protection; Protect360 on Enterprise" }
+      },
+      {
+        "label": "SKAN",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "SKAN 4 on all plans; advanced SKAN modeling on Enterprise" },
+        "b": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Conversion Studio on every plan; LTV modeling from Growth" }
+      },
+      {
+        "label": "Cross-device and web attribution",
+        "a": { "text": "Sold as web and cross-platform attribution product lines" },
+        "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Real-time cross-device and web attribution" }
+      },
+      {
+        "label": "CTV/OTT",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Household-level, 1-, 2- or 3-day window" },
+        "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "CTV/OTT attribution and measurement" }
+      },
+      {
+        "label": "AI tools",
+        "a": { "tier": { "label": "Essentials+", "kind": "paid" }, "text": "Ivy: insights, anomaly alerts, prompt-built dashboards and links" },
+        "b": { "text": "AI Assistant, MCP server (beta), AI Agent Hub" }
+      },
+      {
+        "label": "Integration count",
+        "a": { "text": "80+ growth-stack tools, per Branch" },
+        "b": { "text": "1,000+ integrations, per AppsFlyer" }
+      }
+    ],
+    "sourcesNote": "Branch plan gates from branch.io/pricing and help.branch.io; AppsFlyer gates from the Compare plans grid on appsflyer.com/pricing. Rows without a badge are features the vendor describes without naming a plan."
+  },
+  "deepDives": [
+    {
+      "label": "Deep linking",
+      "heading": { "grad": "AppsFlyer vs Branch for deep linking:", "rest": "links, deferred links and QR." },
+      "lede": "Both create <a href=\"/en/glossary/deep-linking\">deep links</a>, <a href=\"/en/glossary/deferred-deep-linking\">deferred deep links</a> and QR codes. The difference is packaging: AppsFlyer spreads link features across Zero, Growth and Enterprise, while Branch treats linking as its core and gates the programmatic extras.",
+      "items": [
+        {
+          "title": "Branch",
+          "text": "Routes each tap by device, OS, install status and channel. Adds branded domains, CSV bulk creation, a Link Validator for pre-launch testing, and a Quick Link creator plus Chrome extension for non-developers."
+        },
+        {
+          "title": "AppsFlyer",
+          "text": "Free Zero covers short links, QR codes and social-to-app landing pages. Deferred linking, branded links and referrals start on Growth. Bulk Links, ESP integration and the OneLink API are Enterprise."
+        },
+        {
+          "title": "Before you sign",
+          "text": "Branch self-serve apps can't create Ad Links or Short Links until a card is on file. Test both with your real email and social traffic, since in-app browsers break links in different ways."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core includes deferred deep links, short links and QR codes in the $40 plan.",
+      "airbridgeLink": { "href": "/en/product/deep-linking", "text": "Airbridge deep linking" }
+    },
+    {
+      "label": "Partner limits",
+      "heading": { "grad": "Ad partner limits:", "rest": "Branch Basics vs AppsFlyer Growth." },
+      "lede": "This is the gate most teams hit first. Branch Basics connects three ad partners, sends three data-partner webhooks and fires three ad-partner postbacks. AppsFlyer's Zero connects none for attribution, but Growth opens every partner category at the same per-conversion rate.",
+      "items": [
+        {
+          "title": "Count your partners",
+          "text": "Meta, Google and TikTok already use all three Branch Basics slots. Adding Apple Ads or an ad network means Essentials."
+        },
+        {
+          "title": "Webhooks count too",
+          "text": "Sending data to an analytics or CRM tool uses a webhook slot on Basics, separate from the ad-partner limit."
+        },
+        {
+          "title": "AppsFlyer's trade-off",
+          "text": "No partner cap on Growth, but every paid install, re-engagement and re-attribution after the Welcome Package costs $0.07."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core measures Meta, Google Ads, Apple Ads and TikTok; the Growth plan opens 330+ ad networks.",
+      "airbridgeLink": { "href": "/en/pricing", "text": "Compare Airbridge plans" }
+    },
+    {
+      "label": "Web to app",
+      "heading": { "grad": "Web-to-app attribution:", "rest": "Journeys vs Smart Banners." },
+      "lede": "Shopping, travel and media apps often get their first visit on mobile web. Both vendors sell a banner that moves that visitor into the app, and both attribute the install that follows. How far the measurement reaches depends on the plan.",
+      "items": [
+        {
+          "title": "Branch Journeys",
+          "text": "Built codelessly in the dashboard once the Web SDK is installed. Banners send visitors to the matching screen, through install if needed. Branch calls audience targeting and A/B testing premium."
+        },
+        {
+          "title": "AppsFlyer Smart Banners",
+          "text": "Smart Banners and Smart Script start on Growth. Full cross-device and <a href=\"/en/glossary/web-attribution\">web attribution</a> is an Enterprise feature."
+        },
+        {
+          "title": "What to measure",
+          "text": "Ask each vendor how a web session is matched to the install on iOS, and which match methods count toward billing."
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "Branch or AppsFlyer", "rest": "for your situation?" },
+    "items": [
+      {
+        "title": "Which is better for deep linking?",
+        "text": "Branch, if links are a channel in their own right: it adds a link validator, no-code link creation and dynamic QR codes. AppsFlyer is enough if you mostly need deferred links for paid campaigns, and its Zero plan lets you start free."
+      },
+      {
+        "title": "Which is better for enterprise mobile attribution?",
+        "text": "At Enterprise both unlock CTV/OTT, and neither publishes a price. AppsFlyer's Enterprise adds Push and Pull APIs, Data Locker and Protect360; Branch's adds predictive LTV, advanced SKAN modeling and unlimited custom partners."
+      },
+      {
+        "title": "Which should a startup pick?",
+        "text": "AppsFlyer lets you budget from day one: 15,000 paid installs a month is $1,050 at list once the Welcome Package is used. Branch starts with a 30-day Basics trial, but three ad partners can be tight once you add a fourth channel."
+      },
+      {
+        "title": "Which is better for a shopping app?",
+        "text": "Shopping apps live on email, SMS and social links. Branch sells Email to App, SMS to App and Social to App products. AppsFlyer covers ESP links on Enterprise and smart banners from Growth."
+      },
+      {
+        "title": "Which handles fraud better for a fintech app?",
+        "text": "Branch includes fraud protection from Essentials, with Tag mode to estimate impact before you block. AppsFlyer's basic protection starts on Growth, while behavioral biometrics and in-app event fraud need Enterprise."
+      },
+      {
+        "title": "How do they compare on AI and automation?",
+        "text": "Branch's Ivy answers questions, flags anomalies and builds dashboards and links from prompts, with full features from Essentials. On the AppsFlyer side, the AI Assistant sits next to a beta MCP server and the AI Agent Hub."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Branch or AppsFlyer cheaper?",
+      "a": "AppsFlyer is the only one you can price without a call: $0.07 per conversion on Growth after 12,000 free. Branch quotes Basics, Essentials and Enterprise individually and bills volume credits or MAU, so ask for a quote at the volume you expect and compare it with AppsFlyer's list price."
+    },
+    {
+      "q": "How does Branch pricing work?",
+      "a": "Branch bills in volume credits, which it defines as end-user actions tracked, attributed and reported in Branch, or in monthly active users on some contracts. Self-serve accounts pay for credits used beyond their plan's allowance, and online subscriptions take credit cards only."
+    },
+    {
+      "q": "Does Branch have a free plan?",
+      "a": "Branch's pricing page lists no permanent free plan. You can start a 30-day self-serve trial on Basics, and Branch's billing help says a credit card is required at sign-up."
+    },
+    {
+      "q": "Should I switch from Branch to AppsFlyer?",
+      "a": "Switch if you've outgrown three ad partners and would rather pay a published rate than renegotiate. Stay if your growth runs through links and Journeys banners. Either way, plan to re-create links and test deferred links before you move campaign traffic."
+    },
+    {
+      "q": "How do attribution windows compare?",
+      "a": "AppsFlyer lists configurable click and view-through lookback windows from Growth, and custom targeting validation rules on Enterprise. Branch's pricing page doesn't list window settings by plan, so ask Branch which windows you can change on Basics. For CTV, Branch offers 1-, 2- or 3-day windows."
+    },
+    {
+      "q": "Where does Adjust fit in an Adjust vs Branch vs AppsFlyer comparison?",
+      "a": "Adjust is free up to 1,500 conversions a month in year one and then quote-based, much like Branch's quote model. See the Adjust vs Branch and AppsFlyer vs Adjust pages linked below for the full three-way view."
+    },
+    {
+      "q": "Do both support SKAN 4?",
+      "a": "Yes. Branch supports SKAN 4 postback sequences and validates each postback with Apple's signature, though its Unity plugin doesn't yet support SKAN 4. AppsFlyer includes SKAN Conversion Studio on every plan and adds SKAN LTV modeling on Growth."
+    },
+    {
+      "q": "Is there a cheaper option for links plus attribution?",
+      "a": "Airbridge Core starts at $40 a month, with a 14-day trial and 500,000 data points included. It covers deferred deep links, short links, QR codes and attribution for Meta, Google Ads, Apple Ads and TikTok."
+    }
+  ],
+  "related": [
+    { "label": "Adjust vs Branch", "href": "/en/adjust-vs-branch", "desc": "Fraud, CTV and two quote-only price models" },
+    { "label": "AppsFlyer vs Adjust", "href": "/en/appsflyer-vs-adjust", "desc": "Per-conversion pricing and plans" },
+    { "label": "AppsFlyer vs Singular", "href": "/en/appsflyer-vs-singular", "desc": "Cost aggregation and per-conversion rates" },
+    { "label": "Airbridge vs Branch", "href": "/en/compare/airbridge-vs-branch", "desc": "How Airbridge compares with Branch" },
+    { "label": "Airbridge vs AppsFlyer", "href": "/en/compare/airbridge-vs-appsflyer", "desc": "How Airbridge compares with AppsFlyer" },
+    { "label": "AppsFlyer vs Adjust vs Branch", "href": "/en/blog/appsflyer-vs-adjust-vs-branch-small-subscription-apps", "desc": "Three-way view for small subscription apps" },
+    { "label": "Branch alternatives", "href": "/en/blog/branch-alternatives-deep-linking-attribution", "desc": "Options for deep linking plus attribution" },
+    { "label": "Attribution and deep linking in one tool", "href": "/en/blog/attribution-and-deep-linking-one-tool", "desc": "Why teams combine the two" }
+  ],
+  "sources": [
+    { "label": "Branch pricing (Basics, Essentials, Enterprise)", "url": "https://www.branch.io/pricing/" },
+    { "label": "Branch Help: how billing works", "url": "https://help.branch.io/using-branch/docs/how-billing-works" },
+    { "label": "Branch Help: billing and usage", "url": "https://help.branch.io/account-hub/billing-usage-new" },
+    { "label": "Branch Help: self-serve gating", "url": "https://help.branch.io/docs/self-serve-gating" },
+    { "label": "Branch deep linking", "url": "https://www.branch.io/deep-linking/" },
+    { "label": "Branch Quick Links", "url": "https://www.branch.io/quick-links/" },
+    { "label": "Branch QR codes", "url": "https://www.branch.io/qr-codes/" },
+    { "label": "Branch Help: QR Code API", "url": "https://help.branch.io/apidocs/qr-code/overview" },
+    { "label": "Branch Help: web to app (Journeys)", "url": "https://help.branch.io/marketer-hub/docs/web-to-app" },
+    { "label": "Branch blog: smart app banner", "url": "https://www.branch.io/resources/blog/a-free-smart-app-banner-for-android-or-ios-with-install-attribution/" },
+    { "label": "Branch fraud protection", "url": "https://www.branch.io/products/fraud-protection/" },
+    { "label": "Branch Ivy AI", "url": "https://www.branch.io/products/ivyai/" },
+    { "label": "Branch CTV attribution", "url": "https://www.branch.io/products/ctv-attribution/" },
+    { "label": "Branch Help: SKAdNetwork", "url": "https://help.branch.io/marketer-hub/skadnetwork" },
+    { "label": "Branch partners", "url": "https://www.branch.io/partners/" },
+    { "label": "Branch homepage (products)", "url": "https://www.branch.io/" },
+    { "label": "AppsFlyer pricing and Compare plans grid", "url": "https://www.appsflyer.com/pricing/" },
+    { "label": "AppsFlyer Deep Linking pricing", "url": "https://www.appsflyer.com/pricing/deep-linking/" },
+    { "label": "AppsFlyer Help Center: plans, Welcome Package, billable conversions", "url": "https://support.appsflyer.com/hc/en-us/articles/115000136303" },
+    { "label": "AppsFlyer Help Center: ROI360", "url": "https://support.appsflyer.com/hc/en-us/articles/10515748254609" },
+    { "label": "AppsFlyer AI Assistant", "url": "https://www.appsflyer.com/products/agentic-ai/ai-assistant/" },
+    { "label": "AppsFlyer MCP", "url": "https://www.appsflyer.com/products/agentic-ai/mcp/" },
+    { "label": "AppsFlyer AI Agent Hub", "url": "https://www.appsflyer.com/products/agentic-ai/ai-agents-hub/" },
+    { "label": "Airbridge pricing", "url": "https://www.airbridge.io/en/pricing" },
+    { "label": "Airbridge Help Center: plans, plan limits and payment", "url": "https://help.airbridge.io/en/guides/plans-and-payments" }
+  ],
+  "packages": {
+    "label": "AppsFlyer plans",
+    "heading": { "grad": "AppsFlyer plans for Branch users:", "rest": "Zero, Growth and Enterprise." },
+    "lede": "If you're coming from Branch, the useful view of AppsFlyer is links, partners and fraud by plan. These rows are taken from AppsFlyer's Compare plans grid.",
+    "plans": ["Zero", "Growth", "Enterprise"],
+    "rows": [
+      { "label": "Price", "cells": ["Free", "$0.07 per conversion", "Custom"] },
+      { "label": "Install attribution", "cells": ["None; clicks and impressions only", "Real-time, multi-touch, configurable lookback windows", "Adds cross-device, web and CTV/OTT"] },
+      { "label": "Ad partners", "cells": ["Partner marketplace and ESPs only", "Direct publishers, SRNs, ad networks, DSPs, remarketing networks", "Adds 3,000+ agency solutions partners"] },
+      { "label": "Links", "cells": ["Short links, deep links, QR codes, social-to-app landing pages", "Adds deferred deep linking, branded links, smart banners, referrals", "Adds Bulk Links, ESP integration, OneLink API"] },
+      { "label": "Fraud", "cells": ["Not included", "Basic fraud protection", "Protect360, behavioral biometrics, post-attribution checks"] },
+      { "label": "SKAN", "cells": ["Conversion Studio, null CV modeling", "Adds CV recommendations and SKAN LTV modeling", "Same as Growth"] },
+      { "label": "Data out", "cells": ["Aggregated report export", "Adds report exports and aggregated data API", "Push API, Pull API, Data Locker"] }
+    ],
+    "addonsHeading": "Priced separately at AppsFlyer",
+    "addons": [
+      { "name": "Deep Linking Suite", "text": "Standard, Advanced and Premium tiers at custom prices, for smart banners, bulk links, branded domains and the OneLink API at volume." },
+      { "name": "Protect360", "text": "Advanced fraud protection, including post-attribution and in-app event fraud." },
+      { "name": "ROI360", "text": "Cost and revenue reporting, billed on each $1 of cost or revenue it records." },
+      { "name": "Audiences", "text": "Segments synced to 90+ ad partners, plus exclusion lists and split tests." },
+      { "name": "Data Locker", "text": "Every data point sent to AppsFlyer, delivered to your own storage." }
+    ],
+    "note": "Branch doesn't publish an equivalent feature grid. Its plan differences are in the pricing cards and table above."
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": { "grad": "What Branch and AppsFlyer", "rest": "count toward your bill." },
+    "lede": "A quote from Branch and a rate from AppsFlyer only compare once you know the unit behind each.",
+    "rows": [
+      {
+        "label": "Billing unit",
+        "a": { "tier": { "label": "Credits or MAU", "kind": "paid" }, "text": "End-user actions tracked, attributed and reported; MAU on some contracts" },
+        "b": { "tier": { "label": "Conversions", "kind": "paid" }, "text": "Non-organic installs, re-engagements and re-attributions" }
+      },
+      {
+        "label": "Organic installs",
+        "a": { "tier": { "label": "Not listed", "kind": "none" }, "text": "Branch doesn't publish which actions are excluded" },
+        "b": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Listed as free" }
+      },
+      {
+        "label": "Above the allowance",
+        "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "Self-serve plans pay for credits over the included limit" },
+        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "Each conversion after the Welcome Package" }
+      },
+      {
+        "label": "Link creation",
+        "a": { "tier": { "label": "Card on file", "kind": "paid" }, "text": "Without a card, new self-serve apps can't create Ad Links or Short Links" },
+        "b": { "tier": { "label": "Free", "kind": "all" }, "text": "Links and QR codes on Zero" }
+      },
+      {
+        "label": "Owned media",
+        "a": { "tier": { "label": "Not listed", "kind": "none" }, "text": "Not broken out from volume credits" },
+        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "Owned-media activity is billable on Growth" }
+      },
+      {
+        "label": "CTV installs",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Under an Enterprise contract" },
+        "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "Same unit cost as mobile installs" }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core bills data points rather than installs, with attribution unlimited: 500,000 are included for $40 a month, then $0.0001 each.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/plans-and-payments", "text": "How Airbridge counts data points" }
+  }
+}

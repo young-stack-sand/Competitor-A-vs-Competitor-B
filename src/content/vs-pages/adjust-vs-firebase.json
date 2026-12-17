@@ -1,0 +1,959 @@
+{
+  "slug": "adjust-vs-firebase",
+  "locale": "en",
+  "category": "Cross-category",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "Adjust",
+    "site": "adjust.com"
+  },
+  "b": {
+    "name": "Firebase",
+    "site": "firebase.google.com"
+  },
+  "seo": {
+    "title": "Adjust vs Firebase: Pricing & Features Comparison",
+    "description": "Adjust vs Firebase: moving deep links off Dynamic Links to TrueLink or elsewhere, Adjust's quote-only plans, and what Firebase still gives you free."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge competes with Adjust and works alongside Firebase; Google lists both Adjust and Airbridge as Dynamic Links alternatives. Everything said here about Adjust and Firebase is drawn from their own sites and docs, cited at the end.",
+  "hero": {
+    "label": "Deep link migration",
+    "heading": {
+      "grad": "Adjust vs Firebase:",
+      "rest": "where your deep links go next."
+    },
+    "lede": "Most people comparing these two are leaving Firebase Dynamic Links, which Google is shutting down, and Adjust is one of the providers Google names as a replacement. But Adjust is a paid attribution platform with quote-based plans, and Firebase is a free app toolkit you'll probably keep. This page separates the two decisions."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> keep Firebase for analytics, Crashlytics and Remote Config, which stay free. Replace Dynamic Links with Universal Links and App Links, or with a link provider. Adjust is a fit if you also want paid attribution and can work with quotes: its Base tier is free up to 1,500 conversions a month for a year, and paid tiers aren't priced publicly.",
+    "bullets": [
+      "<b>Adjust TrueLink</b> covers deep links, deferred deep links and branded short links from the free Base tier. A domain of your own needs Core Standard.",
+      "<b>Firebase Dynamic Links</b> is deprecated. After the shutdown, links 404, link APIs return errors, and page.link subdomains are deleted, not transferred.",
+      "<b>Adjust pricing</b> is quote-only past Base. Core covers up to 250,000 conversions a year, Enterprise starts at 2.5 million, and fraud, subscriptions and incrementality are sold separately.",
+      "<b>Firebase pricing</b> is $0 for Analytics, A/B Testing and Cloud Messaging on both plans; Blaze bills usage of other products past free quotas.",
+      "<b>Need a published price for links plus attribution?</b> Airbridge Core is $40 a month with deferred deep links, short links and QR codes included."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/adjust-vs-firebase for an app team migrating off Firebase Dynamic Links. Explain what stops working at the shutdown, how Adjust TrueLink compares with Google's suggested replacements, how Adjust's Base, Core and Enterprise tiers are priced, which Firebase products remain free, and the flat-priced alternative the page mentions."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "Quote",
+      "small": "Base free to 1,500 a month in year one"
+    },
+    "b": {
+      "big": "$0",
+      "small": "Spark plan, no card on file"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "Adjust vs Firebase price check:",
+      "rest": "free, quoted, or flat."
+    },
+    "lede": "Adjust's price depends on how many conversions it attributes, and only the Base tier has a number on it. Firebase Analytics stays at $0. Airbridge is calculated from data points, using its public formula.",
+    "a": {
+      "kind": "tiers",
+      "unit": "paidInstalls",
+      "tiers": [
+        {
+          "upTo": 1500,
+          "monthly": 0,
+          "name": "Base, free in year one"
+        },
+        {
+          "upTo": 20833,
+          "monthly": null,
+          "name": "Core"
+        },
+        {
+          "upTo": 208333,
+          "monthly": null,
+          "name": "No published tier"
+        },
+        {
+          "upTo": null,
+          "monthly": null,
+          "name": "Enterprise"
+        }
+      ]
+    },
+    "b": {
+      "kind": "free"
+    },
+    "airbridge": "compare",
+    "defaults": {
+      "paidInstalls": 15000,
+      "mau": 30000,
+      "eventsPerDay": 6,
+      "revenue": 0
+    },
+    "footnote": "Adjust's annual limits are divided by 12: Core reaches about 20,800 conversions a month and Enterprise begins around 208,000. Adjust lists no tier in between and prices none of its paid tiers. Firebase's $0 covers Analytics; Remote Config above 100,000 fetches a day and BigQuery usage are billed. Airbridge's figure is data points = monthly active users × daily events × 2.4, priced at $40 for the first 500,000."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "Adjust vs Firebase pricing:",
+      "rest": "a quote against a free plan."
+    },
+    "lede": "Firebase publishes every rate it charges. Adjust publishes its free tier and its volume bands, then asks you to talk to sales.",
+    "cards": [
+      {
+        "co": "Adjust Base / Core / Enterprise",
+        "big": "Quote",
+        "small": "after a free first year on Base",
+        "rows": [
+          [
+            "Base",
+            "No charge up to 1,500 conversions a month, for the first year"
+          ],
+          [
+            "Core",
+            "Up to 250,000 conversions a year; price on request"
+          ],
+          [
+            "Enterprise",
+            "2.5 million+ conversions a year; price on request"
+          ],
+          [
+            "Metered on",
+            "Attributions and reattributions, impression-based ones included"
+          ]
+        ]
+      },
+      {
+        "co": "Firebase Spark / Blaze",
+        "big": "$0",
+        "small": "for Analytics, on any plan",
+        "rows": [
+          [
+            "Spark",
+            "No-cost; products not offered on Spark are simply unavailable"
+          ],
+          [
+            "Blaze",
+            "Pay as you go, with Spark's free usage carried over"
+          ],
+          [
+            "Remote Config",
+            "$0.000006 a fetch past 100,000 a day; $0.000001 past 10M"
+          ],
+          [
+            "Dynamic Links",
+            "Being shut down; not a paid upgrade path"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Adjust's pricing page blocks automated reading, so its tier limits were checked against the page's search listing. Confirm them with Adjust when you ask for a quote."
+  },
+  "fit": {
+    "heading": {
+      "grad": "Adjust or Firebase:",
+      "rest": "what are you replacing?"
+    },
+    "aPoints": [
+      "Need deferred deep links for new users once Dynamic Links stops",
+      "Also want paid attribution across ad networks, not just links",
+      "Run under 1,500 conversions a month and can start on Base for free",
+      "Are fine negotiating a contract and buying add-ons one by one"
+    ],
+    "bPoints": [
+      "Only need links for people who already have the app, via Universal Links and App Links",
+      "Want analytics, Crashlytics and Remote Config without a bill",
+      "Need A/B tests on config, push notifications and in-app messages",
+      "Haven't started paying for user acquisition yet"
+    ],
+    "both": [
+      "iOS and Android SDKs",
+      "Unity and Flutter",
+      "Web SDKs",
+      "SKAN support",
+      "MCP for AI tools"
+    ],
+    "neither": "Want deep links and attribution with a price you can see before you sign?",
+    "airbridgeLink": {
+      "href": "/en/product/deep-linking",
+      "text": "Airbridge deep linking"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "Adjust vs Firebase features,",
+      "rest": "with the plan each needs."
+    },
+    "rows": [
+      {
+        "label": "Starting price",
+        "a": {
+          "tier": {
+            "label": "Base",
+            "kind": "all"
+          },
+          "text": "Free to 1,500 conversions a month in year one, then a quote"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Spark costs nothing; Blaze bills usage over free quotas"
+        }
+      },
+      {
+        "label": "Billing unit",
+        "a": {
+          "tier": {
+            "label": "All tiers",
+            "kind": "paid"
+          },
+          "text": "Attribution conversions, or SKAN conversions per channel if higher"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Analytics events aren't billed; other products are metered"
+        }
+      },
+      {
+        "label": "Deep links",
+        "a": {
+          "tier": {
+            "label": "Base",
+            "kind": "paid"
+          },
+          "text": "TrueLink deep links with custom link data"
+        },
+        "b": {
+          "tier": {
+            "label": "Shutting down",
+            "kind": "none"
+          },
+          "text": "Dynamic Links deprecated; no new links can be made"
+        }
+      },
+      {
+        "label": "Deferred deep links",
+        "a": {
+          "tier": {
+            "label": "Base",
+            "kind": "paid"
+          },
+          "text": "Included; Optimized Deferred Deep Linking from Core Starter"
+        },
+        "b": {
+          "tier": {
+            "label": "Shutting down",
+            "kind": "none"
+          },
+          "text": "SDK returns empty data after shutdown"
+        }
+      },
+      {
+        "label": "Your own link domain",
+        "a": {
+          "tier": {
+            "label": "Core Standard",
+            "kind": "paid"
+          },
+          "text": "Branded domain; several domains on Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "Shutting down",
+            "kind": "none"
+          },
+          "text": "page.link subdomains are marked for deletion"
+        }
+      },
+      {
+        "label": "Link and QR code APIs",
+        "a": {
+          "tier": {
+            "label": "Core Starter",
+            "kind": "paid"
+          },
+          "text": "Link API, QR code API, web routing, UTM translation"
+        },
+        "b": {
+          "tier": {
+            "label": "Shutting down",
+            "kind": "none"
+          },
+          "text": "Short Links API answers 400 or 403 after shutdown"
+        }
+      },
+      {
+        "label": "Ad network attribution",
+        "a": {
+          "tier": {
+            "label": "All tiers",
+            "kind": "all"
+          },
+          "text": "Click and impression-based attribution with thousands of partners"
+        },
+        "b": {
+          "tier": {
+            "label": "Complement",
+            "kind": "none"
+          },
+          "text": "Google advises pairing it with an approved attribution partner"
+        }
+      },
+      {
+        "label": "SKAdNetwork",
+        "a": {
+          "text": "SKAN Conversion Hub suggests value mappings with machine learning"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "SDK registers postbacks; Google Analytics can't receive them"
+        }
+      },
+      {
+        "label": "Fraud prevention",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Fraud Prevention Suite with per-install rejection reasons"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "No ad fraud product in Firebase docs"
+        }
+      },
+      {
+        "label": "Raw data",
+        "a": {
+          "text": "Server callbacks; uploads to S3, GCS, Azure or SFTP"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "BigQuery export; sandbox at no cost on Spark"
+        }
+      },
+      {
+        "label": "Ad spend",
+        "a": {
+          "tier": {
+            "label": "By package",
+            "kind": "paid"
+          },
+          "text": "SpendWorks, deeper on Core and Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Google Ads campaign data, once linked through GA4"
+        }
+      },
+      {
+        "label": "Experiments",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "InSight incrementality with synthetic control groups"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "A/B Testing and Remote Config rollouts at no cost"
+        }
+      },
+      {
+        "label": "PC, console and CTV",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "PC and Console, CTV AdVision"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not a Firebase measurement target"
+        }
+      },
+      {
+        "label": "AI",
+        "a": {
+          "text": "Growth Copilot in early access, plus Adjust MCP"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Gemini crash insights and a Firebase MCP server"
+        }
+      }
+    ],
+    "sourcesNote": "Adjust details are from help.adjust.com, dev.adjust.com and its pricing page listing. Firebase details are from firebase.google.com and linked Google help pages. Every link is in the sources list."
+  },
+  "packages": {
+    "label": "Adjust plans",
+    "heading": {
+      "grad": "Adjust pricing plans:",
+      "rest": "what each tier means for links."
+    },
+    "lede": "Since links are why most teams compare Adjust with Firebase, here are Adjust's three packages with the TrueLink features each one carries. None of the paid packages has a public price.",
+    "plans": [
+      "Base",
+      "Core",
+      "Enterprise"
+    ],
+    "rows": [
+      {
+        "label": "Cost",
+        "cells": [
+          "$0 for year one",
+          "Ask Adjust",
+          "Ask Adjust"
+        ]
+      },
+      {
+        "label": "Volume band",
+        "cells": [
+          "To 1,500 conversions monthly",
+          "To 250,000 conversions yearly",
+          "From 2.5 million yearly"
+        ]
+      },
+      {
+        "label": "TrueLink",
+        "cells": [
+          "Deep and deferred links, branded short links",
+          "Starter: link and QR APIs, ODDL. Standard: your own domain",
+          "Multiple domains and governance"
+        ]
+      },
+      {
+        "label": "Support",
+        "cells": [
+          "English email",
+          "Included, details not published",
+          "Included, details not published"
+        ]
+      }
+    ],
+    "addonsHeading": "Sold on top of any package",
+    "addons": [
+      {
+        "name": "Fraud Prevention Suite",
+        "text": "Filters anonymous IPs and, on Android, click injection."
+      },
+      {
+        "name": "Subscriptions",
+        "text": "App Store and Google Play subscription events and revenue."
+      },
+      {
+        "name": "InSight",
+        "text": "Incrementality read over 3, 7 or 14 days."
+      },
+      {
+        "name": "Web Attribution",
+        "text": "Click-based only for websites."
+      },
+      {
+        "name": "Data Residency",
+        "text": "Storage in the US, EEA, Turkey or Saudi Arabia."
+      }
+    ],
+    "note": "Volume bands come from Adjust's pricing page as listed in search results; feature detail comes from its Help Center. Ask for links, attribution and each add-on as separate lines in the quote.",
+    "vendor": "a"
+  },
+  "ladders": {
+    "label": "Link migration paths",
+    "heading": {
+      "grad": "Replacing Dynamic Links:",
+      "rest": "Adjust TrueLink vs Google's own route."
+    },
+    "lede": "Google gives two paths: platform links you host yourself, or a third-party provider. Adjust is one such provider. Compare what each step covers, especially <a href=\"/en/glossary/deferred-deep-linking\">deferred deep linking</a> for people who don't have the app yet.",
+    "pairs": [
+      {
+        "title": "Deep linking",
+        "a": {
+          "product": "Adjust TrueLink",
+          "steps": [
+            {
+              "name": "Base",
+              "price": "In Base",
+              "items": [
+                "Deep and deferred deep links",
+                "Branded short links",
+                "Custom link data"
+              ]
+            },
+            {
+              "name": "Core Starter",
+              "price": "In Core",
+              "items": [
+                "Link and QR code APIs",
+                "Optimized Deferred Deep Linking, off by default",
+                "Web routing and UTM translation"
+              ]
+            },
+            {
+              "name": "Core Standard",
+              "price": "In Core",
+              "items": [
+                "A branded domain of your own",
+                "Higher API limits"
+              ]
+            },
+            {
+              "name": "Enterprise",
+              "price": "In Enterprise",
+              "items": [
+                "Several domains",
+                "Top API limits and governance"
+              ]
+            }
+          ]
+        },
+        "b": {
+          "product": "Firebase and Google's suggestions",
+          "steps": [
+            {
+              "name": "Dynamic Links",
+              "price": "Shutting down",
+              "items": [
+                "Existing links will 404",
+                "page.link domains deleted",
+                "No deferred data after shutdown"
+              ]
+            },
+            {
+              "name": "App Links + Universal Links",
+              "price": "No cost",
+              "tag": "Google's default",
+              "items": [
+                "For users who already have the app",
+                "Can be hosted on Firebase Hosting"
+              ]
+            },
+            {
+              "name": "Third-party provider",
+              "price": "Provider's price",
+              "items": [
+                "Google lists Adjust, Airbridge, AppsFlyer, Bitly, Branch, Kochava, Singular",
+                "Not vetted by Google"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge is on Google's provider list and has a guide for moving Dynamic Links over; Core includes deferred deep links, short links and QR codes.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge",
+      "text": "Dynamic Links migration guide"
+    }
+  },
+  "platforms": {
+    "label": "SDKs",
+    "heading": {
+      "grad": "Adjust vs Firebase SDKs",
+      "rest": "and where each one runs."
+    },
+    "sdks": {
+      "a": [
+        "Android",
+        "iOS",
+        "Unity",
+        "Flutter",
+        "React Native",
+        "Cordova",
+        "Cocos2d-x",
+        ".NET MAUI",
+        "Corona",
+        "Web",
+        "Windows",
+        "Steamworks",
+        "Adobe"
+      ],
+      "b": [
+        "iOS",
+        "Android",
+        "Web",
+        "Flutter",
+        "Unity",
+        "C++",
+        "Android NDK (Crashlytics)",
+        "Admin SDKs: Node.js, Python, Go, Java"
+      ]
+    },
+    "rows": [
+      {
+        "label": "Websites",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Web Attribution, click-based"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Web SDK for Analytics"
+        }
+      },
+      {
+        "label": "Server side",
+        "a": {
+          "text": "S2S events supported"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Admin SDKs fetch Remote Config server templates"
+        }
+      },
+      {
+        "label": "Game consoles and PC",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Steam, Epic, PlayStation, Nintendo, Xbox and more"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not among Analytics platforms"
+        }
+      },
+      {
+        "label": "Smart TVs",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "CTV AdVision across Android TV, Apple TV, Fire TV, Roku and others"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not among Analytics platforms"
+        }
+      }
+    ],
+    "note": "Adjust SDKs from dev.adjust.com; Firebase SDKs from its Analytics, Crashlytics and Remote Config docs. Beta SDKs aren't included."
+  },
+  "deepDives": [
+    {
+      "label": "Migration checklist",
+      "heading": {
+        "grad": "Moving off Dynamic Links:",
+        "rest": "a checklist before you pick Adjust or anyone else."
+      },
+      "lede": "Whichever provider you choose, the shutdown affects more than marketing links. Airbridge's <a href=\"https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge\">migration guide</a> walks through one route; these items apply to every route.",
+      "items": [
+        {
+          "title": "Find every link",
+          "text": "Printed QR codes, emails and old social posts on page.link will stop resolving, and the domain itself can't be moved to a new vendor."
+        },
+        {
+          "title": "Update Firebase Auth",
+          "text": "Email link sign-in, password reset and verification need updated Auth SDKs; Android OAuth needs v20.0.0 or later."
+        },
+        {
+          "title": "Decide on deferred links",
+          "text": "Universal Links and App Links only reach installed apps. For new users you need a provider such as Adjust TrueLink, which includes them from Base."
+        }
+      ]
+    },
+    {
+      "label": "Getting an Adjust quote",
+      "heading": {
+        "grad": "Adjust's quote-only pricing:",
+        "rest": "what to ask before you sign."
+      },
+      "lede": "Only Base has a price, and it's free for a year. Everything else is negotiated, so the quote is only as clear as the questions you ask.",
+      "items": [
+        {
+          "title": "Which count is billed",
+          "text": "Adjust bills attributions and reattributions, and on iOS bills SKAN conversions instead wherever they're higher for a channel."
+        },
+        {
+          "title": "What happens after year one",
+          "text": "Base is free for the first year. Ask what the same volume costs in year two."
+        },
+        {
+          "title": "Which add-ons you need",
+          "text": "Fraud prevention, subscriptions, incrementality and data residency are separate Growth Solutions."
+        }
+      ],
+      "airbridgeNote": "Airbridge publishes its price: Core is $40 a month with 500,000 data points, then $0.0001 per data point, and attribution is unlimited.",
+      "airbridgeLink": {
+        "href": "/en/pricing",
+        "text": "See Airbridge pricing"
+      }
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "Adjust or Firebase",
+      "rest": "for your migration?"
+    },
+    "items": [
+      {
+        "title": "We only used Dynamic Links for password reset emails. Do we need Adjust?",
+        "text": "Probably not. Update the Firebase Auth SDKs, which keep email actions working after the shutdown."
+      },
+      {
+        "title": "Our referral links must survive an install. Which option works?",
+        "text": "That needs deferred deep linking. Adjust TrueLink includes it on Base; App Links and Universal Links alone don't cover users who haven't installed yet."
+      },
+      {
+        "title": "Can we keep Firebase if we move links to Adjust?",
+        "text": "Yes. Analytics, Crashlytics, Remote Config and A/B Testing are separate products and stay free."
+      },
+      {
+        "title": "Which is cheaper for a small app?",
+        "text": "Firebase costs nothing. Adjust is also free under 1,500 conversions a month, but only for the first year; after that it's a quote."
+      },
+      {
+        "title": "Which is better if we buy installs on several networks?",
+        "text": "Adjust, because it attributes across partners. Google itself recommends pairing Firebase with an attribution partner."
+      },
+      {
+        "title": "Do we need our own branded link domain?",
+        "text": "On Adjust that starts at Core Standard. Firebase's page.link domains are deleted at shutdown, so plan the new domain early."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Adjust a replacement for Firebase?",
+      "a": "Only for Dynamic Links. Adjust is an attribution and deep linking platform; Firebase's analytics, crash reporting, remote config and testing tools have no Adjust equivalent and stay free."
+    },
+    {
+      "q": "Does Google recommend Adjust as a Dynamic Links alternative?",
+      "a": "Google's Dynamic Links FAQ lists Adjust among third-party providers, along with Airbridge, AppsFlyer, Bitly, Branch, Kochava and Singular, and notes that it hasn't vetted them."
+    },
+    {
+      "q": "How much does Adjust cost?",
+      "a": "Base is free up to 1,500 conversions a month for the first year. Core (up to 250,000 conversions a year) and Enterprise (over 2.5 million) are priced on request, and add-ons are extra."
+    },
+    {
+      "q": "Is Firebase still free after the Dynamic Links shutdown?",
+      "a": "Yes. The shutdown only removes Dynamic Links. Analytics, A/B Testing, App Distribution, Cloud Messaging and In-App Messaging remain no-cost on Spark and Blaze."
+    },
+    {
+      "q": "What happens to my page.link links?",
+      "a": "They return HTTP 404 after the shutdown. The page.link domain can't be kept or transferred, and its link metadata is marked for deletion."
+    },
+    {
+      "q": "How do I migrate Firebase Dynamic Links to another provider?",
+      "a": "Inventory your links, recreate them on the new provider's domain, update your app's link handling and Firebase Auth SDKs, then swap the URLs in emails, ads and QR codes. Airbridge documents the steps in its <a href=\"https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge\">Firebase migration guide</a>."
+    },
+    {
+      "q": "Is there a flat-priced alternative to Adjust for links and attribution?",
+      "a": "Airbridge Core starts at $40 a month, with a 14-day trial, and includes deferred deep links, short links, QR codes and SKAN 4 for Meta, Google Ads, Apple Ads and TikTok."
+    }
+  ],
+  "related": [
+    {
+      "label": "AppsFlyer vs Firebase",
+      "href": "/en/appsflyer-vs-firebase",
+      "desc": "Free analytics vs paid attribution"
+    },
+    {
+      "label": "Airbridge vs Adjust",
+      "href": "/en/compare/airbridge-vs-adjust",
+      "desc": "Pricing and plans compared"
+    },
+    {
+      "label": "Adjust vs Branch",
+      "href": "/en/adjust-vs-branch",
+      "desc": "Two link providers side by side"
+    },
+    {
+      "label": "How to migrate deep links to Airbridge",
+      "href": "/en/blog/how-to-migrate-deeplink-in-airbridge",
+      "desc": "Step-by-step migration"
+    },
+    {
+      "label": "Firebase Dynamic Links alternatives",
+      "href": "/en/blog/firebase-dynamic-links-alternatives-2027",
+      "desc": "Providers Google lists, compared"
+    },
+    {
+      "label": "Best Adjust alternatives",
+      "href": "/en/blog/the-5-best-adjust-alternatives-for-2026",
+      "desc": "Options beyond Adjust"
+    },
+    {
+      "label": "Universal Links vs App Links",
+      "href": "/en/blog/universal-links-vs-app-links-cross-platform-guide",
+      "desc": "Google's no-cost route explained"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Adjust pricing (Base, Core, Enterprise)",
+      "url": "https://www.adjust.com/pricing/"
+    },
+    {
+      "label": "Adjust Help Center: billable conversions",
+      "url": "https://help.adjust.com/en/article/manage-invoices"
+    },
+    {
+      "label": "Adjust TrueLink",
+      "url": "https://help.adjust.com/en/article/truelink-adjusts-deep-linking-solution"
+    },
+    {
+      "label": "Adjust Optimized Deferred Deep Linking",
+      "url": "https://help.adjust.com/en/article/optimized-deferred-deep-linking-oddl"
+    },
+    {
+      "label": "Adjust SKAN Conversion Hub Smart setup",
+      "url": "https://help.adjust.com/en/article/conversion-hub-smart-setup"
+    },
+    {
+      "label": "Adjust Fraud Prevention Suite",
+      "url": "https://help.adjust.com/en/article/fraud-prevention-features"
+    },
+    {
+      "label": "Adjust Cloud Storage Uploads",
+      "url": "https://help.adjust.com/en/article/cloud-storage-uploads-setup"
+    },
+    {
+      "label": "Adjust SpendWorks",
+      "url": "https://help.adjust.com/en/article/spendworks-adjust-ad-spend-solution"
+    },
+    {
+      "label": "Adjust Subscriptions",
+      "url": "https://help.adjust.com/en/article/subscriptions"
+    },
+    {
+      "label": "Adjust InSight",
+      "url": "https://help.adjust.com/en/article/insight"
+    },
+    {
+      "label": "Adjust Web Attribution",
+      "url": "https://help.adjust.com/en/article/web-attribution"
+    },
+    {
+      "label": "Adjust PC and console measurement",
+      "url": "https://help.adjust.com/en/article/measurement-for-pc-and-console-games"
+    },
+    {
+      "label": "Adjust CTV AdVision",
+      "url": "https://help.adjust.com/en/article/ctv-advision"
+    },
+    {
+      "label": "Adjust Data Residency",
+      "url": "https://help.adjust.com/en/article/data-residency"
+    },
+    {
+      "label": "Adjust Growth Copilot",
+      "url": "https://help.adjust.com/en/article/growth-copilot"
+    },
+    {
+      "label": "Adjust MCP",
+      "url": "https://help.adjust.com/en/article/adjust-mcp"
+    },
+    {
+      "label": "Adjust developer docs: SDKs",
+      "url": "https://dev.adjust.com/en/sdk/"
+    },
+    {
+      "label": "Firebase pricing",
+      "url": "https://firebase.google.com/pricing"
+    },
+    {
+      "label": "Firebase Dynamic Links deprecation FAQ",
+      "url": "https://firebase.google.com/support/dynamic-links-faq"
+    },
+    {
+      "label": "Google Analytics for Firebase docs",
+      "url": "https://firebase.google.com/docs/analytics"
+    },
+    {
+      "label": "Google Analytics for Firebase product page",
+      "url": "https://firebase.google.com/products/analytics"
+    },
+    {
+      "label": "Firebase Remote Config docs",
+      "url": "https://firebase.google.com/docs/remote-config"
+    },
+    {
+      "label": "Firebase A/B Testing docs",
+      "url": "https://firebase.google.com/docs/ab-testing"
+    },
+    {
+      "label": "Firebase Crashlytics docs",
+      "url": "https://firebase.google.com/docs/crashlytics"
+    },
+    {
+      "label": "Crashlytics AI insights",
+      "url": "https://firebase.google.com/docs/crashlytics/ai-assistance-in-dashboard"
+    },
+    {
+      "label": "Firebase MCP server for Crashlytics",
+      "url": "https://firebase.google.com/docs/crashlytics/ai-assistance"
+    },
+    {
+      "label": "Link Google Ads to Firebase",
+      "url": "https://support.google.com/firebase/answer/6383833?hl=en"
+    },
+    {
+      "label": "Send SKAdNetwork postbacks to Google Analytics",
+      "url": "https://support.google.com/analytics/answer/13167628?hl=en"
+    },
+    {
+      "label": "Google Ads Help: GA4 for App campaigns",
+      "url": "https://support.google.com/google-ads/answer/13812987?hl=en"
+    },
+    {
+      "label": "Airbridge: migrating Firebase Dynamic Links",
+      "url": "https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge"
+    },
+    {
+      "label": "Airbridge pricing",
+      "url": "https://www.airbridge.io/en/pricing"
+    },
+    {
+      "label": "Airbridge Help Center: plans and payments",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ]
+}

@@ -182,7 +182,7 @@ export function Packages({ pk }: { pk: NonNullable<VsPage["packages"]> }) {
         </table>
       </div>
       <h3 className="vsp-h3">
-        {pk.addonsHeading} <span className="vsp-tier addon">Paid add-on</span>
+        {pk.addonsHeading}{pk.addonsBadge !== "" && <> <span className="vsp-tier addon">{pk.addonsBadge ?? "Paid add-on"}</span></>}
       </h3>
       <ul className="vsp-addons reveal d2">
         {pk.addons.map((x) => (

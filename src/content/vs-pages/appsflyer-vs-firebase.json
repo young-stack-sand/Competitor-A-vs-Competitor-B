@@ -1,0 +1,337 @@
+{
+  "slug": "appsflyer-vs-firebase",
+  "locale": "en",
+  "category": "Cross-category",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "AppsFlyer", "site": "appsflyer.com" },
+  "b": { "name": "Firebase", "site": "firebase.google.com" },
+  "seo": {
+    "title": "AppsFlyer vs Firebase: Pricing & Features Comparison",
+    "description": "AppsFlyer vs Firebase: free app analytics vs paid attribution, how first_open is counted, and what replaces Firebase Dynamic Links after the shutdown."
+  },
+  "author": { "name": "Hyunjong Choi", "role": "GTM Lead, Airbridge", "url": "https://www.linkedin.com/in/hyunjong-choi/" },
+  "disclosure": "Airbridge competes with AppsFlyer and is one of the Dynamic Links alternatives Google names, so it can sit alongside Firebase. Facts about AppsFlyer and Firebase come only from their own pricing pages and documentation, cited below.",
+  "hero": {
+    "label": "Free toolkit vs paid MMP",
+    "heading": { "grad": "AppsFlyer vs Firebase:", "rest": "free analytics or paid attribution?" },
+    "lede": "Firebase is Google's free app toolkit: analytics, crash reports, remote config and testing. AppsFlyer is a paid mobile measurement partner that credits installs to ad networks. The real choice is usually what to run next to Firebase, and Google is retiring the Firebase product many apps used for deep links."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> Firebase is free and covers app analytics, Crashlytics and Remote Config, but it isn't an attribution partner and its Dynamic Links are being shut down. AppsFlyer costs $0.07 per paid conversion and adds multi-network attribution, SKAN tooling and deep links. If you run paid campaigns, plan on Firebase plus an MMP rather than one or the other.",
+    "bullets": [
+      "<b>Firebase</b> Analytics, A/B Testing, Cloud Messaging and In-App Messaging cost nothing on either plan. Remote Config is free up to 100,000 fetches a day per project.",
+      "<b>AppsFlyer</b> Growth charges $0.07 for each paid conversion after 12,000 free ones. Its free Zero plan covers owned media only and doesn't attribute installs.",
+      "<b>Dynamic Links:</b> Google has announced the shutdown. Links will return 404, deferred deep link data stops, and page.link domains can't be kept. Google's FAQ lists AppsFlyer and Airbridge among the alternatives.",
+      "<b>Counting installs:</b> Firebase logs first_open the first time someone opens the app. AppsFlyer attributes installs to the network that drove them, with lookback windows you set.",
+      "<b>Want attribution next to Firebase without per-install fees?</b> Airbridge Core is $40 a month for a typical 30,000-user app and covers Meta, Google Ads, Apple Ads and TikTok."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/appsflyer-vs-firebase for a mobile developer who uses Firebase and wonders whether they need AppsFlyer. Cover what is free in Firebase, what AppsFlyer charges, how first_open differs from attributed installs, what the Firebase Dynamic Links shutdown breaks, and the cheaper attribution option the page mentions."
+  },
+  "priceStrip": {
+    "a": { "big": "$0.07", "small": "per paid conversion, Growth plan" },
+    "b": { "big": "$0", "small": "Analytics on Spark and Blaze" }
+  },
+  "estimator": {
+    "heading": { "grad": "Firebase vs AppsFlyer cost calculator:", "rest": "free toolkit, paid attribution." },
+    "lede": "Firebase doesn't bill for Analytics at any volume, so it shows $0. AppsFlyer bills every paid install it attributes. The Airbridge box uses data points, the unit on its pricing page.",
+    "a": { "kind": "perUnit", "unit": "paidInstalls", "rate": 0.07, "freeAnnualFirstYear": 12000, "plan": "Growth" },
+    "b": { "kind": "free" },
+    "airbridge": "compare",
+    "defaults": { "paidInstalls": 15000, "mau": 30000, "eventsPerDay": 6, "revenue": 0 },
+    "footnote": "Firebase's $0 is for Analytics. On Blaze, other products are billed by usage, for example Remote Config above 100,000 fetches a day, and BigQuery storage and queries are billed by Google Cloud. AppsFlyer is shown at its Growth list rate after the Welcome Package; re-engagements and re-attributions would add to it. Airbridge multiplies monthly active users by daily events per user and by 2.4 to get data points."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": { "grad": "Free vs paid as you scale:", "rest": "AppsFlyer, Firebase and Airbridge." },
+    "lede": "The flat line at $0 is Firebase Analytics, which never charges for events. It also never attributes installs across ad networks, so it isn't buying the same thing. AppsFlyer climbs by $70 for every 1,000 paid installs. Airbridge Core stays at $40 until usage passes its included data points.",
+    "xUnit": "paidInstalls",
+    "maxX": 100000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0,
+    "eventsPerDay": 6,
+    "volumes": [2000, 10000, 25000, 50000, 100000],
+    "assumption": "Airbridge is drawn for an app with two monthly active users per paid install, each sending 6 events a day. Your ratio may differ; try it in the calculator above.",
+    "footnote": "AppsFlyer: $0.07 per paid install a month; the year-one column subtracts the 12,000-conversion Welcome Package. Firebase: Analytics is listed as no-cost on both Spark and Blaze, so its line is $0. Airbridge: $40 a month with 500,000 data points, then $0.0001 per data point."
+  },
+  "pricing": {
+    "heading": { "grad": "AppsFlyer vs Firebase pricing:", "rest": "what's actually free." },
+    "lede": "Both have a free tier, but they don't cover the same work. Firebase's no-cost tier includes full analytics. AppsFlyer's free tier leaves out attribution.",
+    "cards": [
+      {
+        "co": "AppsFlyer Zero → Growth",
+        "big": "$0.07",
+        "small": "per conversion once you need attribution",
+        "rows": [
+          ["Zero", "No charge; owned media, short links and QR codes, no attribution"],
+          ["Growth start", "12,000 free conversions or 12 months, whichever runs out first"],
+          ["Units", "Paid installs plus re-engagements and re-attributions"],
+          ["Enterprise", "Custom price for Protect360, raw data and audiences"]
+        ]
+      },
+      {
+        "co": "Firebase Spark → Blaze",
+        "big": "Free",
+        "small": "then pay as you go for usage",
+        "rows": [
+          ["Spark", "No-cost, no payment method required"],
+          ["Always no-cost", "Analytics, A/B Testing, App Distribution, FCM, In-App Messaging, Performance Monitoring"],
+          ["Remote Config", "Free to 100,000 fetches a day, then $0.06 per 10K up to 10M a day"],
+          ["Blaze", "Includes Spark's free usage; eligible accounts can get $300 in credit"]
+        ]
+      }
+    ],
+    "footnote": "Crashlytics is no-cost for mobile apps. Above 10M Remote Config fetches a day the rate drops to $0.01 per 10K."
+  },
+  "fit": {
+    "heading": { "grad": "Firebase or AppsFlyer:", "rest": "what does your app need?" },
+    "aPoints": [
+      "Pay several ad networks and need one neutral source of install credit",
+      "Need deep links and deferred deep links that keep working after Dynamic Links goes away",
+      "Want SKAN conversion values managed, with LTV modeling from Growth",
+      "Want fraud checks before you pay for paid installs"
+    ],
+    "bPoints": [
+      "Haven't started paid acquisition and want free analytics now",
+      "Need crash reporting, remote config and A/B tests at no cost",
+      "Ship beta builds to testers through App Distribution",
+      "Run most paid spend on Google Ads, linked through a GA4 property"
+    ],
+    "both": ["iOS and Android", "SKAN postbacks", "Flutter and Unity", "Google Ads data", "AI tooling with MCP"],
+    "neither": "Using Firebase for the app and need paid attribution, deep links and SKAN without a per-conversion bill?",
+    "airbridgeLink": { "href": "/en/pricing", "text": "Airbridge pricing" }
+  },
+  "table": {
+    "heading": { "grad": "AppsFlyer vs Firebase features,", "rest": "and which plan has them." },
+    "rows": [
+      {
+        "label": "Entry price",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Zero is free; Growth is $0.07 a conversion" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Spark is no-cost; Blaze bills usage over free quotas" }
+      },
+      {
+        "label": "Paid campaign attribution",
+        "a": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Multi-touch attribution across integrated networks" },
+        "b": { "tier": { "label": "Complement", "kind": "none" }, "text": "Google recommends it alongside an approved attribution partner" }
+      },
+      {
+        "label": "What counts as an install",
+        "a": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Attributed installs; organic ones aren't billed" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "first_open, logged when the app is opened for the first time" }
+      },
+      {
+        "label": "Ad networks",
+        "a": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "1,000+ integrations, including DSPs and remarketing" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Postbacks to \"dozens of ad networks\"; no list published" }
+      },
+      {
+        "label": "Deep links and QR codes",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Short links, deep links and QR codes, even on Zero" },
+        "b": { "tier": { "label": "Shutting down", "kind": "none" }, "text": "Dynamic Links is deprecated; no new links can be created" }
+      },
+      {
+        "label": "Deferred deep linking",
+        "a": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Included from Growth" },
+        "b": { "tier": { "label": "Shutting down", "kind": "none" }, "text": "First-open calls return 400 with no data after shutdown" }
+      },
+      {
+        "label": "Branded link domain",
+        "a": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Branded Links on a custom domain" },
+        "b": { "tier": { "label": "Shutting down", "kind": "none" }, "text": "page.link domains can't be kept or transferred" }
+      },
+      {
+        "label": "iOS SKAN",
+        "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Conversion Studio; LTV modeling and CV recommendations from Growth" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "SDK registers postbacks and supports value schemas; GA can't be the endpoint" }
+      },
+      {
+        "label": "Fraud protection",
+        "a": { "tier": { "label": "Growth+", "kind": "paid" }, "text": "Basic on Growth; Protect360 on Enterprise" },
+        "b": { "tier": { "label": "Not listed", "kind": "none" }, "text": "No ad fraud product in Firebase's docs" }
+      },
+      {
+        "label": "Raw data",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Data Locker, Push and Pull APIs" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "BigQuery export, streaming included; free sandbox on Spark" }
+      },
+      {
+        "label": "A/B testing",
+        "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "A/B split testing of audiences" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Experiments on Remote Config, notifications and in-app messages" }
+      },
+      {
+        "label": "Remote config",
+        "a": { "tier": { "label": "Not in grid", "kind": "none" }, "text": "Not part of AppsFlyer's plan grid" },
+        "b": { "tier": { "label": "Free quota", "kind": "all" }, "text": "100,000 fetches a day free; 3,000 parameters per template" }
+      },
+      {
+        "label": "Crash reporting",
+        "a": { "tier": { "label": "Not in grid", "kind": "none" }, "text": "Not part of AppsFlyer's plan grid" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Crashlytics, no-cost for mobile apps" }
+      },
+      {
+        "label": "Messaging",
+        "a": { "tier": { "label": "Billed", "kind": "paid" }, "text": "Owned-media activity counts toward the bill" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Cloud Messaging and In-App Messaging at no cost" }
+      },
+      {
+        "label": "AI features",
+        "a": { "text": "An AI Assistant, plus AI Agent Hub and a beta MCP server" },
+        "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Gemini crash insights and an MCP server for coding tools" }
+      }
+    ],
+    "sourcesNote": "AppsFlyer entries are from its pricing grid and help center. Firebase entries are from firebase.google.com and the Google Analytics help pages Firebase links to. Full list below."
+  },
+  "coverage": {
+    "label": "AppsFlyer plans",
+    "heading": { "grad": "AppsFlyer's deep linking and fraud tools,", "rest": "plan by plan." },
+    "lede": "If Dynamic Links is the reason you're looking at AppsFlyer, this is the part of its plan grid to read. Short links and QR codes are free on Zero, deferred deep linking and branded domains need Growth, and most fraud controls are Enterprise-only.",
+    "plans": ["Zero", "Growth", "Enterprise"],
+    "legend": ["Free on Zero", "From Growth", "Enterprise only"],
+    "groups": [
+      {
+        "name": "Deep linking",
+        "rows": [
+          { "f": "Shortlinks, deep links and QR code creation", "p": [1, 1, 1] },
+          { "f": "Link Management", "p": [1, 1, 1] },
+          { "f": "Click reporting", "p": [1, 1, 1] },
+          { "f": "Social-to-app landing pages", "p": [1, 1, 1] },
+          { "f": "Deferred Deep Linking", "p": [0, 1, 1] },
+          { "f": "Smart Banners and Smart Script", "p": [0, 1, 1] },
+          { "f": "Branded Links", "p": [0, 1, 1] },
+          { "f": "Referrals & user invites", "p": [0, 1, 1] },
+          { "f": "Bulk Links", "p": [0, 0, 1] },
+          { "f": "Email Service Provider (ESP) Integration", "p": [0, 0, 1] },
+          { "f": "OneLink API", "p": [0, 0, 1] }
+        ]
+      },
+      {
+        "name": "Fraud protection",
+        "rows": [
+          { "f": "Basic fraud protection", "p": [0, 1, 1] },
+          { "f": "Advanced fraud protection (Protect360)", "p": [0, 0, 1] },
+          { "f": "Post-attribution protection", "p": [0, 0, 1] },
+          { "f": "In-app event and CPA fraud protection", "p": [0, 0, 1] },
+          { "f": "Fraud validation rules", "p": [0, 0, 1] }
+        ]
+      }
+    ],
+    "note": "Rows reproduced from AppsFlyer's own plan comparison. Firebase has no equivalent grid: its pricing page lists products as no-cost or usage-billed instead."
+  },
+  "ladders": {
+    "label": "Free to paid",
+    "heading": { "grad": "From the free plan up:", "rest": "AppsFlyer's ladder vs Firebase's." },
+    "lede": "Firebase has two plans and charges by resource usage. AppsFlyer has three and charges by attributed conversions. Here's what each step unlocks.",
+    "pairs": [
+      {
+        "title": "Plans",
+        "a": {
+          "product": "AppsFlyer",
+          "steps": [
+            { "name": "Zero", "price": "Free", "items": ["Owned media measurement", "Short links, deep links, QR codes", "No install attribution"] },
+            { "name": "Growth", "price": "$0.07 / conversion", "tag": "Self-serve", "items": ["Welcome Package of 12,000 conversions", "Paid attribution and deferred deep links", "SKAN LTV modeling, basic fraud checks"] },
+            { "name": "Enterprise", "price": "Custom", "items": ["Protect360", "Data Locker and raw data APIs", "Cost API integrations, audiences"] }
+          ]
+        },
+        "b": {
+          "product": "Firebase",
+          "steps": [
+            { "name": "Spark", "price": "No cost", "tag": "No card needed", "items": ["Analytics, Crashlytics, A/B Testing, FCM", "Remote Config up to 100,000 fetches a day", "BigQuery sandbox within its limits"] },
+            { "name": "Blaze", "price": "Pay as you go", "items": ["Everything free on Spark still free", "Remote Config at $0.06 per 10K fetches past the free quota", "Full BigQuery export; $300 credit if eligible"] }
+          ]
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core has one paid step: $40 a month with a 14-day free trial that has no data point limits.",
+    "airbridgeLink": { "href": "/en/plans/core", "text": "Airbridge Core plan" }
+  },
+  "deepDives": [
+    {
+      "label": "Dynamic Links",
+      "heading": { "grad": "Firebase Dynamic Links shutdown:", "rest": "what breaks, and where AppsFlyer fits." },
+      "lede": "Google has deprecated <a href=\"/en/glossary/dynamic-links\">Firebase Dynamic Links</a> and announced its shutdown. Its own FAQ suggests App Links and Universal Links, or a third-party provider, and names AppsFlyer and Airbridge among them. Airbridge publishes a <a href=\"https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge\">step-by-step migration guide</a>.",
+      "items": [
+        { "title": "Every existing link", "text": "Clicks return HTTP 404 on custom domains and page.link alike, and the Short Links and Link Stats APIs return 400 or 403." },
+        { "title": "Deferred deep links", "text": "The SDK's first-open and reopen calls come back empty, so new users no longer land on the content they tapped." },
+        { "title": "AppsFlyer's replacement", "text": "Deep links and QR codes on every plan; deferred deep linking, branded links and smart banners from Growth." }
+      ],
+      "airbridgeNote": "Airbridge Core includes deferred deep links, short links and QR codes, and Google's FAQ lists Airbridge as an alternative.",
+      "airbridgeLink": { "href": "https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge", "text": "Migrate from Dynamic Links" }
+    },
+    {
+      "label": "Attribution accuracy",
+      "heading": { "grad": "first_open vs attributed installs:", "rest": "why the counts differ." },
+      "lede": "Firebase can't see an install until the app runs, so it records first_open on first launch. It credits app conversions to Google paid channels, and Google Ads auto-tagging doesn't cover iOS installs. An MMP like AppsFlyer matches the install to the click or view across every network it integrates.",
+      "items": [
+        { "title": "Google's own advice", "text": "Google Ads Help recommends GA4 and Firebase as a complement to an approved App Attribution Partner, not a substitute." },
+        { "title": "AppsFlyer's controls", "text": "Configurable click and view-through lookback windows and multi-touch attribution on Growth; validation rules on Enterprise." },
+        { "title": "iOS", "text": "Firebase registers SKAN postbacks, but someone else has to receive them. AppsFlyer's SKAN Conversion Studio is on every plan." }
+      ]
+    },
+    {
+      "label": "Firebase beyond analytics",
+      "heading": { "grad": "What Firebase does", "rest": "that AppsFlyer doesn't try to." },
+      "lede": "Most of Firebase has nothing to do with attribution, which is why teams keep it after adding an MMP. These products cost nothing on either plan, Remote Config aside above its free quota.",
+      "items": [
+        { "title": "Remote Config and A/B Testing", "text": "Change app behaviour without a release, target by Analytics audience, and run up to 24 experiments and rollouts at once." },
+        { "title": "Crashlytics", "text": "Crash and ANR reports with Gemini summaries of likely causes; crashes also show up as app_exception events in Analytics." },
+        { "title": "App Distribution", "text": "Send iOS and Android test builds to up to 500 testers per project; builds expire after 150 days." }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "AppsFlyer or Firebase:", "rest": "common questions by team." },
+    "items": [
+      { "title": "Is Firebase enough for free mobile attribution?", "text": "For Google Ads alone it can be. Beyond that it measures through postbacks to a short, unpublished network list, has no fraud tooling and needs a partner for SKAN." },
+      { "title": "Which gives more accurate attribution for paid campaigns?", "text": "AppsFlyer, because it attributes across networks with your own lookback rules. Firebase counts first_open and favours Google paid channels for app conversions." },
+      { "title": "What should we do about Firebase Dynamic Links?", "text": "Move links before the shutdown. Universal Links and App Links cover users who already have the app; for deferred links to new users, choose a provider such as AppsFlyer or Airbridge." },
+      { "title": "Which fits an indie developer with no ad budget yet?", "text": "Firebase. Analytics, Crashlytics and Remote Config cost nothing, and AppsFlyer only starts attributing on its paid Growth plan." },
+      { "title": "Can Firebase and AppsFlyer run in the same app?", "text": "Yes, and Google encourages it. Firebase handles product analytics and app tooling while the MMP owns ad network credit." },
+      { "title": "Which is better for iOS campaigns?", "text": "AppsFlyer. Firebase's SDK registers SKAN postbacks but Google Analytics can't receive them, so you'd need a partner either way." }
+    ]
+  },
+  "faq": [
+    { "q": "Is Firebase free?", "a": "The Spark plan is no-cost and needs no payment method. Analytics, A/B Testing, App Distribution, Cloud Messaging, In-App Messaging and Performance Monitoring are no-cost on both plans. Blaze bills usage over the free quotas of other products." },
+    { "q": "Is AppsFlyer free?", "a": "Its Zero plan is, but Zero doesn't measure attribution. Growth includes 12,000 free conversions, then costs $0.07 per conversion." },
+    { "q": "Is Firebase an MMP?", "a": "No. Google recommends Firebase and GA4 alongside an approved App Attribution Partner. Firebase does send conversion postbacks to the ad networks it supports." },
+    { "q": "What replaces Firebase Dynamic Links?", "a": "Google suggests App Links and Universal Links, optionally hosted on Firebase Hosting, or a provider from its list: Adjust, Airbridge, AppsFlyer, Bitly, Branch, Kochava and Singular. See Airbridge's <a href=\"https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge\">Dynamic Links migration guide</a>." },
+    { "q": "Will Firebase email sign-in links break?", "a": "Email link sign-in, password reset and email verification keep working only with updated Firebase Auth SDKs. Android OAuth flows need Auth SDK v20.0.0 or later." },
+    { "q": "Why are my Firebase installs lower than AppsFlyer's?", "a": "Firebase only counts first_open once the app is launched, and uses Google's attribution rules. AppsFlyer attributes installs to every integrated network under its own lookback windows, so the two rarely match." },
+    { "q": "Is there a cheaper attribution tool to use with Firebase?", "a": "Airbridge Core starts at $40 a month with 500,000 data points and a 14-day trial. It measures Meta, Google Ads, Apple Ads and TikTok and includes deferred deep links." }
+  ],
+  "related": [
+    { "label": "Firebase Dynamic Links shutdown", "href": "/en/blog/firebase-dynamic-links-shutdown", "desc": "What changes and what to do" },
+    { "label": "Firebase Dynamic Links alternatives", "href": "/en/blog/firebase-dynamic-links-alternatives-2027", "desc": "Replacement options compared" },
+    { "label": "Airbridge vs AppsFlyer", "href": "/en/compare/airbridge-vs-appsflyer", "desc": "Plans and pricing side by side" },
+    { "label": "AppsFlyer vs GA4", "href": "/en/appsflyer-vs-ga4", "desc": "Attribution vs Google Analytics" },
+    { "label": "Adjust vs Firebase", "href": "/en/adjust-vs-firebase", "desc": "Deep link migration and quotes" },
+    { "label": "Free MMP options for fitness startups", "href": "/en/blog/free-mmp-fitness-startups", "desc": "Low-cost attribution choices" },
+    { "label": "Mobile attribution without an MMP", "href": "/en/blog/mobile-attribution-without-an-mmp", "desc": "What you can and can't measure" }
+  ],
+  "sources": [
+    { "label": "AppsFlyer pricing and Compare plans grid", "url": "https://www.appsflyer.com/pricing/" },
+    { "label": "AppsFlyer Deep Linking pricing", "url": "https://www.appsflyer.com/pricing/deep-linking/" },
+    { "label": "AppsFlyer Help Center: plans, Welcome Package, billable conversions", "url": "https://support.appsflyer.com/hc/en-us/articles/115000136303" },
+    { "label": "AppsFlyer AI Assistant", "url": "https://www.appsflyer.com/products/agentic-ai/ai-assistant/" },
+    { "label": "AppsFlyer MCP", "url": "https://www.appsflyer.com/products/agentic-ai/mcp/" },
+    { "label": "AppsFlyer AI Agent Hub", "url": "https://www.appsflyer.com/products/agentic-ai/ai-agents-hub/" },
+    { "label": "Firebase pricing", "url": "https://firebase.google.com/pricing" },
+    { "label": "Google Analytics for Firebase product page", "url": "https://firebase.google.com/products/analytics" },
+    { "label": "Google Analytics for Firebase docs", "url": "https://firebase.google.com/docs/analytics" },
+    { "label": "Firebase Dynamic Links deprecation FAQ", "url": "https://firebase.google.com/support/dynamic-links-faq" },
+    { "label": "Firebase Remote Config docs", "url": "https://firebase.google.com/docs/remote-config" },
+    { "label": "Firebase A/B Testing docs", "url": "https://firebase.google.com/docs/ab-testing" },
+    { "label": "Firebase App Distribution docs", "url": "https://firebase.google.com/docs/app-distribution" },
+    { "label": "App Distribution troubleshooting and FAQ", "url": "https://firebase.google.com/docs/app-distribution/troubleshooting" },
+    { "label": "Firebase Crashlytics docs", "url": "https://firebase.google.com/docs/crashlytics" },
+    { "label": "Crashlytics AI insights", "url": "https://firebase.google.com/docs/crashlytics/ai-assistance-in-dashboard" },
+    { "label": "Firebase MCP server for Crashlytics", "url": "https://firebase.google.com/docs/crashlytics/ai-assistance" },
+    { "label": "Link Google Ads to Firebase", "url": "https://support.google.com/firebase/answer/6383833?hl=en" },
+    { "label": "How app key events are attributed", "url": "https://support.google.com/analytics/answer/10311900?hl=en" },
+    { "label": "GA4 attribution settings", "url": "https://support.google.com/analytics/answer/10597962" },
+    { "label": "Send SKAdNetwork postbacks to Google Analytics", "url": "https://support.google.com/analytics/answer/13167628?hl=en" },
+    { "label": "Google Ads Help: GA4 for App campaigns", "url": "https://support.google.com/google-ads/answer/13812987?hl=en" },
+    { "label": "Airbridge: migrating Firebase Dynamic Links", "url": "https://help.airbridge.io/en/deeplink-guides/migrating-firebase-dynamic-links-to-airbridge" },
+    { "label": "Airbridge pricing", "url": "https://www.airbridge.io/en/pricing" },
+    { "label": "Airbridge Help Center: plans and payments", "url": "https://help.airbridge.io/en/guides/plans-and-payments" }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "slug": "adapty-vs-revenuecat",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "Adapty", "site": "adapty.io" },
+  "b": { "name": "RevenueCat", "site": "revenuecat.com" },
+  "seo": {
+    "title": "Adapty vs RevenueCat: Pricing & Features Comparison",
+    "description": "Adapty vs RevenueCat for managing app subscriptions: $5K vs $2.5K free thresholds, Adapty's paid add-ons, web billing, experiments and attribution."
+  },
+  "author": { "name": "Hyunjong Choi", "role": "GTM Lead, Airbridge", "url": "https://www.linkedin.com/in/hyunjong-choi/" },
+  "disclosure": "Airbridge integrates with both Adapty and RevenueCat and doesn't sell a subscription backend. Facts about each come from their own pricing pages and documentation, listed under sources.",
+  "hero": {
+    "label": "Subscription backend comparison",
+    "heading": { "grad": "Adapty vs RevenueCat:", "rest": "subscription backends, thresholds and add-ons." },
+    "lede": "Both run your in-app purchases, receipts and entitlements, and both bill 1% of revenue measured before the store cut. RevenueCat starts charging at $2.5K a month, Adapty at $5K. Adapty then sells several extras by percentage; RevenueCat folds its tools into one plan."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> RevenueCat suits teams that want the widest store and SDK coverage, a single plan and a free month whenever revenue dips under $2.5K. Adapty suits teams under $5K a month, or those who want paid extras like Refund Saver, Apple Ads management and built-in attribution from one vendor. Above $5K a month the base fee is the same 1%.",
+    "bullets": [
+      "<b>RevenueCat Pro</b> costs nothing in any calendar month below $2.5K of monthly tracked revenue, then 1% of that revenue (its example: $25 at $2.5K).",
+      "<b>Adapty Pro</b> is free under $5K. After revenue over the last 30 days first passes $5K, Adapty bills 1% of every month's full tracked revenue, even months that fall back below $5K.",
+      "<b>Adapty prices add-ons separately:</b> Refund Saver 0.2% of revenue, Ads Manager 3.5% of Apple Ads spend, each free up to $5K a month, and Attribution at a custom price.",
+      "<b>RevenueCat isn't an attribution network</b> and says so. Adapty sells an Attribution add-on. Both forward subscription events to MMPs, Airbridge included, each with gaps worth knowing.",
+      "<b>Adding ad attribution?</b> Airbridge Core covers Meta, Google Ads, Apple Ads and TikTok, and includes the Adapty or RevenueCat integration, from $40 a month."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/adapty-vs-revenuecat for a mobile subscription app team. Compare Adapty and RevenueCat on pricing ($5K vs $2.5K free thresholds and Adapty's rule after crossing $5K), add-ons, stores and SDKs, web billing, paywalls and experiments, and attribution, and explain when a dedicated MMP is still needed."
+  },
+  "priceStrip": {
+    "a": { "big": "1%", "small": "of tracked revenue once it passes $5K" },
+    "b": { "big": "1%", "small": "of tracked revenue from $2.5K a month" }
+  },
+  "estimator": {
+    "heading": { "grad": "Adapty vs RevenueCat cost calculator:", "rest": "what the base plan costs you." },
+    "lede": "Set your monthly revenue before Apple and Google take their cut. That's the figure both vendors bill on. The Airbridge box shows what ad attribution would add alongside either one.",
+    "a": { "kind": "revShare", "pct": 1, "freeUpToMonthlyRevenue": 5000, "over": "all", "plan": "Pro" },
+    "b": { "kind": "revShare", "pct": 1, "freeUpToMonthlyRevenue": 2500, "over": "all", "plan": "Pro" },
+    "airbridge": "addon",
+    "defaults": { "paidInstalls": 15000, "mau": 30000, "eventsPerDay": 6, "revenue": 20000 },
+    "footnote": "Base plans only. Adapty add-ons (Refund Saver 0.2%, Ads Manager 3.5% of ad spend, Attribution on request) would come on top. The Adapty number is for an app that has never crossed $5K: after the first crossing, Adapty charges 1% in every month, whatever the revenue. Airbridge's figure follows the airbridge.io pricing calculator."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": { "grad": "Adapty vs RevenueCat fees", "rest": "between $2.5K and $5K a month." },
+    "lede": "The two lines differ in one band only. From $2.5K to $5K of monthly revenue, RevenueCat bills 1% and Adapty bills nothing. Past $5K they overlap exactly, since both take 1% of the full amount.",
+    "xUnit": "revenue",
+    "maxX": 20000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0.67,
+    "eventsPerDay": 6,
+    "volumes": [2000, 3000, 4000, 5000, 7500, 10000, 20000],
+    "assumption": "Monthly revenue in USD before store fees, which is the unit both vendors bill on. The calculator above pairs $20,000 with 30,000 monthly active users.",
+    "footnote": "RevenueCat: 1% of monthly tracked revenue once it reaches $2.5K, calculated per calendar month. Adapty: 1% of monthly tracked revenue once revenue over the last 30 days passes $5K; from then on the 1% applies even below $5K, so for a returning low month Adapty's real line sits above zero. Add-ons and Enterprise pricing are excluded."
+  },
+  "pricing": {
+    "heading": { "grad": "Adapty vs RevenueCat pricing:", "rest": "one percent, two thresholds." },
+    "lede": "Same rate, same definition of revenue (gross, before the store cut). The differences are where the free tier ends, what happens afterwards, and what's sold separately.",
+    "cards": [
+      {
+        "co": "Adapty Pro",
+        "big": "1%",
+        "small": "after $5K a month",
+        "rows": [
+          ["Free tier", "Under $5K a month, until the first time you pass it"],
+          ["After that", "1% of each month's full revenue, with no return to free"],
+          ["Paid extras", "Refund Saver 0.2%, Ads Manager 3.5% of ad spend, Attribution custom"],
+          ["Missed payment", "SDK and purchases keep working; dashboard access is restricted"]
+        ]
+      },
+      {
+        "co": "RevenueCat Pro",
+        "big": "1%",
+        "small": "from $2.5K a month",
+        "rows": [
+          ["Free tier", "Any calendar month below $2.5K, full feature suite"],
+          ["After that", "1% of monthly tracked revenue; $25 at $2.5K"],
+          ["Paid extras", "None priced separately; Growth Tools shown with a 'Talk to us' link"],
+          ["No card on file", "Parts of the product pause at $2.5K until a card is added"]
+        ]
+      }
+    ],
+    "footnote": "Enterprise is custom at both. RevenueCat negotiates on term, revenue, features and implementation support. Adapty Enterprise adds 24/7 Slack support, a success manager, custom SLAs and US or EU data residency. RevenueCat moved legacy Pro customers from 1.2% to 1%."
+  },
+  "packages": {
+    "label": "Adapty plans and add-ons",
+    "heading": { "grad": "Adapty pricing plans:", "rest": "Pro, Builder only, Enterprise and add-ons." },
+    "lede": "Adapty sells three ways in, then a menu of extras billed on their own percentages. RevenueCat publishes one self-serve plan and Enterprise, so this grid has no RevenueCat equivalent.",
+    "plans": ["Pro (full stack)", "Builder only", "Enterprise"],
+    "rows": [
+      { "label": "Price", "cells": ["Free under $5K, then 1% of tracked revenue", "1% of flow revenue", "Custom"] },
+      { "label": "Billed on", "cells": ["All revenue Adapty tracks: subscriptions, renewals, one-time purchases", "Purchases that start on Adapty paywalls or onboardings, plus renewals", "Scoped to volume and setup"] },
+      { "label": "Purchase code", "cells": ["Adapty's purchase infrastructure", "Your existing code; SDK in observer mode", "Either"] },
+      { "label": "How to buy", "cells": ["Self-serve", "Through sales", "Through sales"] },
+      { "label": "Support", "cells": ["Email; live chat for paying customers", "Not published", "24/7 dedicated Slack channel, success manager"] }
+    ],
+    "addonsHeading": "Adapty add-ons (priced separately)",
+    "addons": [
+      { "name": "Refund Saver", "text": "Help with refund disputes. 0.2% of monthly revenue, free up to $5K a month." },
+      { "name": "Ads Manager", "text": "Apple Ads management. 3.5% of monthly ad spend, free up to $5K a month." },
+      { "name": "Attribution", "text": "Adapty's own install and web-to-app attribution. Custom price, free up to $5K a month." },
+      { "name": "Adapty Finance", "text": "Advances up to 85% of store proceeds before the stores pay out, from 2.5% per advance." },
+      { "name": "Adapty Mail", "text": "Priced at 20% of the extra revenue it brings in." },
+      { "name": "App Growth Team", "text": "Custom-priced service." }
+    ],
+    "note": "From adapty.io/pricing. Adapty says that before you first cross $5K, nearly every feature, including Refund Saver, Ads Manager and Attribution, is usable at no cost. RevenueCat's lineup also lists early payouts and refund control, without a separate published price."
+  },
+  "fit": {
+    "heading": { "grad": "Adapty or RevenueCat:", "rest": "which subscription backend fits?" },
+    "aPoints": [
+      "Earn between $2.5K and $5K a month and want to stay free for now",
+      "Want refund dispute help, Apple Ads management or attribution from the same vendor",
+      "Want to keep your purchase code and pay only on paywall-led sales (Builder only)",
+      "Sell on the web through PayPal, Solidgate or FastSpring as well as Stripe or Paddle"
+    ],
+    "bPoints": [
+      "Have revenue that swings around a threshold and want free months to stay free",
+      "Ship on Roku, macOS or Cordova as well as iOS and Android",
+      "Want web billing with no extra RevenueCat fee, on its own engine, Stripe or Paddle",
+      "Want an MMP integration that also sends refunds to AppsFlyer, Singular or Kochava"
+    ],
+    "both": ["Receipt validation and entitlements", "Remote paywalls", "Price and paywall A/B tests", "MCP server for AI agents", "Airbridge integration"],
+    "neither": "Want to know which ad campaign produced each trial and renewal? Neither backend decides that on its own; the attribution comes from a dedicated tool.",
+    "airbridgeLink": { "href": "/en/revenuecat-airbridge", "text": "RevenueCat + Airbridge" }
+  },
+  "table": {
+    "heading": { "grad": "Adapty vs RevenueCat features,", "rest": "and where each sits." },
+    "rows": [
+      { "label": "Base fee", "a": { "tier": { "label": "Pro", "kind": "paid" }, "text": "1% of tracked revenue above the $5K mark" }, "b": { "tier": { "label": "Pro", "kind": "paid" }, "text": "1% of tracked revenue from $2.5K" } },
+      { "label": "Revenue counted", "a": { "text": "Subscriptions, renewals, one-time purchases, before Apple, Google or Stripe fees" }, "b": { "text": "Same scope, before the platform cut; store fee cuts don't change the bill" } },
+      { "label": "Stores", "a": { "text": "App Store, Google Play, Stripe, Paddle, custom 'other stores'" }, "b": { "text": "App Store, Google Play, Amazon Appstore, Roku, Stripe, Paddle" } },
+      { "label": "SDKs", "a": { "text": "Native iOS and Android, plus Flutter, React Native, Unity, Capacitor and Kotlin Multiplatform, and a FlutterFlow plugin" }, "b": { "text": "Adds Expo, Cordova, Roku, Vega and a Web SDK" } },
+      { "label": "Web purchases", "a": { "text": "Web paywalls via Stripe, Paddle, PayPal, Solidgate, FastSpring" }, "b": { "text": "Web Purchase Links, Web SDK, Web Funnels; no extra RevenueCat fee" } },
+      { "label": "Paywall builder", "a": { "text": "Flow & Paywall Builder, native, Figma import" }, "b": { "text": "Templates or from scratch, single screen or multi-step" } },
+      { "label": "Experiments", "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Prices, design, copy, trials; Bayesian results" }, "b": { "tier": { "label": "Pro", "kind": "paid" }, "text": "Pricing, offers, product mix, visuals; documented for Pro and Enterprise" } },
+      { "label": "Audience targeting", "a": { "text": "Segments decide which paywall or checkout path a user sees" }, "b": { "tier": { "label": "Pro", "kind": "paid" }, "text": "Targeting by country, version, attribution data and more, with schedules" } },
+      { "label": "Self-service cancel and refund UI", "a": { "tier": { "label": "Not listed", "kind": "none" }, "text": "Not found in the Adapty docs reviewed; ask Adapty" }, "b": { "tier": { "label": "Pro", "kind": "paid" }, "text": "Customer Center: cancel, restore, refund requests on iOS" } },
+      { "label": "Refund handling", "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Refund Saver, 0.2% of revenue above $5K" }, "b": { "text": "Refund control listed in the product lineup" } },
+      { "label": "Revenue analytics", "a": { "text": "Revenue, MRR, ARR, ARPU, trials, refunds and billing recoveries" }, "b": { "text": "40+ charts, including ad monetization metrics" } },
+      { "label": "Own attribution", "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Adapty Attribution for Meta, TikTok, Google Ads; custom price" }, "b": { "tier": { "label": "Not offered", "kind": "none" }, "text": "States it is not an attribution network" } },
+      { "label": "MMP partners", "a": { "text": "9 documented, plus a manual method for others" }, "b": { "text": "13 documented, with a provider comparison table" } },
+      { "label": "AI assistants", "a": { "text": "Flow AI Editor, Adapty MCP, coding-agent skills and CLI, and the AI Growth Autopilot agent" }, "b": { "text": "Rico advisor, MCP server, AI Toolkit, paywall AI Editor" } },
+      { "label": "Enterprise", "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "SLAs, Slack support, US or EU data residency" }, "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Negotiated, with revenue-based discounts" } }
+    ],
+    "sourcesNote": "From Adapty's and RevenueCat's pricing pages and docs. RevenueCat's Amazon Appstore support comes from its store setup docs as seen in search results; confirm it before relying on it."
+  },
+  "deepDives": [
+    {
+      "label": "Attribution",
+      "heading": { "grad": "Attribution with Adapty or RevenueCat:", "rest": "what reaches your MMP." },
+      "lede": "Neither backend knows on its own which ad drove an install. RevenueCat says plainly that the context comes from an attribution provider, Apple AdServices or values your app sends. Adapty also sells its own attribution, so the choice is whether that is enough or whether you need a full <a href=\"/en/glossary/mobile-measurement-partner-mmp\">MMP</a>.",
+      "items": [
+        { "title": "RevenueCat to Airbridge", "text": "Server-side events for trials, conversions, renewals and cancellations, without the app in the foreground. Refunds (negative revenue) and transfer events are not sent to Airbridge. Refunds do go to AppsFlyer, Appstack, Asapty, Kochava, Singular and SolarEngine." },
+        { "title": "Adapty to Airbridge", "text": "Two-way: Adapty shows Airbridge attribution on each profile and sends trial, subscription and cancellation events. Purchases made through Stripe or Paddle don't reach Airbridge this way, and attribution can take up to 24 hours to appear." },
+        { "title": "Adapty Attribution add-on", "text": "Meta, TikTok and Google Ads with automatic links and spend; spend refreshed every 4 hours. Useful for web-to-app. If you also need Apple Ads, SKAN reporting or deep links, a dedicated MMP still fills that gap." }
+      ],
+      "airbridgeNote": "Airbridge Core takes subscription revenue from Adapty or RevenueCat and adds deferred deep links and SKAN 4 reporting.",
+      "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/revenuecat", "text": "Airbridge + RevenueCat guide" }
+    },
+    {
+      "label": "Web billing",
+      "heading": { "grad": "Web purchases:", "rest": "how Adapty and RevenueCat sell outside the stores." },
+      "lede": "Both let you sell on the web and attach the purchase to the same user. They differ on checkout providers and on who handles tax.",
+      "items": [
+        { "title": "Adapty web paywalls", "text": "Stripe, Paddle, PayPal, Solidgate or FastSpring. PayPal, FastSpring and one-off Solidgate sales can't be matched to products and grant the 'premium' access level. Docs cover rules for US, EU, Japan and Brazil storefronts." },
+        { "title": "RevenueCat web billing", "text": "Its own RevenueCat Billing engine on Stripe, Stripe Billing, or Paddle as merchant of record. RevenueCat adds no fee. RevenueCat Billing doesn't serve customers in India or B2B sales." },
+        { "title": "Fees outside the backend", "text": "RevenueCat's docs list Stripe's 2.9% + 30¢ per transaction, plus 0.7% of volume if you choose Stripe Billing. Both backends count web revenue in the 1%." }
+      ],
+      "airbridgeNote": "Running web campaigns too? Airbridge documents web attribution alongside app attribution.",
+      "airbridgeLink": { "href": "/en/product/web-app-attribution", "text": "Airbridge web and app attribution" }
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "Adapty or RevenueCat", "rest": "for your situation?" },
+    "items": [
+      { "title": "How do RevenueCat and Adapty compare for managing mobile app subscriptions?", "text": "Both validate receipts, manage entitlements, run remote paywalls and test prices. RevenueCat covers more stores and SDKs. Adapty bundles more paid extras and a native flow builder." },
+      { "title": "Which is cheaper for an app at $3K to $4K a month?", "text": "Adapty. It stays free under $5K, while RevenueCat bills 1% from $2.5K, about $30 to $40 a month at that range." },
+      { "title": "Which is cheaper if revenue swings up and down?", "text": "RevenueCat. It's calculated per calendar month, so a month under $2.5K is free. Adapty keeps billing 1% after the first time you pass $5K." },
+      { "title": "Is RevenueCat a good Adapty alternative?", "text": "For the core backend, yes: same rate, same revenue definition. You would give up Adapty's priced add-ons and Figma import, and gain Roku, Cordova and refunds sent to more MMPs." },
+      { "title": "Which is better if we sell on the web?", "text": "RevenueCat has its own billing engine and charges nothing extra for web. Adapty supports more checkout providers, including PayPal and FastSpring." },
+      { "title": "Do we still need an MMP?", "text": "If you buy on more than a couple of networks, need SKAN or deep links, or want one view of every channel, yes. Adapty Attribution covers Meta, TikTok and Google Ads natively; RevenueCat offers none of its own." }
+    ]
+  },
+  "faq": [
+    { "q": "Is Adapty or RevenueCat cheaper?", "a": "Below $2.5K a month both are free. Between $2.5K and $5K, Adapty is free and RevenueCat charges 1%. Above $5K the base fee is the same 1% of revenue before the store cut. Adapty's add-ons cost extra if you use them." },
+    { "q": "What is Adapty's rule after you cross $5K?", "a": "Once revenue over the last 30 days passes $5K, Adapty bills 1% of that amount. From then on it bills 1% of each month's full tracked revenue, even if revenue later falls below $5K." },
+    { "q": "What does RevenueCat count as monthly tracked revenue?", "a": "Revenue it tracks in USD before the App Store or Google Play cut, over a one-month period, including subscriptions, renewals and one-time purchases. Because it's measured before the cut, lower store fees or moving sales to Stripe don't raise the RevenueCat fee." },
+    { "q": "What are the best Adapty alternatives?", "a": "For the subscription backend, RevenueCat is the closest match on pricing and scope. For paywalls only, see <a href=\"/en/blog/top-3-paywall-builder-solutions-for-subscription-apps\">our paywall builder shortlist</a> and the Adapty vs Superwall comparison." },
+    { "q": "Does RevenueCat do attribution?", "a": "No. RevenueCat's docs say it is not an attribution network. It forwards subscription events to 13 attribution providers, which match them to campaigns. Read more in <a href=\"/en/blog/does-revenuecat-do-attribution\">Does RevenueCat do attribution?</a>" },
+    { "q": "What doesn't reach Airbridge from each backend?", "a": "From RevenueCat, refunds and transfer events. From Adapty, Stripe and Paddle purchases. Everything else in the documented event lists is sent. See the <a href=\"https://help.airbridge.io/en/guides/revenuecat\">RevenueCat</a> and <a href=\"https://help.airbridge.io/en/guides/adapty\">Adapty</a> guides." },
+    { "q": "Can I migrate between them without losing subscribers?", "a": "Adapty states that migration usually takes less than a day of hands-on work and subscribers keep their access. RevenueCat doesn't publish an equivalent figure for moving in." }
+  ],
+  "related": [
+    { "label": "Adapty vs Superwall", "href": "/en/adapty-vs-superwall", "desc": "Paywall builders and the $10K threshold" },
+    { "label": "Superwall vs RevenueCat", "href": "/en/superwall-vs-revenuecat", "desc": "Paywall layer vs subscription backend" },
+    { "label": "RevenueCat vs Stripe", "href": "/en/revenuecat-vs-stripe", "desc": "Store subscriptions vs web billing" },
+    { "label": "Purchasely vs Adapty", "href": "/en/purchasely-vs-adapty", "desc": "Another Adapty alternative" },
+    { "label": "RevenueCat vs Qonversion", "href": "/en/revenuecat-vs-qonversion", "desc": "Subscription backends compared" },
+    { "label": "Do I need an MMP with RevenueCat?", "href": "/en/blog/do-i-need-an-mmp-with-revenuecat", "desc": "When RevenueCat alone is enough" },
+    { "label": "Airbridge and Adapty", "href": "/en/blog/airbridge-adapty-integration", "desc": "How the integration works" },
+    { "label": "Top 3 paywall builder solutions", "href": "/en/blog/top-3-paywall-builder-solutions-for-subscription-apps", "desc": "Shortlist for subscription apps" }
+  ],
+  "sources": [
+    { "label": "Adapty pricing (plans, add-ons, $5K rule)", "url": "https://adapty.io/pricing/" },
+    { "label": "Adapty homepage", "url": "https://adapty.io/" },
+    { "label": "Adapty docs home (stores, SDKs, agent tools)", "url": "https://adapty.io/docs/" },
+    { "label": "Adapty Flow & Paywall Builder", "url": "https://adapty.io/docs/adapty-flow-builder" },
+    { "label": "Adapty A/B tests", "url": "https://adapty.io/docs/ab-tests" },
+    { "label": "Adapty charts", "url": "https://adapty.io/docs/charts" },
+    { "label": "Adapty web paywall", "url": "https://adapty.io/docs/web-paywall" },
+    { "label": "Adapty attribution integrations", "url": "https://adapty.io/docs/attribution-integration" },
+    { "label": "Adapty: Airbridge integration", "url": "https://adapty.io/docs/airbridge" },
+    { "label": "Adapty Attribution", "url": "https://adapty.io/docs/user-acquisition" },
+    { "label": "RevenueCat pricing", "url": "https://www.revenuecat.com/pricing/" },
+    { "label": "RevenueCat homepage", "url": "https://www.revenuecat.com/" },
+    { "label": "RevenueCat attribution integrations", "url": "https://www.revenuecat.com/docs/integrations/attribution" },
+    { "label": "RevenueCat attribution provider comparison", "url": "https://www.revenuecat.com/docs/integrations/attribution/provider-comparison" },
+    { "label": "RevenueCat: Airbridge integration", "url": "https://www.revenuecat.com/docs/integrations/attribution/airbridge" },
+    { "label": "RevenueCat paywalls", "url": "https://www.revenuecat.com/docs/tools/paywalls" },
+    { "label": "RevenueCat experiments", "url": "https://www.revenuecat.com/docs/tools/experiments-v1" },
+    { "label": "RevenueCat targeting", "url": "https://www.revenuecat.com/docs/tools/targeting" },
+    { "label": "RevenueCat Customer Center", "url": "https://www.revenuecat.com/docs/tools/customer-center" },
+    { "label": "RevenueCat charts", "url": "https://www.revenuecat.com/docs/dashboard-and-metrics/charts" },
+    { "label": "RevenueCat web overview", "url": "https://www.revenuecat.com/docs/web/overview" },
+    { "label": "RevenueCat Rico", "url": "https://www.revenuecat.com/docs/tools/rico" },
+    { "label": "RevenueCat MCP server", "url": "https://www.revenuecat.com/docs/tools/mcp" },
+    { "label": "RevenueCat SDK installation", "url": "https://www.revenuecat.com/docs/getting-started/installation" },
+    { "label": "RevenueCat: connect a store", "url": "https://www.revenuecat.com/docs/projects/connect-a-store" },
+    { "label": "Airbridge Help Center: RevenueCat", "url": "https://help.airbridge.io/en/guides/revenuecat" },
+    { "label": "Airbridge Help Center: Adapty", "url": "https://help.airbridge.io/en/guides/adapty" },
+    { "label": "Airbridge pricing", "url": "https://www.airbridge.io/en/pricing" }
+  ]
+}

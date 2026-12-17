@@ -1,0 +1,793 @@
+{
+  "slug": "superwall-vs-amply",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "Superwall",
+    "site": "superwall.com"
+  },
+  "b": {
+    "name": "Amply",
+    "site": "amply.tools"
+  },
+  "seo": {
+    "title": "Superwall vs Amply: Pricing & Features Comparison",
+    "description": "Superwall vs Amply: a web-standards paywall runtime billed on paywall revenue, against offline in-build campaigns billed by MAU per app."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge adds ad attribution next to tools like Superwall and Amply and doesn't sell a paywall product; the facts about both come from their own sites and documentation.",
+  "hero": {
+    "label": "Paywall runtime vs campaign layer",
+    "heading": {
+      "grad": "Superwall vs Amply:",
+      "rest": "remote paywalls or on-device campaigns."
+    },
+    "lede": "Superwall renders paywalls from one web-standards runtime, runs your subscription backend for free and bills 1% of the revenue its paywalls earn past $10K a month. Amply ships campaigns inside your build, decides on the device which existing screen to show, and charges a flat plan by MAU per app."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> choose Superwall if you want paywalls you can redesign and test from a dashboard, free subscription infrastructure and optional built-in install attribution. Choose Amply if your paywalls are already built and you want rules, offline first-launch flows and store price changes without a revenue share. Because Amply processes no purchases, the two can sit side by side.",
+    "bullets": [
+      "<b>Superwall</b> bills only paywall-attributed revenue: free up to $10K a month, then 1% of it. Sales that don't pass through a Superwall paywall, and subscribers you import, aren't billed.",
+      "<b>Amply</b> is free to 10,000 MAU per app, then $99 (Core) or $299 (Growth) a month, with $79 and $239 shown on its annual toggle. No share of revenue.",
+      "<b>Rendering vs deciding.</b> Superwall draws the paywall itself on iOS, Android, React Native, Flutter, Capacitor, Unity and web. Amply reuses the native paywalls in your app and triggers them through deep links.",
+      "<b>Attribution:</b> Superwall can act as a basic MMP for Meta, with other networks in beta, and forwards events to Airbridge. Amply doesn't attribute installs."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/superwall-vs-amply for a mobile growth lead. Contrast Superwall (web-standards paywall runtime, free subscription infrastructure, 1% of paywall-attributed revenue above $10K, built-in attribution) with Amply (on-device campaign decisions, offline in-build campaigns, store price management, flat plans by MAU per app). Say when to use each and when to use both."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "1%",
+      "small": "of paywall revenue once over $10K a month"
+    },
+    "b": {
+      "big": "$0–$299",
+      "small": "a month by MAU per app, no revenue share"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "Superwall vs Amply cost calculator:",
+      "rest": "paywall revenue against active users."
+    },
+    "lede": "Set your monthly paywall revenue and the active users in your biggest app. Superwall's number follows the first slider, Amply's the second, and Airbridge Core shows what measuring your ad channels would add.",
+    "a": {
+      "kind": "revShare",
+      "pct": 1,
+      "freeUpToMonthlyRevenue": 10000,
+      "over": "all",
+      "plan": "Paywall product"
+    },
+    "b": {
+      "kind": "tiers",
+      "unit": "mau",
+      "tiers": [
+        {
+          "upTo": 10000,
+          "monthly": 0,
+          "name": "Free"
+        },
+        {
+          "upTo": 50000,
+          "monthly": 99,
+          "name": "Core"
+        },
+        {
+          "upTo": 100000,
+          "monthly": 299,
+          "name": "Growth"
+        },
+        {
+          "upTo": null,
+          "monthly": null,
+          "name": "Enterprise"
+        }
+      ]
+    },
+    "airbridge": "addon",
+    "defaults": {
+      "paidInstalls": 5000,
+      "mau": 30000,
+      "eventsPerDay": 6,
+      "revenue": 20000
+    },
+    "footnote": "Treat the revenue slider as paywall-attributed revenue only: Superwall doesn't bill sales made without its paywalls, and its subscription infrastructure is free. Its pricing example ($25K through paywalls costs $250) shows the 1% applying to the whole paywall amount once past $10K. Amply prices are the monthly rate for one app; limits apply per app. Airbridge uses MAU × events per day × 2.4 data points."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": {
+      "grad": "Superwall and Amply costs",
+      "rest": "as paywall revenue grows."
+    },
+    "lede": "Superwall stays at zero until paywall revenue passes $10K a month, then jumps to $100 and climbs by $10 for every extra $1,000. Amply's price changes only when the active users behind that revenue cross a plan limit.",
+    "xUnit": "revenue",
+    "maxX": 60000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0.75,
+    "eventsPerDay": 6,
+    "volumes": [
+      5000,
+      10000,
+      20000,
+      40000,
+      60000
+    ],
+    "assumption": "Assumes every dollar of revenue converts through a Superwall paywall (the most Superwall could bill) and that each monthly active user brings in $0.75, so $60,000 a month comes from 80,000 MAU in one app.",
+    "footnote": "Superwall line: 1% of paywall-attributed revenue once it passes $10K a month, per its pricing page and worked example. Amply steps: Free to 10,000 MAU per app, Core $99 to 50,000, Growth $299 to 100,000, monthly rate. If less of your revenue runs through Superwall paywalls, its line sits lower."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "Superwall vs Amply pricing:",
+      "rest": "what you pay for, and what you don't."
+    },
+    "lede": "Superwall gives the backend away and charges on paywall results. Amply charges for reach, measured in apps and active users, and never looks at revenue.",
+    "cards": [
+      {
+        "co": "Superwall",
+        "big": "1%",
+        "small": "of paywall-attributed revenue",
+        "rows": [
+          [
+            "Free",
+            "Entitlements, purchase API, receipt validation, webhooks, SQL Query API and revenue analytics, at any scale"
+          ],
+          [
+            "Paywall product",
+            "Free up to $10K a month in paywall-attributed revenue"
+          ],
+          [
+            "Not billed",
+            "Sales without a Superwall paywall, imported subscribers, webhooks, entitlement lookups"
+          ],
+          [
+            "Integrations",
+            "Stated as free on every plan"
+          ]
+        ]
+      },
+      {
+        "co": "Amply",
+        "big": "$99",
+        "small": "a month on Core ($79 annual)",
+        "rows": [
+          [
+            "Free",
+            "5 apps, 10,000 MAU each, 3 live campaigns, 5 price changes a month"
+          ],
+          [
+            "Core",
+            "10 apps, 50,000 MAU each, unlimited campaigns and price changes"
+          ],
+          [
+            "Growth",
+            "$299 a month ($239 annual): 25 apps, 100,000 MAU each, priority support"
+          ],
+          [
+            "Enterprise",
+            "Tailored price for more apps or MAU"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Amply's page labels both the $99 and the $79 Core figures \"billed annually\", depending on the toggle. Confirm with Amply how month-to-month billing works. Superwall publishes no named tiers beyond the free threshold."
+  },
+  "fit": {
+    "heading": {
+      "grad": "Superwall or Amply:",
+      "rest": "which job do you need done?"
+    },
+    "aPoints": [
+      "Want to design and A/B test paywalls without shipping app updates",
+      "Need entitlements, receipt validation and webhooks, and want them free",
+      "Sell through Stripe on the web or Paddle as a custom store",
+      "Want simple install attribution for Meta inside the same SDK"
+    ],
+    "bPoints": [
+      "Have native paywalls already and don't want a second renderer",
+      "Need campaigns that work on the very first launch, offline",
+      "Want frequency caps and win-back rules around existing screens",
+      "Manage store prices across many countries and several apps"
+    ],
+    "both": [
+      "iOS and Android",
+      "React Native",
+      "Changes without store review",
+      "Audience targeting",
+      "Amplitude data",
+      "MCP for coding agents"
+    ],
+    "neither": "Need attribution across Google Ads, Apple Ads and TikTok as well as Meta, plus deep links and SKAN? Neither covers that fully.",
+    "airbridgeLink": {
+      "href": "/en/product/integrations/superwall",
+      "text": "Airbridge + Superwall"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "Superwall vs Amply features,",
+      "rest": "row by row."
+    },
+    "rows": [
+      {
+        "label": "Main job",
+        "a": {
+          "text": "Paywalls, experiments and free subscription infrastructure"
+        },
+        "b": {
+          "text": "Decides which existing paywall, offer or screen fires, and when"
+        }
+      },
+      {
+        "label": "Paywall rendering",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "One web-standards runtime, preloaded and cached on the device"
+        },
+        "b": {
+          "text": "Your own native paywalls; variants switched remotely by deep link"
+        }
+      },
+      {
+        "label": "Design tools",
+        "a": {
+          "text": "Template library; custom designs from Figma or Sketch files"
+        },
+        "b": {
+          "tier": {
+            "label": "Core+",
+            "kind": "paid"
+          },
+          "text": "Visual builder for sheets, cards, stories, onboarding and full screens"
+        }
+      },
+      {
+        "label": "Campaign logic",
+        "a": {
+          "text": "Placements, audiences and a percentage of new users per paywall"
+        },
+        "b": {
+          "text": "Event triggers, audiences by event history, frequency limits, win-back rules"
+        }
+      },
+      {
+        "label": "Experiments",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Paywall A/B tests with holdout groups that see no paywall"
+        },
+        "b": {
+          "text": "Staged rollouts by widening the audience; no percentage slider"
+        }
+      },
+      {
+        "label": "No connection",
+        "a": {
+          "text": "Paywalls preloaded and cached"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "In-build campaigns on first launch; app falls back to shipped behavior"
+        }
+      },
+      {
+        "label": "Subscription backend",
+        "a": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "Entitlements, purchase API, receipt validation, SQL Query API"
+        },
+        "b": {
+          "tier": {
+            "label": "Not offered",
+            "kind": "none"
+          },
+          "text": "Leaves billing to RevenueCat or a similar tool"
+        }
+      },
+      {
+        "label": "Web checkout",
+        "a": {
+          "text": "Stripe web checkout; app-to-web in an external browser for US App Store storefronts"
+        },
+        "b": {
+          "tier": {
+            "label": "Not offered",
+            "kind": "none"
+          },
+          "text": "Mini-apps can't take payments"
+        }
+      },
+      {
+        "label": "Install attribution",
+        "a": {
+          "text": "Built-in for Meta; Google, Reddit, TikTok and ChatGPT Ads in beta"
+        },
+        "b": {
+          "tier": {
+            "label": "Not offered",
+            "kind": "none"
+          },
+          "text": "Reads campaign identifiers your app sets"
+        }
+      },
+      {
+        "label": "Target by ad campaign",
+        "a": {
+          "text": "acquisition_ attributes from AppsFlyer, Adjust, Branch or Singular callbacks"
+        },
+        "b": {
+          "text": "Custom properties, e.g. AppsFlyer media source or Adjust network"
+        }
+      },
+      {
+        "label": "Airbridge integration",
+        "a": {
+          "tier": {
+            "label": "Documented",
+            "kind": "all"
+          },
+          "text": "Webhook events forwarded; server-side SKAN conversion values"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "None documented"
+        }
+      },
+      {
+        "label": "Other integrations",
+        "a": {
+          "text": "30+ no-code, including Amplitude, Mixpanel, PostHog, OneSignal"
+        },
+        "b": {
+          "text": "One documented: Amplitude events forwarded one way into Amply"
+        }
+      },
+      {
+        "label": "Store price changes",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not described in Superwall's docs"
+        },
+        "b": {
+          "tier": {
+            "label": "Free: 5 a month",
+            "kind": "paid"
+          },
+          "text": "Price Management for App Store Connect and Google Play"
+        }
+      },
+      {
+        "label": "Retention",
+        "a": {
+          "text": "Customer Center, refund protection, surveys on the paywall and reminders before a trial ends"
+        },
+        "b": {
+          "text": "Second-chance paywalls, post-trial recovery offers, rating prompts"
+        }
+      },
+      {
+        "label": "SDKs",
+        "a": {
+          "text": "iOS, Android, React Native, Flutter, Expo, Unity, Web (open source); KMP beta"
+        },
+        "b": {
+          "text": "iOS, Android, React Native; Kotlin Multiplatform on the homepage"
+        }
+      },
+      {
+        "label": "AI",
+        "a": {
+          "text": "AI Chat Builder and Editor MCP (beta), Superwall Agents, Demand Score"
+        },
+        "b": {
+          "text": "Hosted MCP server and open-source skill for Claude Code or Codex CLI"
+        }
+      }
+    ],
+    "sourcesNote": "Superwall facts are from its pricing page, homepage, integrations directory and docs; Amply facts from its pricing page, homepage and docs. Amply applies every feature to every plan unless its pricing page names a limit."
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": {
+      "grad": "What Superwall and Amply",
+      "rest": "count when they bill you."
+    },
+    "lede": "Superwall follows each paywall-driven subscription for its whole life, renewals included. Amply counts apps and active users and ignores revenue entirely.",
+    "rows": [
+      {
+        "label": "Revenue through the tool's paywalls",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "1% above $10K a month, renewals traced to the original paywall"
+        },
+        "b": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "No cut of revenue"
+        }
+      },
+      {
+        "label": "Revenue from other purchase paths",
+        "a": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "Sales without a Superwall paywall are free"
+        },
+        "b": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "No cut of revenue"
+        }
+      },
+      {
+        "label": "Imported subscribers",
+        "a": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "Including a documented import from RevenueCat"
+        },
+        "b": {
+          "tier": {
+            "label": "Not applicable",
+            "kind": "none"
+          },
+          "text": "Amply holds no subscription records"
+        }
+      },
+      {
+        "label": "Active users",
+        "a": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "No per-user or per-event fees"
+        },
+        "b": {
+          "tier": {
+            "label": "Plan limit",
+            "kind": "paid"
+          },
+          "text": "10,000 / 50,000 / 100,000 MAU per app"
+        }
+      },
+      {
+        "label": "Number of apps",
+        "a": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "No app count in the pricing"
+        },
+        "b": {
+          "tier": {
+            "label": "Plan limit",
+            "kind": "paid"
+          },
+          "text": "5, 10 or 25 apps; iOS and Android count as one"
+        }
+      },
+      {
+        "label": "Campaigns and price changes",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "No campaign caps published"
+        },
+        "b": {
+          "tier": {
+            "label": "Free plan only",
+            "kind": "paid"
+          },
+          "text": "3 live campaigns and 5 price changes a month, unlimited from Core"
+        }
+      }
+    ],
+    "example": {
+      "title": "Superwall's own pricing example",
+      "text": "An app with $50,000 a month in subscriptions, of which $25,000 converts through Superwall paywalls, pays $250 a month:",
+      "cols": [
+        "",
+        "Monthly revenue",
+        "Superwall charge"
+      ],
+      "rows": [
+        [
+          "Through Superwall paywalls",
+          "$25,000",
+          "$250"
+        ],
+        [
+          "Sold some other way",
+          "$25,000",
+          "$0"
+        ]
+      ],
+      "total": "Superwall bill: $250 a month"
+    },
+    "airbridgeNote": "Airbridge Core bills data points rather than revenue: $40 a month with 500,000 included, which at 6 events per user per day covers roughly 34,700 monthly active users.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/superwall",
+      "text": "Set up Superwall in Airbridge"
+    }
+  },
+  "deepDives": [
+    {
+      "label": "Built-in attribution",
+      "heading": {
+        "grad": "Superwall as your MMP:",
+        "rest": "what it covers and where it stops."
+      },
+      "lede": "Superwall can match installs to ad clicks inside its own SDK and send trial and paid conversions back to ad networks. Amply has nothing comparable and relies on whatever campaign values your app passes in.",
+      "items": [
+        {
+          "title": "Networks",
+          "text": "Meta Ads is supported. Google Ads, Reddit Ads, TikTok Ads and ChatGPT Ads are in beta on request. Only iOS and Android are covered."
+        },
+        {
+          "title": "Matching",
+          "text": "One match per install to a recent click: within 24 hours on iOS or 7 days on Android, with no IDFA or ATT prompt. Anything unmatched is reported as Organic."
+        },
+        {
+          "title": "ATT opt-outs",
+          "text": "By default, conversions for iOS users who denied or restricted tracking aren't sent to ad networks, though the install is still attributed. Needs SuperwallKit 4.19.2 or later."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core adds Google Ads, Apple Ads and TikTok next to Meta, with deferred deep links and SKAN 4 conversion values, and reads Superwall's subscription events directly.",
+      "airbridgeLink": {
+        "href": "/en/product/ios-skan",
+        "text": "Airbridge for iOS and SKAN"
+      }
+    },
+    {
+      "label": "Offline launch",
+      "heading": {
+        "grad": "First launch without a connection:",
+        "rest": "cached paywalls vs in-build campaigns."
+      },
+      "lede": "Both tools try to keep working when the network doesn't. They do it differently, and that matters most for onboarding.",
+      "items": [
+        {
+          "title": "Superwall",
+          "text": "Paywalls are preloaded and cached on the device by the runtime, so a paywall that has already been fetched can render quickly."
+        },
+        {
+          "title": "Amply",
+          "text": "Built-in campaigns ship inside the app build and appear on first launch with no internet. Builder screens are cached, and Remote Config versions can ship as offline defaults."
+        },
+        {
+          "title": "If the service is down",
+          "text": "Amply says the app falls back to its shipped behavior. Decisions run on the device, and payment data and analytics history aren't sent to Amply."
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "Superwall or Amply",
+      "rest": "for your app?"
+    },
+    "items": [
+      {
+        "title": "Adapty vs Superwall vs Amply: where does Amply fit?",
+        "text": "Adapty and Superwall overlap: each builds paywalls and handles subscription data. Amply isn't a third paywall builder. It picks which of your screens fires and when, so it pairs with whichever of the other two you choose."
+      },
+      {
+        "title": "Can Superwall replace a separate MMP?",
+        "text": "For a Meta-only app on iOS and Android, it may be enough. Its other ad networks are still in beta and it covers only iOS and Android, so a team buying on several networks or running web campaigns may want a dedicated attribution tool too."
+      },
+      {
+        "title": "Only half our revenue goes through a paywall. What do we pay?",
+        "text": "Superwall bills that half only. At $30K total with $15K through its paywalls, the charge is $150. Amply's charge wouldn't change at all, since it depends on MAU."
+      },
+      {
+        "title": "We run a portfolio of small apps.",
+        "text": "Amply's plans are built around app counts: 5 apps free, 10 on Core, 25 on Growth, each capped by its own MAU. Superwall's free tier is measured on paywall revenue, so small apps below $10K a month pay nothing for paywalls."
+      },
+      {
+        "title": "We sell subscriptions on the web too.",
+        "text": "Superwall supports Stripe web checkout, Teleport Checkout on iOS and Paddle through custom stores. Amply doesn't take payments anywhere."
+      },
+      {
+        "title": "We want to raise prices country by country.",
+        "text": "Amply's Price Management submits localized price changes to both stores from its dashboard. Superwall can test which products a paywall shows, but doesn't describe changing store prices."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Amply a Superwall alternative?",
+      "a": "Not directly. Superwall draws paywalls and runs subscription infrastructure, though it doesn't process payments. Amply neither draws your paywall nor tracks subscriptions; it chooses which existing screen to show. Teams compare them when deciding where paywall logic should live."
+    },
+    {
+      "q": "How does Superwall pricing work?",
+      "a": "Subscription infrastructure is free at any scale. The paywall product is free up to $10K a month in paywall-attributed revenue, then costs 1% of paywall-attributed revenue. Renewals stay attributed to the paywall that earned them for the life of the subscription."
+    },
+    {
+      "q": "What does Amply cost?",
+      "a": "Free for up to 5 apps at 10,000 MAU each. Core is $99 a month and Growth $299, or $79 and $239 on the annual toggle. Enterprise is priced on request. There is no revenue share, and iOS plus Android count as one app."
+    },
+    {
+      "q": "Do Superwall and Amply work together?",
+      "a": "Neither publishes a guide for the pair. Amply reuses paywalls your app already shows, so in principle a Superwall paywall triggered by your own code could be one of them, but you'd be building and testing that hand-off yourself."
+    },
+    {
+      "q": "Does Amply attribute installs?",
+      "a": "No. Its docs say it reads campaign identifiers that your app sets as custom properties, such as values from AppsFlyer or Adjust."
+    },
+    {
+      "q": "Which one works with Airbridge?",
+      "a": "Superwall. Its Airbridge integration forwards trial starts, subscriptions, renewals and cancellations and needs the Airbridge device ID set before any purchase. Amply has no documented Airbridge integration."
+    },
+    {
+      "q": "Are Superwall's integrations extra?",
+      "a": "No. Its integrations directory says they are free on every plan, though most need a revenue source such as App Store Connect, Google Play, RevenueCat or Stripe connected first."
+    }
+  ],
+  "related": [
+    {
+      "label": "Adapty vs Amply",
+      "href": "/en/adapty-vs-amply",
+      "desc": "Revenue share against flat MAU plans"
+    },
+    {
+      "label": "Adapty vs Superwall",
+      "href": "/en/adapty-vs-superwall",
+      "desc": "Two paywall platforms side by side"
+    },
+    {
+      "label": "Superwall vs RevenueCat",
+      "href": "/en/superwall-vs-revenuecat",
+      "desc": "Paywalls and subscription backends"
+    },
+    {
+      "label": "Superwall vs Purchasely",
+      "href": "/en/superwall-vs-purchasely",
+      "desc": "Paywall builders compared"
+    },
+    {
+      "label": "Airbridge + Superwall",
+      "href": "/en/product/integrations/superwall",
+      "desc": "Subscription events in your ad reports"
+    },
+    {
+      "label": "Top paywall builders",
+      "href": "/en/blog/top-3-paywall-builder-solutions-for-subscription-apps",
+      "desc": "Three options for subscription apps"
+    },
+    {
+      "label": "Onboarding before the paywall",
+      "href": "/en/blog/5-steps-app-onboarding-before-the-paywall",
+      "desc": "Five steps that shape conversion"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Superwall pricing",
+      "url": "https://superwall.com/pricing"
+    },
+    {
+      "label": "Superwall homepage",
+      "url": "https://superwall.com/"
+    },
+    {
+      "label": "Superwall integrations directory",
+      "url": "https://superwall.com/integrations"
+    },
+    {
+      "label": "Superwall integrations docs",
+      "url": "https://superwall.com/docs/integrations"
+    },
+    {
+      "label": "Superwall Airbridge integration",
+      "url": "https://superwall.com/docs/integrations/airbridge"
+    },
+    {
+      "label": "Superwall as your MMP",
+      "url": "https://superwall.com/docs/integrations/mmp"
+    },
+    {
+      "label": "Superwall: target paywalls by ad campaign",
+      "url": "https://superwall.com/docs/dashboard/dashboard-campaigns/target-by-ad-campaign"
+    },
+    {
+      "label": "Superwall campaigns",
+      "url": "https://superwall.com/docs/dashboard/dashboard-campaigns/campaigns"
+    },
+    {
+      "label": "Superwall paywall editor",
+      "url": "https://superwall.com/docs/dashboard/dashboard-creating-paywalls/paywall-editor-overview"
+    },
+    {
+      "label": "Superwall web checkout",
+      "url": "https://superwall.com/docs/web-checkout"
+    },
+    {
+      "label": "Superwall custom stores",
+      "url": "https://superwall.com/docs/integrations/custom-stores"
+    },
+    {
+      "label": "Superwall: move from RevenueCat",
+      "url": "https://superwall.com/docs/integrations/move-from-revenuecat"
+    },
+    {
+      "label": "Amply pricing",
+      "url": "https://amply.tools/pricing"
+    },
+    {
+      "label": "Amply homepage",
+      "url": "https://amply.tools/"
+    },
+    {
+      "label": "Amply docs: how Amply fits",
+      "url": "https://docs.amply.tools/getting-started/how-amply-fits.md"
+    },
+    {
+      "label": "Amply docs: changelog",
+      "url": "https://docs.amply.tools/changelog.md"
+    },
+    {
+      "label": "Amply docs: remote configs",
+      "url": "https://docs.amply.tools/user-guide/configs.md"
+    },
+    {
+      "label": "Amply docs: Amplitude integration",
+      "url": "https://docs.amply.tools/integrations/amplitude.md"
+    },
+    {
+      "label": "Amply docs: price management",
+      "url": "https://docs.amply.tools/price-management/price-management.md"
+    },
+    {
+      "label": "Amply docs: testing and rollout",
+      "url": "https://docs.amply.tools/user-guide/testing-and-rollout.md"
+    },
+    {
+      "label": "Amply docs: mini-apps",
+      "url": "https://docs.amply.tools/mini-apps/overview.md"
+    },
+    {
+      "label": "Airbridge Help Center: Superwall",
+      "url": "https://help.airbridge.io/en/guides/superwall"
+    },
+    {
+      "label": "Airbridge Help Center: plans and payments",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ]
+}

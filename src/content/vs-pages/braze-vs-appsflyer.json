@@ -1,0 +1,1206 @@
+{
+  "slug": "braze-vs-appsflyer",
+  "locale": "en",
+  "category": "Cross-category",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "Braze",
+    "site": "braze.com"
+  },
+  "b": {
+    "name": "AppsFlyer",
+    "site": "appsflyer.com"
+  },
+  "seo": {
+    "title": "Braze vs AppsFlyer: Pricing & Features Comparison",
+    "description": "Braze vs AppsFlyer: an engagement platform and an MMP. What each one does, how they bill (MAU vs conversions), how data flows between them."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge is an MMP, so it competes with AppsFlyer and works alongside Braze, sending it install attribution. Facts about Braze and AppsFlyer come from their own pricing pages and docs, listed at the bottom.",
+  "hero": {
+    "label": "Engagement vs attribution",
+    "heading": {
+      "grad": "Braze vs AppsFlyer:",
+      "rest": "messaging and attribution, compared."
+    },
+    "lede": "Braze sends the push, email, SMS and in-app messages. AppsFlyer tells you which ad brought each user in. An app that runs both paid campaigns and lifecycle messaging often needs one of each, so this page shows where each one fits, how they connect, and what each one bills for."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> they aren't substitutes. Pick Braze to message and orchestrate journeys for users you already have; pick AppsFlyer (or another MMP) to attribute installs to the ads that drove them. If you run both, AppsFlyer posts non-organic install attribution into Braze so you can segment users by the source, campaign, ad group and ad that acquired them.",
+    "bullets": [
+      "<b>Braze</b> publishes no prices and has no free plan. Its contract is sized by monthly active users, plus a shared pool of Action Credits that pays for sends on channels such as email, SMS and WhatsApp.",
+      "<b>AppsFlyer</b> publishes $0.07 per conversion on Growth, after a Welcome Package of 12,000 free conversions. Its free Zero plan doesn't attribute paid installs.",
+      "<b>Where they meet:</b> Braze lists AppsFlyer as one of seven deep linking and attribution partners. Install attribution flows from the MMP into Braze as segment filters; Braze keeps non-organic installs only.",
+      "<b>Where they overlap:</b> both can push audiences to ad platforms. Braze does it with Canvas Audience Sync, which spends Action Credits; AppsFlyer does it with Audiences, an Enterprise feature.",
+      "<b>Need the attribution half for less?</b> At 12,000 paid installs a month, AppsFlyer's list price is $840. Airbridge Core is $40 a month for a 40,000-user app at 5 events per user a day, and Airbridge also sends install attribution to Braze."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/braze-vs-appsflyer for a mobile growth or CRM lead. Explain that Braze is a customer engagement platform and AppsFlyer is a mobile measurement partner, how each one prices (MAU and Action Credits vs per conversion), how install attribution flows from AppsFlyer into Braze, where they overlap (audiences, deep links), and the lower-cost attribution option the page mentions."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "Quote",
+      "small": "no free plan; sized by MAU + Action Credits"
+    },
+    "b": {
+      "big": "$0.07",
+      "small": "per conversion, 12,000 free to start"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "Braze vs AppsFlyer cost calculator:",
+      "rest": "the attribution side of the bill."
+    },
+    "lede": "Braze quotes every package, so it shows as Quote whatever you enter. AppsFlyer bills paid conversions at a published rate. The third box prices Airbridge Core as the attribution tool in place of AppsFlyer, next to whatever you pay Braze.",
+    "a": {
+      "kind": "quote",
+      "plan": "Go, Select, Pro or Enterprise"
+    },
+    "b": {
+      "kind": "perUnit",
+      "unit": "paidInstalls",
+      "rate": 0.07,
+      "freeAnnualFirstYear": 12000,
+      "plan": "Growth"
+    },
+    "airbridge": "compare",
+    "defaults": {
+      "paidInstalls": 12000,
+      "mau": 40000,
+      "eventsPerDay": 5,
+      "revenue": 0
+    },
+    "footnote": "List prices only. Braze has no published price, so ask for a quote sized to your MAU and expected sends. AppsFlyer's monthly figure is after its 12,000-conversion Welcome Package; it also bills re-engagements, re-attributions and owned-media activity, so the real number can be higher. Airbridge uses its pricing-page formula (monthly active users × events per user per day × 2.4 data points); Core measures Meta, Google Ads, Apple Ads and TikTok."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "Braze vs AppsFlyer pricing:",
+      "rest": "a sales quote and a per-conversion rate."
+    },
+    "lede": "Braze sells four editions, all through sales. AppsFlyer lists a self-serve rate and keeps its larger plan custom.",
+    "cards": [
+      {
+        "co": "Braze (Go → Enterprise)",
+        "big": "Quote",
+        "small": "no free plan",
+        "rows": [
+          [
+            "Editions",
+            "Go, Select, Pro and Enterprise, each priced by sales"
+          ],
+          [
+            "Sized by",
+            "Monthly active users, each with an allotment of user profiles"
+          ],
+          [
+            "Sends",
+            "Action Credits: Braze's example is 1 credit for an SMS, 5 for a WhatsApp message"
+          ],
+          [
+            "Also in the contract",
+            "CX services, such as 24x7x365 support, and optional data and AI add-ons"
+          ]
+        ]
+      },
+      {
+        "co": "AppsFlyer Growth",
+        "big": "$0.07",
+        "small": "per conversion",
+        "rows": [
+          [
+            "Free start",
+            "A Welcome Package of 12,000 conversions, valid for up to 12 months"
+          ],
+          [
+            "Billed on",
+            "Paid installs, re-engagements and re-attributions; organic installs are free"
+          ],
+          [
+            "Free plan",
+            "Zero, which measures owned media but not attribution"
+          ],
+          [
+            "Higher tier",
+            "Enterprise, custom-priced, for Audiences, raw data and Protect360"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Braze says it offers a free trial, startup programs and tailored entry plans instead of a free plan; the startup program page could not be checked. AppsFlyer terms are from its pricing page and Help Center."
+  },
+  "fit": {
+    "heading": {
+      "grad": "Braze or AppsFlyer:",
+      "rest": "which job are you hiring for?"
+    },
+    "aPoints": [
+      "Need to reach users by push, email, SMS, WhatsApp, in-app messages or Content Cards",
+      "Want multi-step journeys with branching, delays and experiment paths (Canvas)",
+      "Want to pull user data from Snowflake, BigQuery, Redshift or Databricks into messaging",
+      "Want AI help with send timing, channel choice and campaign building"
+    ],
+    "bPoints": [
+      "Buy installs on ad networks and need to know which campaign each one came from",
+      "Need SKAN conversion values and modeling for iOS campaigns",
+      "Want fraud filtering on paid installs before you pay networks",
+      "Want ad spend and ROAS reporting next to installs"
+    ],
+    "both": [
+      "Deep links into the app",
+      "Audience sync to ad platforms",
+      "Unity, React Native and Flutter SDKs",
+      "SSO and 2FA",
+      "AI assistants"
+    ],
+    "neither": "If the attribution half is what's hard to budget, a flat-priced MMP can feed Braze the same install data.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/braze",
+      "text": "Airbridge + Braze setup"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "Braze vs AppsFlyer features,",
+      "rest": "side by side."
+    },
+    "rows": [
+      {
+        "label": "Main job",
+        "a": {
+          "text": "Customer engagement: cross-channel messaging and journeys"
+        },
+        "b": {
+          "text": "Mobile measurement: attributing installs and events to ads"
+        }
+      },
+      {
+        "label": "Published price",
+        "a": {
+          "tier": {
+            "label": "Quote",
+            "kind": "none"
+          },
+          "text": "Every edition is quoted by sales"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth",
+            "kind": "paid"
+          },
+          "text": "$0.07 per conversion on Growth"
+        }
+      },
+      {
+        "label": "Free plan",
+        "a": {
+          "tier": {
+            "label": "None",
+            "kind": "none"
+          },
+          "text": "Free trial, startup programs and entry plans instead"
+        },
+        "b": {
+          "tier": {
+            "label": "Zero",
+            "kind": "all"
+          },
+          "text": "Zero: owned media and links, no attribution"
+        }
+      },
+      {
+        "label": "What you're billed on",
+        "a": {
+          "text": "Monthly active users, plus Action Credits for sends"
+        },
+        "b": {
+          "text": "Paid installs, re-engagements and re-attributions"
+        }
+      },
+      {
+        "label": "Install attribution",
+        "a": {
+          "tier": {
+            "label": "Via partner",
+            "kind": "addon"
+          },
+          "text": "Received from partners such as AppsFlyer; non-organic only"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Multi-touch, configurable lookback windows"
+        }
+      },
+      {
+        "label": "Push, email, SMS, in-app",
+        "a": {
+          "tier": {
+            "label": "All editions",
+            "kind": "all"
+          },
+          "text": "Push, email, SMS/MMS/RCS, WhatsApp, LINE, in-app, Content Cards, Banners"
+        },
+        "b": {
+          "tier": {
+            "label": "Not offered",
+            "kind": "none"
+          },
+          "text": "No messaging channels; integrates with ESPs and engagement tools"
+        }
+      },
+      {
+        "label": "Journey orchestration",
+        "a": {
+          "tier": {
+            "label": "All editions",
+            "kind": "all"
+          },
+          "text": "Canvas, with Decision Split, Delay, Action Paths and Experiment Paths"
+        },
+        "b": {
+          "tier": {
+            "label": "Not offered",
+            "kind": "none"
+          },
+          "text": "Not a feature in the plan grid"
+        }
+      },
+      {
+        "label": "Deep links",
+        "a": {
+          "text": "Relies on partner links; AppsFlyer is on its deep linking partner list"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Links and QR codes on every plan; deferred deep links from Growth"
+        }
+      },
+      {
+        "label": "Audience sync to ad platforms",
+        "a": {
+          "tier": {
+            "label": "Credits",
+            "kind": "addon"
+          },
+          "text": "Canvas Audience Sync, paid from Action Credits"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Audiences, with dynamic sync to 90+ API partners"
+        }
+      },
+      {
+        "label": "Experiments",
+        "a": {
+          "tier": {
+            "label": "All editions",
+            "kind": "all"
+          },
+          "text": "Experiment Paths with automatic Winning Path; advanced experimentation on Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Ad incrementality through randomized control trials"
+        }
+      },
+      {
+        "label": "SKAN",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not covered in Braze's docs"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Conversion Studio free on Zero; SKAN LTV modeling once you're on Growth"
+        }
+      },
+      {
+        "label": "Fraud protection",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not covered in Braze's docs"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Basic on Growth; Protect360 on Enterprise"
+        }
+      },
+      {
+        "label": "Raw data out",
+        "a": {
+          "tier": {
+            "label": "Pro+",
+            "kind": "paid"
+          },
+          "text": "Currents event stream, included in many Pro and Enterprise packages"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Push API, Pull API and Data Locker"
+        }
+      },
+      {
+        "label": "Data in from a warehouse",
+        "a": {
+          "tier": {
+            "label": "All editions",
+            "kind": "all"
+          },
+          "text": "Cloud Data Ingestion from Snowflake, Redshift, BigQuery, Databricks, Fabric"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "CSV and API audience ingestion"
+        }
+      },
+      {
+        "label": "AI",
+        "a": {
+          "text": "BrazeAI Operator, Agent Console, Intelligent Timing and Channel; predictive AI from Pro"
+        },
+        "b": {
+          "text": "An AI Assistant, an AppsFlyer MCP server in beta, and the AI Agent Hub"
+        }
+      },
+      {
+        "label": "Support",
+        "a": {
+          "tier": {
+            "label": "In contract",
+            "kind": "addon"
+          },
+          "text": "Support and service plans, including 24x7x365, sold as CX Services"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Email and self-serve help; a named CSM comes with Enterprise"
+        }
+      }
+    ],
+    "sourcesNote": "Braze from braze.com/pricing and the Braze docs. AppsFlyer from the Compare plans grid on appsflyer.com/pricing and its Help Center. Full list at the bottom."
+  },
+  "coverage": {
+    "label": "AppsFlyer plans",
+    "heading": {
+      "grad": "AppsFlyer features a Braze team touches,",
+      "rest": "plan by plan."
+    },
+    "lede": "Three AppsFlyer groups decide how well it plugs into a messaging stack: links that land users inside the app, audiences it can build and sync, and partner connectors, including engagement platforms such as Braze. Basic link creation is free; the connectors start on Growth; audiences are Enterprise-only.",
+    "plans": [
+      "Zero",
+      "Growth",
+      "Enterprise"
+    ],
+    "legend": [
+      "Free on Zero",
+      "Added in Growth",
+      "Enterprise only"
+    ],
+    "groups": [
+      {
+        "name": "Deep linking",
+        "rows": [
+          {
+            "f": "Shortlinks, deep links and QR code creation",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Create links and customize QR codes that route customers to your app, the app stores, or the web (fallback)"
+          },
+          {
+            "f": "Link Management",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Manage, edit, and delete links from a single place efficiently, with full visibility and control over your active links"
+          },
+          {
+            "f": "AI Link Generator",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Coming soon: Describe your campaign needs in plain language and instantly get correctly structured, validated links, ready for your review and approval"
+          },
+          {
+            "f": "Click reporting",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "View click counts by campaign and media source to optimize your links"
+          },
+          {
+            "f": "Social-to-app landing pages",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Route customers from social media into the right in-app experience using customizable landing pages, solving social media routing limitations"
+          },
+          {
+            "f": "Deferred Deep Linking",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Advanced Analytics",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Optimize links placement and creative by viewing advanced analytics and performance data across channels and campaigns"
+          },
+          {
+            "f": "Smart Banners and Smart Script",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Branded Links",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Use a custom branded domain or a custom short link ID of your choice for links in your campaigns (i.e. click.yourbrand.com), replacing the generic default domain"
+          },
+          {
+            "f": "Referrals & user invites",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Create shareable and uniquely measurable links that let existing users invite others into a relevant in-app experience"
+          },
+          {
+            "f": "Bulk Links",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Create and manage large volumes of links at scale efficiently, without manual setup"
+          },
+          {
+            "f": "Email Service Provider (ESP) Integration",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Integrate deep links with your Email Service Provider to ensure reliable routing and accurate click measurement, providing full-funnel visibility from click to action."
+          },
+          {
+            "f": "OneLink API",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Programmatically create and manage links and QR codes from your existing tech stack"
+          }
+        ]
+      },
+      {
+        "name": "Audiences",
+        "rows": [
+          {
+            "f": "Custom audiences",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes full customization of audiences from other systems, like BI and CRM, your own data, partners and more"
+          },
+          {
+            "f": "Exclusion lists",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "A/B split testing",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Audience campaign analytics",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Audience size and overlap visualization",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Dynamic sync with 90+ API partners",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes Adobe Audience Manager, AppLovin, Facebook, Snapchat, TikTok Ads, and more"
+          },
+          {
+            "f": "Audience ingestion through CSV/API",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Audience enrichment with 1st party data",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Owned media segmentation",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Built in consent management",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Partner integrations",
+        "rows": [
+          {
+            "f": "Direct publishers & SRNs",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Facebook, Google, Apple Search Ads, Twitter, Snap, TikTok Ads, Verizon Media, Weibo Ads, MyTarget, and more"
+          },
+          {
+            "f": "Ad networks",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes ironSource, Applovin, Unity, Vungle, Digital Turbine, and more"
+          },
+          {
+            "f": "Domestic China ad networks",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Tencent AMS, Ocean Engine, Kwai Ads, Baidu , Ali UC, and more"
+          },
+          {
+            "f": "Marketing partners",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Kenshoo, Bidalgo, Amobee, Smartly, Appier, and more"
+          },
+          {
+            "f": "DSPs (Demand-side platforms)",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes The Trade Desk, MediaMath, Appreciate, Liftoff, and more"
+          },
+          {
+            "f": "Remarketing networks",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Criteo, Remerge, Jampp, Adikteev, and more"
+          },
+          {
+            "f": "ESPs (Email service providers)",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Includes Adobe Campaign , Salesforce Marketing Cloud (Exact Target), Oracle Responsys, Braze, SendGrid, and more"
+          },
+          {
+            "f": "Customer data platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Segment, mParticle, Tealium, SimonData, Adobe Experience Platform Launch, and more"
+          },
+          {
+            "f": "Campaign management platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Partnerize, Impact, MetricWorks, Sprinklr (Nanigans), Appsumer, and more"
+          },
+          {
+            "f": "Customer engagement platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Braze, Leanplum, Airship, Iterable, and more"
+          },
+          {
+            "f": "Marketing cloud platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Adobe Experience Cloud, Oracle Marketing Cloud, Salesforce Marketing Cloud, IBM Marketing Cloud, and more"
+          },
+          {
+            "f": "Product analytics platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Mixpanel, Amplitude, Google Analytics, Localytics, Adobe Analytics, and more"
+          },
+          {
+            "f": "Affiliate marketing and platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes Tune, Everflow, Button, Impact, and more"
+          },
+          {
+            "f": "TV & OTT attribution platforms",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Includes TVSquared, Tatari, Admo.TV, Havas EdgeTV, iSpot, and more"
+          },
+          {
+            "f": "AppsFlyer solutions partners",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes 3,000+ agencies such as GroupM, Omnicom, Publicis, Dentsu, Havas, IPG, M&C Saatchi, MightyHive, and more"
+          },
+          {
+            "f": "Partner marketplace",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "Rows copied from AppsFlyer's Compare plans grid on appsflyer.com/pricing. Braze isn't graded here because it publishes edition highlights, not a feature-by-feature grid.",
+    "vendor": "b"
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": {
+      "grad": "MAU and credits vs conversions:",
+      "rest": "what Braze and AppsFlyer count."
+    },
+    "lede": "The two tools meter different things, so growth hits each bill differently. More organic users raise a Braze bill but not an AppsFlyer one; more paid campaigns do the opposite.",
+    "rows": [
+      {
+        "label": "Active users",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Anyone with a session in the month; you choose who counts, e.g. only logged-in users"
+        },
+        "b": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "Not a billing unit on Growth"
+        }
+      },
+      {
+        "label": "Messages sent",
+        "a": {
+          "tier": {
+            "label": "Credits",
+            "kind": "addon"
+          },
+          "text": "Email, SMS/MMS/RCS, WhatsApp, LINE, KakaoTalk, Content Cards, Banners and webhooks draw Action Credits"
+        },
+        "b": {
+          "tier": {
+            "label": "Not offered",
+            "kind": "none"
+          },
+          "text": "Doesn't send messages"
+        }
+      },
+      {
+        "label": "Paid installs",
+        "a": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "Stored as attribution data from partners; not a billing unit"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Each non-organic install is a conversion"
+        }
+      },
+      {
+        "label": "Organic installs",
+        "a": {
+          "tier": {
+            "label": "As MAU",
+            "kind": "paid"
+          },
+          "text": "Counted if the user has a session, like any MAU"
+        },
+        "b": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "Listed as not billed"
+        }
+      },
+      {
+        "label": "Re-engagements",
+        "a": {
+          "text": "Not a billing unit"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Re-engagements and re-attributions are plan units"
+        }
+      },
+      {
+        "label": "Owned media clicks",
+        "a": {
+          "text": "Not a billing unit"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Owned-media activity is billable, so ask how clicks from Braze sends count"
+        }
+      },
+      {
+        "label": "Audience sync",
+        "a": {
+          "tier": {
+            "label": "Credits",
+            "kind": "addon"
+          },
+          "text": "Canvas Audience Sync draws Action Credits"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Part of Audiences on Enterprise"
+        }
+      },
+      {
+        "label": "Data points",
+        "a": {
+          "tier": {
+            "label": "Legacy",
+            "kind": "none"
+          },
+          "text": "No longer billed for new customers; legacy contracts counted profile updates"
+        },
+        "b": {
+          "text": "Not a billing unit"
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core counts data points instead of conversions: 500,000 a month are included in the $40 plan, then $0.0001 each, with no cap on attribution.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/plans-and-payments",
+      "text": "How Airbridge counts usage"
+    }
+  },
+  "deepDives": [
+    {
+      "label": "Data flow",
+      "heading": {
+        "grad": "How AppsFlyer data gets into Braze,",
+        "rest": "and what Braze does with it."
+      },
+      "lede": "Braze's docs describe the same pattern for every attribution partner: the MMP posts install attribution to Braze's REST endpoint with a Braze data import key, and Braze turns it into four segment filters.",
+      "items": [
+        {
+          "title": "Matching",
+          "text": "The app passes the Braze SDK device ID to the MMP, which sends it back with the attribution so Braze can find the user."
+        },
+        {
+          "title": "What lands",
+          "text": "Install Attribution Source, Campaign, Adgroup and Ad, usable in segments and Canvas entry rules."
+        },
+        {
+          "title": "What's dropped",
+          "text": "Braze ignores organic installs in partner postbacks, so organic users won't carry a source filter."
+        }
+      ],
+      "airbridgeNote": "Airbridge is on Braze's attribution partner list too. Its integration sends installs, or installs plus deep link opens, server to server. Meta campaign data arrives as Restricted, and the guide doesn't say which Airbridge plan includes it, so ask.",
+      "airbridgeLink": {
+        "href": "https://help.airbridge.io/en/guides/braze",
+        "text": "Airbridge + Braze guide"
+      }
+    },
+    {
+      "label": "Audiences",
+      "heading": {
+        "grad": "Retargeting audiences:",
+        "rest": "Braze sync or AppsFlyer Audiences?"
+      },
+      "lede": "This is the one place the tools overlap. Both can send user lists to ad platforms for retargeting or exclusion, but they price and gate it differently.",
+      "items": [
+        {
+          "title": "Braze",
+          "text": "Canvas Audience Sync is a journey step, so a lapsed-user flow can add people to an ad audience and spend Action Credits as it goes."
+        },
+        {
+          "title": "AppsFlyer",
+          "text": "Audiences builds lists from attribution and in-app data, syncs to 90+ API partners and adds A/B split tests, all on Enterprise."
+        },
+        {
+          "title": "Billing side effect",
+          "text": "Retargeting that wins users back can create re-engagements, which AppsFlyer bills as conversions."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core includes audience creation and channel integration; full audience management is on Growth.",
+      "airbridgeLink": {
+        "href": "/en/product/audience-manager",
+        "text": "Airbridge Audience Manager"
+      }
+    },
+    {
+      "label": "Deep links in messages",
+      "heading": {
+        "grad": "Deep links in Braze messages:",
+        "rest": "who owns the link?"
+      },
+      "lede": "A push or email that opens the right screen needs a deep link. Braze sends it; an MMP link adds click measurement and deferred routing for people who don't have the app yet.",
+      "items": [
+        {
+          "title": "AppsFlyer links",
+          "text": "Short links and QR codes are free on Zero; deferred deep linking needs Growth; the ESP integration for email links is Enterprise."
+        },
+        {
+          "title": "Counting",
+          "text": "AppsFlyer lists owned-media activity as billable, so model message clicks into your quote."
+        },
+        {
+          "title": "Braze side",
+          "text": "Braze lists AppsFlyer, Branch, Adjust, Kochava, Singular, Linkrunner and Airbridge as deep linking and attribution partners."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core includes deferred deep links, short links and QR codes in its $40 plan.",
+      "airbridgeLink": {
+        "href": "/en/product/deep-linking",
+        "text": "Airbridge deep linking"
+      }
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "Braze, AppsFlyer or both:",
+      "rest": "common situations."
+    },
+    "items": [
+      {
+        "title": "Do I need both Braze and AppsFlyer?",
+        "text": "If you buy installs and also message users, usually yes: one finds out which ads work, the other keeps the users those ads bring in. If you don't run paid acquisition, Braze alone may be enough."
+      },
+      {
+        "title": "Can Braze replace an MMP?",
+        "text": "Not for paid attribution. Braze receives install source data from partners such as AppsFlyer; its own docs don't cover SKAN, fraud filtering or ad network attribution."
+      },
+      {
+        "title": "Can AppsFlyer send push or email?",
+        "text": "No. Its plan grid has no messaging channels. It connects to ESPs on every plan and to engagement platforms like Braze from Growth."
+      },
+      {
+        "title": "Which should a small app buy first?",
+        "text": "Whichever problem costs more today. AppsFlyer has a published rate and 12,000 free conversions to start. Braze has no free plan, so expect a sales process and a contract sized by MAU."
+      },
+      {
+        "title": "Which is better for winning back lapsed users?",
+        "text": "Braze, for messaging them directly with timed journeys. Paid retargeting can come from either, but AppsFlyer's audience tools are Enterprise-only and its re-engagements are billable."
+      },
+      {
+        "title": "How do I segment Braze users by ad campaign?",
+        "text": "Connect an MMP's Braze integration. Non-organic users get Install Attribution Source, Campaign, Adgroup and Ad filters you can use in Canvas."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Braze an MMP like AppsFlyer?",
+      "a": "No. Braze is a customer engagement platform for messaging and journeys. It takes install attribution from <a href=\"/en/glossary/mobile-measurement-partner-mmp\">MMPs</a> such as AppsFlyer rather than producing it."
+    },
+    {
+      "q": "How much does Braze cost compared with AppsFlyer?",
+      "a": "Braze doesn't publish prices; packages are quoted by MAU, profiles, Action Credits and services, and there's no free plan. AppsFlyer Growth is $0.07 per conversion after 12,000 free ones. You can't compare totals without a Braze quote."
+    },
+    {
+      "q": "Does Braze integrate with AppsFlyer?",
+      "a": "Yes. Braze lists AppsFlyer among its seven deep linking and attribution partners, and AppsFlyer's plan grid includes engagement platforms such as Braze from Growth."
+    },
+    {
+      "q": "Why don't organic users have attribution data in Braze?",
+      "a": "Braze's partner docs say it ignores organic installs in attribution postbacks and stores only non-organic install attribution."
+    },
+    {
+      "q": "Does AppsFlyer bill for clicks on links in Braze messages?",
+      "a": "AppsFlyer lists owned-media activity as billable. Ask AppsFlyer how clicks on links in your emails and push messages will be counted before you sign."
+    },
+    {
+      "q": "Is there a cheaper attribution tool that works with Braze?",
+      "a": "Airbridge is one of Braze's listed attribution partners. Airbridge Core is from $40 a month with a 14-day free trial and covers Meta, Google Ads, Apple Ads and TikTok. Ask which Airbridge plan includes the Braze integration."
+    },
+    {
+      "q": "Which one has a free plan?",
+      "a": "AppsFlyer has Zero, which covers links and owned media but not attribution. Braze has no free plan; it offers a free trial, startup programs and entry plans."
+    }
+  ],
+  "related": [
+    {
+      "label": "Airbridge and Braze advanced integration",
+      "href": "/en/blog/airbridge-braze-advanced-integration",
+      "desc": "Using attribution data inside Braze"
+    },
+    {
+      "label": "Airbridge vs AppsFlyer",
+      "href": "/en/compare/airbridge-vs-appsflyer",
+      "desc": "The attribution side, compared"
+    },
+    {
+      "label": "CleverTap vs AppsFlyer",
+      "href": "/en/clevertap-vs-appsflyer",
+      "desc": "Another engagement platform next to an MMP"
+    },
+    {
+      "label": "Amplitude vs AppsFlyer",
+      "href": "/en/amplitude-vs-appsflyer",
+      "desc": "Product analytics next to an MMP"
+    },
+    {
+      "label": "AppsFlyer vs Adjust",
+      "href": "/en/appsflyer-vs-adjust",
+      "desc": "Two MMPs, plan by plan"
+    },
+    {
+      "label": "AppsFlyer pricing for small apps",
+      "href": "/en/blog/appsflyer-pricing-small-apps",
+      "desc": "What the per-conversion rate adds up to"
+    },
+    {
+      "label": "What is re-engagement?",
+      "href": "/en/glossary/re-engagement",
+      "desc": "Glossary"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Braze pricing",
+      "url": "https://www.braze.com/pricing"
+    },
+    {
+      "label": "Braze docs: subscription and usage (billing)",
+      "url": "https://www.braze.com/docs/user_guide/administrative/app_settings/subscription_and_usage/"
+    },
+    {
+      "label": "Braze docs: home dashboard (MAU and DAU)",
+      "url": "https://www.braze.com/docs/user_guide/analytics/dashboards/home"
+    },
+    {
+      "label": "Braze docs: channels",
+      "url": "https://www.braze.com/docs/user_guide/channels"
+    },
+    {
+      "label": "Braze docs: Canvas",
+      "url": "https://www.braze.com/docs/user_guide/messaging/canvas"
+    },
+    {
+      "label": "Braze docs: Currents",
+      "url": "https://www.braze.com/docs/user_guide/data/distribution/braze_currents"
+    },
+    {
+      "label": "Braze docs: Cloud Data Ingestion",
+      "url": "https://www.braze.com/docs/user_guide/data/cloud_ingestion"
+    },
+    {
+      "label": "Braze docs: deeplinking and attribution partners",
+      "url": "https://braze.com/docs/partners/message_orchestration/attribution"
+    },
+    {
+      "label": "Braze docs: Airbridge attribution partner",
+      "url": "https://www.braze.com/docs/partners/message_orchestration/attribution/airbridge"
+    },
+    {
+      "label": "Braze docs: technology partners",
+      "url": "https://www.braze.com/docs/partners/home"
+    },
+    {
+      "label": "Braze developer guide (SDKs)",
+      "url": "https://www.braze.com/docs/developer_guide/home"
+    },
+    {
+      "label": "BrazeAI",
+      "url": "https://www.braze.com/product/brazeai"
+    },
+    {
+      "label": "AppsFlyer pricing and Compare plans grid",
+      "url": "https://www.appsflyer.com/pricing/"
+    },
+    {
+      "label": "AppsFlyer Help Center: plans, Welcome Package, billable conversions",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/115000136303"
+    },
+    {
+      "label": "AppsFlyer Deep Linking pricing",
+      "url": "https://www.appsflyer.com/pricing/deep-linking/"
+    },
+    {
+      "label": "AppsFlyer incrementality",
+      "url": "https://www.appsflyer.com/products/measurement/incrementality/"
+    },
+    {
+      "label": "AppsFlyer AI Assistant",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-assistant/"
+    },
+    {
+      "label": "AppsFlyer MCP",
+      "url": "https://www.appsflyer.com/products/agentic-ai/mcp/"
+    },
+    {
+      "label": "AppsFlyer AI Agent Hub",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-agents-hub/"
+    },
+    {
+      "label": "Airbridge Help Center: Braze integration",
+      "url": "https://help.airbridge.io/en/guides/braze"
+    },
+    {
+      "label": "Airbridge pricing",
+      "url": "https://www.airbridge.io/en/pricing"
+    },
+    {
+      "label": "Airbridge Help Center: plans, plan limits and payment",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ]
+}

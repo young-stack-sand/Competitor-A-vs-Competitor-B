@@ -1,0 +1,686 @@
+{
+  "slug": "adapty-vs-amply",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "Adapty",
+    "site": "adapty.io"
+  },
+  "b": {
+    "name": "Amply",
+    "site": "amply.tools"
+  },
+  "seo": {
+    "title": "Adapty vs Amply: Pricing & Features Comparison",
+    "description": "Adapty vs Amply: a 1% revenue share against flat plans by MAU, a paywall builder against on-device campaigns, and when to run both."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge works alongside Adapty and Amply rather than competing with them, and every fact about the two tools here comes from their own pricing pages and docs.",
+  "hero": {
+    "label": "Paywall and personalization comparison",
+    "heading": {
+      "grad": "Adapty vs Amply:",
+      "rest": "a paywall platform and a campaign layer."
+    },
+    "lede": "Adapty sells, renders and measures your subscriptions, and takes 1% of revenue once you pass $5K a month. Amply sells none of that. It decides on the device which paywall, offer or screen a user sees, for a flat fee set by monthly active users per app."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> pick Adapty if you need purchases, receipt checks, a no-code paywall builder and revenue charts in one product. Pick Amply if you already have paywalls and billing and want to decide, without app releases, which one each user sees. Many teams could run both, because Amply doesn't process purchases.",
+    "bullets": [
+      "<b>Adapty</b> is free while monthly tracked revenue stays under $5K. After revenue over the last 30 days passes $5K, it charges 1% of each month's full tracked revenue, even if a later month dips below $5K.",
+      "<b>Amply</b> charges by plan, not by revenue: Free up to 10,000 MAU per app, Core at $99 a month up to 50,000, Growth at $299 up to 100,000. An app means iOS and Android together.",
+      "<b>Different jobs.</b> Adapty is purchase infrastructure plus a Flow & Paywall Builder and A/B tests. Amply reuses the paywalls you already ship and adds campaign rules, remote configs and store price management.",
+      "<b>Attribution:</b> Adapty has a documented two-way Airbridge integration. Amply doesn't attribute installs and has no Airbridge integration; it reads campaign values your app hands it."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/adapty-vs-amply for a subscription app product manager. Explain that Adapty is a subscription and paywall platform billed as a share of revenue, while Amply is an on-device personalization and campaign layer billed by MAU per app. Cover pricing, paywalls, price management, offline behavior, attribution, and whether to use one or both."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "1%",
+      "small": "of tracked revenue once past $5K a month"
+    },
+    "b": {
+      "big": "$99",
+      "small": "a month on Core, up to 50,000 MAU per app"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "Adapty vs Amply cost calculator:",
+      "rest": "revenue share or flat plan?"
+    },
+    "lede": "Adapty's bill follows your revenue. Amply's follows the active users in your largest app. Move both sliders to see where each one lands, plus what Airbridge Core would add for ad attribution.",
+    "a": {
+      "kind": "revShare",
+      "pct": 1,
+      "freeUpToMonthlyRevenue": 5000,
+      "over": "all",
+      "plan": "Pro"
+    },
+    "b": {
+      "kind": "tiers",
+      "unit": "mau",
+      "tiers": [
+        {
+          "upTo": 10000,
+          "monthly": 0,
+          "name": "Free"
+        },
+        {
+          "upTo": 50000,
+          "monthly": 99,
+          "name": "Core"
+        },
+        {
+          "upTo": 100000,
+          "monthly": 299,
+          "name": "Growth"
+        },
+        {
+          "upTo": null,
+          "monthly": null,
+          "name": "Enterprise"
+        }
+      ]
+    },
+    "airbridge": "addon",
+    "defaults": {
+      "paidInstalls": 5000,
+      "mau": 30000,
+      "eventsPerDay": 6,
+      "revenue": 20000
+    },
+    "footnote": "List prices for one app. Adapty's figure is its Pro plan; add-ons such as Refund Saver (0.2% of revenue) or Ads Manager (3.5% of ad spend) are extra, and once you first cross $5K the 1% keeps applying in quieter months. Amply's figure uses the monthly rate; its annual toggle shows $79 for Core and $239 for Growth. Amply's limits are per app, with up to 10 apps on Core and 25 on Growth. Airbridge uses the airbridge.io formula: monthly active users × events per day × 2.4 data points."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": {
+      "grad": "How Adapty and Amply costs grow",
+      "rest": "as your audience grows."
+    },
+    "lede": "Adapty rises in a straight line with revenue. Amply moves in steps at 10,000, 50,000 and 100,000 monthly active users. Which one costs more depends on how much revenue each active user brings in.",
+    "xUnit": "mau",
+    "maxX": 100000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0.5,
+    "eventsPerDay": 6,
+    "volumes": [
+      10000,
+      25000,
+      50000,
+      75000,
+      100000
+    ],
+    "assumption": "Assumes one app earning $0.50 of monthly revenue per active user, so 50,000 MAU means $25,000 a month. An app that monetizes better pushes Adapty's line up; one that monetizes worse pulls it down. Amply's steps don't move.",
+    "footnote": "Adapty line: 1% of all monthly tracked revenue above the $5K free level, gross of store fees. Amply steps: Free to 10,000 MAU, Core $99 to 50,000, Growth $299 to 100,000, per app, at the monthly rate. Above 100,000 MAU per app, Amply's Enterprise price is not published."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "Adapty vs Amply pricing:",
+      "rest": "a cut of revenue or a flat plan."
+    },
+    "lede": "Adapty takes a percentage of what your app earns. Amply says its price is flat with no cut of your revenue, and sizes plans by apps and MAU per app.",
+    "cards": [
+      {
+        "co": "Adapty Pro (full stack)",
+        "big": "1%",
+        "small": "of monthly tracked revenue",
+        "rows": [
+          [
+            "Free start",
+            "Free below $5K a month, with nearly every feature"
+          ],
+          [
+            "Billed on",
+            "Gross revenue Adapty tracks, before Apple, Google or Stripe fees"
+          ],
+          [
+            "Watch for",
+            "After the first time you pass $5K, 1% applies every month"
+          ],
+          [
+            "Other plans",
+            "Builder only: 1% of flow revenue. Enterprise: custom"
+          ]
+        ]
+      },
+      {
+        "co": "Amply Core and Growth",
+        "big": "$99–$299",
+        "small": "a month, or $79–$239 annual",
+        "rows": [
+          [
+            "Free plan",
+            "5 apps, 10,000 MAU per app, 3 active campaigns, 5 price changes a month"
+          ],
+          [
+            "Core",
+            "Up to 10 apps and 50,000 MAU per app, unlimited campaigns and price changes, visual builder"
+          ],
+          [
+            "Growth",
+            "Up to 25 apps and 100,000 MAU per app, plus priority support"
+          ],
+          [
+            "Enterprise",
+            "More apps or MAU, annual contract and invoicing, dedicated support"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Amply's pricing page has a Monthly/Annual toggle with a −20% badge, and prints \"billed annually\" under both the $99 and $79 Core prices (and both Growth prices). Ask Amply whether the $99 rate can be paid month to month before you budget on it."
+  },
+  "fit": {
+    "heading": {
+      "grad": "Adapty or Amply:",
+      "rest": "where does each one fit?"
+    },
+    "aPoints": [
+      "Need purchases, receipt validation and entitlements handled for you",
+      "Want to design paywalls and onboarding flows in a no-code editor that renders natively",
+      "Want Bayesian A/B tests on price, trial length and design",
+      "Sell on the web through Stripe, Paddle or other checkouts as well as the stores"
+    ],
+    "bPoints": [
+      "Already have billing and hand-built paywalls you don't want to rebuild",
+      "Want rules that decide when a paywall, offer, rating prompt or screen appears",
+      "Need first-launch flows that work without internet",
+      "Want to push localized price changes to App Store Connect and Google Play from one dashboard"
+    ],
+    "both": [
+      "iOS and Android",
+      "React Native",
+      "Remote config",
+      "Changes without an app release",
+      "MCP server for AI agents"
+    ],
+    "neither": "Neither one tells you which ad campaign brought a subscriber in. For that you need attribution next to them.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/adapty",
+      "text": "Airbridge + Adapty setup guide"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "Adapty vs Amply features,",
+      "rest": "side by side."
+    },
+    "rows": [
+      {
+        "label": "Role in your stack",
+        "a": {
+          "text": "Subscription platform: purchases, paywalls, analytics"
+        },
+        "b": {
+          "text": "Personalization and campaign layer on top of your existing app"
+        }
+      },
+      {
+        "label": "Purchases and receipt validation",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Purchase infrastructure for App Store, Google Play and web"
+        },
+        "b": {
+          "tier": {
+            "label": "Not offered",
+            "kind": "none"
+          },
+          "text": "Keep your subscription tool; state reaches Amply as properties or events"
+        }
+      },
+      {
+        "label": "Paywall builder",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Flow & Paywall Builder, rendered natively without web views (SDK v4+)"
+        },
+        "b": {
+          "text": "Reuses your paywalls and switches variants remotely through deep links"
+        }
+      },
+      {
+        "label": "Custom screens",
+        "a": {
+          "text": "Multi-screen flows with quizzes, variables and conditional navigation"
+        },
+        "b": {
+          "tier": {
+            "label": "Core+",
+            "kind": "paid"
+          },
+          "text": "Sheets, cards, stories, onboarding and full screens; the visual builder is listed from Core. Mini-apps can't take payments"
+        }
+      },
+      {
+        "label": "Who sees what",
+        "a": {
+          "text": "Placements, plus segments that route users to the right flow or checkout"
+        },
+        "b": {
+          "text": "Triggers on events you already track; audiences by plan type, install age or event history"
+        }
+      },
+      {
+        "label": "Frequency and win-back rules",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "No campaign frequency rules in the Adapty docs reviewed"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Frequency limits and win-back rules on campaigns"
+        }
+      },
+      {
+        "label": "A/B testing",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Bayesian tests, probability to be best, 14-day ARPU as a proxy"
+        },
+        "b": {
+          "text": "No percentage rollout slider; widen the audience in steps"
+        }
+      },
+      {
+        "label": "Offline first launch",
+        "a": {
+          "text": "Lists a Fallback Paywalls product"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Built-in campaigns ship in the build and show without internet"
+        }
+      },
+      {
+        "label": "Store price changes",
+        "a": {
+          "text": "Test prices in A/B tests"
+        },
+        "b": {
+          "tier": {
+            "label": "Free: 5 a month",
+            "kind": "paid"
+          },
+          "text": "Price Management submits localized prices to both stores, no SDK needed"
+        }
+      },
+      {
+        "label": "Revenue analytics",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Revenue, MRR, ARR, ARPU, refunds; predicted LTV for 3 to 24 months"
+        },
+        "b": {
+          "tier": {
+            "label": "Not offered",
+            "kind": "none"
+          },
+          "text": "Doesn't replace analytics; can look up the last campaign that reached a user"
+        }
+      },
+      {
+        "label": "Install attribution",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "Adapty Attribution (custom price), plus 9 partner integrations"
+        },
+        "b": {
+          "tier": {
+            "label": "Not offered",
+            "kind": "none"
+          },
+          "text": "Reads campaign values your app sets, such as entry_campaign"
+        }
+      },
+      {
+        "label": "Airbridge integration",
+        "a": {
+          "tier": {
+            "label": "Documented",
+            "kind": "all"
+          },
+          "text": "Two-way: trials, subscriptions and cancellations sent to Airbridge"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "No Airbridge integration documented"
+        }
+      },
+      {
+        "label": "Web payments",
+        "a": {
+          "text": "Web paywalls with Stripe, Paddle, PayPal, Solidgate, FastSpring"
+        },
+        "b": {
+          "tier": {
+            "label": "Not offered",
+            "kind": "none"
+          },
+          "text": "Purchases go through your app's paywall via a deep link"
+        }
+      },
+      {
+        "label": "SDKs",
+        "a": {
+          "text": "iOS, Android, React Native, Flutter, Unity, Kotlin Multiplatform, Capacitor"
+        },
+        "b": {
+          "text": "iOS, Android, React Native; Flutter and Unity listed as coming soon"
+        }
+      },
+      {
+        "label": "AI tools",
+        "a": {
+          "text": "AI Editor, MCP server, agent skills, AI Growth Autopilot"
+        },
+        "b": {
+          "text": "Hosted MCP server, Apache-2.0 integration skill, AI-built mini-apps"
+        }
+      }
+    ],
+    "sourcesNote": "From Adapty's pricing page and docs and Amply's pricing page, homepage and docs. Amply lists every feature on every plan except where its pricing page names a limit."
+  },
+  "deepDives": [
+    {
+      "label": "Store prices",
+      "heading": {
+        "grad": "Changing store prices:",
+        "rest": "Adapty experiments vs Amply Price Management."
+      },
+      "lede": "These two attack pricing from opposite ends. Adapty lets you test which product and price convert better inside a paywall. Amply changes the price itself in App Store Connect and Google Play.",
+      "items": [
+        {
+          "title": "Adapty",
+          "text": "A/B tests compare prices, trial periods, durations, design and copy, and can keep a user in the same variant across every placement."
+        },
+        {
+          "title": "Amply",
+          "text": "Price Management plans localized changes for subscriptions, offers and one-time products, from a base price with an index or a ± percentage. Custom indexes import by CSV."
+        },
+        {
+          "title": "Plan limits",
+          "text": "Amply's Free plan allows 5 price changes a month; Core and Growth make them unlimited. No SDK is needed for this part."
+        }
+      ]
+    },
+    {
+      "label": "Running both",
+      "heading": {
+        "grad": "Adapty and Amply together:",
+        "rest": "who owns what."
+      },
+      "lede": "Amply's docs say subscription state stays in your subscription tool and reaches Amply through properties or events your app sends. They name RevenueCat as the example; there is no Adapty-specific guide.",
+      "items": [
+        {
+          "title": "Adapty keeps",
+          "text": "Purchases, entitlements, receipt checks, paywall rendering and revenue charts."
+        },
+        {
+          "title": "Amply decides",
+          "text": "When a second-chance paywall, feature wall, post-trial offer or rating prompt appears, using rules evaluated on the device."
+        },
+        {
+          "title": "You wire",
+          "text": "The hand-off. Amply opens screens through deep links your app handles, so testing the combination is your own integration work."
+        }
+      ]
+    },
+    {
+      "label": "Attribution",
+      "heading": {
+        "grad": "Ad attribution:",
+        "rest": "what Adapty and Amply pass on."
+      },
+      "lede": "Adapty lists 9 attribution partners and sells its own Attribution add-on. Amply does no attribution; its homepage shows AppsFlyer's media source and Adjust's network passed into it as properties.",
+      "items": [
+        {
+          "title": "Adapty to Airbridge",
+          "text": "Trial starts, subscriptions, renewals and cancellations are sent as Airbridge events, keyed on the Airbridge device ID. Stripe and Paddle purchases don't go through this route."
+        },
+        {
+          "title": "One source at a time",
+          "text": "Adapty asks you to enable only one attribution source, and attribution can change only within 15 minutes of profile creation."
+        },
+        {
+          "title": "Amply targeting",
+          "text": "Once your app sets a campaign value as a custom property, Amply audiences can show a different flow to users from that campaign."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core takes Adapty's subscription events and ties them to Meta, Google Ads, Apple Ads and TikTok campaigns, from $40 a month.",
+      "airbridgeLink": {
+        "href": "/en/blog/airbridge-adapty-integration",
+        "text": "How Airbridge works with Adapty"
+      }
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "Adapty or Amply",
+      "rest": "for your situation?"
+    },
+    "items": [
+      {
+        "title": "Adapty vs Superwall vs Amply: which do I need?",
+        "text": "Adapty and Superwall both build paywalls and track subscription revenue, so you would normally choose one of them. Amply is a different layer that decides which flow fires and when, so it is an add-on to either choice, not a third rival."
+      },
+      {
+        "title": "Which costs less for a small audience that pays well?",
+        "text": "Adapty. Suppose 8,000 users bring in $12,000 a month: Adapty charges $120, while Amply stays on its free plan but leaves you without billing, which you'd still have to pay someone for."
+      },
+      {
+        "title": "Which costs less for a big audience that monetizes slowly?",
+        "text": "Amply's price ignores revenue. At 90,000 MAU in one app it is $299 on Growth whether that app earns $10,000 or $60,000; Adapty would be $100 or $600."
+      },
+      {
+        "title": "We already hand-code our paywalls. Which fits?",
+        "text": "Amply reuses them as they are. Adapty also has a Builder-only plan that runs its SDK in observer mode next to your purchase code, billed at 1% of flow revenue."
+      },
+      {
+        "title": "We want to raise prices in 40 countries at once.",
+        "text": "That is Amply's Price Management. Adapty helps you test which price converts better, but its docs don't describe pushing price changes to the stores."
+      },
+      {
+        "title": "Does my onboarding need to work offline on first launch?",
+        "text": "Amply can bake campaigns into the build so they show on a first launch with no connection. Adapty lists a Fallback Paywalls product; ask Adapty how it behaves before its config has ever loaded."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Amply an alternative to Adapty?",
+      "a": "Only in part. Amply doesn't process purchases, validate receipts or build paywalls from scratch; it reuses the paywalls you ship and decides which one each user sees. Adapty does the purchase and paywall work itself. Amply's own site positions it next to a billing tool, not instead of one."
+    },
+    {
+      "q": "How much does Adapty cost?",
+      "a": "The Pro plan is free while monthly tracked revenue stays below $5K. Once revenue over the last 30 days passes $5K, Adapty charges 1% of each month's full tracked revenue, gross of store fees, and keeps doing so even if revenue later falls below $5K. Enterprise is custom."
+    },
+    {
+      "q": "How much does Amply cost?",
+      "a": "Free up to 5 apps and 10,000 MAU per app. Core is $99 a month for up to 10 apps at 50,000 MAU each, and Growth is $299 a month for up to 25 apps at 100,000 MAU each. The annual toggle shows $79 and $239. Enterprise is priced on request. Amply takes no share of revenue."
+    },
+    {
+      "q": "Does Amply count iOS and Android separately?",
+      "a": "No. Amply's pricing page says an app is iOS and Android together, and its MAU limits apply per app."
+    },
+    {
+      "q": "Can I use Adapty and Amply together?",
+      "a": "Nothing in either product prevents it, since Amply leaves billing to your subscription tool. Neither vendor publishes a guide for the pair, so plan on wiring subscription status into Amply yourself as custom properties."
+    },
+    {
+      "q": "Does Amply do A/B testing?",
+      "a": "Amply's docs describe staged rollouts that widen the audience step by step and say there is no percentage-based rollout slider. Adapty's A/B tests split traffic between variants and report each one's probability to be best."
+    },
+    {
+      "q": "Which one works with Airbridge?",
+      "a": "Adapty does: its documented integration receives Airbridge attribution and sends trial and subscription events back. Amply has no documented Airbridge integration."
+    }
+  ],
+  "related": [
+    {
+      "label": "Superwall vs Amply",
+      "href": "/en/superwall-vs-amply",
+      "desc": "The other paywall tool next to Amply"
+    },
+    {
+      "label": "Adapty vs Superwall",
+      "href": "/en/adapty-vs-superwall",
+      "desc": "Two paywall platforms compared"
+    },
+    {
+      "label": "Adapty vs RevenueCat",
+      "href": "/en/adapty-vs-revenuecat",
+      "desc": "Revenue share thresholds and tools"
+    },
+    {
+      "label": "Purchasely vs Adapty",
+      "href": "/en/purchasely-vs-adapty",
+      "desc": "Paywall builders compared"
+    },
+    {
+      "label": "Top paywall builders",
+      "href": "/en/blog/top-3-paywall-builder-solutions-for-subscription-apps",
+      "desc": "Three builders for subscription apps"
+    },
+    {
+      "label": "Best attribution for Adapty",
+      "href": "/en/blog/best-attribution-adapty-mmp",
+      "desc": "Choosing an MMP for Adapty apps"
+    },
+    {
+      "label": "After a user rejects the paywall",
+      "href": "/en/blog/what-happens-after-user-rejects-paywall",
+      "desc": "Second-chance offers and what follows"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Adapty pricing",
+      "url": "https://adapty.io/pricing/"
+    },
+    {
+      "label": "Adapty homepage",
+      "url": "https://adapty.io/"
+    },
+    {
+      "label": "Adapty docs home",
+      "url": "https://adapty.io/docs/"
+    },
+    {
+      "label": "Adapty Flow & Paywall Builder",
+      "url": "https://adapty.io/docs/adapty-flow-builder"
+    },
+    {
+      "label": "Adapty A/B tests",
+      "url": "https://adapty.io/docs/ab-tests"
+    },
+    {
+      "label": "Adapty A/B test maths",
+      "url": "https://adapty.io/docs/maths-behind-it"
+    },
+    {
+      "label": "Adapty charts",
+      "url": "https://adapty.io/docs/charts"
+    },
+    {
+      "label": "Adapty predicted LTV",
+      "url": "https://adapty.io/docs/predicted-ltv-and-revenue"
+    },
+    {
+      "label": "Adapty web paywall",
+      "url": "https://adapty.io/docs/web-paywall"
+    },
+    {
+      "label": "Adapty attribution integrations",
+      "url": "https://adapty.io/docs/attribution-integration"
+    },
+    {
+      "label": "Adapty Airbridge integration",
+      "url": "https://adapty.io/docs/airbridge"
+    },
+    {
+      "label": "Adapty Attribution add-on",
+      "url": "https://adapty.io/docs/user-acquisition"
+    },
+    {
+      "label": "Amply pricing",
+      "url": "https://amply.tools/pricing"
+    },
+    {
+      "label": "Amply homepage",
+      "url": "https://amply.tools/"
+    },
+    {
+      "label": "Amply docs: how Amply fits",
+      "url": "https://docs.amply.tools/getting-started/how-amply-fits.md"
+    },
+    {
+      "label": "Amply docs: price management",
+      "url": "https://docs.amply.tools/price-management/price-management.md"
+    },
+    {
+      "label": "Amply docs: paywall versioning",
+      "url": "https://docs.amply.tools/recipes/paywall-versioning.md"
+    },
+    {
+      "label": "Amply docs: second-chance paywall",
+      "url": "https://docs.amply.tools/recipes/second-chance-paywall.md"
+    },
+    {
+      "label": "Amply docs: mini-apps",
+      "url": "https://docs.amply.tools/mini-apps/overview.md"
+    },
+    {
+      "label": "Amply docs: testing and rollout",
+      "url": "https://docs.amply.tools/user-guide/testing-and-rollout.md"
+    },
+    {
+      "label": "Amply docs: changelog",
+      "url": "https://docs.amply.tools/changelog.md"
+    },
+    {
+      "label": "Amply docs: remote configs",
+      "url": "https://docs.amply.tools/user-guide/configs.md"
+    },
+    {
+      "label": "Airbridge Help Center: Adapty",
+      "url": "https://help.airbridge.io/en/guides/adapty"
+    },
+    {
+      "label": "Airbridge Help Center: plans and payments",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ]
+}

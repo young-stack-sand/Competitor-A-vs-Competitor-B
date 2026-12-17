@@ -138,6 +138,7 @@ export function vsJsonLd(p: VsPage) {
 
 export default function VsComparePage({ page: p, fontClassName = "" }: { page: VsPage; fontClassName?: string }) {
   const { a, b, slug } = p;
+  const addon = p.estimator?.airbridge === "addon";
   const pageUrl = `https://www.airbridge.io/${p.locale}/${slug}`;
   const opt = (on: unknown, id: string, t: string): [string, string][] => (on ? [[id, t]] : []);
   const ddId = (label: string) => "dd-" + label.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -147,9 +148,9 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
       items: [
         ["fit", "Which fits"],
         ["table", "Side by side"],
-        ...opt(p.coverage, "features", `${a.name} plans`),
-        ...opt(p.packages, "packages", `${b.name} plans`),
-        ...opt(p.ladders, "tiers", "Deep links & ad spend"),
+        ...opt(p.coverage, "features", `${(p.coverage?.vendor === "b" ? b : a).name} plans`),
+        ...opt(p.packages, "packages", `${(p.packages?.vendor === "a" ? a : b).name} plans`),
+        ...opt(p.ladders, "tiers", p.ladders?.label ?? ""),
         ...opt(p.platforms, "platforms", "SDKs & platforms"),
         ...p.deepDives.map((d): [string, string] => [ddId(d.label), d.label]),
         ["usecases", "By use case"],
@@ -301,7 +302,8 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
             </div>
           </div>
           <Nudge link={p.fit.airbridgeLink}>
-            {p.fit.neither} <b>Airbridge Core starts at ${AIRBRIDGE.priceFrom} a month.</b>
+            {p.fit.neither}{" "}
+            <b>{addon ? `Airbridge Core adds attribution from $${AIRBRIDGE.priceFrom} a month.` : `Airbridge Core starts at $${AIRBRIDGE.priceFrom} a month.`}</b>
           </Nudge>
         </Section>
 
@@ -346,8 +348,8 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
           <Section id="features" label={p.coverage.label}>
             <H2 {...p.coverage.heading} />
             <p className="lede reveal d2">{p.coverage.lede}</p>
-            <CoverageChart cov={p.coverage} vendor={a.name} />
-            <FeatureGrid cov={p.coverage} vendor={a.name} />
+            <CoverageChart cov={p.coverage} vendor={(p.coverage.vendor === "b" ? b : a).name} />
+            <FeatureGrid cov={p.coverage} vendor={(p.coverage.vendor === "b" ? b : a).name} />
             <p className="vsp-note">{p.coverage.note}</p>
           </Section>
         )}
@@ -428,11 +430,16 @@ export default function VsComparePage({ page: p, fontClassName = "" }: { page: V
           <div className="wrap">
             <div className="va-mid vsp-mid reveal">
               <div>
-                <span className="eb">Paying per conversion?</span>
-                <h2>Measure your main ad channels for ${AIRBRIDGE.priceFrom} a month.</h2>
+                <span className="eb">{addon ? `Running ${a.name} or ${b.name}?` : "Paying per conversion?"}</span>
+                <h2>
+                  {addon
+                    ? `Add ad attribution for $${AIRBRIDGE.priceFrom} a month.`
+                    : `Measure your main ad channels for $${AIRBRIDGE.priceFrom} a month.`}
+                </h2>
                 <p>
-                  Airbridge Core measures {AIRBRIDGE.channels} campaigns, with deep links, SKAN 4 and subscription revenue included. No sales call,
-                  no annual contract.
+                  {addon
+                    ? `Airbridge Core measures ${AIRBRIDGE.channels} campaigns and connects up to two of RevenueCat, Adapty and Superwall, so subscription revenue lands next to the ad that drove it. No sales call, no annual contract.`
+                    : `Airbridge Core measures ${AIRBRIDGE.channels} campaigns, with deep links, SKAN 4 and subscription revenue included. No sales call, no annual contract.`}
                 </p>
               </div>
               <div className="cta">

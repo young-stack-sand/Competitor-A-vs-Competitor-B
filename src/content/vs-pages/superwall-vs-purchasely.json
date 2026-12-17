@@ -1,0 +1,351 @@
+{
+  "slug": "superwall-vs-purchasely",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "Superwall", "site": "superwall.com" },
+  "b": { "name": "Purchasely", "site": "purchasely.com" },
+  "seo": {
+    "title": "Superwall vs Purchasely: Pricing & Features Comparison",
+    "description": "Superwall vs Purchasely: two paywall builders, one billed on paywall-attributed revenue, one sold by quote and run in observer mode by default."
+  },
+  "author": { "name": "Hyunjong Choi", "role": "GTM Lead, Airbridge", "url": "https://www.linkedin.com/in/hyunjong-choi/" },
+  "disclosure": "Airbridge works alongside paywall tools rather than competing with them, and documents an integration with Superwall but not with Purchasely; all vendor facts here are taken from Superwall's and Purchasely's own sites and documentation.",
+  "hero": {
+    "label": "Paywall builder comparison",
+    "heading": { "grad": "Superwall vs Purchasely:", "rest": "paywall builders and how they charge." },
+    "lede": "Superwall gives away its subscription backend and charges only on sales that close on its paywalls. Purchasely is designed to sit on top of whatever already processes your purchases, and it prices each customer privately. Here's how the builders, the experiments and the bills compare."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> choose Superwall if you want to start self-serve, keep entitlements and receipt validation free, and pay 1% only on revenue its paywalls earn past $10K a month. Choose Purchasely if you'd rather negotiate a contract and keep your current purchase system untouched, using its observer mode for screens, journeys, campaigns and Web2App funnels.",
+    "bullets": [
+      "<b>Superwall</b> bills only paywall-attributed revenue: free up to $10K a month, then 1% of that revenue. Purchases made outside its paywalls and imported subscribers aren't billed.",
+      "<b>Purchasely</b> has no price list. Its pricing page shows the modules and a demo form, with no free tier and no billable unit named.",
+      "<b>Observer mode vs paywall-only billing:</b> Purchasely's SDK watches transactions processed by your own code or a tool like RevenueCat, with every no-code feature kept. Superwall's equivalent lever is its bill, which ignores sales its paywalls didn't drive.",
+      "<b>Attribution:</b> Superwall documents an Airbridge integration and sells built-in install attribution for Meta. Purchasely documents Adjust, AppsFlyer and Branch."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/superwall-vs-purchasely for a mobile subscription team picking a paywall builder. Compare Superwall and Purchasely on paywall editors, campaigns and experiments, observer mode versus paywall-attributed billing, web checkout and attribution integrations, and say which team each suits."
+  },
+  "priceStrip": {
+    "a": { "big": "1%", "small": "of paywall revenue past $10K/mo" },
+    "b": { "big": "Quote", "small": "no list price, no free tier" }
+  },
+  "estimator": {
+    "heading": { "grad": "Superwall vs Purchasely cost calculator:", "rest": "a priced line against a quote." },
+    "lede": "Set the revenue that converts through paywalls each month. Superwall's figure follows its published rule; Purchasely stays at Quote because it prints no number. The Airbridge box shows the separate cost of adding ad attribution.",
+    "a": { "kind": "revShare", "pct": 1, "freeUpToMonthlyRevenue": 10000, "over": "all", "plan": "Paywall product" },
+    "b": { "kind": "quote", "plan": "Tailored" },
+    "airbridge": "addon",
+    "defaults": { "paidInstalls": 8000, "mau": 30000, "eventsPerDay": 6, "revenue": 20000 },
+    "footnote": "Read the revenue slider as paywall-attributed revenue only. Superwall's wording is 'free up to $10k per month in paywall-attributed revenue, then 1% of paywall-attributed revenue', and its own example ($25K through paywalls, $250 a month) applies the 1% to the whole amount. Subscription infrastructure is free and not shown. Purchasely publishes no price. Airbridge data points are estimated as users × events per day × 2.4."
+  },
+  "pricing": {
+    "heading": { "grad": "Superwall vs Purchasely pricing:", "rest": "pay per paywall sale, or ask for a number." },
+    "lede": "Superwall's model is public and narrow. Purchasely's is private and undefined on the site.",
+    "cards": [
+      {
+        "co": "Superwall",
+        "big": "1%",
+        "small": "of paywall-attributed revenue",
+        "rows": [
+          ["Free", "Infrastructure at any scale; paywalls up to $10K a month"],
+          ["Counted", "Sales converting on a Superwall paywall, with renewals traced back for the life of the subscription"],
+          ["Not counted", "Subscriptions sold elsewhere, imported subscribers, webhooks, entitlement lookups"],
+          ["Integrations", "Stated as free on every plan"]
+        ]
+      },
+      {
+        "co": "Purchasely",
+        "big": "Quote",
+        "small": "tailored after a demo",
+        "rows": [
+          ["Price list", "Not published"],
+          ["What scales the price", "Not disclosed on the site"],
+          ["Free tier", "None listed"],
+          ["Extra cost items", "Extended Targeting add-on; Web2App Funnels turned on by the account team"]
+        ]
+      }
+    ],
+    "footnote": "Superwall publishes no named plan tiers and no per-conversion fees. Its editor docs mention an Enterprise turnaround for custom paywall designs, so ask about Enterprise terms if you need them."
+  },
+  "fit": {
+    "heading": { "grad": "Superwall or Purchasely:", "rest": "which suits your stack?" },
+    "aPoints": [
+      "Want to sign up and ship a paywall without a sales call",
+      "Want entitlements, receipt validation and webhooks for free",
+      "Sell much of your revenue outside paywalls and don't want it billed",
+      "Want built-in ad attribution for Meta, or an Airbridge integration"
+    ],
+    "bPoints": [
+      "Already process purchases in-house or with another backend and want to keep it",
+      "Want onboarding journeys with quizzes that tailor later screens",
+      "Need audiences synced from Amplitude or Mixpanel cohorts",
+      "Prefer a negotiated contract and an account team"
+    ],
+    "both": [
+      "No-code paywall editor",
+      "Placements and campaigns",
+      "Holdout groups",
+      "Stripe web checkout",
+      "Apple Retention Messaging"
+    ],
+    "neither": "If you need attribution across hundreds of ad networks with fraud protection, that's an MMP job, not a paywall tool's.",
+    "airbridgeLink": { "href": "/en/product/integrations/superwall", "text": "Airbridge + Superwall" }
+  },
+  "packages": {
+    "label": "Purchasely plans",
+    "heading": { "grad": "Purchasely pricing plans:", "rest": "what the pricing page actually lists." },
+    "lede": "Purchasely doesn't publish tiers. Its pricing page names the product modules, and the docs say which pieces are add-ons or need the account team to switch them on.",
+    "plans": ["Purchasely (tailored contract)"],
+    "rows": [
+      { "label": "Price", "cells": ["Contact sales via a demo request"] },
+      { "label": "Billable unit", "cells": ["Not published"] },
+      { "label": "Free tier", "cells": ["None listed"] },
+      { "label": "Modules shown", "cells": ["Journeys, Paywalls, Web2App, Purchasely Pulse (AI), Analytics, SDK"] },
+      { "label": "Running modes", "cells": ["Observer (default since SDK v6) or full mode, with the same no-code features in both"] },
+      { "label": "Stores", "cells": ["Apple App Store, Google Play, Stripe"] }
+    ],
+    "addonsHeading": "Sold or enabled separately",
+    "addons": [
+      { "name": "Extended Targeting", "text": "Lets a server, CRM, CDP or analytics tool set user attributes, and allows Custom Events as A/B test success metrics." },
+      { "name": "Web2App Funnels", "text": "Web onboarding, quizzes and a Stripe checkout ending in a redemption link. A Customer Success manager or Account Executive enables it; web subscriptions need SDK 6.1+." }
+    ],
+    "note": "Setting attributes through the SDK is part of the base plan; only off-app sources need Extended Targeting."
+  },
+  "table": {
+    "heading": { "grad": "Superwall vs Purchasely features,", "rest": "side by side." },
+    "rows": [
+      {
+        "label": "Paywall editor",
+        "a": { "tier": { "label": "Paywall product", "kind": "all" }, "text": "Template library; one web-standards runtime on every SDK" },
+        "b": { "tier": { "label": "Core product", "kind": "all" }, "text": "No-code builder with 20+ templates and Figma import" }
+      },
+      {
+        "label": "Custom designs",
+        "a": { "text": "Design requests from Figma or Sketch; 3 to 5 business days on Enterprise, about 4 weeks otherwise" },
+        "b": { "text": "Figma to paywall module" }
+      },
+      {
+        "label": "Multi-step flows",
+        "a": { "text": "Multi-page onboarding paywalls" },
+        "b": { "text": "Flow Composer with quizzes feeding user insights" }
+      },
+      {
+        "label": "Campaign logic",
+        "a": { "tier": { "label": "Paywall product", "kind": "all" }, "text": "Placements + audiences + paywalls, split by percentage" },
+        "b": { "tier": { "label": "Core product", "kind": "all" }, "text": "Placements, audiences and campaign automations" }
+      },
+      {
+        "label": "Holdouts",
+        "a": { "text": "Per campaign: users who see no paywall" },
+        "b": { "text": "App-wide, 5% by default, excluded from all campaigns" }
+      },
+      {
+        "label": "Pricing tests",
+        "a": { "text": "Paywall A/B testing is part of the paywall product" },
+        "b": { "text": "In-App pricing tests: different offerings on the same screens" }
+      },
+      {
+        "label": "Purchase backend",
+        "a": { "tier": { "label": "Free", "kind": "all" }, "text": "Entitlements, receipt validation, Query API with SQL" },
+        "b": { "tier": { "label": "Optional", "kind": "paid" }, "text": "Full mode validates receipts; observer mode leaves it to you" }
+      },
+      {
+        "label": "Runs beside another backend",
+        "a": { "text": "Imports subscribers from RevenueCat; imports aren't billed" },
+        "b": { "tier": { "label": "Default", "kind": "all" }, "text": "Observer mode next to in-house code or RevenueCat" }
+      },
+      {
+        "label": "Web checkout",
+        "a": { "text": "Stripe web checkout; Teleport Checkout for iOS; Paddle via custom stores" },
+        "b": { "tier": { "label": "On request", "kind": "addon" }, "text": "Web2App Funnels on Stripe; app-to-web funnels too" }
+      },
+      {
+        "label": "Built-in attribution",
+        "a": { "text": "Superwall as your MMP: Meta live; Google, Reddit, TikTok, ChatGPT Ads in beta" },
+        "b": { "tier": { "label": "Not offered", "kind": "none" }, "text": "Web2App events go to Meta, TikTok, X and Google Ads pixels" }
+      },
+      {
+        "label": "MMP integrations",
+        "a": { "text": "Adjust, Airbridge live; AppsFlyer, Singular beta" },
+        "b": { "text": "Adjust, AppsFlyer, Branch" }
+      },
+      {
+        "label": "Target by ad campaign",
+        "a": { "text": "acquisition_ attributes mapped from AppsFlyer, Adjust, Branch or Singular" },
+        "b": { "text": "Audiences from SDK attributes; off-app sources need Extended Targeting" }
+      },
+      {
+        "label": "Retention tools",
+        "a": { "text": "Trial reminders, paywall surveys, refund protection, Customer Center" },
+        "b": { "text": "Retention and win-back strategies, Apple Retention Messaging" }
+      },
+      {
+        "label": "AI",
+        "a": { "tier": { "label": "Beta", "kind": "none" }, "text": "AI Chat Builder, Editor MCP, Superwall Agents, Demand Score" },
+        "b": { "tier": { "label": "Beta", "kind": "none" }, "text": "Pulse suggestions; MCP server with AI screen creation" }
+      }
+    ],
+    "sourcesNote": "Superwall facts from its pricing page, homepage and docs. Purchasely facts from its site and docs; 'Core product' marks a documented feature with no add-on label, since Purchasely publishes no plan grid."
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": { "grad": "What Superwall and Purchasely", "rest": "charge for." },
+    "lede": "Superwall lists both what it bills and what it doesn't. Purchasely names no unit, so the right-hand column is a list of questions to bring to the demo.",
+    "rows": [
+      {
+        "label": "Sales on the vendor's paywall",
+        "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "1% above $10K a month" },
+        "b": { "tier": { "label": "Not published", "kind": "none" }, "text": "Ask whether the quote scales with revenue" }
+      },
+      {
+        "label": "Renewals of those sales",
+        "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "Traced to the paywall and placement for the subscription's life" },
+        "b": { "tier": { "label": "Not published", "kind": "none" }, "text": "Not stated" }
+      },
+      {
+        "label": "Sales outside its paywalls",
+        "a": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Explicitly excluded" },
+        "b": { "tier": { "label": "Not published", "kind": "none" }, "text": "Not stated" }
+      },
+      {
+        "label": "Migrated subscribers",
+        "a": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Imports from a previous backend are free" },
+        "b": { "tier": { "label": "Not published", "kind": "none" }, "text": "Not stated" }
+      },
+      {
+        "label": "Backend and webhooks",
+        "a": { "tier": { "label": "Free", "kind": "all" }, "text": "No per-event or per-user fees" },
+        "b": { "tier": { "label": "Not published", "kind": "none" }, "text": "Webhook of Server Events documented, price not" }
+      }
+    ],
+    "example": {
+      "title": "Superwall's own example",
+      "text": "Superwall's pricing page works through one app: $50K a month in subscriptions, of which $25K converts through Superwall paywalls.",
+      "cols": ["Line", "Revenue", "Fee"],
+      "rows": [
+        ["Sold through Superwall paywalls", "$25,000", "$250"],
+        ["Sold some other way", "$25,000", "$0"]
+      ],
+      "total": "Total Superwall bill: $250 a month on $50K of subscriptions."
+    },
+    "airbridgeNote": "Superwall forwards trial, subscription and cancellation webhooks to Airbridge, which can calculate SKAN conversion values server-side.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/superwall", "text": "Set up Superwall in Airbridge" }
+  },
+  "deepDives": [
+    {
+      "label": "Observer mode",
+      "heading": { "grad": "Observer mode vs paywall-only billing:", "rest": "two ways to avoid paying twice." },
+      "lede": "Teams that already have a purchase backend worry about paying two vendors for the same revenue. Purchasely answers with an SDK mode; Superwall answers with what it chooses to count.",
+      "items": [
+        { "title": "Purchasely's observer mode", "text": "The default since SDK v6. Your code or a third party such as RevenueCat keeps processing transactions, while Purchasely still runs screens, tests, targeting and integrations." },
+        { "title": "Purchasely's full mode", "text": "Purchasely validates receipts and processes transactions end to end, for teams that want one vendor for both jobs." },
+        { "title": "Superwall's billing line", "text": "Its backend is free, and only paywall-attributed revenue counts. Subscriptions you sell another way never enter the bill." }
+      ]
+    },
+    {
+      "label": "Paywall builders",
+      "heading": { "grad": "How Purchasely compares with Superwall", "rest": "for optimizing mobile app paywalls." },
+      "lede": "Both put screens, targeting and experiments in a dashboard. The difference is in rendering, help with design, and how wide a test can reach.",
+      "items": [
+        { "title": "Rendering", "text": "Superwall renders every paywall with one web-standards runtime, preloaded and cached on the device, across iOS, Android, React Native, Flutter, Capacitor, Unity and web." },
+        { "title": "Design help", "text": "Superwall builds paywalls from Figma or Sketch files on request. Purchasely turns Figma designs into paywalls itself and lists 20+ templates." },
+        { "title": "Measuring lift", "text": "Superwall reports users, conversions, conversion rate and proceeds per campaign, with holdouts. Purchasely adds an app-wide holdout and separates design tests from price tests." }
+      ],
+      "airbridgeNote": "A paywall test tells you which screen converts; Airbridge tells you which campaign sent the people who converted.",
+      "airbridgeLink": { "href": "/en/blog/top-3-paywall-builder-solutions-for-subscription-apps", "text": "Paywall builders compared" }
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "Superwall or Purchasely", "rest": "for your team?" },
+    "items": [
+      {
+        "title": "How does Purchasely compare with Superwall for optimizing mobile app paywalls?",
+        "text": "Both run placements, audiences and holdouts. Superwall publishes research from 4,500+ paywall tests and adds a Demand Score per user. Purchasely adds pricing tests on the same screens and an AI layer that drafts the next test."
+      },
+      {
+        "title": "Which is better for a small app?",
+        "text": "Superwall, on price clarity alone: below $10K a month through its paywalls you pay nothing, and the backend is free regardless. Purchasely has no self-serve entry point."
+      },
+      {
+        "title": "We already use RevenueCat. Which fits?",
+        "text": "Purchasely's observer mode names RevenueCat as a backend it can sit beside. Superwall documents a move from RevenueCat that imports subscribers without billing them."
+      },
+      {
+        "title": "Which is better for web-to-app funnels?",
+        "text": "Both check out through Stripe. Purchasely's Web2App funnels end in a redemption link and forward funnel events to ad pixels, but must be enabled by its team. Superwall adds Teleport Checkout on iOS and Paddle through custom stores."
+      },
+      {
+        "title": "Which helps more with ad attribution?",
+        "text": "Superwall has built-in install attribution for Meta and lists Airbridge as an available integration. Purchasely relies on Adjust, AppsFlyer or Branch receiving its server events."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Superwall cheaper than Purchasely?",
+      "a": "Superwall can be priced exactly: paywall-attributed revenue of $20K a month costs $200, and anything sold outside its paywalls costs nothing. Purchasely only shares a figure after a demo, so request one at your revenue and compare."
+    },
+    {
+      "q": "Does Superwall charge 1% of all my revenue?",
+      "a": "No. It charges 1% of paywall-attributed revenue once that passes $10K a month. Its published example counts the full $25K that converted on paywalls, not just the excess, and ignores the other $25K sold elsewhere."
+    },
+    {
+      "q": "What is Purchasely's observer mode?",
+      "a": "A running mode where an existing in-house or third-party system keeps processing transactions and Purchasely observes them. It has been the default since SDK v6 and keeps the screen builder, A/B tests, targeting, campaigns and integrations."
+    },
+    {
+      "q": "Do I still need an MMP with Superwall or Purchasely?",
+      "a": "If you buy ads beyond Meta, usually yes. Superwall's built-in attribution covers Meta live and a few networks in beta, on iOS and Android only. Purchasely sends subscription events to an <a href=\"/en/glossary/mobile-measurement-partner-mmp\">MMP</a> rather than attributing installs."
+    },
+    {
+      "q": "Which SDKs does each support?",
+      "a": "Superwall: iOS, Android, React Native, Flutter, Expo, Unity and Web, open source, with Kotlin Multiplatform in beta. Purchasely: Swift/Objective-C, Kotlin/Java, React Native, Flutter and Cordova."
+    },
+    {
+      "q": "Can Airbridge receive events from Superwall and Purchasely?",
+      "a": "Airbridge documents a Superwall integration and includes it in Core. It doesn't document one for Purchasely."
+    }
+  ],
+  "related": [
+    { "label": "Purchasely vs Adapty", "href": "/en/purchasely-vs-adapty", "desc": "No-code paywalls and A/B tests" },
+    { "label": "Adapty vs Superwall", "href": "/en/adapty-vs-superwall", "desc": "Two revenue shares, different bases" },
+    { "label": "Superwall vs RevenueCat", "href": "/en/superwall-vs-revenuecat", "desc": "Paywalls and subscription backends" },
+    { "label": "Purchasely vs RevenueCat", "href": "/en/purchasely-vs-revenuecat", "desc": "Observer mode on RevenueCat" },
+    { "label": "Airbridge + Superwall", "href": "/en/product/integrations/superwall", "desc": "Subscription events in Airbridge" },
+    { "label": "Paywall conversion: structural decisions", "href": "/en/blog/paywall-conversion-structural-decisions", "desc": "What moves paywall conversion" },
+    { "label": "Web-to-app funnels explained", "href": "/en/blog/web-to-app-funnels-explained", "desc": "How web checkout funnels work" }
+  ],
+  "sources": [
+    { "label": "Superwall pricing", "url": "https://superwall.com/pricing" },
+    { "label": "Superwall homepage", "url": "https://superwall.com/" },
+    { "label": "Superwall integrations directory", "url": "https://superwall.com/integrations" },
+    { "label": "Superwall docs: integrations", "url": "https://superwall.com/docs/integrations" },
+    { "label": "Superwall docs: Airbridge", "url": "https://superwall.com/docs/integrations/airbridge" },
+    { "label": "Superwall docs: Superwall as your MMP", "url": "https://superwall.com/docs/integrations/mmp" },
+    { "label": "Superwall docs: target paywalls by ad campaign", "url": "https://superwall.com/docs/dashboard/dashboard-campaigns/target-by-ad-campaign" },
+    { "label": "Superwall docs: campaigns", "url": "https://superwall.com/docs/dashboard/dashboard-campaigns/campaigns" },
+    { "label": "Superwall docs: paywall editor", "url": "https://superwall.com/docs/dashboard/dashboard-creating-paywalls/paywall-editor-overview" },
+    { "label": "Superwall docs: web checkout", "url": "https://superwall.com/docs/web-checkout" },
+    { "label": "Superwall docs: custom stores", "url": "https://superwall.com/docs/integrations/custom-stores" },
+    { "label": "Superwall docs: move from RevenueCat", "url": "https://superwall.com/docs/integrations/move-from-revenuecat" },
+    { "label": "Purchasely pricing", "url": "https://www.purchasely.com/pricing" },
+    { "label": "Purchasely homepage", "url": "https://www.purchasely.com/" },
+    { "label": "Purchasely paywall builder", "url": "https://www.purchasely.com/paywall-builder" },
+    { "label": "Purchasely paywall A/B testing", "url": "https://www.purchasely.com/product/paywall-ab-testing" },
+    { "label": "Purchasely docs: running modes", "url": "https://docs.purchasely.com/docs/running-modes.md" },
+    { "label": "Purchasely docs: A/B tests", "url": "https://docs.purchasely.com/docs/ab-tests.md" },
+    { "label": "Purchasely docs: flows", "url": "https://docs.purchasely.com/docs/flows.md" },
+    { "label": "Purchasely docs: custom user attributes", "url": "https://docs.purchasely.com/docs/custom-user-attributes.md" },
+    { "label": "Purchasely docs: data stack integrations", "url": "https://docs.purchasely.com/docs/data-stack-integrations.md" },
+    { "label": "Purchasely docs: Web2App capabilities", "url": "https://docs.purchasely.com/docs/web2app-capabilities-and-limitations.md" },
+    { "label": "Purchasely docs: Web2App access", "url": "https://docs.purchasely.com/docs/web2app-getting-access.md" },
+    { "label": "Purchasely docs: Web2App ad integrations", "url": "https://docs.purchasely.com/docs/web2app-setup-ad-integrations.md" },
+    { "label": "Purchasely docs: app-to-web", "url": "https://docs.purchasely.com/docs/app2web.md" },
+    { "label": "Purchasely docs: Apple Retention Messaging", "url": "https://docs.purchasely.com/docs/apple-retention-messaging.md" },
+    { "label": "Purchasely docs: MCP", "url": "https://docs.purchasely.com/docs/mcp.md" },
+    { "label": "Purchasely docs: SDK installation", "url": "https://docs.purchasely.com/docs/sdk-installation.md" },
+    { "label": "Airbridge Help Center: Superwall", "url": "https://help.airbridge.io/en/guides/superwall" },
+    { "label": "Airbridge Help Center: plans and payments", "url": "https://help.airbridge.io/en/guides/plans-and-payments" }
+  ]
+}

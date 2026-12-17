@@ -1,0 +1,1372 @@
+{
+  "slug": "appsflyer-vs-tenjin",
+  "locale": "en",
+  "category": "MMP",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "AppsFlyer",
+    "site": "appsflyer.com"
+  },
+  "b": {
+    "name": "Tenjin",
+    "site": "tenjin.com"
+  },
+  "seo": {
+    "title": "AppsFlyer vs Tenjin: Pricing & Features Comparison",
+    "description": "AppsFlyer vs Tenjin from their own docs: $0.07 per conversion vs flat tiers, free SKAN, cross-platform SDKs, ad revenue and the plan each feature needs."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge competes with both AppsFlyer and Tenjin as a mobile measurement partner. Facts about each come from its own pricing page, help center and developer docs, listed under Sources.",
+  "hero": {
+    "label": "MMP comparison",
+    "heading": {
+      "grad": "AppsFlyer vs Tenjin:",
+      "rest": "a metered rate or a flat tier?"
+    },
+    "lede": "AppsFlyer meters every billable conversion at a published rate and keeps fraud, raw data and cost integrations for Enterprise. Tenjin sells flat monthly tiers sized by attributed conversions, with every product on every plan. Here is what that means at your volume and on the platforms you ship to."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> pick Tenjin if you want a flat monthly bill with ad revenue, cost reporting, SKAN and raw exports on every plan, which suits game studios and lean UA teams. Pick AppsFlyer if you need depth Tenjin doesn't list, such as Protect360, incrementality, audiences or web and CTV attribution, and can budget $0.07 per conversion plus Enterprise extras.",
+    "bullets": [
+      "<b>AppsFlyer</b> Growth costs $0.07 per conversion once a Welcome Package of 12,000 free conversions is used. Paid installs, re-engagements and re-attributions all count.",
+      "<b>Tenjin</b> is free up to 2,000 conversions a month ($0.04 for each one above), then flat tiers from $200 a month for 10,000 up to $1,000 a month for 100,000. Enterprise is quoted.",
+      "<b>A Tenjin conversion is not only a paid install.</b> Any install attributed to a tracked campaign counts, including influencer links, QR codes, cross-promotion and email. Neither vendor bills organic installs.",
+      "<b>At 15,000 paid installs a month</b>, AppsFlyer's list price is $1,050 and Tenjin's M tier covers it for $400. Airbridge Core stays at $40 a month for a typical 30,000-user app measuring Meta, Google Ads, Apple Ads and TikTok."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/appsflyer-vs-tenjin for a mobile UA manager. Compare AppsFlyer and Tenjin on pricing, what counts as a billable conversion, SKAN, cross-platform SDK support, ad revenue and cost reporting, raw data and MCP tools, and say which team each one fits. Include the lower-cost alternative the page mentions."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "$0.07",
+      "small": "per conversion after 12,000 free"
+    },
+    "b": {
+      "big": "$200/mo",
+      "small": "for 10,000 conversions; free up to 2,000"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "AppsFlyer vs Tenjin cost calculator:",
+      "rest": "your monthly bill at today's volume."
+    },
+    "lede": "Move the paid-install slider to set AppsFlyer's per-conversion rate against the Tenjin tier that covers the same volume. Airbridge is priced on data points with the airbridge.io formula.",
+    "a": {
+      "kind": "perUnit",
+      "unit": "paidInstalls",
+      "rate": 0.07,
+      "freeAnnualFirstYear": 12000,
+      "plan": "Growth"
+    },
+    "b": {
+      "kind": "tiers",
+      "unit": "paidInstalls",
+      "tiers": [
+        {
+          "upTo": 2000,
+          "monthly": 0,
+          "name": "Free"
+        },
+        {
+          "upTo": 10000,
+          "monthly": 200,
+          "name": "S"
+        },
+        {
+          "upTo": 25000,
+          "monthly": 400,
+          "name": "M"
+        },
+        {
+          "upTo": 50000,
+          "monthly": 700,
+          "name": "L"
+        },
+        {
+          "upTo": 100000,
+          "monthly": 1000,
+          "name": "XL"
+        },
+        {
+          "upTo": null,
+          "monthly": null,
+          "name": "Enterprise"
+        }
+      ]
+    },
+    "airbridge": "compare",
+    "defaults": {
+      "paidInstalls": 15000,
+      "mau": 30000,
+      "eventsPerDay": 6,
+      "revenue": 0
+    },
+    "footnote": "List prices only. Tenjin's figure is the flat price of the smallest tier that covers your volume. On Free, each conversion above 2,000 costs $0.04, and above a paid tier's allowance up to $0.03, so a smaller tier plus overage can cost less. Tenjin counts every install attributed to a tracked campaign, not only paid ones. AppsFlyer's figure is after its Welcome Package and leaves out re-engagements. Airbridge uses monthly active users × events per day × 2.4."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": {
+      "grad": "How AppsFlyer and Tenjin costs climb",
+      "rest": "from 1,000 to 100,000 conversions."
+    },
+    "lede": "AppsFlyer's cost is a straight line: each extra conversion adds $0.07. Tenjin's is a staircase that jumps at 2,000, 10,000, 25,000 and 50,000 conversions and stays flat between steps. Past 100,000 a month Tenjin moves to an Enterprise quote, so the chart stops there.",
+    "xUnit": "paidInstalls",
+    "maxX": 100000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0,
+    "eventsPerDay": 6,
+    "volumes": [
+      2000,
+      10000,
+      25000,
+      50000,
+      100000
+    ],
+    "assumption": "The Airbridge line assumes two monthly active users per monthly paid install, at 6 events per user per day. Set your own figures in the calculator above.",
+    "footnote": "AppsFlyer: $0.07 × conversions per month, after the Welcome Package's 12,000 free conversions. Tenjin: flat price of the smallest tier that covers the volume (Free to 2,000, S to 10,000, M to 25,000, L to 50,000, XL to 100,000). Overage pricing can make a smaller tier cheaper in practice. Annual Tenjin billing is ten times the monthly price."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "AppsFlyer vs Tenjin pricing:",
+      "rest": "per conversion, or per tier."
+    },
+    "lede": "AppsFlyer publishes one self-serve rate and quotes Enterprise. Tenjin publishes five self-serve price points and quotes Enterprise.",
+    "cards": [
+      {
+        "co": "AppsFlyer Growth",
+        "big": "$0.07",
+        "small": "per conversion",
+        "rows": [
+          [
+            "Free start",
+            "Welcome Package: 12,000 conversions or 12 months, whichever ends first"
+          ],
+          [
+            "Billed on",
+            "Paid installs, re-engagements and re-attributions; organics are free"
+          ],
+          [
+            "Free plan",
+            "Zero covers owned media only and has no attribution"
+          ],
+          [
+            "Extras",
+            "Protect360, ROI360, Audiences and Data Locker are priced separately"
+          ]
+        ]
+      },
+      {
+        "co": "Tenjin All-Inclusive",
+        "big": "$200",
+        "small": "a month for 10,000 conversions",
+        "rows": [
+          [
+            "Free plan",
+            "2,000 conversions a month, free forever, then $0.04 each"
+          ],
+          [
+            "Paid tiers",
+            "M $400 for 25,000, L $700 for 50,000, XL $1,000 for 100,000; up to $0.03 per extra conversion"
+          ],
+          [
+            "Billed on",
+            "Installs attributed to any tracked campaign, paid or unpaid; organics are free"
+          ],
+          [
+            "Extras",
+            "None: every plan includes every Tenjin product"
+          ],
+          [
+            "Contract",
+            "Month to month, or annual at ten times the monthly price"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Tenjin Enterprise is quoted and adds its lowest per-conversion price, a trial on request, dedicated IM support and UA consulting. AppsFlyer Enterprise is also priced by sales."
+  },
+  "fit": {
+    "heading": {
+      "grad": "AppsFlyer or Tenjin:",
+      "rest": "which suits a growing app?"
+    },
+    "aPoints": [
+      "Need Protect360, incrementality experiments or Audiences, all on AppsFlyer Enterprise",
+      "Measure web, CTV or cross-device journeys as well as mobile",
+      "Want SKAN LTV modeling and conversion value recommendations",
+      "Buy from a long tail of networks and want AppsFlyer's 1,000+ integrations"
+    ],
+    "bPoints": [
+      "Want one flat monthly price with no add-ons to negotiate",
+      "Run ad-monetized games and need ad revenue LTV and mediation data on every plan",
+      "Want raw data exports and cost aggregation without an Enterprise contract",
+      "Want an MCP server that can read reports and also change campaign setup"
+    ],
+    "both": [
+      "Paid app attribution",
+      "SKAN",
+      "Deferred deep linking",
+      "Unity, React Native, Flutter",
+      "Ad spend reporting",
+      "Fraud reporting"
+    ],
+    "neither": "If your budget sits almost entirely on Meta, Google Ads, TikTok and Apple Ads, a conversion meter or a tier ladder may be more than you need.",
+    "airbridgeLink": {
+      "href": "/en/pricing",
+      "text": "See Airbridge pricing"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "AppsFlyer vs Tenjin features,",
+      "rest": "and which plan unlocks each one."
+    },
+    "rows": [
+      {
+        "label": "Pricing model",
+        "a": {
+          "text": "$0.07 per conversion on Growth; Enterprise is quoted"
+        },
+        "b": {
+          "text": "Flat tiers from $0 to $1,000 a month; Enterprise is quoted"
+        }
+      },
+      {
+        "label": "Billable unit",
+        "a": {
+          "text": "Paid installs, re-engagements and re-attributions"
+        },
+        "b": {
+          "text": "Installs attributed to any tracked campaign, paid or not"
+        }
+      },
+      {
+        "label": "Free plan",
+        "a": {
+          "tier": {
+            "label": "Zero",
+            "kind": "none"
+          },
+          "text": "Zero handles owned media and has no attribution"
+        },
+        "b": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "2,000 attributed conversions a month with every product"
+        }
+      },
+      {
+        "label": "SKAN",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "SKAN Conversion Studio; LTV modeling from Growth"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Free for all customers: schema upload, SKAN report, ad revenue mapping"
+        }
+      },
+      {
+        "label": "Deferred deep linking",
+        "a": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Not available on Zero"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "A deeplink_url parameter on a tracking link, read by the SDK on install"
+        }
+      },
+      {
+        "label": "Ad spend and ROI",
+        "a": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Basic reporting; cost API integrations need Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Cost aggregation and an ROI dashboard, with no stated limits"
+        }
+      },
+      {
+        "label": "Ad revenue",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Real-time impression-level ad revenue measurement"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Aggregate ad revenue LTV free; impression-level revenue from mediation"
+        }
+      },
+      {
+        "label": "Subscription revenue",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "ROI360 add-on automates the reports"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Native subscription reporting, iOS only"
+        }
+      },
+      {
+        "label": "LTV forecasting",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "LTV analytics on every plan"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Predicts D7 to D365 LTV from Day 2 and Day 4 data"
+        }
+      },
+      {
+        "label": "Fraud",
+        "a": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Basic protection; Protect360 is Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Fraud view of blocked clicks, fraudulent purchases and revenue"
+        }
+      },
+      {
+        "label": "Raw data",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Push API, Pull API and Data Locker; Growth gets report exports"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "User-level CSV exports; hourly Parquet to S3 or GCS in open beta"
+        }
+      },
+      {
+        "label": "Server-to-server",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "SDK-less S2S API"
+        },
+        "b": {
+          "text": "No-SDK S2S tracking guide in the docs"
+        }
+      },
+      {
+        "label": "Incrementality",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "RCT experiments and iROAS"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not listed"
+        }
+      },
+      {
+        "label": "Web and CTV",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Cross-device, web and CTV/OTT attribution"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not listed; docs cover iOS, Android and third-party Android stores"
+        }
+      },
+      {
+        "label": "AI and MCP",
+        "a": {
+          "text": "AI Assistant, MCP in beta and AI Agent Hub"
+        },
+        "b": {
+          "text": "MCP server that reads data and writes setup, with a dry run"
+        }
+      },
+      {
+        "label": "Users and support",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Help center and email; dedicated CSM on Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Unlimited dashboard users; IM support and UA consulting on Enterprise"
+        }
+      }
+    ],
+    "sourcesNote": "AppsFlyer plan gates come from the Compare plans grid on appsflyer.com/pricing. Tenjin facts come from tenjin.com/pricing and tenjin.com/docs. Every source is listed at the bottom."
+  },
+  "coverage": {
+    "label": "Feature depth",
+    "heading": {
+      "grad": "AppsFlyer plan gates",
+      "rest": "that Tenjin doesn't have."
+    },
+    "lede": "Tenjin lists the same products on Free, paid tiers and Enterprise, so the useful question for this pair is how much of AppsFlyer you'd unlock on Growth. These four groups from AppsFlyer's grid line up with what Tenjin includes by default: attribution and SKAN, cost and revenue, fraud, and raw data.",
+    "plans": [
+      "Zero",
+      "Growth",
+      "Enterprise"
+    ],
+    "legend": [
+      "On every plan",
+      "Added in Growth",
+      "Enterprise only"
+    ],
+    "groups": [
+      {
+        "name": "Attribution & SKAN",
+        "rows": [
+          {
+            "f": "Real-time mobile measurement and reporting",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Including clicks, impressions, organic and non-organic installs, re-installs, re-engagements, sessions, uninstalls, and more"
+          },
+          {
+            "f": "Multi-touch attribution",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Configurable, rich in-app events",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Measurement of configurable post-install events and attribution to their respective media sources"
+          },
+          {
+            "f": "Configurable lookback windows",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Including configuration of click and view-through lookback windows"
+          },
+          {
+            "f": "Customizable targeting validation rules",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes customization by campaign name, device type, Geo, OS version, and more"
+          },
+          {
+            "f": "SKAN Conversion Studio",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Smart SKadNetwork conversion value manager"
+          },
+          {
+            "f": "Single Source of Truth 1.0",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SKAN Null CV modeling",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SKAN CV recommendations",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SKAN LTV Modeling",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "includes SKAN d7 revenue"
+          },
+          {
+            "f": "Partner API & data management",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Support for domestic China",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Including exclusive in-country support, data storage on relay servers, and deep integrations with domestic media partners, such as Tencent Social Ads"
+          },
+          {
+            "f": "Real-time cross-device and web attribution",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Conversion path visualization",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "CTV/OTT attribution and measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cost & revenue (ROI)",
+        "rows": [
+          {
+            "f": "Basic ad spend reporting",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Real-time ad spend aggregation and reporting",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "CSV uploads",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Data corrections",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Agency fee cost calculation",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Retargeting cost data",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Cost ETL",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Cost API integrations",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes Facebook, Google, Snap, Tiktok Ads, and more"
+          },
+          {
+            "f": "Store Receipt-Validated In-App Purchases measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Real-time impression level ad-revenue measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "In-App Subscription revenue measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fraud protection",
+        "rows": [
+          {
+            "f": "Basic fraud protection",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Advanced fraud protection (Protect360)",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Advanced behavioral biometrics",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes device measurements such as battery status, gyroscope (device orientation and rotation), accelerometer (tilt sensing), IP, location, and more"
+          },
+          {
+            "f": "Post-attribution protection",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Advanced anomaly detection",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "In-app event and CPA fraud protection",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes detecting and blocking of fake purchases, levels achieved by fraudulent actions, and more"
+          },
+          {
+            "f": "Fraud validation rules",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes click-to-install-time (CTIT), app version, customer User ID (CUID), and more"
+          },
+          {
+            "f": "Professional fraud analysis",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Raw data access",
+        "rows": [
+          {
+            "f": "Push API",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Pull API",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Data Locker",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Storage of every single data point sent to AppsFlyer including organic data, full attribution and engagement data, session data, click data, and more"
+          },
+          {
+            "f": "Data report exports",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "Rows from the Compare plans grid on appsflyer.com/pricing. Tenjin publishes no plan grid because every Tenjin plan includes all of its products."
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": {
+      "grad": "What AppsFlyer and Tenjin",
+      "rest": "count as a billable conversion."
+    },
+    "lede": "Both leave organic installs free. They part ways on what else counts: Tenjin bills any install a tracked campaign drove, AppsFlyer bills retargeting and owned media too.",
+    "rows": [
+      {
+        "label": "Paid ad installs",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Non-organic installs"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Installs attributed to a paid campaign"
+        }
+      },
+      {
+        "label": "Unpaid campaigns",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Owned-media activity is billable"
+        },
+        "b": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Influencer links, QR codes, cross-promotion and email count when attributed"
+        }
+      },
+      {
+        "label": "Organic installs",
+        "a": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "Not billed"
+        },
+        "b": {
+          "tier": {
+            "label": "Not billed",
+            "kind": "all"
+          },
+          "text": "Not limited or charged"
+        }
+      },
+      {
+        "label": "Re-engagement",
+        "a": {
+          "tier": {
+            "label": "Billed",
+            "kind": "top"
+          },
+          "text": "Re-engagements and re-attributions are plan units"
+        },
+        "b": {
+          "tier": {
+            "label": "Not stated",
+            "kind": "none"
+          },
+          "text": "Re-engagement attribution is documented; its billing isn't stated"
+        }
+      },
+      {
+        "label": "Above the allowance",
+        "a": {
+          "tier": {
+            "label": "Per unit",
+            "kind": "paid"
+          },
+          "text": "Every conversion after the Welcome Package at $0.07"
+        },
+        "b": {
+          "tier": {
+            "label": "Per unit",
+            "kind": "paid"
+          },
+          "text": "$0.04 each on Free; up to $0.03 each above a paid tier"
+        }
+      },
+      {
+        "label": "SKAN",
+        "a": {
+          "tier": {
+            "label": "Separate rules",
+            "kind": "none"
+          },
+          "text": "Covered by a separate iOS billing article"
+        },
+        "b": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "SKAdNetwork solution free for all customers"
+        }
+      },
+      {
+        "label": "Extra products",
+        "a": {
+          "tier": {
+            "label": "Add-on",
+            "kind": "addon"
+          },
+          "text": "ROI360 per $1 recorded; Protect360, Audiences and Data Locker extra"
+        },
+        "b": {
+          "tier": {
+            "label": "Included",
+            "kind": "all"
+          },
+          "text": "No add-ons on any plan"
+        }
+      }
+    ],
+    "airbridgeNote": "Airbridge Core bills data points rather than conversions: 500,000 included for $40 a month, then $0.0001 each, with unlimited attribution.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/plans-and-payments",
+      "text": "How Airbridge counts usage"
+    }
+  },
+  "platforms": {
+    "label": "Platforms",
+    "heading": {
+      "grad": "Cross-platform tracking:",
+      "rest": "AppsFlyer vs Tenjin SDKs."
+    },
+    "sdks": {
+      "a": [
+        "Android",
+        "iOS",
+        "React Native",
+        "Unity",
+        "Flutter",
+        "NativeScript",
+        "Cordova",
+        "Xamarin",
+        "Capacitor",
+        "Unreal",
+        "Cocos2d"
+      ],
+      "b": [
+        "iOS",
+        "Android",
+        "Unity",
+        "React Native",
+        "Ionic Capacitor",
+        "Flutter",
+        "Unreal",
+        "Godot"
+      ]
+    },
+    "rows": [
+      {
+        "label": "Web",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Cross-device and web attribution"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not listed in Tenjin's docs"
+        }
+      },
+      {
+        "label": "Connected TV",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "CTV/OTT attribution"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not listed in Tenjin's docs"
+        }
+      },
+      {
+        "label": "PC and console",
+        "a": {
+          "tier": {
+            "label": "Billed per install",
+            "kind": "paid"
+          },
+          "text": "Extended platforms billed at the same per-install cost"
+        },
+        "b": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not listed in Tenjin's docs"
+        }
+      },
+      {
+        "label": "Game engines",
+        "a": {
+          "text": "Unity, Unreal and Cocos2d SDKs"
+        },
+        "b": {
+          "text": "Unity SDK; official Unreal and Godot plugins; unofficial Game Maker Studio and Cocos"
+        }
+      },
+      {
+        "label": "Server-to-server",
+        "a": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "SDK-less S2S API"
+        },
+        "b": {
+          "text": "No-SDK S2S guide"
+        }
+      },
+      {
+        "label": "Setup tooling",
+        "a": {
+          "text": "Developer docs per SDK"
+        },
+        "b": {
+          "text": "Tenjin CLI sets up and verifies React Native, Flutter, Capacitor and Unity projects"
+        }
+      }
+    ],
+    "note": "SDK lists come from each vendor's developer docs; Tenjin's unofficial plugins are left out of the list. Tenjin also documents attribution for third-party Android stores."
+  },
+  "deepDives": [
+    {
+      "label": "Ad-monetized games",
+      "heading": {
+        "grad": "Ad revenue and games:",
+        "rest": "where Tenjin's bundle pays off."
+      },
+      "lede": "Tenjin's <a href=\"/en/glossary/ad-monetization\">ad monetization</a> tools are on every plan: aggregate ad revenue LTV, impression-level revenue from mediation, and callbacks that pass that revenue on to ad networks. AppsFlyer lists real-time impression-level ad revenue measurement on Enterprise.",
+      "items": [
+        {
+          "title": "Mediation coverage",
+          "text": "Tenjin documents AppLovin MAX, CAS, CloudX, Google AdMob, TopOn, TradPlus and Unity LevelPlay, plus an S2S API for impression-level revenue."
+        },
+        {
+          "title": "Data freshness",
+          "text": "Tenjin says spend and ad revenue refresh every 2–3 hours, depending on each network's own updates."
+        },
+        {
+          "title": "LTV forecasts",
+          "text": "LTV Prediction estimates D7 to D365 value from Day 2 and Day 4 data. The 'up to 98% accuracy' figure is Tenjin's own claim."
+        }
+      ],
+      "airbridgeNote": "Airbridge's Growth plan, priced on request, adds 330+ ad networks, fraud protection and raw data export.",
+      "airbridgeLink": {
+        "href": "/en/solutions/gaming",
+        "text": "Airbridge for gaming"
+      }
+    },
+    {
+      "label": "iOS and SKAN",
+      "heading": {
+        "grad": "SKAN on iOS:",
+        "rest": "free at Tenjin, stepped at AppsFlyer."
+      },
+      "lede": "Tenjin gives its <a href=\"/en/glossary/skadnetwork-skan\">SKAdNetwork</a> solution to every customer at no charge. AppsFlyer puts SKAN Conversion Studio and null conversion value modeling on every plan, and SKAN LTV modeling and conversion value recommendations on Growth.",
+      "items": [
+        {
+          "title": "Schema",
+          "text": "Tenjin has you upload your own conversion value schema and map ad revenue to values; AppsFlyer recommends values from Growth."
+        },
+        {
+          "title": "Report dates",
+          "text": "Tenjin dates SKAN rows by when Apple's postback arrived, not by install date, so they won't line up with daily install counts."
+        },
+        {
+          "title": "Channel guides",
+          "text": "Tenjin has SKAN setup guides for Apple Ads, AppLovin, Google Ads, Meta, Mintegral, Snapchat and TikTok."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core includes SKAN 4 reporting and conversion values.",
+      "airbridgeLink": {
+        "href": "/en/product/ios-skan",
+        "text": "Airbridge for iOS and SKAN"
+      }
+    },
+    {
+      "label": "MCP and AI",
+      "heading": {
+        "grad": "AppsFlyer vs Tenjin",
+        "rest": "for AI agents and MCP."
+      },
+      "lede": "Both ship an MCP server. Tenjin calls itself the first MMP with one that can read and write: it reads attribution, spend, ROI, ROAS, LTV and retention, and can create, update or delete campaigns, apps, callbacks and Site ID filters. AppsFlyer's MCP is in beta, next to its AI Assistant and AI Agent Hub.",
+      "items": [
+        {
+          "title": "Write safety",
+          "text": "Tenjin's write actions come with a dry-run preview, and sign-in uses OAuth with short-lived user permissions."
+        },
+        {
+          "title": "Clients",
+          "text": "Tenjin names Claude, Codex, Cursor and other MCP clients as supported."
+        },
+        {
+          "title": "Before you allow writes",
+          "text": "Decide who approves an agent's changes and check that each change is logged, on whichever vendor you pick."
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "AppsFlyer or Tenjin",
+      "rest": "for your team and platforms?"
+    },
+    "items": [
+      {
+        "title": "Is AppsFlyer or Tenjin better for cross-platform tracking?",
+        "text": "Across mobile engines both are broad, with Unity, React Native, Flutter and Unreal on each. Beyond phones, AppsFlyer lists web, CTV and cross-device attribution on Enterprise and bills PC and console installs; Tenjin's docs don't list web, CTV or console measurement."
+      },
+      {
+        "title": "Which is the better choice for a growing app?",
+        "text": "Volume decides it. At 50,000 conversions a month AppsFlyer's list price is $3,500 and Tenjin's L tier is $700. AppsFlyer earns the gap only if you'll use Enterprise features such as Protect360, Audiences or incrementality."
+      },
+      {
+        "title": "Which is better for a hybrid-casual or ad-monetized game?",
+        "text": "Tenjin, when ad revenue drives LTV: impression-level revenue, mediation integrations and ad revenue LTV come with every plan. At AppsFlyer, impression-level ad revenue sits on Enterprise."
+      },
+      {
+        "title": "Is there a free plan for mobile measurement?",
+        "text": "Tenjin's Free plan attributes up to 2,000 conversions a month with every product. AppsFlyer's Zero plan is free but doesn't attribute; Growth opens with 12,000 free conversions instead."
+      },
+      {
+        "title": "Which suits a team that wants AI agents to manage setup?",
+        "text": "Tenjin's MCP server can edit campaigns, apps and callbacks after a dry run. AppsFlyer's MCP is in beta and pairs with an AI Assistant and AI Agent Hub."
+      },
+      {
+        "title": "What about Tenjin vs Adjust vs AppsFlyer for gaming attribution?",
+        "text": "Adjust sells PC and console measurement as an add-on, AppsFlyer bills extended platforms at its install rate, and Tenjin stays mobile-focused with game-engine plugins. The AppsFlyer vs Adjust page covers the first two in depth."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Tenjin cheaper than AppsFlyer?",
+      "a": "On list prices, Tenjin costs less per conversion at every published volume: $0.04 for each conversion above Free's 2,000, and $0.01 to $0.02 inside paid tiers (XL is $1,000 for 100,000), against AppsFlyer's $0.07. AppsFlyer's first 12,000 conversions are free, though. Compare like for like: Tenjin counts unpaid campaign installs, and AppsFlyer also bills re-engagements."
+    },
+    {
+      "q": "What does Tenjin count as a conversion?",
+      "a": "An install that Tenjin attributes to one of your tracked campaigns, whether you paid for that campaign or not. Influencer links, QR codes, cross-promotion and email all count. Organic installs are not counted or charged, so it isn't strictly a paid-install meter."
+    },
+    {
+      "q": "Does Tenjin charge for SKAN or add-ons?",
+      "a": "No. Tenjin's pricing page says there are no add-ons and every plan includes all Tenjin products, and its SKAdNetwork solution is free for all customers. One limit to note: native subscription reporting is iOS only."
+    },
+    {
+      "q": "Do AppsFlyer and Tenjin support deep linking?",
+      "a": "Yes. Tenjin handles <a href=\"/en/glossary/deferred-deep-linking\">deferred deep linking</a> through a deeplink_url parameter on its tracking links; that parameter alone won't open an app that's already installed. AppsFlyer includes deep links and QR codes on every plan, deferred deep linking from Growth, and sells a Deep Linking Suite with smart banners and branded domains."
+    },
+    {
+      "q": "Can I export raw data from each?",
+      "a": "Tenjin offers user-level CSV exports (up to 30 days per dataset, automatable by API) and, in open beta, hourly Parquet files to Amazon S3 or Google Cloud Storage. AppsFlyer's Push API, Pull API and Data Locker are Enterprise features; Growth gets report exports."
+    },
+    {
+      "q": "Which has better fraud protection?",
+      "a": "AppsFlyer goes further on paper: basic protection on Growth, and Protect360 with behavioral biometrics, post-attribution checks and validation rules on Enterprise. Tenjin's fraud view reports blocked clicks, fraudulent purchases and blocked revenue by app and channel on every plan."
+    },
+    {
+      "q": "Is there a cheaper alternative to AppsFlyer and Tenjin?",
+      "a": "Airbridge Core starts at $40 a month with 500,000 data points included and a 14-day free trial, covering Meta, Google Ads, Apple Ads and TikTok. At 15,000 paid installs, AppsFlyer lists $1,050 and Tenjin's M tier $400, while an app with 30,000 monthly users at 6 events a day stays inside Core's $40."
+    }
+  ],
+  "related": [
+    {
+      "label": "Airbridge vs AppsFlyer",
+      "href": "/en/compare/airbridge-vs-appsflyer",
+      "desc": "How Airbridge compares with AppsFlyer"
+    },
+    {
+      "label": "AppsFlyer vs Adjust",
+      "href": "/en/appsflyer-vs-adjust",
+      "desc": "Per-conversion rate vs quoted plans"
+    },
+    {
+      "label": "AppsFlyer vs Singular",
+      "href": "/en/appsflyer-vs-singular",
+      "desc": "Attribution and cost aggregation"
+    },
+    {
+      "label": "AppsFlyer vs Kochava",
+      "href": "/en/appsflyer-vs-kochava",
+      "desc": "Two enterprise MMPs side by side"
+    },
+    {
+      "label": "Best AppsFlyer alternatives",
+      "href": "/en/blog/4-best-appsflyer-alternatives-for-2026-a-deep-dive-into-costs-attribution-accuracy",
+      "desc": "Costs and attribution accuracy compared"
+    },
+    {
+      "label": "MMPs for mobile games",
+      "href": "/en/blog/mmp-for-mobile-gaming-apps",
+      "desc": "What game studios need from an MMP"
+    },
+    {
+      "label": "Cross-platform game measurement",
+      "href": "/en/blog/cross-platform-gaming-measurement",
+      "desc": "Measuring players across devices"
+    },
+    {
+      "label": "MMP pricing under 50K installs",
+      "href": "/en/blog/mmp-pricing-under-50k-installs-2027",
+      "desc": "What smaller apps pay for attribution"
+    }
+  ],
+  "sources": [
+    {
+      "label": "AppsFlyer pricing and Compare plans grid",
+      "url": "https://www.appsflyer.com/pricing/"
+    },
+    {
+      "label": "AppsFlyer Deep Linking pricing",
+      "url": "https://www.appsflyer.com/pricing/deep-linking/"
+    },
+    {
+      "label": "AppsFlyer Help Center: plans, Welcome Package, billable conversions",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/115000136303"
+    },
+    {
+      "label": "AppsFlyer Help Center: ROI360",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/10515748254609"
+    },
+    {
+      "label": "AppsFlyer incrementality",
+      "url": "https://www.appsflyer.com/products/measurement/incrementality/"
+    },
+    {
+      "label": "AppsFlyer AI Assistant",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-assistant/"
+    },
+    {
+      "label": "AppsFlyer MCP",
+      "url": "https://www.appsflyer.com/products/agentic-ai/mcp/"
+    },
+    {
+      "label": "AppsFlyer AI Agent Hub",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-agents-hub/"
+    },
+    {
+      "label": "AppsFlyer developer docs: SDKs",
+      "url": "https://dev.appsflyer.com/hc/docs/getting-started"
+    },
+    {
+      "label": "Tenjin pricing",
+      "url": "https://tenjin.com/pricing/"
+    },
+    {
+      "label": "Tenjin homepage",
+      "url": "https://tenjin.com/"
+    },
+    {
+      "label": "Tenjin docs",
+      "url": "https://tenjin.com/docs/"
+    },
+    {
+      "label": "Tenjin: user attribution overview",
+      "url": "https://tenjin.com/docs/user-attribution-overview/"
+    },
+    {
+      "label": "Tenjin: deferred deep linking",
+      "url": "https://tenjin.com/docs/deferred-deep-linking/"
+    },
+    {
+      "label": "Tenjin: SDKs and plugins",
+      "url": "https://tenjin.com/docs/other-plugins/"
+    },
+    {
+      "label": "Tenjin: Raw Data Exporter",
+      "url": "https://tenjin.com/docs/raw-data-exporter/"
+    },
+    {
+      "label": "Tenjin: Cloud Data Exporter",
+      "url": "https://tenjin.com/docs/cloud-data-exporter/"
+    },
+    {
+      "label": "Tenjin: Data Explorer",
+      "url": "https://tenjin.com/docs/aggregated-data-exporter/"
+    },
+    {
+      "label": "Tenjin: fraud",
+      "url": "https://tenjin.com/docs/fraud/"
+    },
+    {
+      "label": "Tenjin: automation APIs",
+      "url": "https://tenjin.com/docs/automation-apis/"
+    },
+    {
+      "label": "Tenjin Ad Monetization Suite",
+      "url": "https://tenjin.com/ad-monetization-suite/"
+    },
+    {
+      "label": "Tenjin LTV Prediction",
+      "url": "https://tenjin.com/ltv-prediction/"
+    },
+    {
+      "label": "Tenjin Subscription Reporting",
+      "url": "https://tenjin.com/subscription-reporting/"
+    },
+    {
+      "label": "Tenjin MCP server",
+      "url": "https://tenjin.com/mcp-server/"
+    },
+    {
+      "label": "Airbridge pricing",
+      "url": "https://www.airbridge.io/en/pricing"
+    },
+    {
+      "label": "Airbridge Help Center: plans, plan limits and payment",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ]
+}

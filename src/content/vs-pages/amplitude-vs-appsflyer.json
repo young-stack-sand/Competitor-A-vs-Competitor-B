@@ -1,0 +1,1024 @@
+{
+  "slug": "amplitude-vs-appsflyer",
+  "locale": "en",
+  "category": "Cross-category",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "Amplitude",
+    "site": "amplitude.com"
+  },
+  "b": {
+    "name": "AppsFlyer",
+    "site": "appsflyer.com"
+  },
+  "seo": {
+    "title": "Amplitude vs AppsFlyer: Pricing & Features Comparison",
+    "description": "Amplitude vs AppsFlyer: product analytics vs mobile attribution. Free tiers, event vs conversion billing, and how attribution data reaches Amplitude."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge is an attribution tool: it competes with AppsFlyer and sends data into Amplitude. Every fact about Amplitude and AppsFlyer is taken from their own pricing pages and docs, listed at the bottom.",
+  "hero": {
+    "label": "Analytics vs attribution",
+    "heading": {
+      "grad": "Amplitude vs AppsFlyer:",
+      "rest": "product analytics or ad attribution?"
+    },
+    "lede": "Amplitude shows what people do inside your product and why they stay. AppsFlyer shows which ad, network and campaign brought them there. They answer different questions, they bill on different meters, and in most growth stacks the second feeds the first."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> use Amplitude to analyze behavior, retention and experiments; use AppsFlyer (or another MMP) to attribute installs to paid campaigns. Amplitude can't tell you which ad drove an install by itself; it takes that from an MMP through its Attribution API. AppsFlyer's cohort and LTV reports cover ad performance, not funnels, session replay or product experiments.",
+    "bullets": [
+      "<b>Amplitude</b> is free up to 2 million events a month, with unlimited seats. Plus starts at $0 and scales with event volume at a rate shown at checkout; Growth and Enterprise are quoted.",
+      "<b>AppsFlyer</b> charges $0.07 per conversion on Growth once the first 12,000 free ones are used. Zero, its free plan, has dashboards and cohorts but no attribution.",
+      "<b>The hand-off:</b> MMPs, AppsFlyer included, send attribution events into Amplitude, which matches them to users by IDFA or IDFV on iOS and ADID or App Set ID on Android.",
+      "<b>A matching window applies:</b> Amplitude holds an unmatched attribution event for up to 72 hours, then drops it if that user hasn't logged an event.",
+      "<b>Replacing the AppsFlyer half?</b> At 8,000 paid installs a month, AppsFlyer's list price is $560. A 30,000-user app at 6 events a day fits inside Airbridge Core's $40 plan, and Airbridge also sends events to Amplitude."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/amplitude-vs-appsflyer for a product or growth lead. Explain that Amplitude is product analytics and AppsFlyer is mobile attribution, compare their free plans and billing units (events or MTUs vs conversions), describe how attribution data reaches Amplitude and its matching limits, and note the lower-cost attribution option the page mentions."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "Free",
+      "small": "up to 2M events a month; Plus priced at checkout"
+    },
+    "b": {
+      "big": "$0.07",
+      "small": "per conversion after 12,000 free"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "Amplitude vs AppsFlyer cost calculator:",
+      "rest": "analytics plus attribution, monthly."
+    },
+    "lede": "Amplitude is shown on its Free plan, which is $0 while you stay under 2 million events a month. AppsFlyer is shown at its published Growth rate. Airbridge Core is priced as the attribution tool you'd run instead of AppsFlyer.",
+    "a": {
+      "kind": "free",
+      "plan": "Free, up to 2M events/mo"
+    },
+    "b": {
+      "kind": "perUnit",
+      "unit": "paidInstalls",
+      "rate": 0.07,
+      "freeAnnualFirstYear": 12000,
+      "plan": "Growth"
+    },
+    "airbridge": "compare",
+    "defaults": {
+      "paidInstalls": 8000,
+      "mau": 30000,
+      "eventsPerDay": 6,
+      "revenue": 0
+    },
+    "footnote": "Amplitude's $0 only holds under 2 million events a month; the calculator can't check that, because Amplitude counts events, not users. Above it, Plus scales with event volume at a rate Amplitude shows at checkout, and Growth and Enterprise are quoted. AppsFlyer's figure is after its 12,000-conversion Welcome Package and excludes re-engagements. Airbridge uses its own formula (monthly active users × events per user per day × 2.4) and Core measures Meta, Google Ads, Apple Ads and TikTok."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "Amplitude vs AppsFlyer pricing:",
+      "rest": "events and users vs paid conversions."
+    },
+    "lede": "Amplitude meters how much your product is used. AppsFlyer meters how many installs your ads win.",
+    "cards": [
+      {
+        "co": "Amplitude Free → Plus",
+        "big": "$0",
+        "small": "up to 2M events / month",
+        "rows": [
+          [
+            "Free plan",
+            "No credit card, unlimited seats, 1 year of data, 10 saved charts"
+          ],
+          [
+            "Plus",
+            "Starts at $0 with 2M events free, then scales with events, up to 70M events or 700K MTUs; card required"
+          ],
+          [
+            "Growth, Enterprise",
+            "Custom-priced on event volume; expanded packages priced as a share of the plan"
+          ],
+          [
+            "Overage on Plus",
+            "Billed at 1.0x the per-event or per-MTU fee; over 200% may lead to suspension"
+          ]
+        ]
+      },
+      {
+        "co": "AppsFlyer Growth",
+        "big": "$0.07",
+        "small": "per conversion",
+        "rows": [
+          [
+            "To start",
+            "12,000 free conversions, used within 12 months"
+          ],
+          [
+            "Counts",
+            "Paid installs plus re-engagements and re-attributions; organics are free"
+          ],
+          [
+            "Zero plan",
+            "Free, with cohorts and dashboards but no attribution"
+          ],
+          [
+            "Enterprise",
+            "Custom: raw data, cost API integrations, incrementality"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Amplitude doesn't print a per-event rate for Plus on its pricing page; it appears at checkout. Amplitude also offers MTU-based pricing on every plan, except for customers who use sampling."
+  },
+  "fit": {
+    "heading": {
+      "grad": "Amplitude or AppsFlyer:",
+      "rest": "which question are you answering?"
+    },
+    "aPoints": [
+      "Want funnels, retention curves, event segmentation and behavioral cohorts",
+      "Want to watch sessions (Session Replay) and run feature or web experiments",
+      "Want analytics on web, mobile and server events in one place",
+      "Want unlimited seats for product, design and data teams on a free plan"
+    ],
+    "bPoints": [
+      "Spend on ad networks and need installs credited to the right campaign",
+      "Need SKAN conversion values and modeled revenue for iOS",
+      "Need ad spend, ROAS and fraud filtering on paid traffic",
+      "Want ad incrementality tests with control groups"
+    ],
+    "both": [
+      "Cohort and retention reports",
+      "Dashboards",
+      "Unity and Unreal SDKs",
+      "React Native and Flutter",
+      "MCP servers for AI tools"
+    ],
+    "neither": "Already happy with Amplitude and need only the attribution feed? A flat-priced MMP can send it.",
+    "airbridgeLink": {
+      "href": "https://help.airbridge.io/en/guides/amplitude",
+      "text": "Airbridge + Amplitude setup"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "Amplitude vs AppsFlyer,",
+      "rest": "feature by feature."
+    },
+    "rows": [
+      {
+        "label": "What it answers",
+        "a": {
+          "text": "What users do in the product, and what predicts retention"
+        },
+        "b": {
+          "text": "Which media source, campaign and ad drove each install"
+        }
+      },
+      {
+        "label": "Free plan",
+        "a": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "Free: up to 2M events a month, unlimited seats"
+        },
+        "b": {
+          "tier": {
+            "label": "Zero",
+            "kind": "all"
+          },
+          "text": "Zero: no attribution, owned media only"
+        }
+      },
+      {
+        "label": "Billing unit",
+        "a": {
+          "text": "Events, or monthly tracked users if you choose MTU pricing"
+        },
+        "b": {
+          "text": "Conversions: paid installs, re-engagements, re-attributions"
+        }
+      },
+      {
+        "label": "Paid install attribution",
+        "a": {
+          "tier": {
+            "label": "Via MMP",
+            "kind": "addon"
+          },
+          "text": "Imported from MMPs through the Attribution API"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Multi-touch attribution with configurable lookback windows"
+        }
+      },
+      {
+        "label": "Funnels and retention",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Funnel, retention and event segmentation analysis"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Cohort, retention and LTV reports on campaign data"
+        }
+      },
+      {
+        "label": "Behavioral cohorts",
+        "a": {
+          "tier": {
+            "label": "Plus+",
+            "kind": "paid"
+          },
+          "text": "20 behavioral cohorts on Plus; more on higher plans"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Audiences built from attribution data"
+        }
+      },
+      {
+        "label": "Session Replay",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "10,000 sessions a month on Free and Plus, 50,000 on Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "Not offered",
+            "kind": "none"
+          },
+          "text": "Not offered"
+        }
+      },
+      {
+        "label": "Experiments",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "1 active feature and 1 web experiment on Free and Plus; 2 each above"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Ad incrementality with randomized control trials"
+        }
+      },
+      {
+        "label": "SKAN",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not part of Amplitude's product docs"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Conversion value manager on every plan; LTV modeling and CV recommendations on Growth"
+        }
+      },
+      {
+        "label": "Ad spend and ROAS",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Can ingest ad data from third-party sources on all plans; no ROAS model of its own is documented"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Basic ad spend on Growth; cost API integrations on Enterprise"
+        }
+      },
+      {
+        "label": "Fraud protection",
+        "a": {
+          "tier": {
+            "label": "Not listed",
+            "kind": "none"
+          },
+          "text": "Not covered in Amplitude's docs"
+        },
+        "b": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "Basic on Growth; Protect360 on Enterprise"
+        }
+      },
+      {
+        "label": "Data history",
+        "a": {
+          "text": "1 year on Free, 2 years on Plus, unlimited on Growth and Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Raw data via Push API, Pull API, Data Locker"
+        }
+      },
+      {
+        "label": "SSO",
+        "a": {
+          "tier": {
+            "label": "Growth+",
+            "kind": "paid"
+          },
+          "text": "From Growth; RBAC and SCIM on Enterprise"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Single sign-on listed on every plan"
+        }
+      },
+      {
+        "label": "AI",
+        "a": {
+          "text": "AI Agents, an MCP Server, Agent Analytics and AI Feedback"
+        },
+        "b": {
+          "text": "AppsFlyer's AI Assistant, its MCP server (beta) and an agent hub"
+        }
+      },
+      {
+        "label": "Integrations",
+        "a": {
+          "text": "160 in its directory across 24 categories, including Attribution"
+        },
+        "b": {
+          "text": "1,000+ integrations, per AppsFlyer; product analytics tools from Growth"
+        }
+      }
+    ],
+    "sourcesNote": "Amplitude from amplitude.com/pricing and the Amplitude docs. AppsFlyer from its Compare plans grid and Help Center. Every source is listed at the bottom of the page."
+  },
+  "coverage": {
+    "label": "AppsFlyer plans",
+    "heading": {
+      "grad": "AppsFlyer's analytics-side features,",
+      "rest": "Zero vs Growth vs Enterprise."
+    },
+    "lede": "If you're deciding how much analysis to do in AppsFlyer versus Amplitude, look at three groups: its reporting and APIs, its attribution and SKAN rows, and incrementality. Reporting is mostly free on Zero, attribution starts on Growth, and incrementality is Enterprise-only.",
+    "plans": [
+      "Zero",
+      "Growth",
+      "Enterprise"
+    ],
+    "legend": [
+      "Free on Zero",
+      "Added in Growth",
+      "Enterprise only"
+    ],
+    "groups": [
+      {
+        "name": "SDKs, dashboards & APIs",
+        "rows": [
+          {
+            "f": "Support for all major platforms and plugins",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SDK-less (S2S API integration)",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Cohort and retention reports",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Customizable dashboards",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Activity dashboard",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "LTV analytics",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Pivot reports",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "AppsFlyer mobile app",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Programmatic cohort analytics API",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Aggregated data API",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Aggregated Data report export",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Attribution & SKAN",
+        "rows": [
+          {
+            "f": "Real-time mobile measurement and reporting",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Including clicks, impressions, organic and non-organic installs, re-installs, re-engagements, sessions, uninstalls, and more"
+          },
+          {
+            "f": "Multi-touch attribution",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "Configurable, rich in-app events",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Measurement of configurable post-install events and attribution to their respective media sources"
+          },
+          {
+            "f": "Configurable lookback windows",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Including configuration of click and view-through lookback windows"
+          },
+          {
+            "f": "Customizable targeting validation rules",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "Includes customization by campaign name, device type, Geo, OS version, and more"
+          },
+          {
+            "f": "SKAN Conversion Studio",
+            "p": [
+              1,
+              1,
+              1
+            ],
+            "note": "Smart SKadNetwork conversion value manager"
+          },
+          {
+            "f": "Single Source of Truth 1.0",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SKAN Null CV modeling",
+            "p": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SKAN CV recommendations",
+            "p": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "f": "SKAN LTV Modeling",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "includes SKAN d7 revenue"
+          },
+          {
+            "f": "Partner API & data management",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Support for domestic China",
+            "p": [
+              0,
+              1,
+              1
+            ],
+            "note": "Including exclusive in-country support, data storage on relay servers, and deep integrations with domestic media partners, such as Tencent Social Ads"
+          },
+          {
+            "f": "Real-time cross-device and web attribution",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "Conversion path visualization",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "f": "CTV/OTT attribution and measurement",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Incrementality",
+        "rows": [
+          {
+            "f": "Impact based measurement through RCT",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "RCT = Randomized Control Trials"
+          },
+          {
+            "f": "Incremental KPIs",
+            "p": [
+              0,
+              0,
+              1
+            ],
+            "note": "iROAS & incremental revenue"
+          },
+          {
+            "f": "Automated Incrementality experiments",
+            "p": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "Rows taken from AppsFlyer's Compare plans grid on appsflyer.com/pricing. Amplitude's own plan limits are in the pricing cards above, since it doesn't publish a grid in the same shape.",
+    "vendor": "b"
+  },
+  "platforms": {
+    "label": "SDKs",
+    "heading": {
+      "grad": "Amplitude vs AppsFlyer SDKs:",
+      "rest": "can one app run both?"
+    },
+    "sdks": {
+      "a": [
+        "Browser",
+        "Android (Kotlin)",
+        "iOS (Swift)",
+        "React Native",
+        "Flutter",
+        "Unity",
+        "Unreal Engine",
+        "Node.js",
+        "Python",
+        "Go",
+        "Java"
+      ],
+      "b": [
+        "Android",
+        "iOS",
+        "React Native",
+        "Unity",
+        "Flutter",
+        "NativeScript",
+        "Cordova",
+        "Xamarin",
+        "Capacitor",
+        "Unreal",
+        "Cocos2d"
+      ]
+    },
+    "rows": [
+      {
+        "label": "Web",
+        "a": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Browser SDK, including a Unified SDK"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "Cross-device and web attribution"
+        }
+      },
+      {
+        "label": "Server-side",
+        "a": {
+          "text": "Node.js, Python, Go and Java SDKs"
+        },
+        "b": {
+          "tier": {
+            "label": "Enterprise",
+            "kind": "top"
+          },
+          "text": "SDK-less S2S API"
+        }
+      },
+      {
+        "label": "Game engines",
+        "a": {
+          "text": "Unity and Unreal Engine"
+        },
+        "b": {
+          "text": "Unity, Unreal and Cocos2d"
+        }
+      },
+      {
+        "label": "Hybrid frameworks",
+        "a": {
+          "text": "React Native and Flutter"
+        },
+        "b": {
+          "text": "React Native, Flutter, Cordova, Capacitor, NativeScript, Xamarin"
+        }
+      }
+    ],
+    "note": "SDK lists come from each vendor's developer docs. Both SDKs can run in the same app; the MMP then sends attribution to Amplitude server-side."
+  },
+  "deepDives": [
+    {
+      "label": "Attribution in Amplitude",
+      "heading": {
+        "grad": "Getting AppsFlyer data into Amplitude:",
+        "rest": "how matching works."
+      },
+      "lede": "Amplitude lists six attribution partners in its source catalog: Adjust, Airbridge, AppsFlyer, Branch, Kochava and Singular. They all post campaign events to its Attribution API, and Amplitude attaches them to users.",
+      "items": [
+        {
+          "title": "Device IDs",
+          "text": "Each attribution event needs IDFA or IDFV on iOS, or ADID or App Set ID on Android, so collect the same ID in both SDKs."
+        },
+        {
+          "title": "72 hours",
+          "text": "If no matching user logs an event within 72 hours, Amplitude drops the attribution event. Users who install but don't open the app within that window stay unattributed."
+        },
+        {
+          "title": "AppsFlyer plan",
+          "text": "AppsFlyer lists product analytics connectors, Amplitude among them, from Growth, not on Zero."
+        }
+      ],
+      "airbridgeNote": "Airbridge can send to Amplitude two ways: V1 through the Attribution API, or V2 through the HTTP V2 API with in-app events and up to 124 properties. Use one, not both, to avoid duplicates; the guide doesn't name a required Airbridge plan.",
+      "airbridgeLink": {
+        "href": "https://help.airbridge.io/en/guides/amplitude",
+        "text": "Airbridge + Amplitude guide"
+      }
+    },
+    {
+      "label": "Retention and LTV",
+      "heading": {
+        "grad": "Retention and LTV:",
+        "rest": "which tool owns the number?"
+      },
+      "lede": "Both tools show cohorts and retention, so teams often see two different numbers. They measure different populations: AppsFlyer groups users by the campaign that acquired them; Amplitude groups them by what they did.",
+      "items": [
+        {
+          "title": "AppsFlyer",
+          "text": "Cohort, retention and LTV analytics are on every plan; SKAN LTV modeling and d7 revenue start on Growth."
+        },
+        {
+          "title": "Amplitude",
+          "text": "Retention, funnels and cohorts on every plan; conversion drivers and cross-product analysis on Growth."
+        },
+        {
+          "title": "Rule of thumb",
+          "text": "Judge ad spend on the MMP's cohorts; judge product changes on Amplitude's."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core includes revenue and funnel reports alongside attribution, from $40 a month.",
+      "airbridgeLink": {
+        "href": "/en/product/marketing-analytics",
+        "text": "Airbridge marketing analytics"
+      }
+    },
+    {
+      "label": "Experiments",
+      "heading": {
+        "grad": "A/B tests vs incrementality:",
+        "rest": "two kinds of experiment."
+      },
+      "lede": "Amplitude tests product changes on users who already have the app. AppsFlyer's incrementality tests whether an ad campaign caused installs that wouldn't have happened anyway.",
+      "items": [
+        {
+          "title": "Amplitude Experiment",
+          "text": "Feature flags and a visual web editor, sequential testing by default; holdouts and bandits are add-ons on Growth and Enterprise."
+        },
+        {
+          "title": "AppsFlyer incrementality",
+          "text": "Randomized control trials with iROAS and incremental revenue, on Enterprise."
+        },
+        {
+          "title": "Exposure events",
+          "text": "Amplitude doesn't count experiment exposure and assignment events toward MTUs."
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "Amplitude, AppsFlyer or both:",
+      "rest": "by situation."
+    },
+    "items": [
+      {
+        "title": "Do I need both Amplitude and AppsFlyer?",
+        "text": "If you pay for installs and also want product analytics, yes: Amplitude can't attribute paid installs on its own, and AppsFlyer isn't built for funnels or session-level analysis."
+      },
+      {
+        "title": "Can Amplitude replace an MMP?",
+        "text": "No. Amplitude ingests attribution from MMPs through its Attribution API. It doesn't list SKAN, ad network postbacks or fraud filtering among its features."
+      },
+      {
+        "title": "Can AppsFlyer replace Amplitude?",
+        "text": "Only for campaign reporting. Its cohort, LTV and dashboard features are about acquisition sources, not in-product behavior."
+      },
+      {
+        "title": "Which is cheaper for a small app?",
+        "text": "Amplitude is free under 2 million events a month. AppsFlyer's first 12,000 conversions are free, then $0.07 each, so once those are used, a 5,000-install month costs $350."
+      },
+      {
+        "title": "How does Branch fit with AppsFlyer and Amplitude?",
+        "text": "Branch is another attribution and deep linking source Amplitude accepts. You'd normally pick one MMP, Branch or AppsFlyer, and send its data into Amplitude."
+      },
+      {
+        "title": "Why don't my AppsFlyer installs match Amplitude users?",
+        "text": "Check that both SDKs collect the same device ID, and remember the 72-hour window: attribution events with no matching user in that time are dropped."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Amplitude an MMP?",
+      "a": "No. Amplitude is a digital analytics platform. It relies on <a href=\"/en/glossary/mobile-measurement-partner-mmp\">MMPs</a> such as AppsFlyer, Adjust, Branch or Airbridge for <a href=\"/en/glossary/mobile-attribution\">install attribution</a>."
+    },
+    {
+      "q": "Is Amplitude or AppsFlyer cheaper?",
+      "a": "They charge for different things. Amplitude is free up to 2 million events a month, and Plus scales with events at a checkout rate. AppsFlyer charges $0.07 per conversion after 12,000 free. Amplitude's bill follows product usage; AppsFlyer's follows paid installs."
+    },
+    {
+      "q": "Does AppsFlyer integrate with Amplitude?",
+      "a": "Yes. Amplitude lists AppsFlyer as an attribution source, and AppsFlyer's plan grid includes product analytics platforms, Amplitude among them, from Growth."
+    },
+    {
+      "q": "What does Amplitude count as an event?",
+      "a": "Any tracked user action. Identify calls, blocked or deleted events and Session Replay's capture event don't count; hidden, backfilled and inactive events do. Volume resets on the first of each month."
+    },
+    {
+      "q": "Does AppsFlyer's free plan send attribution to Amplitude?",
+      "a": "No. AppsFlyer Zero doesn't measure attribution, and its product analytics connectors are listed from Growth."
+    },
+    {
+      "q": "What happens if an attribution event can't be matched?",
+      "a": "Amplitude keeps it for up to 72 hours. If no user with that device ID logs an event in that time, it's dropped."
+    },
+    {
+      "q": "Is there a lower-cost attribution tool that works with Amplitude?",
+      "a": "Airbridge is one of Amplitude's six listed attribution sources. Airbridge Core starts at $40 a month with a 14-day free trial and covers Meta, Google Ads, Apple Ads and TikTok."
+    }
+  ],
+  "related": [
+    {
+      "label": "Airbridge vs AppsFlyer",
+      "href": "/en/compare/airbridge-vs-appsflyer",
+      "desc": "The attribution half, compared"
+    },
+    {
+      "label": "AppsFlyer vs GA4",
+      "href": "/en/appsflyer-vs-ga4",
+      "desc": "An MMP next to a free analytics tool"
+    },
+    {
+      "label": "Braze vs AppsFlyer",
+      "href": "/en/braze-vs-appsflyer",
+      "desc": "Engagement platform next to an MMP"
+    },
+    {
+      "label": "Branch vs AppsFlyer",
+      "href": "/en/branch-vs-appsflyer",
+      "desc": "Two attribution sources Amplitude accepts"
+    },
+    {
+      "label": "Best MMP for subscription apps",
+      "href": "/en/blog/appsflyer-vs-airbridge-vs-adjust-vs-branch-best-mmp-for-subscription-app-in-2026",
+      "desc": "AppsFlyer, Airbridge, Adjust and Branch"
+    },
+    {
+      "label": "MMP pricing for freemium apps",
+      "href": "/en/blog/mmp-pricing-freemium-apps",
+      "desc": "How per-install and per-user pricing add up"
+    },
+    {
+      "label": "What is mobile attribution?",
+      "href": "/en/glossary/mobile-attribution",
+      "desc": "Glossary"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Amplitude pricing",
+      "url": "https://amplitude.com/pricing"
+    },
+    {
+      "label": "Amplitude docs: MTU billing guide",
+      "url": "https://amplitude.com/docs/admin/billing-use/mtu-guide"
+    },
+    {
+      "label": "Amplitude docs: limits and quotas",
+      "url": "https://amplitude.com/docs/data/limits-and-quotas"
+    },
+    {
+      "label": "Amplitude Plus plan terms",
+      "url": "https://amplitude.com/plus-plan-terms"
+    },
+    {
+      "label": "Amplitude Analytics",
+      "url": "https://amplitude.com/amplitude-analytics"
+    },
+    {
+      "label": "Amplitude docs: Feature Experiment overview",
+      "url": "https://amplitude.com/docs/feature-experiment/overview"
+    },
+    {
+      "label": "Amplitude docs: Attribution API",
+      "url": "https://amplitude.com/docs/apis/analytics/attribution"
+    },
+    {
+      "label": "Amplitude docs: source catalog",
+      "url": "https://amplitude.com/docs/data/source-catalog"
+    },
+    {
+      "label": "Amplitude docs: Airbridge source",
+      "url": "https://amplitude.com/docs/data/source-catalog/airbridge"
+    },
+    {
+      "label": "Amplitude integrations directory",
+      "url": "https://amplitude.com/integrations"
+    },
+    {
+      "label": "Amplitude docs: SDKs",
+      "url": "https://amplitude.com/docs/sdks"
+    },
+    {
+      "label": "Amplitude AI",
+      "url": "https://amplitude.com/ai"
+    },
+    {
+      "label": "AppsFlyer pricing and Compare plans grid",
+      "url": "https://www.appsflyer.com/pricing/"
+    },
+    {
+      "label": "AppsFlyer Help Center: plans, Welcome Package, billable conversions",
+      "url": "https://support.appsflyer.com/hc/en-us/articles/115000136303"
+    },
+    {
+      "label": "AppsFlyer incrementality",
+      "url": "https://www.appsflyer.com/products/measurement/incrementality/"
+    },
+    {
+      "label": "AppsFlyer AI Assistant",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-assistant/"
+    },
+    {
+      "label": "AppsFlyer MCP",
+      "url": "https://www.appsflyer.com/products/agentic-ai/mcp/"
+    },
+    {
+      "label": "AppsFlyer AI Agent Hub",
+      "url": "https://www.appsflyer.com/products/agentic-ai/ai-agents-hub/"
+    },
+    {
+      "label": "AppsFlyer developer docs: SDKs",
+      "url": "https://dev.appsflyer.com/hc/docs/getting-started"
+    },
+    {
+      "label": "Airbridge Help Center: Amplitude integration",
+      "url": "https://help.airbridge.io/en/guides/amplitude"
+    },
+    {
+      "label": "Airbridge pricing",
+      "url": "https://www.airbridge.io/en/pricing"
+    },
+    {
+      "label": "Airbridge Help Center: plans, plan limits and payment",
+      "url": "https://help.airbridge.io/en/guides/plans-and-payments"
+    }
+  ]
+}

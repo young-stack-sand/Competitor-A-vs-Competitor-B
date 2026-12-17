@@ -97,6 +97,8 @@ export type VsPage = {
 
   /** Plan-by-plan feature grid for a vendor that publishes one. p = [plan1, plan2, plan3] 1/0 */
   coverage?: {
+    /** Whose plan grid this is. Defaults to "a". */
+    vendor?: "a" | "b";
     label: string;
     heading: Heading;
     lede: string;
@@ -108,12 +110,16 @@ export type VsPage = {
 
   /** Packages + add-ons for a quote-only vendor */
   packages?: {
+    /** Whose packages these are. Defaults to "b". */
+    vendor?: "a" | "b";
     label: string;
     heading: Heading;
     lede: string;
     plans: string[];
     rows: { label: string; cells: string[] }[];
     addonsHeading: string;
+    /** Badge next to the add-ons heading. Defaults to "Paid add-on"; "" hides it. */
+    addonsBadge?: string;
     addons: { name: string; text: string }[];
     note: string;
   };

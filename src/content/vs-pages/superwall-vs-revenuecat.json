@@ -1,0 +1,766 @@
+{
+  "slug": "superwall-vs-revenuecat",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": {
+    "name": "Superwall",
+    "site": "superwall.com"
+  },
+  "b": {
+    "name": "RevenueCat",
+    "site": "revenuecat.com"
+  },
+  "seo": {
+    "title": "Superwall vs RevenueCat: Pricing & Features Comparison",
+    "description": "Superwall vs RevenueCat: a paywall layer and a subscription backend, often run together. Pricing, migration, web checkout and attribution compared."
+  },
+  "author": {
+    "name": "Hyunjong Choi",
+    "role": "GTM Lead, Airbridge",
+    "url": "https://www.linkedin.com/in/hyunjong-choi/"
+  },
+  "disclosure": "Airbridge works with Superwall and RevenueCat rather than against them, through documented integrations with each. Everything said about the two vendors is taken from their own sites and docs, cited at the bottom.",
+  "hero": {
+    "label": "Paywall layer vs subscription backend",
+    "heading": {
+      "grad": "Superwall vs RevenueCat:",
+      "rest": "rivals, or two halves of one stack?"
+    },
+    "lede": "RevenueCat began as the backend that validates purchases and tracks who is subscribed. Superwall began as the layer that decides which paywall a user sees. Many apps run both. Now each covers the other's ground, and Superwall documents a way to move off RevenueCat entirely."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> keep RevenueCat as your backend if you need Roku or Amazon, its own web billing engine, or its broad MMP list, and add Superwall on top only if paywall experimentation is your main lever. Move to Superwall alone if you want backend features that cost nothing and a fee only on revenue its paywalls earn, free up to $10K a month.",
+    "bullets": [
+      "<b>Superwall's backend is free at any scale:</b> entitlements, purchase API with receipt validation, webhooks, SQL access and revenue analytics. The paywall product is free up to $10K a month in paywall-attributed revenue, then 1% of paywall-attributed revenue.",
+      "<b>RevenueCat bills 1% of all monthly tracked revenue</b> from $2.5K, measured before the store cut, whether or not a paywall made the sale.",
+      "<b>Run together,</b> each bills its own base: RevenueCat on everything it tracks, Superwall on what converts through its paywalls. Superwall recommends letting it complete purchases while RevenueCat observes.",
+      "<b>Switching:</b> Superwall imports subscribers from RevenueCat with an API key, and imported subscribers are never billed.",
+      "<b>Attribution:</b> Superwall offers built-in attribution (Meta live, other networks in beta); RevenueCat leaves it to partners. Airbridge Core includes up to two of these integrations, so both fit in one plan from $40 a month."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/superwall-vs-revenuecat for a subscription app team. Explain how Superwall (paywall layer, free infrastructure, 1% of paywall-attributed revenue above $10K) and RevenueCat (subscription backend, 1% of all tracked revenue from $2.5K) differ, how they work together, how migration works, and when a dedicated MMP is still needed. Mention Superwall alternatives."
+  },
+  "priceStrip": {
+    "a": {
+      "big": "1%",
+      "small": "of paywall revenue, $10K a month free"
+    },
+    "b": {
+      "big": "1%",
+      "small": "of all tracked revenue from $2.5K"
+    }
+  },
+  "estimator": {
+    "heading": {
+      "grad": "Superwall vs RevenueCat cost calculator:",
+      "rest": "fees at your monthly revenue."
+    },
+    "lede": "Enter gross monthly revenue. For Superwall, the slider stands for revenue that converts on its paywalls; for RevenueCat, it's everything RevenueCat tracks. If you run both, add the two numbers. Airbridge appears as what attribution would add.",
+    "a": {
+      "kind": "revShare",
+      "pct": 1,
+      "freeUpToMonthlyRevenue": 10000,
+      "over": "all",
+      "plan": "Paywall product"
+    },
+    "b": {
+      "kind": "revShare",
+      "pct": 1,
+      "freeUpToMonthlyRevenue": 2500,
+      "over": "all",
+      "plan": "Pro"
+    },
+    "airbridge": "addon",
+    "defaults": {
+      "paidInstalls": 15000,
+      "mau": 30000,
+      "eventsPerDay": 6,
+      "revenue": 20000
+    },
+    "footnote": "List prices. Superwall bills nothing on revenue sold outside its paywalls or on imported subscribers, so the Superwall figure is a ceiling. RevenueCat's figure covers all revenue it tracks, including web and one-time purchases. Enterprise terms are negotiated at RevenueCat. Airbridge is estimated as monthly active users × events per user per day × 2.4 data points, as on airbridge.io."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": {
+      "grad": "Superwall and RevenueCat costs",
+      "rest": "from $2.5K to $40K a month."
+    },
+    "lede": "RevenueCat starts billing at $2.5K, Superwall at $10K. Above $10K the lines coincide when all revenue converts on Superwall paywalls. If only part of it does, Superwall's real line sits lower.",
+    "xUnit": "revenue",
+    "maxX": 40000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0.67,
+    "eventsPerDay": 6,
+    "volumes": [
+      2500,
+      5000,
+      10000,
+      15000,
+      25000,
+      40000
+    ],
+    "assumption": "Monthly revenue before store fees. Superwall's line assumes every dollar converts on a Superwall paywall; that is its highest possible bill at each point.",
+    "footnote": "Superwall: free up to $10K a month in paywall-attributed revenue, then 1% of paywall-attributed revenue (its example: $250 on $25K). RevenueCat: 1% of monthly tracked revenue from $2.5K, per calendar month. Running both means paying both."
+  },
+  "pricing": {
+    "heading": {
+      "grad": "Superwall vs RevenueCat pricing:",
+      "rest": "what each one charges for."
+    },
+    "lede": "RevenueCat charges for being the backend. Superwall gives the backend away and charges for the paywall.",
+    "cards": [
+      {
+        "co": "Superwall",
+        "big": "$0",
+        "small": "infrastructure, at any scale",
+        "rows": [
+          [
+            "Paywall product",
+            "Free up to $10K a month in paywall-attributed revenue, then 1% of it"
+          ],
+          [
+            "Never billed",
+            "Sales made without a Superwall paywall, subscribers you import, webhook and entitlement traffic"
+          ],
+          [
+            "Renewals",
+            "Traced to the paywall and placement that earned them, for the subscription's life"
+          ],
+          [
+            "Integrations",
+            "Stated as free on every plan"
+          ]
+        ]
+      },
+      {
+        "co": "RevenueCat Pro",
+        "big": "1%",
+        "small": "of monthly tracked revenue",
+        "rows": [
+          [
+            "Free",
+            "Any month under $2.5K, with the full feature suite"
+          ],
+          [
+            "Counts",
+            "Subscriptions, renewals and one-time purchases, before the store cut"
+          ],
+          [
+            "Web",
+            "No extra RevenueCat fee; Stripe's or Paddle's own fees apply"
+          ],
+          [
+            "Enterprise",
+            "Negotiated, with revenue-based discounts"
+          ]
+        ]
+      }
+    ],
+    "footnote": "Superwall publishes no named plan tiers, though its docs mention an Enterprise level for faster custom paywall design. RevenueCat lists Growth Tools (paywalls, web funnels, A/B/n tests) with a 'Talk to us' link and no separate price."
+  },
+  "fit": {
+    "heading": {
+      "grad": "Superwall, RevenueCat or both:",
+      "rest": "which setup fits?"
+    },
+    "aPoints": [
+      "Want the subscription backend itself to cost nothing",
+      "Earn under $10K a month through paywalls and want no fee at all",
+      "Treat paywall experiments, placements and holdouts as your main growth lever",
+      "Want built-in attribution for Meta without adding another SDK"
+    ],
+    "bPoints": [
+      "Sell on Roku or the Amazon Appstore, which Superwall doesn't support",
+      "Want a billing engine of its own for web purchases, or Paddle as merchant of record",
+      "Need refunds sent to MMPs such as AppsFlyer, Singular or Kochava",
+      "Want Customer Center for in-app cancel, restore and refund requests"
+    ],
+    "both": [
+      "App Store and Google Play",
+      "Stripe on the web",
+      "Remote paywalls and A/B tests",
+      "Webhooks",
+      "Airbridge integration"
+    ],
+    "neither": "Want campaign-level ROAS for Meta, Google Ads, Apple Ads and TikTok in one report, with deep links and SKAN? That's a measurement tool's job.",
+    "airbridgeLink": {
+      "href": "/en/product/integrations/revenuecat",
+      "text": "Airbridge + RevenueCat"
+    }
+  },
+  "table": {
+    "heading": {
+      "grad": "Superwall vs RevenueCat features,",
+      "rest": "side by side."
+    },
+    "rows": [
+      {
+        "label": "What you pay for",
+        "a": {
+          "tier": {
+            "label": "Paywall product",
+            "kind": "paid"
+          },
+          "text": "Only revenue that converts on Superwall paywalls"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "All revenue RevenueCat tracks"
+        }
+      },
+      {
+        "label": "Entitlements and receipt validation",
+        "a": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "Free at any scale"
+        },
+        "b": {
+          "tier": {
+            "label": "All plans",
+            "kind": "all"
+          },
+          "text": "Core of the product, inside the 1%"
+        }
+      },
+      {
+        "label": "Data access",
+        "a": {
+          "tier": {
+            "label": "Free",
+            "kind": "all"
+          },
+          "text": "Query API with SQL access"
+        },
+        "b": {
+          "text": "Charts with CSV export; MCP server reads charts"
+        }
+      },
+      {
+        "label": "Stores",
+        "a": {
+          "text": "App Store, Google Play, Stripe; no Amazon or Roku"
+        },
+        "b": {
+          "text": "Apple and Google stores, plus Amazon Appstore and Roku; Stripe or Paddle on the web"
+        }
+      },
+      {
+        "label": "Paywall rendering",
+        "a": {
+          "text": "One web-standards runtime on every platform, preloaded and cached"
+        },
+        "b": {
+          "text": "Remote paywalls per Offering; no watchOS, tvOS or visionOS"
+        }
+      },
+      {
+        "label": "Paywall decisions",
+        "a": {
+          "text": "Campaigns: placements, audiences, percentage splits and holdouts"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "Targeting rules by country, version, attribution data, schedule"
+        }
+      },
+      {
+        "label": "Experiments",
+        "a": {
+          "text": "Paywall A/B tests with proceeds per campaign"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "Price, offer, product mix and visual tests; several per Placement"
+        }
+      },
+      {
+        "label": "Paywall by ad campaign",
+        "a": {
+          "text": "acquisition_ fields from AppsFlyer, Adjust, Branch or Singular"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "Attribution data is one of the targeting dimensions"
+        }
+      },
+      {
+        "label": "Web checkout",
+        "a": {
+          "text": "Stripe checkout and Teleport Checkout; App2Web external checkout for US App Store users"
+        },
+        "b": {
+          "text": "Web Purchase Links, Web SDK, Web Funnels on RevenueCat Billing, Stripe or Paddle"
+        }
+      },
+      {
+        "label": "Built-in attribution",
+        "a": {
+          "tier": {
+            "label": "Meta live",
+            "kind": "paid"
+          },
+          "text": "Superwall as your MMP; other networks in beta"
+        },
+        "b": {
+          "tier": {
+            "label": "Not offered",
+            "kind": "none"
+          },
+          "text": "Relies on attribution partners"
+        }
+      },
+      {
+        "label": "MMP partners",
+        "a": {
+          "text": "Adjust and Airbridge live; AppsFlyer, Singular beta; Branch, Kochava, Tenjin coming"
+        },
+        "b": {
+          "text": "13 documented, Airbridge, AppsFlyer, Adjust and Branch among them"
+        }
+      },
+      {
+        "label": "Retention",
+        "a": {
+          "text": "Customer Center and refund protection, with free-trial reminders and surveys on the paywall"
+        },
+        "b": {
+          "tier": {
+            "label": "Pro",
+            "kind": "paid"
+          },
+          "text": "Customer Center; win-back campaigns and retention messaging"
+        }
+      },
+      {
+        "label": "AI tools",
+        "a": {
+          "text": "Superwall Agents, Superwall AI, Demand Score; editor AI in beta"
+        },
+        "b": {
+          "text": "Rico advisor in dashboard and Slack, MCP server, AI Toolkit"
+        }
+      },
+      {
+        "label": "Stated scale",
+        "a": {
+          "text": "12,000+ apps, $1.6B+ annual subscription revenue"
+        },
+        "b": {
+          "text": "180K+ apps, $19B+ revenue processed"
+        }
+      }
+    ],
+    "sourcesNote": "From both vendors' pricing pages and docs. Superwall's App2Web US limit and RevenueCat's Amazon Appstore support were confirmed only through search listings of their docs; verify before you plan around them."
+  },
+  "platforms": {
+    "label": "Platforms",
+    "heading": {
+      "grad": "Superwall vs RevenueCat SDKs",
+      "rest": "and where each can sell."
+    },
+    "sdks": {
+      "a": [
+        "iOS",
+        "Android",
+        "React Native",
+        "Flutter",
+        "Expo",
+        "Unity",
+        "Web (React bindings)",
+        "Kotlin Multiplatform (beta)"
+      ],
+      "b": [
+        "iOS and Apple platforms",
+        "Android",
+        "React Native",
+        "Expo",
+        "Flutter",
+        "Kotlin Multiplatform",
+        "Cordova",
+        "Capacitor",
+        "Unity",
+        "Web SDK",
+        "Roku",
+        "Vega"
+      ]
+    },
+    "rows": [
+      {
+        "label": "Web",
+        "a": {
+          "tier": {
+            "label": "Supported",
+            "kind": "all"
+          },
+          "text": "Web SDK, Stripe checkout"
+        },
+        "b": {
+          "tier": {
+            "label": "Supported",
+            "kind": "all"
+          },
+          "text": "Web SDK, Purchase Links, Funnels"
+        }
+      },
+      {
+        "label": "Roku",
+        "a": {
+          "tier": {
+            "label": "Not supported",
+            "kind": "none"
+          },
+          "text": "Roku storefront not supported"
+        },
+        "b": {
+          "tier": {
+            "label": "Supported",
+            "kind": "all"
+          },
+          "text": "Roku SDK"
+        }
+      },
+      {
+        "label": "Amazon Appstore",
+        "a": {
+          "tier": {
+            "label": "Not supported",
+            "kind": "none"
+          },
+          "text": "Not supported"
+        },
+        "b": {
+          "text": "Separate Android SDK module"
+        }
+      },
+      {
+        "label": "Paddle",
+        "a": {
+          "text": "Through custom stores, hosted or self-hosted"
+        },
+        "b": {
+          "text": "Paddle Billing, Paddle as merchant of record"
+        }
+      }
+    ],
+    "note": "SDK lists come from each vendor's docs. Beta SDKs are marked."
+  },
+  "deepDives": [
+    {
+      "label": "Using both",
+      "heading": {
+        "grad": "Superwall with RevenueCat:",
+        "rest": "how the two fit together."
+      },
+      "lede": "Superwall documents a RevenueCat setup on iOS. Its recommended path is observer mode: Superwall completes purchases and RevenueCat watches them. A purchase controller that routes purchases through RevenueCat is the alternative when you want full control.",
+      "items": [
+        {
+          "title": "Revenue tracking",
+          "text": "Most Superwall integrations stay marked 'Needs revenue tracking' until a revenue source is connected. RevenueCat is one of the accepted sources, along with App Store Connect, Google Play and Stripe."
+        },
+        {
+          "title": "Two bills",
+          "text": "RevenueCat's 1% covers everything it tracks. Superwall's 1% covers what its paywalls convert above $10K. Paywall sales count toward both."
+        },
+        {
+          "title": "Events to an MMP",
+          "text": "Both can send subscription events to Airbridge. Pick one as the sender of purchase events; RevenueCat itself warns against sending the same purchase twice without deduplication."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core includes up to two of the RevenueCat, Adapty and Superwall integrations, so a Superwall plus RevenueCat stack fits in one Core plan.",
+      "airbridgeLink": {
+        "href": "https://help.airbridge.io/en/guides/superwall",
+        "text": "Airbridge + Superwall guide"
+      }
+    },
+    {
+      "label": "Migration",
+      "heading": {
+        "grad": "Moving from RevenueCat to Superwall:",
+        "rest": "what the import covers."
+      },
+      "lede": "Superwall's migration guide connects a RevenueCat secret API key, runs a dry run, then imports in the background. When you finish, it runs a final import, deletes the key and stops reading RevenueCat.",
+      "items": [
+        {
+          "title": "What comes over",
+          "text": "Each customer's subscriptions, plus the subscriber attributes of paying customers. Device identifiers such as IDFA and push tokens don't come over."
+        },
+        {
+          "title": "How long it takes",
+          "text": "It depends on RevenueCat's API limits. Superwall's guide puts 100,000 customers at about 18 hours."
+        },
+        {
+          "title": "The overlap period",
+          "text": "Keep RevenueCat's webhook active while users still run app versions with RevenueCat, and pass the same user ID to both. Imported subscribers are never billed by Superwall."
+        }
+      ]
+    },
+    {
+      "label": "Attribution",
+      "heading": {
+        "grad": "Superwall as your MMP vs RevenueCat integrations:",
+        "rest": "when a dedicated MMP is still needed."
+      },
+      "lede": "Superwall now attributes installs inside its own SDK and posts trial and paid conversions back to ad networks. RevenueCat doesn't decide which campaign drove an install; it forwards revenue to an <a href=\"/en/glossary/mobile-measurement-partner-mmp\">MMP</a> that does.",
+      "items": [
+        {
+          "title": "Superwall's built-in option",
+          "text": "Meta is supported; Google Ads, Reddit, TikTok and ChatGPT Ads are in beta on request. Matching uses a 24-hour window on iOS and 7 days on Android, iOS and Android only. It reports ROAS, cost per trial and cost per paid user."
+        },
+        {
+          "title": "RevenueCat's route",
+          "text": "Lifecycle events go server-side to 13 providers. Refunds and transfers are not among what it sends to Airbridge, so refund-adjusted revenue needs another source."
+        },
+        {
+          "title": "When to add an MMP",
+          "text": "Apple Ads, SKAN, deferred deep links, web-to-app links, or channels still in Superwall's beta. Superwall's own Airbridge integration supports server-side SKAN conversion values."
+        }
+      ],
+      "airbridgeNote": "Airbridge Core measures Meta, Google Ads, Apple Ads and TikTok and takes revenue from Superwall or RevenueCat, from $40 a month.",
+      "airbridgeLink": {
+        "href": "https://help.airbridge.io/en/guides/revenuecat",
+        "text": "Airbridge + RevenueCat guide"
+      }
+    }
+  ],
+  "scenarios": {
+    "heading": {
+      "grad": "Superwall or RevenueCat",
+      "rest": "in practice?"
+    },
+    "items": [
+      {
+        "title": "Is RevenueCat a good Superwall alternative for paywalls?",
+        "text": "Yes, if you want paywalls and the backend from one vendor. RevenueCat's paywalls, experiments and targeting sit inside the same 1%. You lose Superwall's holdout groups and its free backend."
+      },
+      {
+        "title": "What are the best Superwall alternatives for mobile app paywalls?",
+        "text": "RevenueCat and Adapty are the closest, since both combine a backend with paywalls. See our Adapty vs Superwall page and the paywall builder shortlist below."
+      },
+      {
+        "title": "Which is cheaper for an app under $10K a month?",
+        "text": "Superwall alone costs nothing up to $10K of paywall revenue. RevenueCat bills 1% from $2.5K, about $75 at $7.5K."
+      },
+      {
+        "title": "Which is cheaper at $20K a month?",
+        "text": "About $200 a month with either if everything sells through paywalls. If half your sales happen outside Superwall paywalls, Superwall's fee halves; RevenueCat's doesn't."
+      },
+      {
+        "title": "Should we run both?",
+        "text": "It makes sense if you need RevenueCat for Roku, Amazon or its web billing and want Superwall's paywall campaigns. Budget for both fees on paywall revenue."
+      },
+      {
+        "title": "Which is better for a US iOS app selling on the web?",
+        "text": "Superwall's App2Web checkout opens Stripe in an external browser for US App Store users. RevenueCat offers Web Purchase Links and Funnels on its own billing engine."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Superwall or RevenueCat cheaper?",
+      "a": "Under $2.5K a month, both are free. From $2.5K to $10K, Superwall is free and RevenueCat bills 1%. Above $10K both bill 1%, but Superwall counts only revenue that converts on its paywalls."
+    },
+    {
+      "q": "Can you use Superwall and RevenueCat together?",
+      "a": "Yes. Superwall documents a RevenueCat setup, recommending that Superwall complete purchases while RevenueCat observes, with a purchase controller as the alternative. You then pay each vendor under its own pricing."
+    },
+    {
+      "q": "How do I migrate from RevenueCat to Superwall?",
+      "a": "Connect a RevenueCat secret API key in Superwall, review the dry run, and run the import. It brings over subscriptions and paying customers' attributes, but not device identifiers. Imported subscribers are not billed."
+    },
+    {
+      "q": "Does Superwall replace an MMP?",
+      "a": "For Meta, possibly. Its other networks are in beta, it covers iOS and Android only, and it doesn't offer SKAN reporting or deferred deep links. Teams buying on several networks usually keep an <a href=\"/en/glossary/mobile-measurement-partner-mmp\">MMP</a>."
+    },
+    {
+      "q": "Does RevenueCat send refunds to Airbridge?",
+      "a": "No. RevenueCat's Airbridge integration doesn't support negative revenue or transfer events. It sends trials, conversions, renewals, cancellations and optional events. See the <a href=\"https://help.airbridge.io/en/guides/revenuecat\">Airbridge guide for RevenueCat</a>."
+    },
+    {
+      "q": "Does Superwall charge on renewals?",
+      "a": "Yes, when the subscription started on a Superwall paywall. Superwall traces renewals back to the paywall and placement that earned them for the life of the subscription."
+    },
+    {
+      "q": "Which platforms does each support?",
+      "a": "Both cover iOS, Android, React Native, Flutter, Unity and web. RevenueCat adds Roku, Cordova and Vega; Superwall doesn't support Amazon or Roku storefronts."
+    }
+  ],
+  "related": [
+    {
+      "label": "Adapty vs Superwall",
+      "href": "/en/adapty-vs-superwall",
+      "desc": "Paywall builders and free thresholds"
+    },
+    {
+      "label": "Adapty vs RevenueCat",
+      "href": "/en/adapty-vs-revenuecat",
+      "desc": "Subscription backends and add-ons"
+    },
+    {
+      "label": "RevenueCat vs Stripe",
+      "href": "/en/revenuecat-vs-stripe",
+      "desc": "App store vs web billing"
+    },
+    {
+      "label": "Superwall vs Purchasely",
+      "href": "/en/superwall-vs-purchasely",
+      "desc": "Another Superwall alternative"
+    },
+    {
+      "label": "Superwall vs Amply",
+      "href": "/en/superwall-vs-amply",
+      "desc": "Paywall tools compared"
+    },
+    {
+      "label": "Top 3 paywall builder solutions",
+      "href": "/en/blog/top-3-paywall-builder-solutions-for-subscription-apps",
+      "desc": "Superwall alternatives for subscription apps"
+    },
+    {
+      "label": "RevenueCat attribution integrations",
+      "href": "/en/blog/revenuecat-attribution-integrations",
+      "desc": "What RevenueCat sends to MMPs"
+    },
+    {
+      "label": "Airbridge + Superwall",
+      "href": "/en/product/integrations/superwall",
+      "desc": "Superwall events in Airbridge"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Superwall pricing",
+      "url": "https://superwall.com/pricing"
+    },
+    {
+      "label": "Superwall homepage",
+      "url": "https://superwall.com/"
+    },
+    {
+      "label": "Superwall: using RevenueCat (iOS)",
+      "url": "https://superwall.com/docs/ios/guides/using-revenuecat"
+    },
+    {
+      "label": "Superwall: move from RevenueCat",
+      "url": "https://superwall.com/docs/integrations/move-from-revenuecat"
+    },
+    {
+      "label": "Superwall integrations docs",
+      "url": "https://superwall.com/docs/integrations"
+    },
+    {
+      "label": "Superwall integrations directory",
+      "url": "https://superwall.com/integrations"
+    },
+    {
+      "label": "Superwall as your MMP",
+      "url": "https://superwall.com/docs/integrations/mmp"
+    },
+    {
+      "label": "Superwall: Airbridge integration",
+      "url": "https://superwall.com/docs/integrations/airbridge"
+    },
+    {
+      "label": "Superwall campaigns",
+      "url": "https://superwall.com/docs/dashboard/dashboard-campaigns/campaigns"
+    },
+    {
+      "label": "Superwall: target by ad campaign",
+      "url": "https://superwall.com/docs/dashboard/dashboard-campaigns/target-by-ad-campaign"
+    },
+    {
+      "label": "Superwall paywall editor",
+      "url": "https://superwall.com/docs/dashboard/dashboard-creating-paywalls/paywall-editor-overview"
+    },
+    {
+      "label": "Superwall web checkout",
+      "url": "https://superwall.com/docs/web-checkout"
+    },
+    {
+      "label": "Superwall custom stores",
+      "url": "https://superwall.com/docs/integrations/custom-stores"
+    },
+    {
+      "label": "RevenueCat pricing",
+      "url": "https://www.revenuecat.com/pricing/"
+    },
+    {
+      "label": "RevenueCat homepage",
+      "url": "https://www.revenuecat.com/"
+    },
+    {
+      "label": "RevenueCat attribution integrations",
+      "url": "https://www.revenuecat.com/docs/integrations/attribution"
+    },
+    {
+      "label": "RevenueCat attribution provider comparison",
+      "url": "https://www.revenuecat.com/docs/integrations/attribution/provider-comparison"
+    },
+    {
+      "label": "RevenueCat: Airbridge integration",
+      "url": "https://www.revenuecat.com/docs/integrations/attribution/airbridge"
+    },
+    {
+      "label": "RevenueCat paywalls",
+      "url": "https://www.revenuecat.com/docs/tools/paywalls"
+    },
+    {
+      "label": "RevenueCat experiments",
+      "url": "https://www.revenuecat.com/docs/tools/experiments-v1"
+    },
+    {
+      "label": "RevenueCat targeting",
+      "url": "https://www.revenuecat.com/docs/tools/targeting"
+    },
+    {
+      "label": "RevenueCat Customer Center",
+      "url": "https://www.revenuecat.com/docs/tools/customer-center"
+    },
+    {
+      "label": "RevenueCat charts",
+      "url": "https://www.revenuecat.com/docs/dashboard-and-metrics/charts"
+    },
+    {
+      "label": "RevenueCat web overview",
+      "url": "https://www.revenuecat.com/docs/web/overview"
+    },
+    {
+      "label": "RevenueCat SDK installation",
+      "url": "https://www.revenuecat.com/docs/getting-started/installation"
+    },
+    {
+      "label": "RevenueCat: connect a store",
+      "url": "https://www.revenuecat.com/docs/projects/connect-a-store"
+    },
+    {
+      "label": "RevenueCat Rico",
+      "url": "https://www.revenuecat.com/docs/tools/rico"
+    },
+    {
+      "label": "Airbridge Help Center: Superwall",
+      "url": "https://help.airbridge.io/en/guides/superwall"
+    },
+    {
+      "label": "Airbridge Help Center: RevenueCat",
+      "url": "https://help.airbridge.io/en/guides/revenuecat"
+    },
+    {
+      "label": "Airbridge pricing",
+      "url": "https://www.airbridge.io/en/pricing"
+    }
+  ]
+}

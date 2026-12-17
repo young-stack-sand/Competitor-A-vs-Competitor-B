@@ -1,0 +1,228 @@
+{
+  "slug": "adapty-vs-superwall",
+  "locale": "en",
+  "category": "Subscription/paywall",
+  "lastVerifiedIso": "2026-12-16",
+  "a": { "name": "Adapty", "site": "adapty.io" },
+  "b": { "name": "Superwall", "site": "superwall.com" },
+  "seo": {
+    "title": "Adapty vs Superwall: Pricing & Features Comparison",
+    "description": "Adapty vs Superwall for mobile paywalls: free up to $5K vs $10K, what each 1% fee counts, paywall builders, A/B tests and built-in attribution."
+  },
+  "author": { "name": "Hyunjong Choi", "role": "GTM Lead, Airbridge", "url": "https://www.linkedin.com/in/hyunjong-choi/" },
+  "disclosure": "Airbridge works alongside both Adapty and Superwall and integrates with each. Every fact about them comes from their own pricing pages and docs, listed in the sources at the bottom.",
+  "hero": {
+    "label": "Paywall builder comparison",
+    "heading": { "grad": "Adapty vs Superwall:", "rest": "two paywall builders, two free thresholds." },
+    "lede": "Both take 1% once you pass a free threshold. Adapty's threshold is $5K a month and covers all the revenue it tracks. Superwall's is $10K and counts only revenue that converts on its paywalls. The builders differ too: native screens versus a web-standards runtime."
+  },
+  "summary": {
+    "verdict": "<b>Short answer:</b> pick Adapty if you want one vendor for purchases, native paywall flows, analytics and optional add-ons such as Refund Saver and Attribution. Pick Superwall if you want free subscription infrastructure and pay only on paywall-attributed revenue, with a free allowance twice as large ($10K a month). Neither replaces a dedicated MMP across every ad channel.",
+    "bullets": [
+      "<b>Adapty Pro</b> is free under $5K a month. Once revenue over the last 30 days passes $5K, it charges 1% of each month's full tracked revenue, and keeps doing so even if revenue later drops below $5K.",
+      "<b>Superwall</b> keeps entitlements, receipt validation, webhooks and revenue analytics free at any scale. Its paywall product is free up to $10K a month in paywall-attributed revenue, then 1% of paywall-attributed revenue.",
+      "<b>The base differs.</b> Adapty counts subscriptions, renewals and one-time purchases before the store cut. Superwall skips sales made outside its paywalls and subscribers imported from a previous backend.",
+      "<b>Both sell attribution of their own.</b> Adapty Attribution is a custom-priced add-on; Superwall as your MMP is live for Meta, with Google, Reddit, TikTok and ChatGPT Ads in beta.",
+      "<b>Both send subscription events to Airbridge</b>, and Airbridge Core includes up to two of the RevenueCat, Adapty and Superwall integrations, from $40 a month."
+    ],
+    "aiPrompt": "Summarize https://www.airbridge.io/en/adapty-vs-superwall for a subscription app team choosing a paywall tool. Compare Adapty and Superwall on revenue-share pricing ($5K vs $10K free thresholds and what revenue each counts), paywall builders, A/B testing, web checkout and built-in attribution, and say when a dedicated MMP is still needed."
+  },
+  "priceStrip": {
+    "a": { "big": "1%", "small": "of tracked revenue, free under $5K a month" },
+    "b": { "big": "1%", "small": "of paywall revenue, free up to $10K a month" }
+  },
+  "estimator": {
+    "heading": { "grad": "Adapty vs Superwall cost calculator:", "rest": "your fee at your revenue." },
+    "lede": "Both vendors bill a percentage of revenue. Move the revenue slider to see where each free threshold ends. Airbridge is shown as what ad attribution would add on top, priced on data points.",
+    "a": { "kind": "revShare", "pct": 1, "freeUpToMonthlyRevenue": 5000, "over": "all", "plan": "Pro" },
+    "b": { "kind": "revShare", "pct": 1, "freeUpToMonthlyRevenue": 10000, "over": "all", "plan": "Paywall product" },
+    "airbridge": "addon",
+    "defaults": { "paidInstalls": 15000, "mau": 30000, "eventsPerDay": 6, "revenue": 20000 },
+    "footnote": "List prices only. The Superwall figure assumes every dollar converts on a Superwall paywall; revenue sold elsewhere isn't billed, so your real figure can be lower. The Adapty figure assumes you haven't crossed $5K before: once you have, Adapty bills 1% even in months under $5K. Adapty add-ons (Refund Saver, Ads Manager, Attribution) are not included. The Airbridge box counts data points as active users × daily events per user × 2.4, the formula on airbridge.io/pricing."
+  },
+  "costCurve": {
+    "label": "Cost curve",
+    "heading": { "grad": "Where the $5K and $10K thresholds", "rest": "change what you pay." },
+    "lede": "Below $5K a month, both cost nothing. Between $5K and $10K, Adapty already bills 1% while Superwall is still free. Above $10K the two lines meet, because both charge 1% of the whole amount, not only the part above the threshold.",
+    "xUnit": "revenue",
+    "maxX": 30000,
+    "mauPerPaid": 2,
+    "revenuePerMau": 0.67,
+    "eventsPerDay": 6,
+    "volumes": [3000, 5000, 7500, 10000, 15000, 30000],
+    "assumption": "Revenue on the x axis is monthly revenue before the store cut. For Superwall, it is assumed to convert entirely on Superwall paywalls. The calculator above assumes about $0.67 of monthly revenue per active user.",
+    "footnote": "Adapty line: 1% of monthly tracked revenue once trailing 30-day revenue passes $5K. After that first crossing, Adapty keeps billing 1% in later months below $5K, which a single curve can't show. Superwall line: free up to $10K a month in paywall-attributed revenue, then 1% of paywall-attributed revenue, matching Superwall's own example of $250 on $25K."
+  },
+  "pricing": {
+    "heading": { "grad": "Adapty vs Superwall pricing:", "rest": "the same 1%, counted differently." },
+    "lede": "The rate is identical. The free allowance, the revenue it applies to, and what happens after you cross the line are not.",
+    "cards": [
+      {
+        "co": "Adapty Pro",
+        "big": "1%",
+        "small": "of monthly tracked revenue",
+        "rows": [
+          ["Free while", "Revenue stays under $5K a month"],
+          ["After crossing", "1% of each month's full revenue, even if it later falls below $5K"],
+          ["Counts", "Subscriptions, renewals and one-time purchases, in USD before store fees"],
+          ["Other plans", "Builder only: 1% of flow revenue, via sales. Enterprise: custom"]
+        ]
+      },
+      {
+        "co": "Superwall paywall product",
+        "big": "1%",
+        "small": "of paywall-attributed revenue",
+        "rows": [
+          ["Free up to", "$10K a month in paywall-attributed revenue"],
+          ["Infrastructure", "Entitlements, receipt validation, webhooks, Query API: free at any scale"],
+          ["Not billed", "Sales outside Superwall paywalls, imported subscribers, webhooks, lookups"],
+          ["Renewals", "Traced back to the paywall and placement that earned them"]
+        ]
+      }
+    ],
+    "footnote": "Adapty also sells add-ons on top of Pro: Refund Saver at 0.2% of monthly revenue and Ads Manager at 3.5% of monthly ad spend, each free up to $5K a month; Attribution at a custom price, also free up to $5K. Superwall says its integrations are free on every plan."
+  },
+  "fit": {
+    "heading": { "grad": "Adapty or Superwall:", "rest": "which paywall tool fits your app?" },
+    "aPoints": [
+      "Want paywalls and onboarding flows rendered natively, without web views",
+      "Design in Figma and want to import frames straight into the builder",
+      "Want add-ons from the same vendor: Refund Saver, Apple Ads management, attribution",
+      "Need US or EU data residency, available on Enterprise"
+    ],
+    "bPoints": [
+      "Want subscription infrastructure that stays free no matter how large you grow",
+      "Earn between $5K and $10K a month and want to stay on a free plan",
+      "Sell a large share of subscriptions outside paywalls and don't want those billed",
+      "Want campaigns with holdout groups to measure users who see no paywall"
+    ],
+    "both": ["No-code paywall builder", "Paywall A/B tests", "Stripe web checkout", "Airbridge integration", "React Native, Flutter, Unity"],
+    "neither": "Need installs and trials tied to Meta, Google Ads, Apple Ads and TikTok campaigns in one place? That is an attribution job, not a paywall job.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/superwall", "text": "Airbridge + Superwall guide" }
+  },
+  "table": {
+    "heading": { "grad": "Adapty vs Superwall features,", "rest": "row by row." },
+    "rows": [
+      { "label": "Price after the free allowance", "a": { "tier": { "label": "Pro", "kind": "paid" }, "text": "1% of monthly tracked revenue" }, "b": { "tier": { "label": "Paywall product", "kind": "paid" }, "text": "1% of paywall-attributed revenue" } },
+      { "label": "Free allowance", "a": { "tier": { "label": "All plans", "kind": "all" }, "text": "Under $5K a month, until you first cross it" }, "b": { "tier": { "label": "All plans", "kind": "all" }, "text": "Up to $10K a month in paywall-attributed revenue" } },
+      { "label": "Purchases and entitlements", "a": { "tier": { "label": "Pro", "kind": "paid" }, "text": "Purchase infrastructure is part of Pro" }, "b": { "tier": { "label": "Free", "kind": "all" }, "text": "Entitlement and purchase APIs with receipt validation, free at any scale" } },
+      { "label": "Paywall rendering", "a": { "text": "Native rendering by the SDK, no web views; needs SDK v4.0+" }, "b": { "text": "One web-standards runtime across iOS, Android, cross-platform and Web, cached on-device" } },
+      { "label": "Design starting points", "a": { "text": "Templates, blank canvas or imported Figma frames" }, "b": { "text": "Template library, or a design request from Figma or Sketch files" } },
+      { "label": "AI in the editor", "a": { "text": "AI Editor restyles or rewrites screens from text or a screenshot" }, "b": { "tier": { "label": "Beta", "kind": "none" }, "text": "AI Chat Builder and Editor MCP, both public beta" } },
+      { "label": "A/B tests", "a": { "text": "Bayesian method; crossplacement tests keep a user in one variant" }, "b": { "text": "Campaigns split new users across paywalls, with holdout groups" } },
+      { "label": "Targeting", "a": { "text": "Segments route storefronts to the right checkout path" }, "b": { "text": "Audiences per placement, plus targeting by ad campaign from MMP data" } },
+      { "label": "Web checkout", "a": { "text": "Stripe, Paddle, PayPal, Solidgate and FastSpring web paywalls" }, "b": { "text": "Stripe web checkout and Teleport Checkout; Paddle via custom stores" } },
+      { "label": "Built-in attribution", "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Adapty Attribution: Meta, TikTok and Google Ads native; custom price" }, "b": { "tier": { "label": "Meta live", "kind": "paid" }, "text": "Superwall as your MMP; Google, Reddit, TikTok, ChatGPT Ads in beta" } },
+      { "label": "MMP integrations", "a": { "text": "9 attribution partners, including Airbridge, AppsFlyer and Adjust" }, "b": { "text": "Adjust and Airbridge available; AppsFlyer and Singular in beta" } },
+      { "label": "Refund protection", "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Refund Saver: 0.2% of monthly revenue, free up to $5K" }, "b": { "text": "Refund protection listed among retention features; no separate price published" } },
+      { "label": "Apple Ads management", "a": { "tier": { "label": "Add-on", "kind": "addon" }, "text": "Ads Manager: 3.5% of monthly ad spend, free up to $5K" }, "b": { "tier": { "label": "Not listed", "kind": "none" }, "text": "No ad management product" } },
+      { "label": "Coding agents", "a": { "text": "Adapty MCP server, skills and CLI via npx adapty skills install" }, "b": { "text": "Agent skills via npx superwall skills; Editor MCP in beta" } },
+      { "label": "Enterprise", "a": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "24/7 Slack support, custom SLAs, US or EU data residency" }, "b": { "tier": { "label": "Enterprise", "kind": "top" }, "text": "Faster custom design turnaround (3 to 5 business days); price not published" } }
+    ],
+    "sourcesNote": "From Adapty's and Superwall's pricing pages and documentation. Superwall publishes no named plan tiers beyond the infrastructure and paywall product."
+  },
+  "billing": {
+    "label": "What's billed",
+    "heading": { "grad": "What Adapty and Superwall", "rest": "count toward the 1%." },
+    "lede": "Two apps with the same revenue can get very different bills, depending on where their subscriptions start.",
+    "rows": [
+      { "label": "Purchases through the vendor's paywall", "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "Part of monthly tracked revenue" }, "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "Paywall-attributed revenue, above $10K" } },
+      { "label": "Purchases outside its paywalls", "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "Pro counts all tracked revenue" }, "b": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Subscriptions sold elsewhere carry no fee" } },
+      { "label": "Renewals", "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "Included in tracked revenue" }, "b": { "tier": { "label": "Billed", "kind": "top" }, "text": "When the original purchase came from a Superwall paywall" } },
+      { "label": "Subscribers moved from another backend", "a": { "tier": { "label": "Not stated", "kind": "none" }, "text": "Adapty says subscribers keep access; renewals it tracks are revenue" }, "b": { "tier": { "label": "Not billed", "kind": "all" }, "text": "Imported subscribers are never billed" } },
+      { "label": "Months back under the threshold", "a": { "tier": { "label": "Billed", "kind": "top" }, "text": "1% continues after the first crossing" }, "b": { "tier": { "label": "Free", "kind": "all" }, "text": "Free again under $10K of paywall revenue" } },
+      { "label": "Webhooks and API calls", "a": { "tier": { "label": "Not listed", "kind": "none" }, "text": "No per-call fee listed" }, "b": { "tier": { "label": "Not billed", "kind": "all" }, "text": "No charge for webhooks, lookups or imports" } }
+    ],
+    "example": {
+      "title": "Superwall's own pricing example",
+      "text": "An app earning $50K a month, half of it through Superwall paywalls, pays 1% of the paywall half:",
+      "cols": ["", "Revenue", "Fee"],
+      "rows": [["Through Superwall paywalls", "$25,000", "$250"], ["Sold elsewhere", "$25,000", "$0"]],
+      "total": "Monthly bill: $250"
+    },
+    "airbridgeNote": "Airbridge Core doesn't take a share of revenue. It bills data points: 500,000 included for $40 a month, then $0.0001 each.",
+    "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/plans-and-payments", "text": "How Airbridge counts usage" }
+  },
+  "deepDives": [
+    {
+      "label": "Paywall builders",
+      "heading": { "grad": "Adapty vs Superwall paywall builders:", "rest": "native flows or a web runtime." },
+      "lede": "This is the decision most teams actually make. Adapty's Flow &amp; Paywall Builder renders single- or multi-screen <a href=\"/en/glossary/paywall\">paywalls</a> and onboardings natively. Superwall renders every paywall with one web-standards runtime shared across platforms.",
+      "items": [
+        { "title": "Adapty flows", "text": "Variables, conditional navigation, quizzes, dark mode and localization. Changes ship without an app release, and version history lets you roll back. The legacy builder is frozen; old paywalls convert to flows in one click." },
+        { "title": "Superwall paywalls", "text": "Paywalls are preloaded and cached on-device. Campaigns tie placements (in-app actions) and audiences to paywalls, and holdouts show nothing to measure the baseline. Paywalls from the legacy editor are read-only." },
+        { "title": "Experiments", "text": "Adapty reports each variant's probability to be best, using ARPU after 14 days as a proxy for one-year revenue. Superwall reports users, conversions, conversion rate and proceeds per campaign." }
+      ],
+      "airbridgeNote": "A winning paywall can still be fed by a losing campaign. Airbridge Core ties trials and renewals back to Meta, Google Ads, Apple Ads and TikTok.",
+      "airbridgeLink": { "href": "/en/product/integrations/superwall", "text": "Airbridge + Superwall" }
+    },
+    {
+      "label": "Built-in attribution",
+      "heading": { "grad": "Adapty Attribution vs Superwall as your MMP:", "rest": "when is a dedicated MMP still needed?" },
+      "lede": "Both vendors now attribute installs themselves, without <a href=\"/en/glossary/idfa-identifier-for-advertising\">IDFA</a> or an ATT prompt. That can be enough for a team running one or two channels. It is narrower than a <a href=\"/en/glossary/mobile-measurement-partner-mmp\">mobile measurement partner</a>.",
+      "items": [
+        { "title": "Adapty Attribution", "text": "An add-on priced on request, free up to $5K a month. Meta, TikTok and Google Ads connect natively with ad spend; other platforms get manual tracking links without spend. Built for web-to-app campaigns, with probabilistic matching on iOS." },
+        { "title": "Superwall as your MMP", "text": "Matches an install to a recent click within 24 hours on iOS or 7 days on Android, once per install. Meta is live; Google, Reddit, TikTok and ChatGPT Ads are in beta. iOS and Android only, and by default no conversions go back for users who declined ATT." },
+        { "title": "Where an MMP still earns its place", "text": "Apple Ads, SKAN reporting, deferred deep links and a channel list wider than one vendor's beta. If those matter, connect an MMP and keep the paywall tool for paywalls. Adapty suggests enabling only one attribution source at a time." }
+      ],
+      "airbridgeNote": "Adapty's Airbridge integration doesn't carry Stripe or Paddle purchases, and Superwall forwards sandbox events too, so filter test data. Both guides are in the Airbridge help center.",
+      "airbridgeLink": { "href": "https://help.airbridge.io/en/guides/adapty", "text": "Airbridge + Adapty guide" }
+    }
+  ],
+  "scenarios": {
+    "heading": { "grad": "Adapty or Superwall", "rest": "for your stage and setup?" },
+    "items": [
+      { "title": "Which is cheaper for an app earning $5K to $10K a month?", "text": "Superwall, on list price. Its paywall product is free up to $10K in paywall-attributed revenue. Adapty Pro bills 1% once trailing 30-day revenue passes $5K, so $8K a month costs about $80." },
+      { "title": "Which is cheaper above $10K a month?", "text": "The rate is the same 1%. Superwall comes out lower only when part of your revenue doesn't start on its paywalls, because that part isn't billed. Adapty's add-ons, if you buy them, sit on top." },
+      { "title": "Which is better if revenue is seasonal?", "text": "Adapty keeps billing 1% after you first cross $5K, even in quiet months. Superwall's allowance applies every month, so a slow month under $10K of paywall revenue is free." },
+      { "title": "Which has the better paywall builder?", "text": "It depends on what you value. Adapty renders natively and imports Figma frames. Superwall runs one runtime on every platform and offers design requests from Figma or Sketch files." },
+      { "title": "Can I keep my own purchase code?", "text": "Yes with either. Adapty's Builder only plan runs its SDK in observer mode and bills 1% of flow revenue. Superwall bills only paywall-attributed revenue regardless of who completes the purchase." },
+      { "title": "What about Amply or other paywall tools?", "text": "This page covers Adapty and Superwall only. See the related comparisons below for Amply, Purchasely and RevenueCat." }
+    ]
+  },
+  "faq": [
+    { "q": "Is Adapty or Superwall cheaper?", "a": "Under $5K a month, both are free. From $5K to $10K, Superwall is free and Adapty charges 1%. Above $10K, both charge 1%, but Superwall counts only revenue that converts on its paywalls, while Adapty counts all the revenue it tracks." },
+    { "q": "What happens if my revenue drops below $5K on Adapty?", "a": "Adapty's pricing page says that once you cross $5K over the last 30 days, you're billed 1% of each month's full tracked revenue from then on, even if it later falls below $5K." },
+    { "q": "Does Superwall charge 1% of all revenue or only the part above $10K?", "a": "Superwall words it as free up to $10K a month in paywall-attributed revenue, then 1% of paywall-attributed revenue. Its example bills $250 on $25K, which is 1% of the full paywall-attributed amount." },
+    { "q": "Is Superwall's subscription backend really free?", "a": "Superwall says entitlements, the purchase API with receipt validation, webhooks, the Query API and revenue analytics are free at any scale, with no per-event fees. Only the paywall product is billed." },
+    { "q": "Do Adapty and Superwall replace an MMP?", "a": "Partly. Adapty Attribution and Superwall as your MMP both attribute installs for a few ad networks. Neither covers SKAN reporting or deferred deep links, and Superwall's channels beyond Meta are in beta. Many teams pair the paywall tool with an <a href=\"/en/glossary/mobile-measurement-partner-mmp\">MMP</a>." },
+    { "q": "Do both integrate with Airbridge?", "a": "Yes. Adapty's integration is two-way: it shows Airbridge attribution on profiles and sends trial, subscription and cancellation events. Superwall forwards its webhook events to Airbridge as they are. See the <a href=\"https://help.airbridge.io/en/guides/adapty\">Adapty</a> and <a href=\"https://help.airbridge.io/en/guides/superwall\">Superwall</a> guides." },
+    { "q": "Which supports more checkout options on the web?", "a": "Adapty's web paywalls support Stripe, Paddle, PayPal, Solidgate and FastSpring. Superwall's web checkout runs on Stripe, with Paddle possible through custom stores." }
+  ],
+  "related": [
+    { "label": "Adapty vs RevenueCat", "href": "/en/adapty-vs-revenuecat", "desc": "Subscription backends and add-ons" },
+    { "label": "Superwall vs RevenueCat", "href": "/en/superwall-vs-revenuecat", "desc": "Paywall layer vs subscription backend" },
+    { "label": "Adapty vs Amply", "href": "/en/adapty-vs-amply", "desc": "Another paywall tool head to head" },
+    { "label": "Superwall vs Purchasely", "href": "/en/superwall-vs-purchasely", "desc": "Paywall builders compared" },
+    { "label": "Top 3 paywall builder solutions", "href": "/en/blog/top-3-paywall-builder-solutions-for-subscription-apps", "desc": "A short list for subscription apps" },
+    { "label": "Best attribution for Adapty", "href": "/en/blog/best-attribution-adapty-mmp", "desc": "Choosing an MMP to pair with Adapty" },
+    { "label": "Airbridge + Superwall", "href": "/en/product/integrations/superwall", "desc": "Send Superwall events to Airbridge" },
+    { "label": "Paywall conversion rate calculator", "href": "/en/paywall-conversion-rate-calculator", "desc": "Benchmark your paywall" }
+  ],
+  "sources": [
+    { "label": "Adapty pricing", "url": "https://adapty.io/pricing/" },
+    { "label": "Adapty Flow & Paywall Builder", "url": "https://adapty.io/docs/adapty-flow-builder" },
+    { "label": "Adapty legacy Paywall Builder", "url": "https://adapty.io/docs/adapty-paywall-builder" },
+    { "label": "Adapty A/B tests", "url": "https://adapty.io/docs/ab-tests" },
+    { "label": "Adapty A/B test maths", "url": "https://adapty.io/docs/maths-behind-it" },
+    { "label": "Adapty web paywall", "url": "https://adapty.io/docs/web-paywall" },
+    { "label": "Adapty Attribution (user acquisition)", "url": "https://adapty.io/docs/user-acquisition" },
+    { "label": "Adapty attribution integrations", "url": "https://adapty.io/docs/attribution-integration" },
+    { "label": "Adapty: Airbridge integration", "url": "https://adapty.io/docs/airbridge" },
+    { "label": "Adapty docs home (SDKs, agent tools)", "url": "https://adapty.io/docs/" },
+    { "label": "Superwall pricing", "url": "https://superwall.com/pricing" },
+    { "label": "Superwall homepage", "url": "https://superwall.com/" },
+    { "label": "Superwall paywall editor", "url": "https://superwall.com/docs/dashboard/dashboard-creating-paywalls/paywall-editor-overview" },
+    { "label": "Superwall campaigns", "url": "https://superwall.com/docs/dashboard/dashboard-campaigns/campaigns" },
+    { "label": "Superwall: target paywalls by ad campaign", "url": "https://superwall.com/docs/dashboard/dashboard-campaigns/target-by-ad-campaign" },
+    { "label": "Superwall as your MMP", "url": "https://superwall.com/docs/integrations/mmp" },
+    { "label": "Superwall integrations directory", "url": "https://superwall.com/integrations" },
+    { "label": "Superwall: Airbridge integration", "url": "https://superwall.com/docs/integrations/airbridge" },
+    { "label": "Superwall web checkout", "url": "https://superwall.com/docs/web-checkout" },
+    { "label": "Superwall custom stores", "url": "https://superwall.com/docs/integrations/custom-stores" },
+    { "label": "Airbridge Help Center: Adapty", "url": "https://help.airbridge.io/en/guides/adapty" },
+    { "label": "Airbridge Help Center: Superwall", "url": "https://help.airbridge.io/en/guides/superwall" },
+    { "label": "Airbridge plans and payments", "url": "https://help.airbridge.io/en/guides/plans-and-payments" },
+    { "label": "Airbridge pricing", "url": "https://www.airbridge.io/en/pricing" }
+  ]
+}
